@@ -1,47 +1,47 @@
 {
-"built": "2026-11-28 21:52 UTC",
+"built": "2026-11-29 08:45 UTC",
 "sources": {
 "xaloc": {
 "ok": true,
-"count": 160,
-"secs": 317,
-"at": "2026-11-28 21:57"
+"count": 157,
+"secs": 314,
+"at": "2026-11-29 08:50"
 },
 "feinaactiva": {
 "ok": true,
 "count": 712,
-"secs": 5,
-"at": "2026-11-28 21:57"
+"secs": 7,
+"at": "2026-11-29 08:50"
 },
 "eurofirms": {
 "ok": true,
-"count": 83,
+"count": 78,
 "secs": 1,
-"at": "2026-11-28 21:58"
+"at": "2026-11-29 08:50"
 },
 "randstad": {
 "ok": true,
-"count": 179,
-"secs": 161,
-"at": "2026-11-28 22:00"
+"count": 172,
+"secs": 158,
+"at": "2026-11-29 08:53"
 },
 "iman": {
 "ok": true,
 "count": 266,
-"secs": 45,
-"at": "2026-11-28 22:01"
+"secs": 44,
+"at": "2026-11-29 08:53"
 },
 "ras": {
 "ok": true,
 "count": 63,
-"secs": 2,
-"at": "2026-11-28 22:01"
+"secs": 0,
+"at": "2026-11-29 08:53"
 },
 "meditempus": {
 "ok": true,
 "count": 39,
 "secs": 1,
-"at": "2026-11-28 22:01"
+"at": "2026-11-29 08:53"
 }
 },
 "offers": [
@@ -204,28 +204,6 @@
 "flags": [],
 "why": {},
 "first_seen": "2026-11-25 15:26"
-},
-{
-"src": "eurofirms",
-"id": "021-021751",
-"title": "Empleo de Operario/a envasado, Granollers",
-"town": "Granollers",
-"town_note": "",
-"url": "https://jobs.eurofirms.com/es/es/granollers/operario-a-envasado-021-021751",
-"published": "",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "Oferta de Empleo de Operario/a envasado - 30/10/2026\n Volver a la página principal\n Volver a inicio\n Idioma\n Español\n Català\n Login empresas\n Login candidatos\n Contacta\n Accede\n Login empresas\n Login candidatos\n Contacta\n Área privada\n Perfil\n Configuración\n Cerrar sesión\n ES\n Català\n Volver a ofertas\n Volver\n Operario/a envasado\n Granollers, Barcelona\n Empleo de Operario/a envasado, Granollers\n Fecha de publicación:\n 30/10/2026\n Horario:\n Jornada completa de 40 horas semanales entre lunes y domingo en turno rotativo de mañana y tarde en horario entre 07:00h y 19:00h con los descansos establecidos por ley.\n Vacantes:\n1\n Salario:\n de 12,8€ a 15,04€ Bruto/hora\n Población:\n Granollers\n Iniciar sesión para inscribirte\n Comparte esta oferta\n Descripción de la oferta de empleo de Operario/a envasado en Granollers\n Empresa del sector cárnico situada en Granollers necesita incorporar un/a Operario/a para la sección de envasado. La persona seleccionada realizará las siguientes funciones:\n - Gestión del envasado y ensacado del producto acabado.\n- Utilización de la maquinaria de envasado.\n- Entre otras tareas propias del puesto de trabajo.\n Función:\n Operario/a envasado\n Requisitos:\n - Experiencia mínima de un año en tareas de operario/a de envasado\n- Buscamos a una persona responsable, dinámica y con espíritu de trabajo en equipo.\n- Valorable residencia cercana al puesto de trabajo.\n Formación:\n - ESO o Bachillerato\n- Imprescindible disponer del carné de carretillero .\n Idiomas:\n Castellano hablado y escrito correctamente.\n Iniciar sesión para inscribirte\n 644\n inscritos\n Otras ofertas de empleo de Operario/a envasado en Barcelona\n Empleo de Operario/a envasado en Rubí, Barcelona\n Rubí, Barcelona\n Salario 10,29€ Bruto/hora\n 19/11/2026\n Empleo de Operario/a envasado en Barcelona, Barcelona\n Barcelona, Barcelona\n Salario de 10,51€ a 14,71€ Bruto/hora\n 16/11/2026\n Selección\n Empleo de Operario/a envasado en Rubí, Bar",
-"flags": [
-"forklift",
-"lang_level"
-],
-"why": {
-"forklift": "imprescindible disponer del carne de carretillero",
-"lang_level": "castellano hablado y escrito correctamente"
-},
-"first_seen": "2026-11-21"
 },
 {
 "src": "eurofirms",
@@ -542,46 +520,6 @@
 ],
 "why": {
 "forklift": "empleo de carretillero a frontal llinars del valles … oferta de empleo de carretillero a frontal … carretillero a frontal",
-"lang_level": "castellano hablado y escrito correctamente"
-},
-"first_seen": "2026-11-21"
-},
-{
-"src": "eurofirms",
-"id": "036-023336",
-"title": "Empleo de Preparador/a de pedidos textil, Lliçà D'amunt",
-"town": "Lliçà d'Amunt",
-"town_note": "",
-"url": "https://jobs.eurofirms.com/es/es/llica-d-amunt/preparador-a-de-pedidos-textil-036-023336",
-"published": "",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "Oferta de Empleo de Preparador/a de pedidos textil - 30/10/2026\n Volver a la página principal\n Volver a inicio\n Idioma\n Español\n Català\n Login empresas\n Login candidatos\n Contacta\n Accede\n Login empresas\n Login candidatos\n Contacta\n Área privada\n Perfil\n Configuración\n Cerrar sesión\n ES\n Català\n Volver a ofertas\n Volver\n Preparador/a de pedidos textil\n Lliçà D'amunt, Barcelona\n Empleo de Preparador/a de pedidos textil, Lliçà D'amunt\n Fecha de publicación:\n 30/10/2026\n Horario:\n - Jornada completa de 40 horas semanales entre lunes y domingo en turno rotativo de mañana y tarde en horario entre 06:00h y 22:00h con los descansos establecidos por ley.\n Vacantes:\n30\n Salario:\n 10,56€ Bruto/hora\n Población:\n Lliçà D'amunt\n Iniciar sesión para inscribirte\n Comparte esta oferta\n Descripción de la oferta de empleo de Manipulador/a en Lliçà D'amunt\n Empresa del sector textil busca un/a Mozo/a de Almacén para trabajar en una empresa textil de Lliçà d'Amunt y realizar las siguientes tareas:\n - Manipulación de prendas textiles.\n- Picking con PDA.\n- Alarmar y desalarmar.\n- Envasar, etiquetar, embolsar y perchar.\n- Preparación de cajas.\n- Control de calidad.\n- Preparación de pedidos.\n- Entre otras tareas propias del puesto de trabajo.\n Función:\n Manipulador/a\n Requisitos:\n - Imprescindible nivel fluido de castellano hablado y leído.\n- Valorable experiencia realizando las tareas descritas en la vacante.\n- Buscamos a una persona proactiva y responsable.\n- Valorable residencia cercana al puesto de trabajo.\n Formación:\n ESO finalizada.\n Idiomas:\n - Castellano hablado y escrito correctamente.\n Iniciar sesión para inscribirte\n 312\n inscritos\n Otras ofertas de empleo de Manipulador/a en Barcelona\n Empleo de Manipulador/a en L'hospitalet De Llobregat, Barcelona\n L'hospitalet De Llobregat, Barcelona\n Salario 25.000€ Bruto/año\n 19/11/2026\n Empleo de Manipulador/a en Montornès Del Vallès, Barcelona\n Montornès Del Vallès, Barcelona\n Salario de 11,25€",
-"flags": [
-"lang_level"
-],
-"why": {
-"lang_level": "castellano hablado y escrito correctamente"
-},
-"first_seen": "2026-11-21"
-},
-{
-"src": "eurofirms",
-"id": "036-023337",
-"title": "Empleo de Preparador/a de ropa y pedidos, Lliçà D'amunt",
-"town": "Lliçà d'Amunt",
-"town_note": "",
-"url": "https://jobs.eurofirms.com/es/es/llica-d-amunt/preparador-a-de-ropa-y-pedidos-036-023337",
-"published": "",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "Oferta de Empleo de Preparador/a de ropa y pedidos - 30/10/2026\n Volver a la página principal\n Volver a inicio\n Idioma\n Español\n Català\n Login empresas\n Login candidatos\n Contacta\n Accede\n Login empresas\n Login candidatos\n Contacta\n Área privada\n Perfil\n Configuración\n Cerrar sesión\n ES\n Català\n Volver a ofertas\n Volver\n Preparador/a de ropa y pedidos\n Lliçà D'amunt, Barcelona\n Empleo de Preparador/a de ropa y pedidos, Lliçà D'amunt\n Fecha de publicación:\n 30/10/2026\n Horario:\n Jornada completa de 40 horas semanales entre lunes y domingo en turno rotativo de mañana y tarde en horario entre 06:00h y 22:00h con los descansos establecidos por ley.\n Vacantes:\n30\n Salario:\n 10,56€ Bruto/hora\n Población:\n Lliçà D'amunt\n Iniciar sesión para inscribirte\n Comparte esta oferta\n Descripción de la oferta de empleo de Manipulador/a en Lliçà D'amunt\n ¿Buscas una oportunidad en un entorno dinámico dentro del sector textil?\nSeleccionamos personal para un importante centro logístico ubicado en Lliçà d'Amunt. Las funciones principales estarán relacionadas con la preparación de pedidos mediante PDA, así como tareas sencillas de manipulación y clasificación de prendas.\nNo se requiere experiencia previa, aunque se valorará experiencia en almacén o logística.\n - Preparación de pedidos con PDA.\n- Clasificación de prendas de ropa.\n- Doblado y perchado de ropa.\n- Etiquetado y verificación de artículos.\n- Ubicación y organización de mercancía.\n- Mantenimiento del orden en la zona de trabajo.\n Función:\n Manipulador/a\n Requisitos:\n - Imprescindible nivel fluido de castellano hablado y leído.\n- Valorable experiencia en preparación de pedidos o almacén.\n- Valorable residencia cercana al puesto de trabajo.\n Formación:\n Estudios minimos - ESO\n Idiomas:\n - Castellano hablado y escrito correctamente.\n Iniciar sesión para inscribirte\n 328\n inscritos\n Otras ofertas de empleo de Manipulador/a en Barcelona\n Empleo de Manipulador/a en L'hospitalet De Llobregat, Barcelona\n L'hospitalet De",
-"flags": [
-"lang_level"
-],
-"why": {
 "lang_level": "castellano hablado y escrito correctamente"
 },
 "first_seen": "2026-11-21"
@@ -1360,22 +1298,6 @@
 },
 {
 "src": "eurofirms",
-"id": "042-015098",
-"title": "Operario/a de metal",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://jobs.eurofirms.com/es/es/sabadell/operario-a-de-metal-042-015098",
-"published": "2026-11-04",
-"modified": "",
-"company": "",
-"salary": "15.87 EUR/HOUR",
-"text": "Desde Eurofirms buscamos un/a Operairo/a de Montaje para un empresa importante ubicada en Sabadell del sector ferroviario para trabajar en jornada completa de lunes a viernes. Las tareas que tendrá que realizar serán las siguientes:\n Montaje manual.\n Conocimiento de herramientas de taller.\n Dar forma a fibra de vidrio.\n Adhesivos en paredes y suelos.\n Entre otras tareas propias del puesto de trabajo.",
-"flags": [],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "eurofirms",
 "id": "042-015119",
 "title": "Empleo de Verificador/a de calidad, Sabadell",
 "town": "Sabadell",
@@ -1441,22 +1363,6 @@
 "flags": [],
 "why": {},
 "first_seen": "2026-11-25 15:26"
-},
-{
-"src": "eurofirms",
-"id": "173-006705",
-"title": "Operario/a de producción",
-"town": "Tordera",
-"town_note": "",
-"url": "https://jobs.eurofirms.com/es/es/tordera/operario-a-de-produccion-173-006705",
-"published": "2026-11-04",
-"modified": "",
-"company": "",
-"salary": "A convenir EUR/YEAR",
-"text": "Empresa del sector de las artes gráficas busca Operarios/as de Producción para trabajar en Tordera y hacer las tareas siguientes:\n Supervisar los parámetros de la maquinaria.\n Trabajo en equipo.\n Verificación de artículos y control de calidad.\n Carga y descarga de los productos.\n Empaquetar y encintar.\n Entre otras tareas propias del puesto de trabajo.",
-"flags": [],
-"why": {},
-"first_seen": ""
 },
 {
 "src": "eurofirms",
@@ -21119,27 +21025,6 @@
 },
 {
 "src": "randstad",
-"id": "3018836",
-"title": "Personal para limpieza de cocina inicio el viernes",
-"town": "Alella",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/personal-limpieza-cocina-inicio-viernes-3018836/",
-"published": "2026-10-29",
-"modified": "",
-"company": "",
-"salary": "11.41-11.41 EUR/HOUR",
-"text": "Colocar y mover materia prima, limpieza cocina.\nCinta de emplatado\nLimpieza: basculante, freidora, armario caliente, fuegos, cuchillos, lavavajillas, campana\nTren de limpieza Requisitos del puesto: Residencia cerca a Alella Formación: Sin estudios\n Conocimientos: Alturas\n, Personal de limpieza\n, Limpieza de equipos\n Experiencia: 1 año\nTus beneficios: Horario de 19:30 a 22:30h\n11,41 euros brutos hora\nContratos semanales rotativos:\nsemana 1; lunes, miercoles, sabado y domingo\nsemana 2; martes, jueves y viernes\n11 horas semanales de media.",
-"flags": [
-"kitchen_meat_alcohol",
-"exp:1"
-],
-"why": {
-"kitchen_meat_alcohol": "personal para limpieza de cocina inicio el viernes … colocar y mover materia prima limpieza cocina"
-},
-"first_seen": ""
-},
-{
-"src": "randstad",
 "id": "3024647",
 "title": "Personal para limpieza de cocina incorporación inmediata",
 "town": "Alella",
@@ -22071,27 +21956,6 @@
 "diploma": "personas con formacion universitaria o formacion profesional … ciclo formativo grado medio … fp grado medio"
 },
 "first_seen": "2026-11-27 13:02"
-},
-{
-"src": "randstad",
-"id": "3018873",
-"title": "Operario u Operaria de Producción Farmacéutica y Química",
-"town": "El Masnou",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-u-operaria-produccion-farmaceutica-y-quimica-3018873/",
-"published": "2026-10-29",
-"modified": "",
-"company": "",
-"salary": "26000-26000 EUR/YEAR",
-"text": "Como operario/a de acondicionado, llevarás a cabo los procesos de acondicionado secundario y/o primario, según experiencia, en las líneas de envasado. Requisitos del puesto: Para poder trabajar como operario/a de acondicionado, se requiere un nivel de estudios mínimos de CFGS en electromecánica/mecánica\nEn su defecto, FPI o CFGM con más de 3 años de experiencia laboral en la misma posición  o experiencia demostrable\nDisponibilidad para trabajar los tres turnos.\nDisponibilidad para incorporarse a trabajar de forma inmediata.\nBuena actitud, capacidad de trabajar de forma autónoma y en equipo. Formación: Ciclo Formativo Grado Medio\n, Ciclo Formativo Grado Superior\n Conocimientos: Sala limpia\n Experiencia: 1 año\nTus beneficios: Contrato de 3 meses\nHorarios intensivos - turnos rotativos de mañana/tarde de Lunes a Viernes (de 06.00 a 14.00h) cambiando cada 15 días o cada mes o turno fijo de noche (la disponibilidad solicitada es para trabajar en los tres horarios)\nEl turno de noche comprende de Domingo a Jueves (de 22.00h a 06.00h)\nParking en la misma planta y muy buen ambiente de trabajo.\nCantina",
-"flags": [
-"diploma",
-"exp:1"
-],
-"why": {
-"diploma": "para poder trabajar como operario a de acondicionado se requiere un nivel de estudios minimos de cfgs en electromecanica mecanica … en su defecto fpi o cfgm con mas de 3 anos de experiencia laboral en la misma posicion o experiencia demostrable … ciclo formativo grado medio"
-},
-"first_seen": ""
 },
 {
 "src": "randstad",
@@ -23078,29 +22942,6 @@
 },
 {
 "src": "randstad",
-"id": "3019041",
-"title": "Mozos/as almacén con carnet de carretilla- incorporación inmediata!!!!!!",
-"town": "Martorelles",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/mozos-as-almacen-con-carnet-carretilla-incorporacion-inmediata-3019041/",
-"published": "2026-10-29",
-"modified": "",
-"company": "",
-"salary": "19047.99-19047.99 EUR/YEAR",
-"text": "Funciones propias de mozo/a de almacén y carretillero Requisitos del puesto: Disponibilidad inmediata\nVehículo propio y carnet de conducir\nCarnet de carretilla en vigor y experiencia previa como carretillero (mínimo 3 años)\nexperiencia como mozo de almacén Formación: Educación Secundaria Obligatoria\n Conocimientos: Mozo carretillero\n Experiencia: 2 años\nTus beneficios: Salario: 17.437,59 euros brutos anuales + plus función de 1.610,40 ¿ anuales brutos que se cobra prorrateado cada mes en 134,20 ¿ (total bruto/año 19.047,99¿)\nHorario rotativo de lunes a viernes de 6 a 14h, de 14 a 22h y de 22 a 6h, con posibilidad de hacer horas extras en fin de semana\nLa necesidad de incorporación surje por un aumento en el volumen de trabajo, por incremento en el volumen de los pedidos\nContrato mensual a través de Randstad\nIncorporación inmediata",
-"flags": [
-"forklift",
-"car",
-"exp:2"
-],
-"why": {
-"forklift": "mozos as almacen con carnet de carretilla … funciones propias de mozo a de almacen y carretillero requisitos del puesto … carnet de carretilla en vigor y experiencia previa como carretillero minimo 3 anos",
-"car": "vehiculo propio y carnet de conducir"
-},
-"first_seen": ""
-},
-{
-"src": "randstad",
 "id": "3019624",
 "title": "Descarga puntual del 3.11 al 6.11!!!!!!",
 "town": "Martorelles",
@@ -23227,74 +23068,6 @@
 ],
 "why": {
 "diploma": "licenciado"
-},
-"first_seen": ""
-},
-{
-"src": "randstad",
-"id": "3018717",
-"title": "Operario u operaria de sala blanca",
-"town": "Mataró",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-u-operaria-sala-blanca-3018717/",
-"published": "2026-10-29",
-"modified": "",
-"company": "",
-"salary": "11.67-11.67 EUR/HOUR",
-"text": "-Manipulación en sala blanca\n-Control de calidad\n-Estuchado\n-Etiquetado\n-Encajado Requisitos del puesto: - experiencia previa en manipulación\n- Carnet de conducir y vehículo propio Formación: Sin estudios\n Idiomas: Catalán\n: C1\n, Castellano\n: C1\n Conocimientos: Sin requisitos\n Experiencia: 1 año\nTus beneficios: Contrato inicial semanal, con continuidad de forma quincenal/mensual\nIncorporación inmediata.\nHorario rotativo semanal de mañanas (6-14) y tardes (14-22) y noches (22-6)\n- Salario 11,67 euros b /h",
-"flags": [
-"car",
-"lang_level",
-"exp:1"
-],
-"why": {
-"car": "carnet de conducir y vehiculo propio formacion",
-"lang_level": "c1 … c1"
-},
-"first_seen": ""
-},
-{
-"src": "randstad",
-"id": "3018872",
-"title": "Promotor/a comercial en estanco - Mataró, Canet de Mar, Malgrat de Mar, Santa Susana, Pineda, Sant Celona, Cardedeu",
-"town": "Mataró",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/promotor-a-comercial-estanco-mataro-canet-mar-malgrat-mar-santa-susana-pineda-sant-celona-cardedeu-3018872/",
-"published": "2026-10-29",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "Varias ubicaciones: Mataró, Canet de Mar, Malgrat de Mar, Santa Susana, Pineda, Sant Celona, Cardedeu\nTu misión\nComo promotor/a comercial en estanco, desarrollarás tu actividad directamente en los puntos de venta (estancos) de tu zona asignada, ayudando a fumadores adultos a conocer nuestras alternativas libres de humo.\nTu objetivo será captar nuevos usuarios adultos de nuestras alternativas libres de humo, fidelizar a los existentes y contribuir al crecimiento del negocio mediante una experiencia comercial de calidad en el punto de venta (estanco).\nTendrás un impacto directo en la experiencia de los consumidores y en el crecimiento de nuestras categorías libres de humo.\n¿Cómo será tu día a día?\nAbordar de forma proactiva a fumadores adultos en el punto de venta (estanco).\nComprender sus necesidades y ofrecer recomendaciones mediante una venta consultiva y responsable.\nTrabajar para alcanzar los objetivos de ventas definidos para tu zona y actividad.\nConstruir relaciones de colaboración con los estanqueros y el personal del punto de venta (estanco).\nMantener un conocimiento actualizado de nuestro portafolio de productos y comunicar sus características y beneficios de forma clara.\nRealizar seguimiento de tus resultados y proponer acciones que te ayuden a mejorar tu rendimiento.\nEjecutar todas las actividades siguiendo los estándares, procedimientos y estrategia de PMI.\nAdaptarte a diferentes puntos de venta (estancos), consumidores y situaciones comerciales dentro de tu zona asignada. Requisitos del puesto: Lo que necesitas para tener éxito en este rol\nRequisitos imprescindibles\nBachillerato o Ciclo Formativo de Grado Medio finalizado como mínimo.\nExperiencia previa en ventas, captación de clientes, promoción comercial o atención al cliente.\nNivel de español mínimo C1.\nPermiso legal y permanente para trabajar en España.\nDisponibilidad para desplazarte dentro de la zona asignada.\nDisponibilidad para trabajar 40 horas semanales, de lunes a domingo, con turnos rotativos y días de descanso según planificación y conforme a la normativa aplicable.\nCompetencias clave\nBuscamos personas que demuestren:\nIniciativa para entablar conversaciones comerciales de manera constante.\nHabilidades de comunicación y escucha activa.\nOrientación a objetivos y motivación por los resultados.\nResiliencia y constancia ante el rechazo comercial.\nCapacidad para generar relaciones de confianza con clientes y colaboradores.\nAdaptabilidad para desenvolverse en diferentes puntos de venta (e",
-"flags": [
-"lang_level",
-"diploma",
-"english",
-"exp:1"
-],
-"why": {
-"lang_level": "nivel de espanol minimo c1",
-"diploma": "bachillerato o ciclo formativo de grado medio finalizado como minimo … fp grado medio"
-},
-"first_seen": ""
-},
-{
-"src": "randstad",
-"id": "3019136",
-"title": "Carretillero Carretillera RETRÁCTIL (almacén productos cosméticos). INCORPORACIÓN INMEDIATA",
-"town": "Mataró",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/carretillero-carretillera-retractil-almacen-productos-cosmeticos-incorporacion-inmediata-3019136/",
-"published": "2026-10-29",
-"modified": "",
-"company": "",
-"salary": "9.73-9.73 EUR/HOUR",
-"text": "Reportando al responsable de almacén, tus principales responsabilidades serán:\n- Conducción de carretilla retráctil para la ubicación de mercancía en suelo y estanterías.\n- Realización de picking tanto de caja como unitario.\n- Preparación de pedidos: flejado, verificación y etiquetado de mercancía.\n- Mantenimiento del orden y seguridad en el flujo de entrada de mercancía. Requisitos del puesto: Carné de carretillero en vigor (imprescindible Curso de Carretilla).\nExperiencia previa en funciones de picking y ubicación de mercancía en altura.\nDisponibilidad para trabajar en turnos de lunes a viernes.\nPersona responsable, dinámica y con capacidad de trabajo bajo ritmos altos de producción.\nDisponibilidad de incorporación inmediata Formación: Educación primaria\n Conocimientos: Carné de carretilla elevadora\n Experiencia: 1 año\nTus beneficios: Contrato inicial de 1 mes con posibilidad de renovación.\n- Horario: Turnos rotativos de mañana 6h a 14h y de tarde de 14h a 22h.",
-"flags": [
-"forklift",
-"exp:1"
-],
-"why": {
-"forklift": "carretillero carretillera retractil almacen productos cosmeticos … conduccion de carretilla retractil para la ubicacion de mercancia en suelo y estanterias … carne de carretillero en vigor imprescindible curso de carretilla"
 },
 "first_seen": ""
 },
@@ -24829,27 +24602,6 @@
 "diploma": "ciclo formativo grado superior"
 },
 "first_seen": "2026-11-25 23:16"
-},
-{
-"src": "randstad",
-"id": "3018928",
-"title": "Carretillero",
-"town": "Vilassar de Mar",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/carretillero-3018928/",
-"published": "2026-10-29",
-"modified": "",
-"company": "",
-"salary": "11-12 EUR/HOUR",
-"text": "Transportar mercancía con la carretilla retráctil Requisitos del puesto: Carnet de carretillero Formación: Sin estudios\n Conocimientos: Carretillero\n Experiencia: 1 año\nTus beneficios: Crecimiento dentro de una conocida empresa y continuidad",
-"flags": [
-"forklift",
-"exp:1"
-],
-"why": {
-"forklift": "carretillero … transportar mercancia con la carretilla retractil requisitos del puesto … carnet de carretillero formacion"
-},
-"first_seen": ""
 },
 {
 "src": "randstad",
@@ -28124,29 +27876,6 @@
 },
 {
 "src": "xaloc",
-"id": "395853",
-"title": "OFICIAL DE 1a PER A OBRA",
-"town": "Malgrat de Mar",
-"town_note": "",
-"url": "https://xaloc.diba.cat/ofertes-de-feina/395853",
-"published": "2026-09-29",
-"modified": "2026-10-27",
-"company": "",
-"salary": "",
-"text": "Dur a terme tasques habituals de paleta, revestiments generals, interpretació de plànols sobre el terreny, replantejos i la coordinació diària del desenvolupament de la construcció. Capacitats requerides Es requereix capacitat de treball de forma totalment autònoma, resolució de problemes a l'obra i lideratge per dirigir petits equips de treball. És un requisit totalment obligatori i imprescindible disposar de CARNET DE CONDUIR I COTXE PROPI per al desplaçament als diferents centres de treball, així com tenir l'experiència demostrable i el curs de PRL de la construcció. Requisits Obligatoris Permís de conduir B Vehicle propi Sí Categoria Oficial/a de 1a. Molt importants Experiència en l'ocupació (mesos) 24 Llengua Castellà - Nivell Independent B2 Recomanables Nivell acadèmic Certificat d'estudis primaris Llengua Català - Nivell Independent B1 Informació d'interès Data d’incorporació 01/10/2026 Horari De 8h a 16h Esforç físic Sí Contracte Tipus Obra o servei Durada Més de 3 i menys de 6 mesos Prorrogable Sí",
-"flags": [
-"car",
-"lang_level",
-"exp:24"
-],
-"why": {
-"car": "es un requisit totalment obligatori i imprescindible disposar de carnet de conduir i cotxe propi per al desplacament als diferents centres de treball aixi com t … requisits obligatoris permis de conduir b vehicle propi si categoria oficial a de 1a",
-"lang_level": "nivell independent b2 recomanables nivell academic certificat d estudis primaris llengua catala … nivell independent b1 informacio d interes data dincorporacio 01 10 2026 horari de 8h a 16h esforc fisic si contracte tipus obra o servei durada mes de 3 i meny"
-},
-"first_seen": ""
-},
-{
-"src": "xaloc",
 "id": "396105",
 "title": "DEPENDENT/A CARNISSERIA-XARCUTERIA",
 "town": "Mataró",
@@ -29060,26 +28789,6 @@
 },
 {
 "src": "xaloc",
-"id": "395899",
-"title": "Netejador/a amb vehicle",
-"town": "Sant Celoni",
-"town_note": "",
-"url": "https://xaloc.diba.cat/ofertes-de-feina/395899",
-"published": "2026-09-29",
-"modified": "2026-11-27",
-"company": "",
-"salary": "",
-"text": "- Neteja dels diferents espais de les oficines (Sant Celoni): Neteja de terres, lavabos, mobles, etc. - Neteja de la fàbrica (Gualba). - Jornada parcial i contracte indefinit. Capacitats requerides - Preferible carnet de conduir i vehicle propi, però indiferent mentre pugui arribar al lloc de feina a l'horari establert. - Persona responsable i amb bona actitud. - 5,5h hores setmanals. 209,15 euros. Informació d'interès Data d’incorporació 07/10/2026 Horari Dimecres 8h a 11h i Divendres de 8h a 10:30h Contracte Tipus Indefinit: ordinari Durada Indefinit",
-"flags": [
-"car?"
-],
-"why": {
-"car": "preferible carnet de conduir i vehicle propi pero indiferent mentre pugui arribar al lloc de feina a l horari establert"
-},
-"first_seen": ""
-},
-{
-"src": "xaloc",
 "id": "396598",
 "title": "Responsable de magatzem i logística",
 "town": "Sant Celoni",
@@ -29226,26 +28935,6 @@
 ],
 "why": {
 "diploma": "capacitats requerides experiencia demostrable requisits obligatoris experiencia en l ocupacio mesos 12 importants nivell academic fp ii titulacio cicle formatiu"
-},
-"first_seen": ""
-},
-{
-"src": "xaloc",
-"id": "395847",
-"title": "Delineant/a",
-"town": "Tordera",
-"town_note": "",
-"url": "https://xaloc.diba.cat/ofertes-de-feina/395847",
-"published": "2026-09-29",
-"modified": "2026-11-11",
-"company": "",
-"salary": "",
-"text": "Delineant/a Dibuix amb AUTOCAD Domini de dibuix tècnic de plànols arquitectònics amb AUTOCAD Experiència obligatoria Contracte de 6 mesos amb opció a indefinit Capacitats requerides Si està interessat/da cal que t'apuntis a l'oferta i enviis el teu cv a ocupacio@tordera.cat Requisits Obligatoris Nivell acadèmic Cicle formatiu grau superior Llengua Castellà . Català Molt importants Titulació Cicle formatiu grau superior - Edificació i Obra civil - Projectes d'Edificació Informació d'interès Data d’incorporació 03/11/2026 Horari Flexible 8h 8:00 a 19:00h Contracte Tipus Eventuals per circumstàncies de la producció Durada Indefinit Prorrogable Sí Jornada Jornada 1 Indiferent de dilluns a divendres",
-"flags": [
-"diploma"
-],
-"why": {
-"diploma": "delineant a dibuix amb autocad domini de dibuix tecnic de planols arquitectonics amb autocad experiencia obligatoria contracte de 6 mesos amb opcio a indefinit  … catala molt importants titulacio cicle formatiu grau superior"
 },
 "first_seen": ""
 },
