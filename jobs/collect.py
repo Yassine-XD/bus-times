@@ -17,7 +17,7 @@ Not readable by rule (robots.txt / JS-only): Adecco, Manpower, Crit -> the task
 uses web searches for those.
 """
 import datetime as dt, gzip, html, json, os, re, sys, time, traceback
-import unicodedata, urllib.request, urllib.robotparser
+import ssl, unicodedata, urllib.error, urllib.request, urllib.robotparser
 from urllib.parse import urlparse, quote
 import xml.etree.ElementTree as ET
 
@@ -140,9 +140,37 @@ def allowed(url):
         _robots[host] = rp
     return _robots[host].can_fetch(UA, url)
 
+_ctx = {}   # host -> SSL context with intermediates fetched by hand (servers that send an incomplete chain)
+
+def _aia_context(host):
+    """The server forgot to send its intermediate certificate. Browsers fetch it from the
+    'CA Issuers' URL inside the certificate (AIA); Python doesn't. Do the same here."""
+    import socket
+    loose = ssl.create_default_context(); loose.check_hostname = False; loose.verify_mode = ssl.CERT_NONE
+    with socket.create_connection((host, 443), timeout=30) as s, loose.wrap_socket(s, server_hostname=host) as t:
+        der = t.getpeercert(binary_form=True)
+    pems = []
+    for _ in range(3):   # follow up to 3 missing intermediates
+        m = re.search(rb"http://[\x21-\x7e]+?\.(?:crt|cer|der|p7c)", der)
+        if not m: break
+        raw = urllib.request.urlopen(m.group(0).decode(), timeout=30).read()
+        pem = raw.decode() if raw.lstrip().startswith(b"-----BEGIN") else ssl.DER_cert_to_pem_cert(raw)
+        pems.append(pem)
+        der = ssl.PEM_cert_to_DER_cert(pem.split("-----END CERTIFICATE-----")[0] + "-----END CERTIFICATE-----\n")
+    if not pems: raise RuntimeError("no AIA issuer URL in certificate of " + host)
+    ctx = ssl.create_default_context(); ctx.load_verify_locations(cadata="".join(pems))
+    print(f"  [ssl] {host}: server sends an incomplete chain; fetched {len(pems)} intermediate(s) via AIA", file=sys.stderr)
+    return ctx
+
 def _raw(url, timeout=60):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "es-ES,es;q=0.9,ca;q=0.8"})
-    body = urllib.request.urlopen(req, timeout=timeout).read()
+    host = urlparse(url).hostname
+    try:
+        body = urllib.request.urlopen(req, timeout=timeout, context=_ctx.get(host)).read()
+    except urllib.error.URLError as e:
+        if host in _ctx or "CERTIFICATE_VERIFY_FAILED" not in str(e): raise
+        _ctx[host] = _aia_context(host)
+        body = urllib.request.urlopen(req, timeout=timeout, context=_ctx[host]).read()
     if body[:2] == b"\x1f\x8b": body = gzip.decompress(body)
     return body.decode("utf-8", "replace")
 
