@@ -1,46 +1,46 @@
 {
-"built": "2026-11-30 08:44 UTC",
+"built": "2026-11-30 09:52 UTC",
 "sources": {
 "xaloc": {
 "ok": true,
 "count": 154,
-"secs": 345,
-"at": "2026-11-30 08:50"
+"secs": 344,
+"at": "2026-11-30 09:58"
 },
 "feinaactiva": {
 "ok": true,
-"count": 708,
-"secs": 7,
-"at": "2026-11-30 08:50"
+"count": 704,
+"secs": 6,
+"at": "2026-11-30 09:58"
 },
 "eurofirms": {
 "ok": false,
 "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
-"at": "2026-11-30 08:50"
+"at": "2026-11-30 09:58"
 },
 "randstad": {
 "ok": true,
-"count": 163,
-"secs": 209,
-"at": "2026-11-30 08:54"
+"count": 164,
+"secs": 204,
+"at": "2026-11-30 10:02"
 },
 "iman": {
 "ok": true,
-"count": 266,
-"secs": 56,
-"at": "2026-11-30 08:55"
+"count": 267,
+"secs": 59,
+"at": "2026-11-30 10:03"
 },
 "ras": {
 "ok": true,
 "count": 63,
 "secs": 4,
-"at": "2026-11-30 08:55"
+"at": "2026-11-30 10:03"
 },
 "meditempus": {
 "ok": true,
 "count": 36,
-"secs": 3,
-"at": "2026-11-30 08:55"
+"secs": 1,
+"at": "2026-11-30 10:03"
 }
 },
 "offers": [
@@ -6813,27 +6813,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "FA92329364",
-"title": "TÉCNICO/A DE MANTENIMIENTO INDUSTRIAL – TARDE FIJA",
-"town": "Les Franqueses del Vallès",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329364",
-"published": "2026-11-23",
-"modified": "",
-"company": "EMPRESA DE MANTENIMENT",
-"salary": "2300-2600 €/mes",
-"text": "Detalle de las funciones del puesto de trabajo\nMantenimiento en instalaciones farmacéuticas – Les Franqueses del Vallès\nRealizar mantenimiento preventivo y general de las instalaciones industriales.\nRevisar, mantener y reparar armarios y cuadros eléctricos.\nDiagnosticar y solucionar incidencias eléctricas en las instalaciones.\nRealizar mantenimiento y supervisión de sistemas de climatización industrial (HVAC).\nControlar y verificar las condiciones de presión de las instalaciones y salas blancas.\nRevisar los sistemas de presión positiva y el correcto funcionamiento de las instalaciones técnicas.\nRealizar inspecciones periódicas y detectar posibles anomalías.\nEjecutar pequeñas reparaciones, ajustes y sustituciones de componentes.\nGarantizar el correcto estado de conservación y funcionamiento de las instalaciones.\nMantenimiento en otros centros industriales – Vallès Oriental\nRealizar tareas de mantenimiento preventivo y correctivo de instalaciones industriales.\nColaborar en intervenciones de mantenimiento eléctrico y electromecánico.\nRevisar cuadros eléctricos, motores, sensores y otros componentes industriales.\nDar soporte al equipo técnico en la resolución de incidencias.\nParticipar en tareas de conservación y mantenimiento de instalaciones logísticas automatizadas.\nRegistrar las intervenciones realizadas y cumplir los procedimientos de seguridad establecidos.\nExperiència: Experiència 2 anys. Experiencia 2 años. Experiencia mínima de 2 años en mantenimiento de instalaciones industriales. Experiencia en revisión, mantenimiento y reparación de cuadros y armarios eléctricos. Experiencia en mantenimiento preventivo y diagnóstico de incidencias. Valorable experiencia en instalaciones farmacéuticas, salas blancas y sistemas de control de presión. Valorable experiencia en mantenimiento electromecánico o instalaciones logísticas automatizadas.. Competències / coneixements: CFGM o CFGS en Electricidad, Mantenimiento Industrial, Electromecánica, Climatización o similar. Conocimientos sólidos de electricidad industrial. Conocimientos de climatización industrial y sistemas HVAC. Capacidad para trabajar de manera autónoma y adaptarse a diferentes centros.\nRequisits: Disponibilitat de vehicle\nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"diploma",
-"exp:2"
-],
-"why": {
-"diploma": "cfgm o cfgs en electricidad mantenimiento industrial electromecanica climatizacion o similar"
-},
-"first_seen": "2026-11-23 08:37"
-},
-{
-"src": "feinaactiva",
 "id": "FA92329520",
 "title": "OPERADOR/A MAQUINARIA CNC - LES FRANQUESES DEL VALLÈS",
 "town": "Les Franqueses del Vallès",
@@ -7394,27 +7373,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "FA92329114",
-"title": "TÉCNICOS/AS DE MANTENIMIENTO INDUSTRIAL| LLIÇÀ D'AMUNT",
-"town": "Lliçà d'Amunt",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329114",
-"published": "2026-11-18",
-"modified": "",
-"company": "Mimmng Mantenimiento Sl.",
-"salary": "2300-2500 €/mes",
-"text": "-Realizar el mantenimiento preventivo, correctivo y predictivo de maquinaria e instalaciones industriales.\n-Diagnosticar y reparar averías eléctricas, mecánicas, neumáticas y electromecánicas.\n-Intervenir en motores, sensores, fotocélulas, electroválvulas, variadores de frecuencia y cuadros eléctricos.\n-Realizar el mantenimiento de transportadores y sistemas automatizados.\n-Interpretar planos eléctricos, esquemas y documentación técnica.\n-Efectuar ajustes, reparaciones y sustituciones de componentes eléctricos y mecánicos.\n-Detectar averías recurrentes y proponer mejoras para optimizar el funcionamiento de las instalaciones.\n-Registrar las intervenciones y gestionar órdenes de trabajo mediante herramientas GMAO.\n-Colaborar con el equipo técnico para reducir los tiempos de parada y garantizar la continuidad operativa.\n-Cumplir las normas de seguridad, calidad y prevención de riesgos laborales.\nExperiència: Experiència 2 anys. -Experiencia mínima de 2 años en mantenimiento electromecánico industrial. \n-Experiencia en diagnóstico y resolución de averías de maquinaria industrial.\n-Formación de CFGM o CFGS en Electromecánica, Electricidad, Mecatrónica, Automatización Industrial, Mantenimiento Industrial o similar. \n-Conocimientos sólidos de electricidad, mecánica y neumática industrial. -Capacidad para interpretar esquemas eléctricos y documentación técnica. \n-Autonomía, capacidad de análisis y resolución de incidencias.\n-Disponibilidad de vehículo\nRequisits: Disponibilitat de vehicle\nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"diploma",
-"exp:2"
-],
-"why": {
-"diploma": "formacion de cfgm o cfgs en electromecanica electricidad mecatronica automatizacion industrial mantenimiento industrial o similar"
-},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
 "id": "FA92329215",
 "title": "PERSONAL DE LIMPIEZA - LLIÇA DE AMUNT - BAJA IT",
 "town": "Lliçà d'Amunt",
@@ -7449,54 +7407,6 @@
 "why": {},
 "first_seen": "2026-11-23 08:37",
 "repost_of": "feinaactiva:FA92328953",
-"repost_first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92329368",
-"title": "ELECTROMECÁNICOS/AS INDUSTRIALES – TURNO FIJO DE TARDE | LLIÇÀ D'AMUNT",
-"town": "Lliçà d'Amunt",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329368",
-"published": "2026-11-23",
-"modified": "",
-"company": "Mimmng Mantenimiento Sl.",
-"salary": "2300-2500 €/mes",
-"text": "-Ejecutar tareas de mantenimiento preventivo, correctivo y predictivo de los equipos industriales.\n-Diagnosticar y solucionar averías eléctricas, mecánicas, neumáticas e hidráulicas.\n-Realizar intervenciones en motores eléctricos, reductores, sensores, fotocélulas, electroválvulas y variadores.\n-Mantener y reparar sistemas de transporte automatizado, conveyors, transelevadores y shuttles.\n-Revisar cuadros eléctricos, conexiones y componentes electromecánicos.\n-Interpretar esquemas eléctricos y documentación técnica.\n-Registrar los trabajos realizados en el sistema de gestión de mantenimiento (GMAO).\n-Colaborar con el equipo de mantenimiento para minimizar paradas y mejorar el rendimiento de las instalaciones.\nExperiència: Experiència 2 anys. Experiencia mínima de 2 años en mantenimiento industrial, electromecánica o mantenimiento de maquinaria automatizada. \nValorable experiencia en centros logísticos automatizados o entornos de Industria 4.0.. Competències / coneixements: -Conocimientos de electricidad industrial y mecánica. \n-Valorable formación profesional en Mecatrónica Industrial, Mantenimiento Electromecánico o similar. \n-Capacidad de diagnóstico de averías y resolución de incidencias.\nRequisits: Disponibilitat de vehicle\nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"diploma?",
-"exp:2"
-],
-"why": {
-"diploma": "valorable formacion profesional en mecatronica industrial mantenimiento electromecanico o similar"
-},
-"first_seen": "2026-11-23 08:37",
-"repost_of": "feinaactiva:FA92329289",
-"repost_first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92329371",
-"title": "ELECTROMECÁNICOS/AS INDUSTRIALES – TURNO FIJO DE NOCHE | LLIÇÀ D'AMUNT",
-"town": "Lliçà d'Amunt",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329371",
-"published": "2026-11-23",
-"modified": "",
-"company": "Mimmng Mantenimiento Sl.",
-"salary": "2400-2700 €/mes",
-"text": "-Realizar mantenimiento preventivo, correctivo y predictivo de maquinaria e instalaciones automatizadas.\n-Diagnosticar y reparar averías eléctricas, mecánicas, neumáticas e hidráulicas.\n-Intervenir en transportadores, motores, reductores, sensores, fotocélulas, variadores de frecuencia y cuadros eléctricos.\n-Realizar mantenimiento de sistemas automatizados como transelevadores, sorters y sistemas de transporte interno.\n-Interpretar planos eléctricos y mecánicos para localizar y solucionar incidencias.\n-Registrar intervenciones y actuaciones de mantenimiento mediante herramientas GMAO.\n-Colaborar con el equipo técnico para garantizar la continuidad operativa de las instalaciones.\nExperiència: Experiència 2 anys.  -Experiencia mínima de 2 años en mantenimiento industrial o electromecánica. \n-Conocimientos de electricidad industrial, mecánica, neumática y diagnóstico de averías. \n-Valorable formación de CFGM o CFGS en Mantenimiento Electromecánico, Mecatrónica Industrial, Electricidad o similar. \n-Valorable experiencia en almacenes automatizados, centros logísticos o instalaciones industriales. \n-Disponibilidad para trabajar en turno fijo de noche. \n-Vehículo propio para acceder al centro de trabajo.\nRequisits: Disponibilitat de vehicle\nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"car",
-"diploma?",
-"exp:2"
-],
-"why": {
-"car": "vehiculo propio para acceder al centro de trabajo",
-"diploma": "valorable formacion de cfgm o cfgs en mantenimiento electromecanico mecatronica industrial electricidad o similar"
-},
-"first_seen": "2026-11-23 08:37",
-"repost_of": "feinaactiva:FA92329286",
 "repost_first_seen": ""
 },
 {
@@ -18970,6 +18880,32 @@
 },
 {
 "src": "iman",
+"id": "operario-extrusion",
+"title": "Operario de extrusión",
+"town": "Montornès del Vallès",
+"town_note": "",
+"url": "https://empleo.imancorp.es/jobs/operario-extrusion",
+"published": "2026-11-30",
+"modified": "",
+"company": "",
+"salary": "",
+"text": "Volver\n Volver\n Iniciar sesión\n ¡Aplica ahora!\n Montornès del Vallès\n 30.000 € - 35.000 €\n Bruto/año\n Calidad, producción e I+D\n Operaciones\n Industria química\n Completa\n Presencial\n Mando Intermedio\n Producción\n Operario de extrusión\n Publicada\n 30 de Noviembre\n Desde la oficina de IMAN TEMPORING MOLLET estamos en búsqueda de un/a Extrusor/a para empresa química ubicada en Montornés del Vallés.\n La incorporación será directamente con la empresa final.\n Las FUNCIONES a desarrollar serían las siguientes:\n Puesta en marcha de las extrusoras: Preparación de la línea extrusora con la configuración de utillaje definida y ajuste de los parámetros de extrusión según la hoja de fabricación.\n Control de los parámetros de producción para que el producto final (compuesto de PVC) se fabrique según los estándares de calidad definidos.\n Control visual del producto. Según una pauta de tiempos definida, el operario entrega una muestra de producto a Laboratorio para realizar el control de calidad establecido.\n Ajuste de desviaciones: Regular los parámetros de extrusión si la fabricación lo requiere.\n Limpieza de la línea extrusora\n Limpieza y orden del puesto de trabajo. Mantener el puesto de trabajo limpio y ordenado.\n Clasificar correctamente los desperdicios generados (tacos, restos de material, trapos,…)\n Requisitos mínimos\n Los REQUISITOS serían los siguientes:\n CFGM ó CFGS\n Valorable formación específica en extrusión de plásticos.\n Se busca a un Extrusor/a de PVC de producto final\n Carnet de Carretillero\n Disponibilidad para realizar turnos de mañana, tarde y noche\n Vehículo propio para llegar al lugar de trabajo",
+"flags": [
+"forklift",
+"car",
+"diploma"
+],
+"why": {
+"forklift": "carnet de carretillero",
+"car": "vehiculo propio para llegar al lugar de trabajo",
+"diploma": "cfgm o cfgs"
+},
+"first_seen": "2026-11-30 09:52",
+"repost_of": "iman:extrusor-a-1a915ad3-a8cd-429f-ae67-9ffcd73d9d43",
+"repost_first_seen": ""
+},
+{
+"src": "iman",
 "id": "tecnico-a-de-laboratorio-control-de-calidad-0e8ee4ad-5315-42a8-8935-ca95bc4aa7ac",
 "title": "Técnico/a de Laboratorio – Control de Calidad",
 "town": "Montornès del Vallès",
@@ -21620,6 +21556,29 @@
 "first_seen": "2026-11-27 22:54",
 "repost_of": "randstad:3024980",
 "repost_first_seen": ""
+},
+{
+"src": "randstad",
+"id": "3027216",
+"title": "Promotor/a (BADALONA - Turno roativo mañana y tarde)",
+"town": "Badalona",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/promotor-a-badalona-turno-roativo-manana-y-tarde-3027216/",
+"published": "2026-11-30",
+"modified": "",
+"company": "",
+"salary": "10-10 EUR/HOUR",
+"text": "Atención y asesoramiento al cliente: Recepción y resolución de dudas en nuestro punto de atención.\nGestión comercial activa: Captación e información de los servicios de transporte a clientes potenciales en tienda (así como atención a clientes derivados por el personal del centro o habituales).\nRegistro de datos: Toma de información y procesamiento de pedidos mediante dispositivos móviles / PDA.\nGestión de mercancía: Recogida de la compra que acerca el cliente al stand y su posterior traslado al almacén interno para la carga por parte del transportista. Requisitos del puesto: Habilidades comerciales: Buena capacidad de comunicación, perfil proactivo y facilidad de palabra.\nOrientación al cliente: Empatía, trato educado y enfoque a soluciones.\nValores: Puntualidad, responsabilidad y compromiso con el trabajo bien hecho.\nIdiomas: Dominio fluido del castellano y, como mínimo, buena comprensión del catalán.\nDocumentación en regla: Imprescindible contar con permiso de trabajo y documentación laboral en regla para el proceso de acreditación de accesos e inspección de Prevención de Riesgos Laborales (PRL) y Seguridad Social antes del inicio de la actividad. Formación: FP Grado Medio\n Idiomas: Catalán\n: B2\n, Castellano\n: C2\n Conocimientos: Promotor\n Experiencia: 2 años\nTus beneficios: Ubicación: Badalona, Poligono de Montigala\nPuestos vacantes: 2\nJornada: Parcial (25 - 30 horas semanales / 5-6 h diarias)\nHorario: De lunes a sábado (turnos rotativos semanales)\nFecha de incorporación: Alrededor 3 de Noviembre (Formación inicial)\nEl servicio opera de lunes a sábado en horario global de 10:30 h a 20:00 h, organizado en dos turnos de 5 horas diarias que rotan semanalmente:\nTurno de Mañana: 10:30 h a 15:30 h\nTurno de Tarde: 15:00 h a 20:00 h\n(Los turnos se coordinan mediante un cuadrante mensual planificado. Existe flexibilidad para cambios de turno entre compañeros previa comunicación).",
+"flags": [
+"lang_level",
+"diploma",
+"exp:2"
+],
+"why": {
+"lang_level": "b2",
+"diploma": "fp grado medio"
+},
+"first_seen": "2026-11-30 09:52"
 },
 {
 "src": "randstad",
@@ -25807,6 +25766,26 @@
 },
 {
 "src": "xaloc",
+"id": "397874",
+"title": "AUXILIAR D'ATENCIÓ DOMICILIÀRIA",
+"town": "Badalona",
+"town_note": "",
+"url": "https://xaloc.diba.cat/ofertes-de-feina/397874",
+"published": "2026-11-30",
+"modified": "2026-11-30",
+"company": "",
+"salary": "",
+"text": "Tenir cura en les necessitats físiques, afectives i emocionals de la persona usuaria, garantint el seu benestar, seguretat i qualitat de vida, desenvolupant aquestes tasques en els àmbits de la higiene, alimentació(preparació dels àpats, i compra d' aliments),lleure i relació; manteniment i neteja de llar, administració i supervisió de la medicació, acompanyament a visites mèdiques de baixa intensitat(enfermeria), comunicació amb la família. Capacitats requerides Formació: Manipulador/a Aliments, CP Atenció Sociosanitària al domicili,CFGM Atenció a la Dependència,Acreditació de la Generalitat comforme es tenen les competències necessàries. Contracte de Treball del Servei de la LLar, curadora interna de dill. a divendres, Sistema Especial de Empleats de la LLar Data de incorporació 15 de desembre 2026 Tasques desenvolupar Assistir les persones que requereixen cures personals o terapèutiques en tasques com ara la higiene, menjar o vestir-se, mobilitat física i exercici, comunicació i presa oral de medicaments i canvis d'embenats, generalment d'acord amb plans de cures establertes per professionals de la salut. Col·locar i aixecar persones amb dificultats de mobilitat física, i ajudar-los a moure's en cadires de rodes i vehicles de motor Mantenir la higiene a l'entorn dels clients com per exemple el canvi de llençols o la neteja de la roba, els plats i l'habitatge. Planificar, realitzar les compres, preparar o servir menjars que s'adaptin als requisits nutricionals o dietes que s'han prescrit. Informació d'interès Data d’incorporació 15/12/2026 Salari mensual 1€ Horari Dilluns a divendres de 8 a15h i de 20 a 21h. Atenció al públic Sí Esforç físic Sí Contracte Tipus Indefinit: ordinari Durada Indefinit",
+"flags": [
+"diploma"
+],
+"why": {
+"diploma": "manipulador a aliments cp atencio sociosanitaria al domicili cfgm atencio a la dependencia acreditacio de la generalitat comforme es tenen les competencies nece"
+},
+"first_seen": "2026-11-30 09:52"
+},
+{
+"src": "xaloc",
 "id": "396092",
 "title": "Professor de piano en idioma anglès",
 "town": "Cabrera de Mar",
@@ -26262,7 +26241,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/397070",
 "published": "2026-11-03",
-"modified": "2026-11-20",
+"modified": "2026-11-30",
 "company": "",
 "salary": "",
 "text": "Manteniment, conservació i petites reparacions de les diferents seus i instal·lacions de l'empresa. Manteniment general: petites reparacions, treballs de bricolatge, muntatges i conservació d'instal·lacions. Jardineria: manteniment de jardins i espais exteriors, poda, reg i cura de zones verdes. Fontaneria: petites reparacions d'aixetes, canonades, sistemes de reg i instal·lacions d'aigua. Electricitat: tasques bàsiques i petites intervencions que no requereixin habilitació professional específica. Pintura: treballs de pintura, retocs i condicionament d'espais. Manteniment preventiu. Capacitats requerides Coneixements pràctics de manteniment general, jardineria, fontaneria, electricitat bàsica i pintura. Habilitat en l'ús d'eines manuals i elèctriques. Capacitat d'organització, autonomia i resolució d'incidències. Es valorarà positivament l'experiència prèvia en manteniment d'edificis, instal·lacions, finques o llocs de treball similars. Sou: 21.500E/B/any per 12 pagues. Requisits Obligatoris Permís de conduir B Vehicle propi Sí Experiència en l'ocupació (mesos) 12 Informació d'interès Data d’incorporació 01/12/2026 Horari De dilluns a divendres de 8h a 17h (1h x dinar) Contracte Tipus Indefinit (convertits en) Durada Indefinit Jornada Jornada 1 Indiferent de dilluns a divendres",
@@ -26283,10 +26262,10 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/397153",
 "published": "2026-11-05",
-"modified": "2026-11-19",
+"modified": "2026-11-30",
 "company": "",
 "salary": "",
-"text": "Funciones principals: Comptabilitat. Gestió de Tresoreria. Gestió amb Bancs. ADMINISTRACIÓ/FINANCES Salari: 40.000¿ Horari: 7.30-15.00H Contracte: INDEFINIT/RELLEU Capacitats requerides 3-4 anys d¿experiència. Coneixements mig/alt de Comptabilitat/Finances. Idiomes: Anglès nivell mig/alt. Requisits Obligatoris Experiència en l'ocupació (mesos) 36 Informació d'interès Data d’incorporació 09/11/2026 Horari Dilluns a divendres de 07:30h a 15:00h Contracte Tipus Relleu Durada Indefinit",
+"text": "Funciones principals: Comptabilitat. Gestió de Tresoreria. Gestió amb Bancs. ADMINISTRACIÓ/FINANCES Salari: 40.000¿ Horari: 7.30-15.00H Contracte: INDEFINIT/RELLEU Incorporació Gener 2027 Capacitats requerides 3-4 anys d¿experiència. Coneixements mig/alt de Comptabilitat/Finances. Idiomes: Anglès nivell mig/alt. Requisits Obligatoris Experiència en l'ocupació (mesos) 36 Informació d'interès Data d’incorporació 09/11/2026 Horari Dilluns a divendres de 07:30h a 15:00h Contracte Tipus Relleu Durada Indefinit",
 "flags": [
 "english",
 "exp:36"
@@ -26318,7 +26297,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/397562",
 "published": "2026-11-19",
-"modified": "2026-11-26",
+"modified": "2026-11-30",
 "company": "",
 "salary": "",
 "text": "Acompanyament socioeducatiu i emocional a joves migrants (14-18 anys). Suport en l¿acollida, adaptació i autonomia personal. Supervisió dels joves durant el torn de nit. Prevenció i gestió de conflictes i incidències. Aplicació dels protocols del centre. Registre d¿incidències i coordinació amb l¿equip educatiu. Tipus de contracte: substitució per baixa d¿IT de llarga durada.. Retribució: 1.650,02 ¿ bruts mensuals en 14 pagues. Distribució de l¿horari: setmana llarga de 5 dies i setmana curta de 2 dies, amb jornades de 10 hores diàries. Capacitats requerides Altres requisits: Imprescindible disposar de carnet de conduir i vehicle propi per accedir al centre. El DAI està ubicat a Canyamars (Dosrius) Disponibilitat per treballar en torns nocturns, caps de setmana i festius. Capacitat d¿autonomia, responsabilitat i treball en equip. Habilitats de comunicació, acompanyament socioeducatiu i gestió de conflictes. Requisits Obligatoris Vehicle propi Sí Titulació Cicle formatiu grau superior - Serveis socioculturals i a la comunitat - Integració social Informació d'interès Data d’incorporació 19/11/2026 Horari torn de nit 21:30 a 07:30 Contracte Tipus Temps parcial: temporal Durada Durada indeterminada per obra o servei",
@@ -27282,22 +27261,6 @@
 },
 {
 "src": "xaloc",
-"id": "397323",
-"title": "Enquestador/a",
-"town": "Llinars del Vallès",
-"town_note": "",
-"url": "https://xaloc.diba.cat/ofertes-de-feina/397323",
-"published": "2026-11-11",
-"modified": "2026-11-27",
-"company": "",
-"salary": "",
-"text": "Enquestador/a per a estudi d'impacte econòmic de la Fira dels Torrons. Treball de camp a peu de carrer. Realitzar enquestes presencials de 3 minuts als visitants del Fira dels Torrons, als accesos al recinte, amb tauleta o mòbil propi. Selecció aleatòria de les persones segons les instruccions rebudes. Coordinació in situ amb el consultor de l'empresa. Dies dissabte 5 i diumenge 6 de desembre. 10 hores en total Horari: 5 hores cada dia de 11:30 a 14:00 i de 17:00 a 19:30 Salari: 12 euros bruts x hora Capacitats requerides Tracte amable, capacitat per seguir un protocol i per treballar a l'exterior a l'hivern. Es valora experiència en enquestes i/o atenció al públic o informació en esdeveniments. Requisits Obligatoris Nivell acadèmic ESO Llengua Castellà . Català Informació d'interès Data d’incorporació 05/12/2026 Contracte Tipus Eventuals per circumstàncies de la producció Durada Menys d'un mes",
-"flags": [],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "xaloc",
 "id": "397469",
 "title": "Tècnic/a en logística",
 "town": "Llinars del Vallès",
@@ -27342,7 +27305,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/397855",
 "published": "2026-11-27",
-"modified": "2026-11-27",
+"modified": "2026-11-30",
 "company": "",
 "salary": "",
 "text": "Auxiliar de geriatria per residència. Diferents possibilitats d'horaris: De 06:45 a 18:00 horari continuat ( jornada sencera) De 10:45 a 22:00 horari continuat ( jornada sencera) De 06:45 a 10:45 i de 18:00 a 22:00 horari partit ( 75% jornada) Salari: 18.079, 82 bruts anuals per jornada sencera Capacitats requerides Preferible titulació atenció sociosanitària, però poden ser candidats/es persones amb experiència demostrable i que tinguin el compromís de, un cop iniciat el contracte, facin la inscripció, el més aviat possible, al curs per obtenir la titulació sociosanitària i finalitzar el curs com a màxim en un any. Requisits Obligatoris Llengua Castellà Recomanables Llengua Català Informació d'interès Data d’incorporació 14/12/2026 Contracte Tipus Indefinit: ordinari Durada Indefinit",
@@ -27749,7 +27712,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/397722",
 "published": "2026-11-24",
-"modified": "2026-11-27",
+"modified": "2026-11-30",
 "company": "",
 "salary": "",
 "text": "Atenció al client presencial i telefònica. Arxiu de documentació. Entrada d'apunts comptables de persones físiques i societats, moviments bancaris i càlcul de declaracions d'impostos IVA/IRPF. Recolçament de tasques administratives. Contracte per a la Formació i l'Aprenentatge (edat entre 16 i 30 anys). Es faràn 20 h de treball efectiu i 11 h de formació d'àmbit administratiu a l'oficina. SI T'INTERESSA: 1) Apunta't a l'oferta i 2) Envia Currículum a bt@ajmataro.cat indicant a l'assumpte el número d'oferta: 397722 Capacitats requerides IMPRESCINDIBLE Títol ESO. No tenir formació àmbit administratiu (CP o CF). Català i castellà parlats i escrits correctament, ofimàtica (word, excel i outlook) nivell usuari. Capacitat d'organtizació. Residència a Mataró o rodalies. Estar inscrit/a com Demandant d'Ocupació No Ocupat (DONO). Contracte de 3 ms prorrogable fins 31/01/2028. Requisits Obligatoris Nivell acadèmic ESO Informàtica Programari d'Ofimàtica - Usuari Mitjà Llengua Castellà - Nivell Experimentat C1 . Català - Nivell Experimentat C1 Recomanables Formació professionalitzadora Operacions auxiliars d'enregistrament i tractament de dades i documents Informació d'interès Data d’incorporació 01/12/2026 Salari mensual 750€ Horari De dl a dv 10 a 14h+ 11 h formació setmanals Contracte Tipus Formació i aprenentatge Durada Més de 12 mesos Jornada Jornada 1 Indiferent de dilluns a divendres Jornada 2 Només jornada parcial Jornada 3 Exclusivament matí",
@@ -28259,7 +28222,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/397515",
 "published": "2026-11-18",
-"modified": "2026-11-26",
+"modified": "2026-11-30",
 "company": "",
 "salary": "",
 "text": "Assistir i tenir cura de les persones usuàries en activitats de la vida diària que no poden realitzar per si mateixes i efectuar les acciones necessàries per a la seva atenció personal i del seu entorn: donar suport a l'equip interdisciplinar, col·laborar en la planificació, organització i execució d'activitats preventives, ocupacionals i d'oci, mantenir la higiene personal dels residents, etc. Jornada parcial: Caps de setmana a convenir amb candidat/a. Vacants de torn matí o tarda en cap de setmana i vacants de 12h de treball div, dissabte i dg. Retribució mensual 1221 E x 12p a jornada compl Capacitats requerides CP Atenció a persones dependents en institucions socials o grau mig TCAE Requisits Importants Certificat de professionalitat Atenció sociosanitària a persones dependents en institucions socials Recomanables Experiència en l'ocupació (mesos) 3 Informació d'interès Data d’incorporació 30/11/2026 Contracte Tipus Indefinit: ordinari Durada Indefinit",
