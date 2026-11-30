@@ -1,46 +1,46 @@
 {
-"built": "2026-11-30 10:03 UTC",
+"built": "2026-11-30 10:14 UTC",
 "sources": {
 "xaloc": {
 "ok": true,
 "count": 154,
-"secs": 315,
-"at": "2026-11-30 10:08"
+"secs": 308,
+"at": "2026-11-30 10:19"
 },
 "feinaactiva": {
 "ok": true,
 "count": 704,
-"secs": 7,
-"at": "2026-11-30 10:08"
+"secs": 8,
+"at": "2026-11-30 10:19"
 },
 "eurofirms": {
 "ok": false,
-"error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
-"at": "2026-11-30 10:08"
+"error": "AttributeError: module 'ssl' has no attribute 'DER_cert_to_pem_cert'",
+"at": "2026-11-30 10:19"
 },
 "randstad": {
 "ok": true,
 "count": 166,
-"secs": 210,
-"at": "2026-11-30 10:12"
+"secs": 180,
+"at": "2026-11-30 10:22"
 },
 "iman": {
 "ok": true,
 "count": 268,
-"secs": 50,
-"at": "2026-11-30 10:13"
+"secs": 49,
+"at": "2026-11-30 10:23"
 },
 "ras": {
 "ok": true,
 "count": 63,
-"secs": 2,
-"at": "2026-11-30 10:13"
+"secs": 5,
+"at": "2026-11-30 10:23"
 },
 "meditempus": {
 "ok": true,
 "count": 36,
 "secs": 1,
-"at": "2026-11-30 10:13"
+"at": "2026-11-30 10:23"
 }
 },
 "offers": [
