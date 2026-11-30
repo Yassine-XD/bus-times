@@ -154,7 +154,7 @@ def _aia_context(host):
         m = re.search(rb"http://[\x21-\x7e]+?\.(?:crt|cer|der|p7c)", der)
         if not m: break
         raw = urllib.request.urlopen(m.group(0).decode(), timeout=30).read()
-        pem = raw.decode() if raw.lstrip().startswith(b"-----BEGIN") else ssl.DER_cert_to_pem_cert(raw)
+        pem = raw.decode() if raw.lstrip().startswith(b"-----BEGIN") else ssl.DER_cert_to_PEM_cert(raw)
         pems.append(pem)
         der = ssl.PEM_cert_to_DER_cert(pem.split("-----END CERTIFICATE-----")[0] + "-----END CERTIFICATE-----\n")
     if not pems: raise RuntimeError("no AIA issuer URL in certificate of " + host)
