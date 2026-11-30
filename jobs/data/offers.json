@@ -1,46 +1,46 @@
 {
-"built": "2026-11-30 09:52 UTC",
+"built": "2026-11-30 10:03 UTC",
 "sources": {
 "xaloc": {
 "ok": true,
 "count": 154,
-"secs": 344,
-"at": "2026-11-30 09:58"
+"secs": 315,
+"at": "2026-11-30 10:08"
 },
 "feinaactiva": {
 "ok": true,
 "count": 704,
-"secs": 6,
-"at": "2026-11-30 09:58"
+"secs": 7,
+"at": "2026-11-30 10:08"
 },
 "eurofirms": {
 "ok": false,
 "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
-"at": "2026-11-30 09:58"
+"at": "2026-11-30 10:08"
 },
 "randstad": {
 "ok": true,
-"count": 164,
-"secs": 204,
-"at": "2026-11-30 10:02"
+"count": 166,
+"secs": 210,
+"at": "2026-11-30 10:12"
 },
 "iman": {
 "ok": true,
-"count": 267,
-"secs": 59,
-"at": "2026-11-30 10:03"
+"count": 268,
+"secs": 50,
+"at": "2026-11-30 10:13"
 },
 "ras": {
 "ok": true,
 "count": 63,
-"secs": 4,
-"at": "2026-11-30 10:03"
+"secs": 2,
+"at": "2026-11-30 10:13"
 },
 "meditempus": {
 "ok": true,
 "count": 36,
 "secs": 1,
-"at": "2026-11-30 10:03"
+"at": "2026-11-30 10:13"
 }
 },
 "offers": [
@@ -15356,6 +15356,22 @@
 },
 {
 "src": "iman",
+"id": "vigilante-de-seguridad-indefinido-turnos-rotativos-badalona",
+"title": "Vigilante de seguridad - Indefinido - Turnos rotativos | Badalona",
+"town": "Badalona",
+"town_note": "",
+"url": "https://empleo.imancorp.es/jobs/vigilante-de-seguridad-indefinido-turnos-rotativos-badalona",
+"published": "2026-11-30",
+"modified": "",
+"company": "",
+"salary": "",
+"text": "Volver\n Volver\n Iniciar sesión\n ¡Aplica ahora!\n Badalona\n Profesiones, artes y oficios\n Seguridad y vigilancia\n Seguridad privada, sistemas de seguridad e investigación\n Completa\n Presencial\n Empleado\n Seguridad\n Vigilante de seguridad - Indefinido - Turnos rotativos | Badalona\n Publicada\n 30 de Noviembre\n Desde IMAN Seguridad, especialistas en garantizar la protección integral de instalaciones, bienes y personas, brindando soluciones eficaces y de vanguardia para la tranquilidad de nuestros clientes, estamos buscando Vigilantes de Seguridad para llevar a cabo un servicio en un centro logístico en Castellbisbal.\n Funciones:\n Control de accesos\n Rondas de vigilancia\n Vigilancia de cámaras CCTV\n Monitorización y gestión de alarmas de equipos de refrigeración (neveras, congeladores, ultracongeladores, etc)\n Velar por la seguridad y el correcto funcionamiento del servicio\n Se ofrece:\n Incorporación inmediata\n Contrato indefinido\n Turnos rotativos de lunes a viernes de 22h a 06h. Fines de semana y festivos 24h\n Salario según convenio + pluses de nocturnidad y fin de semana\n Requisitos:\n TIP en vigor\n Incorporación inmediata\n Residencia en Badalona o alrededores\n En Grupo IMAN estamos comprometidos con la igualdad de género, por lo que este proceso se llevará a cabo respetando el principio de no discriminación e igualdad de oportunidades, y se basará en los méritos y las capacidades de los candidatos/as.\n Requisitos mínimos\n TIP en vigor\n Incorporación inmediata\n Residencia en Badalona o alrededores",
+"flags": [],
+"why": {},
+"first_seen": "2026-11-30 10:03"
+},
+{
+"src": "iman",
 "id": "vigilante-nocturno-centro-de-investigacion",
 "title": "Vigilante nocturno Centro de Investigación",
 "town": "Badalona",
@@ -23472,28 +23488,6 @@
 },
 {
 "src": "randstad",
-"id": "3017225",
-"title": "Responsable de Prevención de Riesgos Laborales - Sector Industrial",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/responsable-prevencion-riesgos-laborales-sector-industrial-3017225/",
-"published": "2026-10-23",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "- Liderazgo Estratégico: Definir y ejecutar el plan anual de prevención, traduciendo la estrategia global en planes de acción concretos y monitorizando indicadores para la toma de decisiones directivas.\n- Transformación Cultural: Liderar el cambio hacia una cultura de implicación (accountability), integrando la prevención en las rutinas de gestión diaria e impulsando herramientas de participación para los empleados.\n- Ingeniería y Prevención en Origen: Participar activamente en la modificación de procesos e instalaciones aplicando el principio de prevención desde el diseño (Safety by Design), priorizando medidas que eliminen el riesgo en origen.\n-Gestión de Riesgos Críticos: Identificar, evaluar y controlar riesgos laborales e industriales, poniendo especial foco en los riesgos críticos y en aquellas actividades con potencial de lesiones graves o fatales.\n-Desarrollo de Personas y Coordinación: Liderar, desarrollar y hacer crecer a tu propio equipo interno de prevención, además de coordinar la gestión de contratistas en actividades de alto riesgo y trabajos simultáneos.\n-Mejora Continua: Investigar incidentes y analizar tendencias de datos para identificar oportunidades de mejora, replicando buenas prácticas a nivel corporativo. Requisitos del puesto: Formación universitaria o equivalente, preferiblemente en Ingeniería, Ciencias,\nPrevención de Riesgos Laborales, Seguridad, Medio Ambiente u otras\ndisciplinas técnicas afines.\n¿ Máster en Prevención de Riesgos Laborales, contando con las especialidades\nrequeridas para el desempeño del puesto.\n¿ Experiencia mínima de 7 años en posiciones de Prevención de Riesgos\nLaborales en entornos industriales.\n¿ Experiencia contrastada en entornos productivos.\n¿ Nivel de inglés mínimo B2.\n¿ Conocimientos sólidos en legislación de PRL y Seguridad Industrial.\n¿ Conocimientos de sistemas de gestión de PRL, valorándose preferentemente la\nnorma ISO 45001.\n¿ Experiencia demostrable en transformación de la cultura preventiva,\ncompromiso del liderazgo y gestión de riesgos.\n¿ Experiencia previa en el liderazgo de equipos y en el trabajo transversal con\ndepartamentos como Operaciones, Producción, Ingeniería, Mantenimiento y\nRecursos Humanos.\n¿ Buen nivel en el uso de herramientas digitales y en el análisis de datos.\n¿ Se valorará positivamente la experiencia en la implantación de sistemas de\ngestión, realización de auditorías, gestión de riesgos críticos e iniciativas de\nmejora continua. Formación: Grado\n Idiomas: Inglés\n: B2\n Conoc",
-"flags": [
-"lang_level",
-"english",
-"exp:7"
-],
-"why": {
-"lang_level": "nivel de ingles minimo b2 … b2"
-},
-"first_seen": "2026-11-28 08:44"
-},
-{
-"src": "randstad",
 "id": "3019676",
 "title": "Promotor o promotora cajas de experiencias Sabadell Navidad",
 "town": "Sabadell",
@@ -24014,6 +24008,27 @@
 },
 {
 "src": "randstad",
+"id": "3026313",
+"title": "Repartidor Recambios en Furgoneta- SABADELL",
+"town": "Sabadell",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/repartidor-recambios-furgoneta-sabadell-3026313/",
+"published": "2026-11-25",
+"modified": "",
+"company": "",
+"salary": "9.85-9.85 EUR/HOUR",
+"text": "Como pieza clave de la logística diaria, te encargarás de que el material llegue en optimas condiciones. Tus funciones principales serán:\n-Ruta y distribución: Gestionar el transporte y garantizar la entrega puntual de los repuestos a la red de clientes y talleres.\n-Cargar la mercancía de forma organizada antes de salir y realizar la descarga segura en cada punto de entrega.\n-Atención al cliente: Ofrecer una atención excelente y profesional al cliente.\n-Cuidado de tu herramienta de trabajo: Mantener el vehículo de reparto asignado limpio, revisado y en perfectas condiciones. Requisitos del puesto: - Se requiere experiencia previa como de repartidor.\n- Es necesario el carnet B en vigor.\n- Se requiere muy buena orientación para trasladar paquetería.\n- Vehículo a cargo de la empresa.\n-INCORPORACIÓN INMEDIATA Formación: Educación primaria\n Conocimientos: almacen y reparto\n Experiencia: 1 año\nTus beneficios: - Se ofrece un contrato temporal\n- Salario 9,85 euros brutos/hora\n- Jornada completa de lunes a viernes\n- Horario 9h a 13h y de 15h a 19h\n- Ubicación: SABADELL\n- Vehículo a cargo de la empresa\n- Incorporación inmediata, contrato para cubrir BAJA IT.",
+"flags": [
+"car",
+"exp:1"
+],
+"why": {
+"car": "es necesario el carnet b en vigor"
+},
+"first_seen": "2026-11-30 10:03"
+},
+{
+"src": "randstad",
 "id": "3026646",
 "title": "Promotor o promotora cajas de experiencias Sabadell Navidad",
 "town": "Sabadell",
@@ -24277,6 +24292,48 @@
 "diploma": "personas con formacion universitaria o formacion profesional … ciclo formativo grado medio … fp grado medio"
 },
 "first_seen": "2026-11-27 13:02"
+},
+{
+"src": "randstad",
+"id": "3027220",
+"title": "Carretillero Retráctil TURNO NOCHE",
+"town": "Vilassar de Mar",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/carretillero-retractil-turno-noche-3027220/",
+"published": "2026-11-30",
+"modified": "",
+"company": "",
+"salary": "10-15 EUR/HOUR",
+"text": "¿ Ubicación y retirada de palés en altura con carretilla retráctil.\n¿ Carga y descarga de camiones.\n¿ Abastecimiento de mercancía a las líneas de producción y zona de pedidos.\n¿ Orden y limpieza del almacén y cuidado básico de la máquina. Requisitos del puesto: Experiencia de 2 años Formación: Sin estudios\n Conocimientos: Carnet de carretillero Reybesa\n Experiencia: 2 años\nTus beneficios: Turno de noche de 22h a 06h",
+"flags": [
+"forklift",
+"exp:2"
+],
+"why": {
+"forklift": "carretillero retractil turno noche … ubicacion y retirada de pales en altura con carretilla retractil … carnet de carretillero reybesa"
+},
+"first_seen": "2026-11-30 10:03"
+},
+{
+"src": "randstad",
+"id": "3027391",
+"title": "Carretillero Retráctil TURNO MAÑANA/TARDE",
+"town": "Vilassar de Mar",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/carretillero-retractil-turno-manana-tarde-3027391/",
+"published": "2026-11-30",
+"modified": "",
+"company": "",
+"salary": "10-15 EUR/HOUR",
+"text": "¿ Ubicación y retirada de palés en altura con carretilla retráctil.\n¿ Carga y descarga de camiones.\n¿ Abastecimiento de mercancía a las líneas de producción y zona de pedidos.\n¿ Orden y limpieza del almacén y cuidado básico de la máquina. Requisitos del puesto: Experiencia de 2 años Formación: Sin estudios\n Conocimientos: Carnet de carretillero Reybesa\n Experiencia: 2 años\nTus beneficios: Horario de mañanas o tardes",
+"flags": [
+"forklift",
+"exp:2"
+],
+"why": {
+"forklift": "carretillero retractil turno manana tarde … ubicacion y retirada de pales en altura con carretilla retractil … carnet de carretillero reybesa"
+},
+"first_seen": "2026-11-30 10:03"
 },
 {
 "src": "ras",
@@ -26961,7 +27018,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/396589",
 "published": "2026-10-21",
-"modified": "2026-11-26",
+"modified": "2026-11-30",
 "company": "",
 "salary": "",
 "text": "Càrrega i descàrrega de producte. Verificació i recepció d'albarans i comandes. Preparació de comandes (picking). Gestió de sortides i realització de inventaris i recomptes d'estoc. Classificació. Capacitats requerides Imprescindible Certificat de discapacitat igual o superior al 33% o ITP. Contracte: 6 meses prorrogable. Sou: 17.094 euros bruts/ any per 12 pagues Requisits Obligatoris Experiència en l'ocupació (mesos) 6 Certificat de discapacitats Sí Informació d'interès Data d’incorporació 29/10/2026 Salari mensual 1425€ Horari de 7:00 a 15h Contracte Tipus Persones amb discapacitat en CET Durada Més de 3 i menys de 6 mesos Prorrogable Sí",
