@@ -1,46 +1,47 @@
 {
-"built": "2026-11-30 10:14 UTC",
+"built": "2026-11-30 10:24 UTC",
 "sources": {
 "xaloc": {
 "ok": true,
 "count": 154,
-"secs": 308,
-"at": "2026-11-30 10:19"
+"secs": 350,
+"at": "2026-11-30 10:30"
 },
 "feinaactiva": {
 "ok": true,
-"count": 704,
-"secs": 8,
-"at": "2026-11-30 10:19"
+"count": 706,
+"secs": 6,
+"at": "2026-11-30 10:30"
 },
 "eurofirms": {
-"ok": false,
-"error": "AttributeError: module 'ssl' has no attribute 'DER_cert_to_pem_cert'",
-"at": "2026-11-30 10:19"
+"ok": true,
+"count": 78,
+"secs": 2,
+"at": "2026-11-30 10:30"
 },
 "randstad": {
 "ok": true,
 "count": 166,
-"secs": 180,
-"at": "2026-11-30 10:22"
+"secs": 190,
+"at": "2026-11-30 10:33"
 },
 "iman": {
 "ok": true,
 "count": 268,
-"secs": 49,
-"at": "2026-11-30 10:23"
+"secs": 54,
+"at": "2026-11-30 10:34"
 },
 "ras": {
 "ok": true,
 "count": 63,
 "secs": 5,
-"at": "2026-11-30 10:23"
+"at": "2026-11-30 10:34"
 },
 "meditempus": {
 "ok": true,
 "count": 36,
 "secs": 1,
-"at": "2026-11-30 10:23"
+"at": "2026-11-30 10:34"
 }
 },
 "offers": [
@@ -3352,24 +3353,6 @@
 "company": "Kronos Instalaciones y Montajes S.L.",
 "salary": "1750-2200 €/mes",
 "text": "Trabajos de instalación eléctrica y mantenimiento.\nExperiència: Experiència 1 anys. Trabajos de instalación eléctrica y/o mantenimiento.. Competències / coneixements: Imprescindible formación en PRL - prevención de riesgos laborales de 20 horas de riesgo eléctrico o fontanería actualizada (o 60h + 6h).\nRequisits: \nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"exp:1"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92329303",
-"title": "RECEPCIONISTA",
-"town": "Badalona",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329303",
-"published": "2026-11-20",
-"modified": "",
-"company": "IRITEB",
-"salary": "1417-1417 €/mes",
-"text": "- Atenció telefònica de 4 línies: Gestió de citacions, informar protocols, entre d'altres.\n- Atenció presencial: Acolliment i orientació de pacients i garantir la recopilació de ressenyes positives del centre mèdic.\n- Gestió e-mail: Tramitació de qualsevol gestió relacionada amb el bon funcionament del servei\n- Gestió de citacions: Obertura fitxa pacient, control d’informes, autoritzacions i proves mèdiques dels diferents proveïdors externs i privats.\n- Gestió tasques administratives: Control assistència de pacients, facturació a portals de proveïdors externs, tramitació autoritzacions de visites inicials i successives.\nExperiència: Experiència 1 anys. Almenys 1 any d’experiència en sector sanitari (es valorarà molt positivament en el sector sanitari privat i mútues mèdiques). Competències / coneixements: - Persona organitzada, empàtica i amb do de gents, acostumada a treballar en equip i en entorns multitasking.\n- Habituada a treballar amb diverses plataformes web (es valorarà coneixement de portals de mútues).\nRequisits: \nEstudis: \nContracte laboral temporal (1 mesos)\nJornada parcial tarda (30 hores - jornada setmanal)",
 "flags": [
 "exp:1"
 ],
@@ -9231,6 +9214,27 @@
 },
 {
 "src": "feinaactiva",
+"id": "FA92329882",
+"title": "PSICÒLEG/PSICÒLOGA",
+"town": "Mataró",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329882",
+"published": "2026-11-30",
+"modified": "",
+"company": "Associació Centre de Formació i Prevenció",
+"salary": "1400-1500 €/mes",
+"text": "•\tSeguiment de les famílies dels pacients atesos al Grup de joves, mitjançant entrevistes, detectant riscos, potencialitats, i d’acord amb els objectius marcats.  \n•\tParticipació a les reunions d’equip.\n•\tUtilització d’eines de registre informàtiques. \n•\tElaboració de programes i documentació diversa.\n•\tCoordinació si s’escau amb altres professional de la Xarxa.\nExperiència: Experiència 3 anys. •\tExperiència en acompanyament a famílies (individual i grupal). \n•\tExperiència en l’atenció a persones diagnosticades del Trastorn Mental Sever.. Competències / coneixements: •\tFormació continuada en Salut Mental i en Atenció Familiar.\n•\tConeixements en ofimàtica.  \n•\tCatalà escrit i parlat.\nRequisits: català (parlat Mitjà, escrit Mitjà)\nEstudis: títol de grau - psicologia\nContracte laboral temporal (12 mesos)\nJornada parcial (19 hores - jornada setmanal)",
+"flags": [
+"lang_level",
+"exp:3"
+],
+"why": {
+"lang_level": "catala parlat mitja escrit mitja"
+},
+"first_seen": "2026-11-30 10:24"
+},
+{
+"src": "feinaactiva",
 "id": "09202632519",
 "title": "AUXILIAR ADMINISTRATIU/VA D'ASSEGURANCES 09/2026/32519",
 "town": "Mollet del Vallès",
@@ -13725,6 +13729,42 @@
 ],
 "why": {},
 "first_seen": "2026-11-30 08:44"
+},
+{
+"src": "feinaactiva",
+"id": "FA92329906",
+"title": "INTEGRADORS/ES SOCIALS - SABADELL",
+"town": "Sabadell",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329906",
+"published": "2026-11-30",
+"modified": "",
+"company": "Important entitat del tercer sector",
+"salary": "1925-1925 €/mes",
+"text": "Atenció individualitzada i grupal en funció de les necessitats.\nSeguiment i acompanyament de les persones participants en el programa.\nSuport en la realització d'informes i gestió documental derivada.\nExperiència: Experiència 1 anys. Valorable experiència amb persones migrades.. Competències / coneixements: Titulació en Integració Social (o estudis de caire social)\nResidència a Sabadell o rodalies\nImprescindible formació en el camp social.\nRequisits: català (parlat Superior, escrit Superior), espanyol (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral temporal (1 mesos)\nJornada completa",
+"flags": [
+"exp:1"
+],
+"why": {},
+"first_seen": "2026-11-30 10:24"
+},
+{
+"src": "feinaactiva",
+"id": "FA92329910",
+"title": "DOCENT DE LLENGUA I CULTURA (SABADELL I TERRASSA) (H/D)",
+"town": "Sabadell",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329910",
+"published": "2026-11-30",
+"modified": "",
+"company": "Important entitat del tercer sector",
+"salary": "2170-2170 €/mes",
+"text": "Identificar i implementar les necessitats lingüístiques de persones refugiades, des d’una perspectiva integral que ajudi a eliminar/minimitzar la barrera idiomàtica, i faciliti la seva integració a la nostra societat.\nDissenyar i desenvolupar un programa, utilitzant els recursos didàctics pertinents, ajustant-los a las necessitats específiques del grup i els individus.\nExperiència: Experiència 1 anys. Experiència mínima d’un any com a docent de llengua per estrangers (amb menors o adults). Competències / coneixements: Formació en Educació, filologia, pedagogia, magisteri o grau universitari equivalent\nValorables altres cursos vinculats (llengua/docència)\nResidencia a Sabadell, Terrassa, o la seva àrea de proximitat.\nRequisits: català (parlat Superior, escrit Superior), espanyol (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral temporal (1 mesos)\nJornada completa",
+"flags": [
+"exp:1"
+],
+"why": {},
+"first_seen": "2026-11-30 10:24"
 },
 {
 "src": "feinaactiva",
@@ -27917,7 +27957,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/397458",
 "published": "2026-11-16",
-"modified": "2026-11-16",
+"modified": "2026-11-30",
 "company": "",
 "salary": "",
 "text": "Reformista d'interiors Descripció de les tasques: Executar treballs de reforma i adequació d'espais interiors, càrrega i descàrrega de materials i interpretar plànols, entre d'altres. Capacitats requerides: Organització, habilitat manual i destresa, atenció al detall i capacitat resolutiva. Imprescindible Carnet de conduir B i vehicle propi. 12 mesos d'experiència realitzant tasques similars. Capacitats requerides Contracte: Indefinit. Jornada: Completa. 40 hores setmanals. Horari: De dilluns a divendres de 7h-16h Salari: 1600euros bruts mensuals per 12 pagues Requisits Obligatoris Nivell acadèmic ESO Permís de conduir B Vehicle propi Sí Experiència en l'ocupació (mesos) 12 Llengua Castellà - Nivell Independent B2 . Català - Nivell Independent B2 Informació d'interès Data d’incorporació 01/12/2027 Contracte Tipus Indefinit: ordinari Durada Indefinit",
