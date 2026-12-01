@@ -1,47 +1,47 @@
 {
-"built": "2026-12-01 21:54 UTC",
+"built": "2026-12-01 23:42 UTC",
 "sources": {
 "xaloc": {
 "ok": true,
-"count": 160,
-"secs": 329,
-"at": "2026-12-01 21:59"
+"count": 159,
+"secs": 349,
+"at": "2026-12-01 23:48"
 },
 "feinaactiva": {
 "ok": true,
-"count": 723,
-"secs": 5,
-"at": "2026-12-01 21:59"
+"count": 709,
+"secs": 7,
+"at": "2026-12-01 23:48"
 },
 "eurofirms": {
 "ok": true,
 "count": 85,
-"secs": 3,
-"at": "2026-12-01 21:59"
+"secs": 2,
+"at": "2026-12-01 23:48"
 },
 "randstad": {
 "ok": true,
-"count": 170,
-"secs": 164,
-"at": "2026-12-01 22:02"
+"count": 163,
+"secs": 161,
+"at": "2026-12-01 23:51"
 },
 "iman": {
 "ok": true,
 "count": 268,
-"secs": 50,
-"at": "2026-12-01 22:03"
+"secs": 52,
+"at": "2026-12-01 23:52"
 },
 "ras": {
 "ok": true,
 "count": 64,
-"secs": 2,
-"at": "2026-12-01 22:03"
+"secs": 4,
+"at": "2026-12-01 23:52"
 },
 "meditempus": {
 "ok": true,
 "count": 38,
-"secs": 1,
-"at": "2026-12-01 22:03"
+"secs": 2,
+"at": "2026-12-01 23:52"
 }
 },
 "offers": [
@@ -2249,45 +2249,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "FA92323782",
-"title": "MONITOR/A CAFETERÍA",
-"town": "Badalona",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92323782",
-"published": "2026-09-02",
-"modified": "",
-"company": "LES GUIXERES PARK, S.L.",
-"salary": "",
-"text": "Atender la barra, preparar los picas de los padres, servir bebidas, tener en condiciones de limpieza la zona de trabajo.\nExperiència: Experiència 1 anys. Llevar la barra, servir los clientes, preparar los picas, tener limpia y ordenada la zona de trabajo, reponer bebidas y snacks.. Competències / coneixements: Al estar dentro de un parque infantil, hay que saber tratar los niños y sus famílias. Es un público más sensible y hay que cuidarlo.\nRequisits: \nEstudis: \nContracte laboral indefinit\nJornada parcial (24 hores - jornada setmanal)",
-"flags": [
-"exp:1"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92323807",
-"title": "ADMINISTRATIU/IVA (OFICIAL ADMINISTRATIU/IVA)",
-"town": "Badalona",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92323807",
-"published": "2026-09-02",
-"modified": "",
-"company": "Klousner",
-"salary": "1488-1488 €/mes",
-"text": "- Gestió administrativa diària: recepció de trucades i correus, arxiu, control documental, gestió d'estoc divers al magatzem.\n- Suport a programacions culturals: picatge/actualització d’agendes, canvis d’última hora i coordinació de cobertures de personal.\n- Atenció a personal i clients: suport al personal de projectes, acollida a oficina i relació operativa amb clients (administració pública).\n- Pressupostos i facturació: suport en l’elaboració de pressupostos, quadrants de facturació mensual i control d’hores/serveis.\n- Licitacions i memòries: suport en redacció i muntatge de documentació tècnica (educació en el lleure/cultural i altres concursos).\n- Seguiment de tasques: capacitat de reacció i priorització en pics de feina.\nExperiència: Experiència 2 anys. Més de 2 anys d’experiència en un lloc administratiu similar.\nExperiència en pressupostos, facturació i gestió de temps/hores.\nExperiència en entorns amb un nivell alt de feina i amb alta capacitat de reacció, idealment relacionats amb la cultural/educació.\nExperiència Nocions d’edició web (p. ex., WordPress) i disseny gràfic bàsic (Canva/Adobe).. Competències / coneixements: Domini d’ofimàtica: Outlook, OneDrive, Excel (taules, filtres, fórmules bàsiques), Word.\nCatalà nivell C1 (parlat i escrit) i bona redacció.\nHabilitats comunicatives, autonomia i treball en equip; perfil resolutiu i acurat.\nRequisits: català (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral indefinit\nJornada parcial (35 hores - jornada setmanal)",
-"flags": [
-"lang_level",
-"exp:2"
-],
-"why": {
-"lang_level": "catala nivell c1 parlat i escrit i bona redaccio"
-},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
 "id": "FA92323995",
 "title": "AUXILIAR ADMINISTRATIU/IVA CENTRES EDUCATIUS BARCELONÈS (SUBSTITUCIONS CURTA DURADA)",
 "town": "Badalona",
@@ -4182,24 +4143,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "FA92323843",
-"title": "TALLERISTA DE \"ZUMBALL\" CASAL CÍVIC (CANOVELLES)",
-"town": "Canovelles",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92323843",
-"published": "2026-09-02",
-"modified": "",
-"company": "Estudi 6 Gestió Socioeducativa",
-"salary": "",
-"text": "Impartir un taller de \"ZUMBALL\".\nExperiència: Experiència 3 mesos. Cal tenir experiència.. Competències / coneixements: Bona capacitat de comunicació. \nBon coneixement de la matèria que s'imparteix. \nBona capacitat d'empatia.\nRequisits: \nEstudis: \nContracte laboral indefinit\nJornada parcial tarda (1 hores - jornada mensual)",
-"flags": [
-"exp:3"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
 "id": "FA92324801",
 "title": "MONITORS/MONITORES DE LLEURE ESPLAI A CANOVELLES",
 "town": "Canovelles",
@@ -5055,42 +4998,6 @@
 ],
 "why": {},
 "first_seen": "2026-12-01 08:45"
-},
-{
-"src": "feinaactiva",
-"id": "FA92323841",
-"title": "TALLERISTA DE \"COUNTRY\" CASAL CÍVIC (GRANOLLERS)",
-"town": "Granollers",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92323841",
-"published": "2026-09-02",
-"modified": "",
-"company": "Estudi 6 Gestió Socioeducativa",
-"salary": "",
-"text": "Impartir un taller de \"COUNTRY\".\nExperiència: Experiència 3 mesos. Cal tenir experiència.. Competències / coneixements: Bona capacitat de comunicació. \nBon coneixement de la matèria que s'imparteix. \nBona capacitat d'empatia.\nRequisits: \nEstudis: \nContracte laboral indefinit\nJornada parcial matí (1 hores - jornada setmanal)",
-"flags": [
-"exp:3"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92323851",
-"title": "AUXILIAR DE MAGATZEM",
-"town": "Granollers",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92323851",
-"published": "2026-09-02",
-"modified": "",
-"company": "Empresa Sector Logístic",
-"salary": "",
-"text": "Càrrega i descàrrega de mercaderies i la preparació de les comandes\nExperiència: Experiència 1 anys. No requereix\nRequisits: Permisos de conduir: b\nEstudis: \nContracte laboral indefinit\nJornada indiferent",
-"flags": [
-"exp:1"
-],
-"why": {},
-"first_seen": ""
 },
 {
 "src": "feinaactiva",
@@ -6691,60 +6598,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "FA92323785",
-"title": "AUXILIAR DE SERVICIOS_ RECEPCIÓN (LES FRANQUESES) INGLÉS MEDIO",
-"town": "Les Franqueses del Vallès",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92323785",
-"published": "2026-09-02",
-"modified": "",
-"company": "SERVICIOS SECURITAS",
-"salary": "1350-1550 €/mes",
-"text": "- Atención presencial y telefónica\n- Registro de entradas\n- Apertura y cierre de instalaciones\n- Tareas administrativas básicas\nExperiència: \nRequisits: Disponibilitat de vehicle, Permisos de conduir: b. espanyol (parlat Superior, escrit Superior), català (parlat Superior, escrit Superior), anglès (parlat Mitjà, escrit Mitjà)\nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"english"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92323836",
-"title": "TALLERISTA \"EL TEU MÒBIL, EL TEU ALIAT\" CASAL CÍVIC (LES FRANQUESES DEL VALLÈS)",
-"town": "Les Franqueses del Vallès",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92323836",
-"published": "2026-09-02",
-"modified": "",
-"company": "Estudi 6 Gestió Socioeducativa",
-"salary": "",
-"text": "Impartir un taller de \"EL TEU MÒBIL, EL TEU ALIAT\".\nExperiència: Experiència 3 mesos. Cal tenir experiència.. Competències / coneixements: Bona capacitat de comunicació. \nBon coneixement de la matèria que s'imparteix. \nBona capacitat d'empatia.\nRequisits: \nEstudis: \nContracte laboral indefinit\nJornada parcial matí (1 hores - jornada setmanal)",
-"flags": [
-"exp:3"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92323861",
-"title": "LIMPIADOR/A EMPRESA LAS FRANQUESAS MEDIA JORNADA",
-"town": "Les Franqueses del Vallès",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92323861",
-"published": "2026-09-02",
-"modified": "",
-"company": "ATYSA FACILITY SERVICES SLU",
-"salary": "",
-"text": "Limpieza y mantenimiento de oficinas.\nLimpieza de cristales.\nLimpieza y desinfección de baños y servicios.\nLimpieza de superficies y zonas comunes.\nLimpieza y mantenimiento de las diferentes áreas de producción.\nLimpieza manual de determinadas superficies y zonas de trabajo.\nMantener los espacios limpios y ordenados, siguiendo las indicaciones y protocolos establecidos.\nExperiència: Experiència 6 mesos. Experiencia en limpieza de oficinas y/o entornos industriales.. Competències / coneixements: Persona responsable, organizada y cuidadosa en el desempeño de sus funciones.\nCapacidad para trabajar de forma autónoma.\nRequisits: \nEstudis: \nContracte laboral indefinit\nJornada parcial tarda (20 hores - jornada setmanal)",
-"flags": [
-"exp:6"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
 "id": "FA92324505",
 "title": "ADMINISTRATIU/IVA COMPTABLE",
 "town": "Les Franqueses del Vallès",
@@ -7927,25 +7780,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "FA92323858",
-"title": "AUXILIAR ADMINISTRATIU/IVA",
-"town": "Malgrat de Mar",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92323858",
-"published": "2026-09-02",
-"modified": "",
-"company": "Empresa de Malgrat de Mar",
-"salary": "",
-"text": "Busquem una persona per fer tasques propies d'una gestoria administrativa com pot ser: atenció telefònica, atenció als clients, comptabilitat, presentació d'impostos, seguiment d'expedients... \nÉs requisit indispensable que parli i escrigui correctament el català. \nNo fa falta que tingui molta experiència però sí dominar les aplicacions informàtiques com són el word i l'excel.\nExperiència: Experiència 1 anys. Que hagi desenvolupat en anteriors treballs tasques administratives i d'atenció al públic presencialment.. Competències / coneixements: Word, excel.\nQue sigui una persona amable, precisa i meticulosa.\nHa de viure al poble de Malgrat o entorns propers.\nRequisits: Permisos de conduir: b. català (parlat Superior, escrit Superior), anglès (parlat Baix, escrit Baix)\nEstudis: \nContracte laboral indefinit\nJornada parcial (4 hores - jornada diaria)",
-"flags": [
-"english",
-"exp:1"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
 "id": "FA92325164",
 "title": "LOGOPEDA",
 "town": "Malgrat de Mar",
@@ -8561,42 +8395,6 @@
 "diploma": "titol fp de grau superior"
 },
 "first_seen": "2026-11-27 13:02"
-},
-{
-"src": "feinaactiva",
-"id": "FA92323838",
-"title": "TALLERISTA DE \"MEMÒRIA CREATIVA\" CASAL CÍVIC (MATARÓ)",
-"town": "Mataró",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92323838",
-"published": "2026-09-02",
-"modified": "",
-"company": "Estudi 6 Gestió Socioeducativa",
-"salary": "",
-"text": "Impartir un taller de \"MEMÒRIA CREATIVA\".\nExperiència: Experiència 3 mesos. Cal tenir experiència.. Competències / coneixements: Bona capacitat de comunicació. \nBon coneixement de la matèria que s'imparteix. \nBona capacitat d'empatia.\nRequisits: \nEstudis: \nContracte laboral indefinit\nJornada parcial matí (1 hores - jornada setmanal)",
-"flags": [
-"exp:3"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92323862",
-"title": "EDUCADORS/ES SOCIALS - CRAE MAS ST JORDI (MATARO) SUPLENTS",
-"town": "Mataró",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92323862",
-"published": "2026-09-02",
-"modified": "",
-"company": "Fundació Centre de Formació i Prevenció",
-"salary": "1500-1900 €/mes",
-"text": "Atenció assistencial, educativa i emocional d’infants i adolescents tutelats per la Direcció General de Prevenció i Protecció a la Infància i l'Adolescència (DGPPIA).\n Afavorir les condicions que garanteixin l’acollida de l’infant i/o l’adolescent en un ambient d’afecte, comprensió i seguretat emocional.\n Vetllar per una bona dinàmica durant els caps de setmana que respongui de manera òptima a les necessitats dels infants i adolescents atesos.\n Cobrir les necessitats bàsiques de l’infant i l’adolescent en tots els àmbits del seu projecte educatiu.\n Coordinacions externes amb els professionals implicats en els processos dels infants i adolescents atesos, en tots els seus àmbits (educatiu,\nsanitari, lleure...).\nExperiència: Experiència 1 mesos. Atenció a infants i adolescents. Competències / coneixements: Grau d'Educació Social i/o darrer curs de Grau\nRequisits: Permisos de conduir: b\nEstudis: \nContracte laboral temporal (1 mesos)\nJornada indiferent",
-"flags": [
-"exp:1"
-],
-"why": {},
-"first_seen": ""
 },
 {
 "src": "feinaactiva",
@@ -10647,22 +10445,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "FA92323769",
-"title": "PEÓN/NA ESPECIALISTA DECOLETAJE CNC",
-"town": "Parets del Vallès",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92323769",
-"published": "2026-09-02",
-"modified": "",
-"company": "Pueyo decoletaje, S.L.",
-"salary": "",
-"text": "Atender tornos automáticos: Alimentar la maquinaria con materia prima y supervisar el proceso.\nManipulación de piezas: Retirar, clasificar y manipular las piezas acabadas con cuidado.\nGestión de residuos: Procesar y centrifugar la viruta metálica para su posterior reciclaje.\nMantenimiento diario: Mantener limpios y ordenados los equipos de medición y la maquinaria.\nExperiència: Competències / coneixements: Valorable experiencia en talleres de decoletaje o mecanizado similares.\nSe valorará positivamente saber interpretar planos y verificar dimensiones.\nPersona meticulosa, responsable y con capacidad de trabajar de forma autónoma.\nActitud activa y ganas de aprender\nRequisits: Disponibilitat de vehicle, Permisos de conduir: b. espanyol (parlat Superior, escrit Mitjà), català (parlat Baix, escrit Cap)\nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
 "id": "FA92325597",
 "title": "MONITOR/MONITORA DE SUPORT EN LLAR D'INFANTS",
 "town": "Parets del Vallès",
@@ -11516,24 +11298,6 @@
 "text": "Atención y acompañamiento a personas mayores y/o en situación de dependencia.\nApoyo en las actividades básicas de la vida diaria.\nAyuda en el aseo personal, vestido y cuidado de la higiene.\nApoyo en la preparación de comidas y en la alimentación, según las necesidades de cada persona.\nRealización de tareas domésticas básicas relacionadas con el bienestar de la persona usuaria.\nFomento de la autonomía personal y mantenimiento de los hábitos diarios.\nSeguimiento de las necesidades de las personas atendidas y comunicación de incidencias al equipo responsable.\nExperiència: Experiència 1 anys. Experiencia previa en el cuidado de personas mayores o con discapacidad.. Competències / coneixements: Titulación  ámbito asistencial (Auxiliar de Geriatría, Atención Sociosanitaria, etc.). \nCompromiso y sensibilidad hacia las necesidades de nuestros usuarios.\nRequisits: \nEstudis: certificado de profesionalidad de atencion sociosanitaria a personas en el domicilio\nContracte laboral temporal (9 mesos)\nJornada parcial (9 hores - jornada setmanal)",
 "flags": [
 "exp:1"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "09202625935",
-"title": "LAMPISTA- ELECTRICISTA",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/09202625935",
-"published": "2026-09-02",
-"modified": "",
-"company": "Oficina de Treball del SOC",
-"salary": "",
-"text": "Treballs a realitzar a la zona del Vallès i Barcelona.\nInstal·lacions elèctriques.\nInstal·lacions de fontaneria.\nExperiència: Experiència 60 mesos. LAMPISTES\nRequisits: Permisos de conduir: b\nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"exp:60"
 ],
 "why": {},
 "first_seen": ""
@@ -15053,22 +14817,6 @@
 "flags": [
 "exp:1"
 ],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92323766",
-"title": "OPERARI/OPERÀRIA DE GRANJA (H/D)",
-"town": "Tordera",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92323766",
-"published": "2026-09-02",
-"modified": "",
-"company": "AXXON",
-"salary": "",
-"text": "- Neteja d'animals i el seu manteniment\n- Treure mostres de sang\n- Realitzar els controls establerts segons prioritats.\nExperiència: \nRequisits: \nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [],
 "why": {},
 "first_seen": ""
 },
@@ -21409,27 +21157,6 @@
 },
 {
 "src": "randstad",
-"id": "3019733",
-"title": "Técnico mantenimiento industrial",
-"town": "Arenys de Mar",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/tecnico-mantenimiento-industrial-3019733/",
-"published": "2026-11-02",
-"modified": "",
-"company": "",
-"salary": "34000-36000 EUR/YEAR",
-"text": "- Ejecutar las tareas de mantenimiento preventivo y correctivo de las líneas de producción e instalaciones generales.\n-Diagnosticar, reparar y optimizar maquinaria especializada de extrusión, conformado y soldadura plástica.\n-Intervenir en sistemas eléctricos, atendiendo incidencias en servomotores, cableado y cuadros de control.\n-Realizar ajustes, revisiones y reparaciones sobre circuitos hidráulicos y neumáticos.\n-Asegurar el correcto funcionamiento y la puesta a punto de los equipos mecánicos asociados a la fabricación de envases y bolsas.\n-Participar en la mejora continua de las instalaciones y proponer soluciones técnicas para maximizar la eficiencia y seguridad en planta. Requisitos del puesto: - Formación Profesional de Grado Medio o Superior en Fabricación Mecánica, Mantenimiento Electromecánico o titulación técnica equivalente.\n-Experiencia consolidada de al menos 3 años en puestos de mantenimiento técnico en entornos industriales similares.\n-Sólidos conocimientos en mecánica (extrusión, soldadura y termosellado), electricidad industrial (servomotores, cuadros y cableado) e hidráulica.\n-Residencia cercana al centro de trabajo en Arenys de Mar o disponibilidad de vehículo para desplazarse a la planta.\n-Experiencia previa en el sector del packaging plástico o líneas de fabricación continua de bolsas plásticas.\n-Capacidad de resolución autónoma de averías y orientación al trabajo en equipo. Formación: Ciclo Formativo Grado Medio\n Conocimientos: Mantenimiento preventivo\n Experiencia: 3 años\nTus beneficios: .Contratación estable: Contrato indefinido directamente con la empresa usuaria.\nPaquete retributivo competitivo: Salario Bruto Anual de entre 34.000 ¿ y 36.000 ¿ (según valía y experiencia aportada se puede mejorar).\n- Horario que favorece la conciliación: Jornada completa de lunes a jueves de 08:00 - 09:00 a 17:00- 18:00 h y viernes intensivo de 07:00 a 15:00 h para disfrutar de un fin de semana más largo.\n-Desarrollo profesional: Integración en un equipo técnico de alto nivel con soporte continuo y estabilidad a largo plazo.",
-"flags": [
-"diploma",
-"exp:3"
-],
-"why": {
-"diploma": "formacion profesional de grado medio o superior en fabricacion mecanica mantenimiento electromecanico o titulacion tecnica equivalente … ciclo formativo grado medio"
-},
-"first_seen": ""
-},
-{
-"src": "randstad",
 "id": "3026738",
 "title": "Recepcionista incorporación 30/11",
 "town": "Arenys de Mar",
@@ -22181,22 +21908,6 @@
 },
 {
 "src": "randstad",
-"id": "3019756",
-"title": "Promotor o promotora cajas de experiencias Cabrera de Mar Navidad",
-"town": "Cabrera de Mar",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/promotor-o-promotora-cajas-experiencias-cabrera-mar-navidad-3019756/",
-"published": "2026-11-02",
-"modified": "",
-"company": "",
-"salary": "9-10 EUR/HOUR",
-"text": "Como promotor/a en el punto de venta, tus responsabilidades principales serán:\n- Promocionar e incentivar la venta del catálogo de cofres de experiencias y cajas regalo de la marca.\n- Brindar un asesoramiento personalizado y ágil, detectando las necesidades del cliente para recomendar la mejor opción de ocio.\n- Captar la atención de los visitantes de forma proactiva, explicando el funcionamiento y ventajas del producto.\n- Garantizar el correcto posicionamiento de la marca, manteniendo el espacio asignado limpio, ordenado y con el stock adecuado.\n- Reportar la información comercial y de ventas a través de las herramientas indicadas por la firma. Requisitos del puesto: - Perfil comercial y orientado al público: Elevadas competencias de atención al cliente de alto nivel, comunicación fluida y empatía.\n- Proactividad y dinamismo: Facilidad para acercarse al cliente e incentivar la venta de forma natural.\n- Se valorará positivamente la experiencia previa en promociones, venta asistida o atención al cliente en grandes superficies.\n- Disponibilidad inmediata para incorporarse al puesto y adaptarse al horario fijado para los fines de semana. Formación: Sin estudios\n Conocimientos: Atención al cliente\nTus beneficios: -Periodo de campaña: del 15 de diciembre al 5 de enero, con contratación temporal vinculada a la campaña comercial navideña.\n-Jornada laboral: jornada completa o parcial en turnos de mañana o tarde, en función de las necesidades operativas del centro asignado.\n-Salario: entre 9,00 y 10,00 euros brutos/hora.\n-Impulsa tu trayectoria comercial de la mano de un referente indiscutible en su sector.",
-"flags": [],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "randstad",
 "id": "3023534",
 "title": "Promotor o promotora de alimentación Cabrera de Mar 20 y 21 de Noviembre",
 "town": "Cabrera de Mar",
@@ -22487,40 +22198,6 @@
 "lang_level": "c1",
 "diploma": "ciclo formativo grado superior"
 },
-"first_seen": ""
-},
-{
-"src": "randstad",
-"id": "3019702",
-"title": "Promotor o promotora cajas de experiencias Granollers Navidad",
-"town": "Granollers",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/promotor-o-promotora-cajas-experiencias-granollers-navidad-3019702/",
-"published": "2026-11-02",
-"modified": "",
-"company": "",
-"salary": "9-10 EUR/HOUR",
-"text": "Como promotor/a en el punto de venta, tus responsabilidades principales serán:\n- Promocionar e incentivar la venta del catálogo de cofres de experiencias y cajas regalo de la marca.\n- Brindar un asesoramiento personalizado y ágil, detectando las necesidades del cliente para recomendar la mejor opción de ocio.\n- Captar la atención de los visitantes de forma proactiva, explicando el funcionamiento y ventajas del producto.\n- Garantizar el correcto posicionamiento de la marca, manteniendo el espacio asignado limpio, ordenado y con el stock adecuado.\n- Reportar la información comercial y de ventas a través de las herramientas indicadas por la firma. Requisitos del puesto: - Perfil comercial y orientado al público: Elevadas competencias de atención al cliente de alto nivel, comunicación fluida y empatía.\n- Proactividad y dinamismo: Facilidad para acercarse al cliente e incentivar la venta de forma natural.\n- Se valorará positivamente la experiencia previa en promociones, venta asistida o atención al cliente en grandes superficies.\n- Disponibilidad inmediata para incorporarse al puesto y adaptarse al horario fijado para los fines de semana. Formación: Sin estudios\n Conocimientos: Atención al cliente\nTus beneficios: -Periodo de campaña: del 15 de diciembre al 5 de enero, con contratación temporal vinculada a la campaña comercial navideña.\n-Jornada laboral: jornada completa o parcial en turnos de mañana o tarde, en función de las necesidades operativas del centro asignado.\n-Salario: entre 9,00 y 10,00 euros brutos/hora.\n-Impulsa tu trayectoria comercial de la mano de un referente indiscutible en su sector.",
-"flags": [],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "randstad",
-"id": "3019778",
-"title": "Maquinista sector alimentación",
-"town": "Granollers",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/maquinista-sector-alimentacion-3019778/",
-"published": "2026-11-02",
-"modified": "",
-"company": "",
-"salary": "12-15 EUR/HOUR",
-"text": "En este puesto técnico con turnos rotativos, te encargarás de supervisar las líneas de producción, ajustar los parámetros de la maquinaria y garantizar el control de calidad. Requisitos del puesto: No es necesaria formación. Formación: Sin estudios\n Conocimientos: Maquinista\n Experiencia: 2 años\nTus beneficios: El sueldo son de 12 a 15¿ brutos la hora.",
-"flags": [
-"exp:2"
-],
-"why": {},
 "first_seen": ""
 },
 {
@@ -23243,29 +22920,6 @@
 },
 {
 "src": "randstad",
-"id": "3019624",
-"title": "Descarga puntual del 3.11 al 6.11!!!!!!",
-"town": "Martorelles",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/descarga-puntual-del-3-11-al-6-11-3019624/",
-"published": "2026-11-02",
-"modified": "",
-"company": "",
-"salary": "9.95-9.95 EUR/HOUR",
-"text": "Funciones propias de mozo/a de almacén Requisitos del puesto: Disponibilidad inmediata\nVehículo propio y carnet de conducir\nValorable carnet de carretilla Formación: Educación Secundaria Obligatoria\n Conocimientos: Mozo\n Experiencia: 2 años\nTus beneficios: Salario: 9,95 euros brutos/hora\nHorario: 7 a 16h.\nContrato del 3.11 al 6.11.\nIncorporación inmediata",
-"flags": [
-"forklift?",
-"car",
-"exp:2"
-],
-"why": {
-"forklift": "valorable carnet de carretilla formacion",
-"car": "vehiculo propio y carnet de conducir"
-},
-"first_seen": ""
-},
-{
-"src": "randstad",
 "id": "3020546",
 "title": "Mozo/a experiencia transpaleta y picking- cto inicial 1 mes",
 "town": "Martorelles",
@@ -23349,22 +23003,6 @@
 "lang_level": "b2",
 "diploma": "personas con formacion universitaria o formacion profesional … ciclo formativo grado medio … fp grado medio"
 },
-"first_seen": ""
-},
-{
-"src": "randstad",
-"id": "3019700",
-"title": "Promotor o promotora cajas de experiencias Mataró Navidad",
-"town": "Mataró",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/promotor-o-promotora-cajas-experiencias-mataro-navidad-3019700/",
-"published": "2026-11-02",
-"modified": "",
-"company": "",
-"salary": "9-10 EUR/HOUR",
-"text": "Como promotor/a en el punto de venta, tus responsabilidades principales serán:\n- Promocionar e incentivar la venta del catálogo de cofres de experiencias y cajas regalo de la marca.\n- Brindar un asesoramiento personalizado y ágil, detectando las necesidades del cliente para recomendar la mejor opción de ocio.\n- Captar la atención de los visitantes de forma proactiva, explicando el funcionamiento y ventajas del producto.\n- Garantizar el correcto posicionamiento de la marca, manteniendo el espacio asignado limpio, ordenado y con el stock adecuado.\n- Reportar la información comercial y de ventas a través de las herramientas indicadas por la firma. Requisitos del puesto: - Perfil comercial y orientado al público: Elevadas competencias de atención al cliente de alto nivel, comunicación fluida y empatía.\n- Proactividad y dinamismo: Facilidad para acercarse al cliente e incentivar la venta de forma natural.\n- Se valorará positivamente la experiencia previa en promociones, venta asistida o atención al cliente en grandes superficies.\n- Disponibilidad inmediata para incorporarse al puesto y adaptarse al horario fijado para los fines de semana. Formación: Sin estudios\n Conocimientos: Atención al cliente\nTus beneficios: -Periodo de campaña: del 15 de diciembre al 5 de enero, con contratación temporal vinculada a la campaña comercial navideña.\n-Jornada laboral: jornada completa o parcial en turnos de mañana o tarde, en función de las necesidades operativas del centro asignado.\n-Salario: entre 9,00 y 10,00 euros brutos/hora.\n-Impulsa tu trayectoria comercial de la mano de un referente indiscutible en su sector.",
-"flags": [],
-"why": {},
 "first_seen": ""
 },
 {
@@ -24748,22 +24386,6 @@
 "why": {
 "diploma": "fp grado medio"
 },
-"first_seen": ""
-},
-{
-"src": "randstad",
-"id": "3019765",
-"title": "Promotor o promotora cajas de experiencias Santa Susanna Navidad",
-"town": "Santa Susanna",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/promotor-o-promotora-cajas-experiencias-santa-susanna-navidad-3019765/",
-"published": "2026-11-02",
-"modified": "",
-"company": "",
-"salary": "9-10 EUR/HOUR",
-"text": "Como promotor/a en el punto de venta, tus responsabilidades principales serán:\n- Promocionar e incentivar la venta del catálogo de cofres de experiencias y cajas regalo de la marca.\n- Brindar un asesoramiento personalizado y ágil, detectando las necesidades del cliente para recomendar la mejor opción de ocio.\n- Captar la atención de los visitantes de forma proactiva, explicando el funcionamiento y ventajas del producto.\n- Garantizar el correcto posicionamiento de la marca, manteniendo el espacio asignado limpio, ordenado y con el stock adecuado.\n- Reportar la información comercial y de ventas a través de las herramientas indicadas por la firma. Requisitos del puesto: - Perfil comercial y orientado al público: Elevadas competencias de atención al cliente de alto nivel, comunicación fluida y empatía.\n- Proactividad y dinamismo: Facilidad para acercarse al cliente e incentivar la venta de forma natural.\n- Se valorará positivamente la experiencia previa en promociones, venta asistida o atención al cliente en grandes superficies.\n- Disponibilidad inmediata para incorporarse al puesto y adaptarse al horario fijado para los fines de semana. Formación: Sin estudios\n Conocimientos: Atención al cliente\nTus beneficios: -Periodo de campaña: del 15 de diciembre al 5 de enero, con contratación temporal vinculada a la campaña comercial navideña.\n-Jornada laboral: jornada completa o parcial en turnos de mañana o tarde, en función de las necesidades operativas del centro asignado.\n-Salario: entre 9,00 y 10,00 euros brutos/hora.\n-Impulsa tu trayectoria comercial de la mano de un referente indiscutible en su sector.",
-"flags": [],
-"why": {},
 "first_seen": ""
 },
 {
@@ -26643,29 +26265,6 @@
 "why": {
 "car": "cambreres de cap de setmana amb vehicle propi",
 "kitchen_meat_alcohol": "cambreres de cap de setmana amb vehicle propi"
-},
-"first_seen": ""
-},
-{
-"src": "xaloc",
-"id": "396026",
-"title": "Netejador/a (amb vehicle propi - cap de setmana)",
-"town": "Caldes d'Estrac",
-"town_note": "list town Caldes d'Estrac, location Caldes de Montbui",
-"url": "https://xaloc.diba.cat/ofertes-de-feina/396026",
-"published": "2026-10-02",
-"modified": "2026-11-25",
-"company": "",
-"salary": "",
-"text": "Es requereix netejador/a per treballar els caps de setmana, netejant instal·lacions esportives. Es requereix vehicle propi per arribar al lloc de treball. Jornada parcial de 15h, treballant dissabte i diumenge de 10 a 17:30h. Sou net mensual: 500 euros. Capacitats requerides Experiència en neteja i vehicle propi. Requisits Obligatoris Experiència en l'ocupació (mesos) 6 Molt importants Llengua Castellà - Nivell Independent B2 . Català - Nivell Independent B2 Informació d'interès Data d’incorporació 26/10/2026 Contracte Tipus Temps parcial: indefinit Durada Indefinit Jornada Jornada 1 Només cap de setmana / festius",
-"flags": [
-"car",
-"lang_level",
-"exp:6"
-],
-"why": {
-"car": "netejador a amb vehicle propi … es requereix vehicle propi per arribar al lloc de treball … capacitats requerides experiencia en neteja i vehicle propi",
-"lang_level": "nivell independent b2 … nivell independent b2 informacio d interes data dincorporacio 26 10 2026 contracte tipus temps parcial"
 },
 "first_seen": ""
 },
