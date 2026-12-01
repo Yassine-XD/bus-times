@@ -1,47 +1,47 @@
 {
-"built": "2026-11-30 16:46 UTC",
+"built": "2026-12-01 04:59 UTC",
 "sources": {
 "xaloc": {
 "ok": true,
 "count": 161,
-"secs": 390,
-"at": "2026-11-30 16:52"
+"secs": 313,
+"at": "2026-12-01 05:04"
 },
 "feinaactiva": {
 "ok": true,
-"count": 723,
+"count": 715,
 "secs": 6,
-"at": "2026-11-30 16:52"
+"at": "2026-12-01 05:04"
 },
 "eurofirms": {
 "ok": true,
 "count": 0,
 "secs": 1,
-"at": "2026-11-30 16:52"
+"at": "2026-12-01 05:04"
 },
 "randstad": {
 "ok": true,
-"count": 164,
-"secs": 189,
-"at": "2026-11-30 16:56"
+"count": 163,
+"secs": 168,
+"at": "2026-12-01 05:07"
 },
 "iman": {
 "ok": true,
 "count": 268,
-"secs": 54,
-"at": "2026-11-30 16:56"
+"secs": 46,
+"at": "2026-12-01 05:08"
 },
 "ras": {
 "ok": true,
-"count": 63,
+"count": 64,
 "secs": 4,
-"at": "2026-11-30 16:57"
+"at": "2026-12-01 05:08"
 },
 "meditempus": {
 "ok": true,
-"count": 36,
-"secs": 1,
-"at": "2026-11-30 16:57"
+"count": 38,
+"secs": 21,
+"at": "2026-12-01 05:08"
 }
 },
 "offers": [
@@ -3132,27 +3132,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "FA92323695",
-"title": "SUBALTERN/A A CENTRE EDUCATIU AL MARESME (SUBSTITUCIÓ DE CURTA DURADA)",
-"town": "Dosrius",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92323695",
-"published": "2026-09-01",
-"modified": "",
-"company": "GENERALITAT DE CATALUNYA",
-"salary": "1508-1508 €/mes",
-"text": "Corresponen al personal funcionari del cos subaltern adscrit als centres educatius, com a funcions:\nvigilar les instal·lacions del centre;\ncontrolar els accessos i rebre les persones que accedeixen al centre;\ncustodiar el material, el mobiliari i les instal·lacions del centre;\nutilitzar i manipular màquines reproductores, fotocopiadores i similars;\natendre l'alumnat; donar suport al funcionament i a l'estructura del centre i també a l'equip directiu.\nExperiència: Experiència 1 mesos. En llocs similars a consergeria. Competències / coneixements: És requisit disposar del Nivell B2 de Català.\nRequisits: Disponibilitat de vehicle. català (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral temporal (1 mesos)\nJornada completa",
-"flags": [
-"lang_level",
-"exp:1"
-],
-"why": {
-"lang_level": "es requisit disposar del nivell b2 de catala"
-},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
 "id": "09202632368",
 "title": "DEPENDENT/A BOTIGA DE MENJARS PREPARATS",
 "town": "El Masnou",
@@ -3469,87 +3448,6 @@
 "forklift": "conductor a operador a de carreto elevador … conduir carretons elevadors per a la manipulacio de mercaderies … experiencia minim d un any en el maneig de carretons retractils"
 },
 "first_seen": "2026-11-30 14:20"
-},
-{
-"src": "feinaactiva",
-"id": "FA92323667",
-"title": "CHOFER CARNET C+E",
-"town": "Granollers",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92323667",
-"published": "2026-09-01",
-"modified": "",
-"company": "Empresa sector construcció",
-"salary": "",
-"text": "Transporte de material de construcción entre las diferentes obras que se estén ejecutando.\nExperiència: Experiència 1 anys. Imprescindible haber realizado tareas similares a las nombradas en la oferta.\nCAP  y tarjeta tacógrafo en vigor.. Competències / coneixements: Disponibilidad geográfica.\nTrabajo en equipo.\nVersatibilidad.\nTrabajo bajo presión.\nRequisits: Disponibilitat per viatjar\nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"exp:1"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92323694",
-"title": "SUBALTERN/A A CENTRE EDUCATIU AL VALLÈS ORIENTAL (SUBSTITUCIÓ DE CURTA DURADA)",
-"town": "Granollers",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92323694",
-"published": "2026-09-01",
-"modified": "",
-"company": "GENERALITAT DE CATALUNYA",
-"salary": "1508-1508 €/mes",
-"text": "Corresponen al personal funcionari del cos subaltern adscrit als centres educatius, com a funcions:\nvigilar les instal·lacions del centre;\ncontrolar els accessos i rebre les persones que accedeixen al centre;\ncustodiar el material, el mobiliari i les instal·lacions del centre;\nutilitzar i manipular màquines reproductores, fotocopiadores i similars;\natendre l'alumnat; donar suport al funcionament i a l'estructura del centre i també a l'equip directiu.\nExperiència: Experiència 1 mesos. En llocs similars a consergeria. Competències / coneixements: És requisit disposar del Nivell B2 de Català.\nRequisits: Disponibilitat de vehicle. català (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral temporal (1 mesos)\nJornada completa",
-"flags": [
-"lang_level",
-"exp:1"
-],
-"why": {
-"lang_level": "es requisit disposar del nivell b2 de catala"
-},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92323698",
-"title": "DOCENTE PRL PARA FORMACIÓN PRESENCIAL",
-"town": "Granollers",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92323698",
-"published": "2026-09-01",
-"modified": "",
-"company": "C.F. Estudi Imatge S.L.",
-"salary": "",
-"text": "• Impartición de formación presencial en Prevención de Riesgos Laborales.\n• Preparación y adaptación de los contenidos formativos.\n• Seguimiento del aprendizaje y resolución de dudas del alumnado.\n• Desarrollo de sesiones dinámicas, participativas y orientadas a la aplicación práctica.\n• Colaboración con el equipo académico para garantizar la calidad de la formación.\n• Cumplimentación, cuando corresponda, de la documentación asociada a las acciones formativas.\nExperiència: Competències / coneixements: • Formación y conocimientos acreditados en PRL.\n• Experiencia docente o impartiendo formación.\n• Buenas habilidades de comunicación y trato con el alumnado.\n• Disponibilidad para realizar formación presencial.\nRequisits: \nEstudis: \nContracte laboral indefinit\nJornada parcial (5 hores - jornada diaria)",
-"flags": [],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92323701",
-"title": "HOSTESS / RESPONSABLE DE RESERVAS – MASIA RESTAURANTE EN GRANOLLERS",
-"town": "Granollers",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92323701",
-"published": "2026-09-01",
-"modified": "",
-"company": "PACIFIC SPACE S.L.",
-"salary": "1934-1934 €/mes",
-"text": "Gestión y organización de reservas.\nRecepción y atención de clientes.\nAtención telefónica, correo electrónico y WhatsApp.\nCoordinación de reservas con el equipo de sala.\nOrganización y seguimiento de las necesidades relacionadas con eventos y grupos.\nManejo de herramientas informáticas y programas de gestión.\nGestión de la reputación online del restaurante: seguimiento y respuesta de reseñas de Google y apoyo en la atención y gestión de redes sociales.\nEn los momentos en los que no haya tareas pendientes propias del puesto, colaborará con el equipo de sala y barra cuando sea necesario.\nExperiència: Experiència 3 anys. REQUISITOS\nExperiencia previa en hostess, recepción, atención al cliente o gestión de reservas, preferentemente en restauración u hostelería.\nBuen manejo de ordenador, correo electrónico, WhatsApp y herramientas de gestión.\nPersona organizada, responsable, puntual, proactiva y resolutiva.\nExcelente trato y orientación al cliente.\nPreferentemente residencia en Granollers. De no residir en Granollers pedimos vehículo propio para los desplazamientos diarios.\nNivel B2 de inglés.\nEstudios mínimos: Bachillerato o FP de Grado Medio.\nVALORAREMOS\nExperiencia con programas de reservas como CoverManager, TheFork o similares.\nFormación relacionada con hostelería, turismo, administración o atención al cliente.\nRequisits: espanyol (parlat Superior, escrit Mitjà), català (parlat Superior, escrit Superior), anglès (parlat Mitjà, escrit Mitjà)\nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"car",
-"lang_level",
-"diploma",
-"english",
-"exp:3"
-],
-"why": {
-"car": "de no residir en granollers pedimos vehiculo propio para los desplazamientos diarios",
-"lang_level": "nivel b2 de ingles",
-"diploma": "bachillerato o fp de grado medio"
-},
-"first_seen": ""
 },
 {
 "src": "feinaactiva",
@@ -5197,30 +5095,6 @@
 ],
 "why": {
 "diploma": "cfgm d atencio a persones en situacio de dependencia i o certificat professional d atencio sociosanitaria a persones dependents en institucions socials"
-},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92323673",
-"title": "CARNICERO/A OFICIAL 1ª",
-"town": "Les Franqueses del Vallès",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92323673",
-"published": "2026-09-01",
-"modified": "",
-"company": "UNIÓ INTEGRAL ALIMENTARIA S.A.",
-"salary": "2200-2500 €/mes",
-"text": "Serás responsable de realizar tareas como el despiece, corte, preparación y manipulación de diversos tipos de carne, como la ternera y el cordero.\nExperiència: Competències / coneixements: Vehículo propio.\nExperiencia demostrable como carnicero, Oficial de 1ª experimentado.\nDominio en despiece y corte, con cuchillo, sierra, etc...\nValorable experiencia en industria alimentaria\nManipulación y envasado del producto\nControl de calidad y cumplimento de normas higiénico-sanitarias\nPersona responsable, organizada con capacidad para trabajar en equipo y con disponibilidad para trabajo en horario nocturno.\nRequisits: Disponibilitat de vehicle. espanyol (parlat Superior, escrit Superior), català (parlat Mitjà, escrit Mitjà)\nEstudis: \nContracte laboral indefinit\nJornada intensiva",
-"flags": [
-"car",
-"lang_level",
-"kitchen_meat_alcohol"
-],
-"why": {
-"car": "vehiculo propio",
-"lang_level": "espanyol parlat superior escrit superior catala parlat mitja escrit mitja",
-"kitchen_meat_alcohol": "carnicero a oficial 1a … experiencia demostrable como carnicero oficial de 1a experimentado"
 },
 "first_seen": ""
 },
@@ -10146,45 +10020,6 @@
 ],
 "why": {},
 "first_seen": "2026-11-27 14:53"
-},
-{
-"src": "feinaactiva",
-"id": "FA92323648",
-"title": "OPERARI/OPERÀRIA - PEÓ DE TALLER REF. 26.090",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92323648",
-"published": "2026-09-01",
-"modified": "",
-"company": "CENTRE METAL.LÚRGIC",
-"salary": "",
-"text": "Operari/operària general\nExperiència: Experiència 1 anys. Exeriència de taller. Competències / coneixements: Puntualitat, responsabilitat, constància.\nRequisits: català (parlat Superior, escrit Mitjà)\nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"lang_level",
-"exp:1"
-],
-"why": {
-"lang_level": "catala parlat superior escrit mitja"
-},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92323705",
-"title": "PERSONAL OPERACIÓN DE DERRIBOS",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92323705",
-"published": "2026-09-01",
-"modified": "",
-"company": "Empresa sector construcció",
-"salary": "2000-2000 €/mes",
-"text": "Ejecución de trabajos de demolición manual y deconstrucción de elementos constructivos (tabiquería, solados, cubiertas, etc.).\nCarga, retirada y clasificación de escombros y residuos de construcción.\nManejo de herramientas manuales y eléctricas (martillos percutores, radiales, mazo, etc.).\nMantenimiento y limpieza de la zona de trabajo y herramientas.\nExperiència: Experiència 6 mesos. Mínimo 6 meses demostrables en trabajos de demolición, derribos o reforma integral.. Competències / coneixements: Formación obligatoria: Curso de Prevención de Riesgos Laborales (PRL) de 20 horas específico para Albañilería o Demolición y Rehabilitación (homologado por la FLC). Conocimiento en el manejo de martillo rompedor.\nCapacidad de trabajo en equipo y rigor en el cumplimiento de la normativa de seguridad.\nRequisits: Permisos de conduir: b\nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"exp:6"
-],
-"why": {},
-"first_seen": ""
 },
 {
 "src": "feinaactiva",
@@ -19199,6 +19034,28 @@
 },
 {
 "src": "meditempus",
+"id": "manipuladoras-es-en-linea-para-dosrius-2",
+"title": "MANIPULADORAS/ES EN LINEA PARA DOSRIUS",
+"town": "Dosrius",
+"town_note": "",
+"url": "https://www.meditempus.com/oferta/manipuladoras-es-en-linea-para-dosrius-2/",
+"published": "2026-11-30",
+"modified": "",
+"company": "",
+"salary": "",
+"text": "MANIPULADORAS/ES EN LINEA PARA DOSRIUS - Meditempus MANIPULADORAS/ES EN LINEA PARA DOSRIUS - Meditempus Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto Login Empleado Cliente Home Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto MANIPULADORAS/ES EN LINEA PARA DOSRIUS Funciones Buscamos para trabajar en empresa de Dosrius manipuladoras/es para acondicionado de productos de cosmética y promociones Experiencia de al menos 1 año como manipulador. Tareas de trabajo de acondicionado de producto , etiquetado , encajado, etc Requisitos Disponibilidad para trabajar en turno de mañana y tarde (CAMBIO DE TURNO SEMANAL) Incorporación inmediata Imprescindible disponer de vehículo propio Trabajo por campañas Se ofrece ETT ( TRABAJO POR CAMPAÑAS) Turnos rotativos cambio cada semana (mañana y tarde) Salario 1500€ brutos mensuales Detalles de la oferta Publicación 30/11/2026 Fecha límite 29/12/2026 Población Dosrius Provincia Barcelona Número de vacantes 5 Inscribirme a esta oferta ¡Síguenos en LinkedIn! SOY EMPRESA BUSCO EMPLE",
+"flags": [
+"car"
+],
+"why": {
+"car": "tareas de trabajo de acondicionado de producto etiquetado encajado etc requisitos disponibilidad para trabajar en turno de manana y tarde cambio de turno semana"
+},
+"first_seen": "2026-12-01 04:59",
+"repost_of": "meditempus:manipuladoras-es-en-linea-para-dosrius",
+"repost_first_seen": ""
+},
+{
+"src": "meditempus",
 "id": "operarios-produccion-turnos-americanos-hmx-la-roca-del-valles",
 "title": "OPERARIOS PRODUCCIÓN TURNOS AMERICANOS (HMX) LA ROCA DEL VALLES",
 "town": "La Roca del Vallès",
@@ -19583,35 +19440,35 @@
 },
 {
 "src": "meditempus",
-"id": "costurera-o-sant-quirze-del-valles",
-"title": "COSTURERA/O SANT QUIRZE DEL VALLES",
+"id": "operario-a-almacen-y-apoyo-a-produccion-sabadell",
+"title": "OPERARIO/A ALMACÉN Y APOYO A PRODUCCIÓN SABADELL",
 "town": "Sabadell",
 "town_note": "",
-"url": "https://www.meditempus.com/oferta/costurera-o-sant-quirze-del-valles/",
-"published": "2026-11-17",
+"url": "https://www.meditempus.com/oferta/operario-a-almacen-y-apoyo-a-produccion-sabadell/",
+"published": "2026-11-30",
 "modified": "",
 "company": "",
 "salary": "",
-"text": "COSTURERA/O SANT QUIRZE DEL VALLES - Meditempus COSTURERA/O SANT QUIRZE DEL VALLES - Meditempus Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto Login Empleado Cliente Home Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto COSTURERA/O SANT QUIRZE DEL VALLES Funciones Desde Meditempus Sabadell precisamos incorporar a un/a costurero/a para empresa ubicada en Sant Quirze del Valles con experiencia en máquina plana y overlock. Requisitos - Experiencia previa como costurero/a. - Disponibilidad horaria en turno de mañana 6:00 a 14:00 horas y puntualmente según productividad de 10:00 a 18:00 horas - Incorporación inmediata Se ofrece Contrato a través de Meditempus Sabadell Posición estable 9,50€/brutos hora - 1600€/brutos mensuales Detalles de la oferta Publicación 17/11/2026 Fecha límite 01/12/2026 Población SABADELL Provincia Barcelona Número de vacantes 1 Inscribirme a esta oferta ¡Síguenos en LinkedIn! SOY EMPRESA BUSCO EMPL",
+"text": "OPERARIO/A ALMACÉN Y APOYO A PRODUCCIÓN SABADELL - Meditempus OPERARIO/A ALMACÉN Y APOYO A PRODUCCIÓN SABADELL - Meditempus Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto Login Empleado Cliente Home Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto OPERARIO/A ALMACÉN Y APOYO A PRODUCCIÓN SABADELL Funciones Desde Meditempus precisamos incorporara un/a operario/a de almacén y apoyo de producción para empresa ubicada en Sabadell. Las principales funciones serian: - Recepción, identificación, comprobación y ubicación de materiales. - Preparación y suministro de materiales a producción. - Preparación de pedidos, embalaje y expedición de producto. - Gestión y organización del almacén. - Control de entradas y salidas de materiales. - Inventarios y control de stock. - Movimiento y organización de materiales entre almacén y producción. - Mantenimiento del orden, limpieza y correcta organización del almacén. - Preparación y suministro de materiales y componentes necesarios para los procesos productivos. - Apoyo en tareas de montaje y producción cuando sea necesario. - Colaboración en la preparación y acondicionamiento de equipos y componentes. - Apoyo en la organización y mejora del flujo de materiales entre almacén y producción. · Colaboración con el equipo de producción en las necesidades operativas del día a día. Requisitos - Experiencia previa en producción y realizando tareas de almacén - Disponibilidad de incorporación inmediata Se ofrece Contracto inicial a través de Meditempus + contrato por empresa Horario de Lunes a Viernes de 8:30h-17:30h , 1 hora para comer. Salario 2180 euros brutos mensuales aprox. Detalles de la oferta Publicación 30/11/2026 Fecha límite 14/12/2026 Población SABADELL Provincia Barcelona Número de vacantes 1 Inscribirme a esta oferta ¡Síguenos en LinkedIn! SOY EMPRESA BUSCO EMPL",
 "flags": [],
 "why": {},
-"first_seen": ""
+"first_seen": "2026-12-01 04:59"
 },
 {
 "src": "meditempus",
-"id": "operario-a-metal-sabadell",
-"title": "OPERARIO/A METAL SABADELL",
+"id": "operario-a-de-montaje-turno-manana-sabadell",
+"title": "OPERARIO/A DE MONTAJE TURNO MAÑANA SABADELL",
 "town": "Sabadell",
 "town_note": "",
-"url": "https://www.meditempus.com/oferta/operario-a-metal-sabadell/",
-"published": "2026-11-17",
+"url": "https://www.meditempus.com/oferta/operario-a-de-montaje-turno-manana-sabadell/",
+"published": "2026-11-30",
 "modified": "",
 "company": "",
 "salary": "",
-"text": "OPERARIO/A METAL SABADELL - Meditempus OPERARIO/A METAL SABADELL - Meditempus Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto Login Empleado Cliente Home Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto OPERARIO/A METAL SABADELL Funciones Desde Meditempus Sabadell precisamos incorporar a un/a operario/a que tenga experiencia en el sector del metal y nociones básicas trabajando con prensas. Requisitos Disponibilidad incorporación inmediata Experiencia como operario/a en el sector del metal Se ofrece 15,78 euros brutos hora (2660 euros brutos mensuaes) Horario: de 6:00 a 14:00 horas de Lunes a Viernes - Con posibilidad de que a partir de Enero de 2027 se cambie el turno (turnos rotativos mañana y tarde o turno fijo de tarde) Contrato a través de Meditempus Detalles de la oferta Publicación 17/11/2026 Fecha límite 01/12/2026 Población SABADELL Provincia Barcelona Número de vacantes 1 Inscribirme a esta oferta ¡Síguenos en LinkedIn! SOY EMPRESA BUSCO EMPL",
+"text": "OPERARIO/A DE MONTAJE TURNO MAÑANA SABADELL - Meditempus OPERARIO/A DE MONTAJE TURNO MAÑANA SABADELL - Meditempus Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto Login Empleado Cliente Home Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto OPERARIO/A DE MONTAJE TURNO MAÑANA SABADELL Funciones Desde Meditempus precisamos incorporar a un/a operario/a de montaje para empresa ubicada en Sabadell. Las principales funciones serán: - Montaje del sacacorchos en todas sus fases, remachar y confeccionar la pieza acabada por embolsar. - Posibilidad de personalizar con tampografía. - Posibilidad de personalizar con maquina a láser, (Grabado). - Posibilidad de preparar pedidos a granel y manipulados de cajas. Requisitos Disponibilidad de incorporación inmediata Experiencia previa en las funciones descritas anteriormente Se ofrece Contrato a través de Meditempus + posición estable Horario de Lunes a Viernes de 6:00 a 14:00 horas Salario 2100 euros brutos mensuales aprox (12,35 euros brutos hora) Detalles de la oferta Publicación 30/11/2026 Fecha límite 14/12/2026 Población SABADELL Provincia Barcelona Número de vacantes 1 Inscribirme a esta oferta ¡Síguenos en LinkedIn! SOY EMPRESA BUSCO EMPL",
 "flags": [],
 "why": {},
-"first_seen": ""
+"first_seen": "2026-12-01 04:59"
 },
 {
 "src": "meditempus",
@@ -19628,6 +19485,27 @@
 "flags": [],
 "why": {},
 "first_seen": "2026-11-27 08:44"
+},
+{
+"src": "meditempus",
+"id": "tecnico-a-operario-a-de-produccion-sabadell",
+"title": "TÉCNICO/A-OPERARIO/A DE PRODUCCIÓN SABADELL",
+"town": "Sabadell",
+"town_note": "",
+"url": "https://www.meditempus.com/oferta/tecnico-a-operario-a-de-produccion-sabadell/",
+"published": "2026-11-30",
+"modified": "",
+"company": "",
+"salary": "",
+"text": "cidencias. - Mantenimiento de la correcta trazabilidad de los equipos y productos. - Propuesta de mejoras y acciones preventivas para evitar incidencias y no conformidades. - Colaboración en la puesta en marcha de nuevos productos y procesos. - Apoyo en la creación y actualización de instrucciones de trabajo bajo la supervisión del Responsable de Producción. - Colaboración en la mejora y optimización de los procesos productivos. - Colaboración con los técnicos de SAT en el análisis y reparación de incidencias cuando sea necesario. - Apoyo a almacén y organización - Colaboración con almacén para la preparación y suministro de materiales a producción. - Identificación, organización y movimiento de materiales cuando sea necesario. - Apoyo en la preparación y embalaje de equipos y producto terminado. - Colaboración en inventarios y control de materiales relacionados con producción. - Mantenimiento del orden y limpieza de las zonas de producción, taller, laboratorio y verificación. - Mantenimiento de los instrumentos y máquinas en correcto estado y comunicación de cualquier incidencia. Requisitos - Formación de grado medio o superior en electricidad, electrónica, electromecánica, electromedicina o similar. - Experiencia previa en producción, montaje, reparación o mantenimiento de equipos. - Se valorará experiencia en dispositivos médicos, médico-estéticos o entornos industriales similares. - Capacidad para interpretar instrucciones de montaje y documentación técnica. - Se valorará conocimiento de inglés técnico. Se ofrece Contracto inicial a través de Meditempus + contrato por empresa Horario de Lunes a Viernes de 8:30h-17:30h , 1 hora para comer. Salario 2180 euros brutos mensuales aprox. Formación y acompañamiento inicial Posibilidad de evolución y crecimiento profesional Detalles de la oferta Publicación 30/11/2026 Fecha límite 14/12/2026 Población SABADELL Provincia Barcelona Número de vacantes 1 Inscribirme a esta oferta ¡Síguenos en LinkedIn! SOY EMPRESA BUSCO EMPL",
+"flags": [
+"diploma",
+"english"
+],
+"why": {
+"diploma": "formacion de grado medio o superior en electricidad electronica electromecanica electromedicina o similar"
+},
+"first_seen": "2026-12-01 04:59"
 },
 {
 "src": "meditempus",
@@ -20876,28 +20754,6 @@
 "why": {
 "car": "disponibilidad de vehiculo propio para acceder a las instalaciones de la empresa formacion",
 "lang_level": "b1 … b1"
-},
-"first_seen": ""
-},
-{
-"src": "randstad",
-"id": "3021729",
-"title": "Atención al Cliente banca en VALLÈS ORIENTAL",
-"town": "Granollers",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/atencion-al-cliente-banca-valles-oriental-3021729/",
-"published": "2026-11-09",
-"modified": "",
-"company": "",
-"salary": "12-13 EUR/HOUR",
-"text": "- Atención al cliente en la zona de caja y gestión de operativa básica.\n - Apoyo en la comercialización de productos y servicios financieros.\n - Resolución de incidencias y consultas administrativas.\n - Soporte operativo general al equipo de la oficina para garantizar la excelencia en el servicio. Requisitos del puesto: - Formación académica: Grado Universitario o formación superior de la rama administrativa\n- Disponibilidad: Incorporación inmediata\n- Competencias: Orientación al cliente, capacidad de aprendizaje y dotes comunicativas.\n- Imprescindible catalán C2 Formación: Grado\n Conocimientos: atencion al cliente banca\nTus beneficios: - Horario de lunes a viernes 8:00 a 15:00 y jueves por la tarde hasta las 19h.\n- Contratos temporales por sustitución de vacaciones o bajas médicas.\n- Formación: Formación especializada a cargo de la empresa antes de la incorporación (no remunerada) para garantizar tu éxito en el puesto de trabajo.\n- Proyección: Proyección profesional dentro de la entidad tras los periodos temporales.",
-"flags": [
-"lang_level",
-"diploma"
-],
-"why": {
-"lang_level": "imprescindible catalan c2 formacion",
-"diploma": "grado universitario o formacion superior de la rama administrativa"
 },
 "first_seen": ""
 },
@@ -22404,22 +22260,6 @@
 },
 {
 "src": "randstad",
-"id": "3019676",
-"title": "Promotor o promotora cajas de experiencias Sabadell Navidad",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/promotor-o-promotora-cajas-experiencias-sabadell-navidad-3019676/",
-"published": "2026-11-02",
-"modified": "",
-"company": "",
-"salary": "9-10 EUR/HOUR",
-"text": "Como promotor/a en el punto de venta, tus responsabilidades principales serán:\n- Promocionar e incentivar la venta del catálogo de cofres de experiencias y cajas regalo de la marca.\n- Brindar un asesoramiento personalizado y ágil, detectando las necesidades del cliente para recomendar la mejor opción de ocio.\n- Captar la atención de los visitantes de forma proactiva, explicando el funcionamiento y ventajas del producto.\n- Garantizar el correcto posicionamiento de la marca, manteniendo el espacio asignado limpio, ordenado y con el stock adecuado.\n- Reportar la información comercial y de ventas a través de las herramientas indicadas por la firma. Requisitos del puesto: - Perfil comercial y orientado al público: Elevadas competencias de atención al cliente de alto nivel, comunicación fluida y empatía.\n- Proactividad y dinamismo: Facilidad para acercarse al cliente e incentivar la venta de forma natural.\n- Se valorará positivamente la experiencia previa en promociones, venta asistida o atención al cliente en grandes superficies.\n- Disponibilidad inmediata para incorporarse al puesto y adaptarse al horario fijado para los fines de semana. Formación: Sin estudios\n Conocimientos: Atención al cliente\nTus beneficios: -Periodo de campaña: del 15 de diciembre al 5 de enero, con contratación temporal vinculada a la campaña comercial navideña.\n-Jornada laboral: jornada completa o parcial en turnos de mañana o tarde, en función de las necesidades operativas del centro asignado.\n-Salario: entre 9,00 y 10,00 euros brutos/hora.\n-Impulsa tu trayectoria comercial de la mano de un referente indiscutible en su sector.",
-"flags": [],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "randstad",
 "id": "3020167",
 "title": "Mozo picker carretillero",
 "town": "Sabadell",
@@ -22985,6 +22825,27 @@
 },
 {
 "src": "randstad",
+"id": "3027611",
+"title": "Gerocultor/a jornada completa de tardes",
+"town": "Sabadell",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/gerocultor-a-jornada-completa-tardes-3027611/",
+"published": "2026-11-30",
+"modified": "",
+"company": "",
+"salary": "9.65-9.65 EUR/HOUR",
+"text": "Atención directa a las personas mayores en sus actividades básicas de la vida diaria\nSupervisión del estado general de salud\nApoyo emocional y social\nMantenimiento del entorno seguro y limpio Requisitos del puesto: Contar con el Certificado Profesional de Atención a Personas Dependientes en Instituciones Sociales o el de Técnico en Curas Auxiliares de Enfermería o equivalente. Formación: FP Grado Medio\n Experiencia: 1 año\nTus beneficios: Salario de 9,65 euros brutos la hora + 25euros brutos por domingo trabajado.\nJornada completa en horario de Tarde: 14:00-21:00\nHorario de L-V con descanso entre semana y fines de semana alternos.\ncontrato temporal 3 meses con posibilidad de prorroga+ incorporación a plantilla",
+"flags": [
+"diploma",
+"exp:1"
+],
+"why": {
+"diploma": "fp grado medio"
+},
+"first_seen": "2026-12-01 04:59"
+},
+{
+"src": "randstad",
 "id": "3023438",
 "title": "Operario/a de envasado (con experiencia en farma)",
 "town": "Sant Celoni",
@@ -23403,6 +23264,22 @@
 "flags": [],
 "why": {},
 "first_seen": "2026-11-25 13:25"
+},
+{
+"src": "ras",
+"id": "7306793",
+"title": "OPERARIO/A ELECTRÓNICA",
+"town": "Mataró",
+"town_note": "",
+"url": "https://empleo.ras-interim.es/jobs/7306793-operario-a-electronica",
+"published": "2026-06-03",
+"modified": "",
+"company": "",
+"salary": "13-15 EUR/HOUR",
+"text": "Desde la oficina RAS INTERIM   Mataró  seleccionamos OPERARIOS/AS ELECTRÓNICA   para empresa del sector  industrial  ubicada en Maresme.\n 👌 TUS RESPONSABILIDADES\n- Realizar el montaje de circuitos electrónicos y placas base con componentes electrónicos mediante soldadura manual de estaño.\n- Realizar la verificación del montaje electrónico de piezas de automoción en general.\n- Planificación de carga de trabajo para las líneas de producción.\n 👍 ¿QUÉ NECESITAMOS DE TI?\n- Valorable FP Electricidad y Electrónica o similar.\n- Experiencia previa en una posición similar.\n- Experiencia con soldadura de estaño y SMD.\n 🤝 ¿QUÉ PODEMOS APORTARTE?\n- Horario de lunes a viernes en turno de mañana, tarde o noche.\n- Jornada completa.\n- Salario 14.78€/H",
+"flags": [],
+"why": {},
+"first_seen": "2026-12-01 04:59"
 },
 {
 "src": "ras",
