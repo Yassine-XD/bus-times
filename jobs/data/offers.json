@@ -1,47 +1,47 @@
 {
-"built": "2026-12-01 17:25 UTC",
+"built": "2026-12-01 21:54 UTC",
 "sources": {
 "xaloc": {
 "ok": true,
 "count": 160,
-"secs": 335,
-"at": "2026-12-01 17:31"
+"secs": 329,
+"at": "2026-12-01 21:59"
 },
 "feinaactiva": {
 "ok": true,
 "count": 723,
-"secs": 7,
-"at": "2026-12-01 17:31"
+"secs": 5,
+"at": "2026-12-01 21:59"
 },
 "eurofirms": {
 "ok": true,
-"count": 84,
-"secs": 8,
-"at": "2026-12-01 17:31"
+"count": 85,
+"secs": 3,
+"at": "2026-12-01 21:59"
 },
 "randstad": {
 "ok": true,
 "count": 170,
-"secs": 202,
-"at": "2026-12-01 17:34"
+"secs": 164,
+"at": "2026-12-01 22:02"
 },
 "iman": {
 "ok": true,
 "count": 268,
 "secs": 50,
-"at": "2026-12-01 17:35"
+"at": "2026-12-01 22:03"
 },
 "ras": {
 "ok": true,
 "count": 64,
-"secs": 14,
-"at": "2026-12-01 17:35"
+"secs": 2,
+"at": "2026-12-01 22:03"
 },
 "meditempus": {
 "ok": true,
 "count": 38,
 "secs": 1,
-"at": "2026-12-01 17:35"
+"at": "2026-12-01 22:03"
 }
 },
 "offers": [
@@ -878,29 +878,6 @@
 },
 {
 "src": "eurofirms",
-"id": "011-012023",
-"title": "Empleo de Ayudante de camarero/a para fines de semana, Malgrat De Mar",
-"town": "Malgrat de Mar",
-"town_note": "",
-"url": "https://jobs.eurofirms.com/es/es/malgrat-de-mar/ayudante-de-camarero-a-para-fines-de-semana-011-012023",
-"published": "",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "Oferta de Empleo de Ayudante de camarero/a para fines de semana - 03/11/2026\n Volver a la página principal\n Volver a inicio\n Idioma\n Español\n Català\n Login empresas\n Login candidatos\n Contacta\n Accede\n Login empresas\n Login candidatos\n Contacta\n Área privada\n Perfil\n Configuración\n Cerrar sesión\n ES\n Català\n Volver a ofertas\n Volver\n Ayudante de camarero/a para fines de semana\n Malgrat De Mar, Barcelona\n Empleo de Ayudante de camarero/a para fines de semana, Malgrat De Mar\n Fecha de publicación:\n 03/11/2026\n Horario:\n Jornada parcial de 16 horas semanales entre sábado y domingo en turno partido en horario entre 08:00h y 00:00h con los descansos establecidos por ley.\n Vacantes:\n1\n Salario:\n A concretar\n Población:\n Malgrat De Mar\n Iniciar sesión para inscribirte\n Comparte esta oferta\n Descripción de la oferta de empleo de Ayudante de camarero/a en Malgrat De Mar\n En Eurofirms necesitamos incorporar un/a Camarero/a para fines de semana para trabajar en empresa del sector turístico situada en Malgrat de Mar. Las tareas que tendrá que realizar son las siguientes:\n - Servicio de comer y bebidas\n- Atención al público\n- Limpieza\n- Otras propias del puesto de trabajo.\n Función:\n Ayudante de camarero/a\n Requisitos:\n - Experiencia en tareas de camarero\n- Buscamos a una persona con vocación de servicio\n- Valorable residencia próxima al puesto de trabajo.\n- Disponibilidad para trabajar los fines de semana\n Formación:\n - GM Hostelería\n Idiomas:\n Catalán y castellano hablado y escrito correctamente.\nInglés- nivel conversación.\n Iniciar sesión para inscribirte\n 83\n inscritos\n Otras ofertas de empleo de Ayudante de camarero/a en Barcelona\n Empleo de Ayudante de camarero/a en Pacs Del Penedès, Barcelona\n Pacs Del Penedès, Barcelona\n Salario A concretar\n 12/11/2026\n Empleo de Ayudante de camarero/a en Castellbisbal, Barcelona\n Castellbisbal, Barcelona\n Salario 12,38€ Bruto/hora\n 09/11/2026\n Empleo de Ayudante de Camarero/a",
-"flags": [
-"lang_level",
-"kitchen_meat_alcohol",
-"english"
-],
-"why": {
-"lang_level": "catalan y castellano hablado y escrito correctamente",
-"kitchen_meat_alcohol": "empleo de ayudante de camarero a para fines de semana malgrat de mar … oferta de empleo de ayudante de camarero a para fines de semana … ayudante de camarero a para fines de semana"
-},
-"first_seen": "2026-11-21"
-},
-{
-"src": "eurofirms",
 "id": "148-006974",
 "title": "Electromecánico/a",
 "town": "Martorelles",
@@ -1452,6 +1429,24 @@
 },
 {
 "src": "eurofirms",
+"id": "042-015406",
+"title": "Operario/a de metal",
+"town": "Sabadell",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/sabadell/operario-a-de-metal-042-015406",
+"published": "2026-10-23",
+"modified": "",
+"company": "",
+"salary": "15.87 EUR/HOUR",
+"text": "Desde Eurofirms buscamos un/a Operairo/a de Montaje para un empresa importante ubicada en Sabadell del sector ferroviario para trabajar en jornada completa de lunes a viernes. Las tareas que tendrá que realizar serán las siguientes:\n Montaje manual.\n Conocimiento de herramientas de taller.\n Interpretación de planos.\n Montaje de elementos en el vagón.\n Entre otras tareas propias del puesto de trabajo.",
+"flags": [],
+"why": {},
+"first_seen": "2026-12-01 21:54",
+"repost_of": "eurofirms:042-015098",
+"repost_first_seen": ""
+},
+{
+"src": "eurofirms",
 "id": "042-015524",
 "title": "Dependiente/a",
 "town": "Sabadell",
@@ -1481,6 +1476,22 @@
 "flags": [],
 "why": {},
 "first_seen": "2026-11-25 15:26"
+},
+{
+"src": "eurofirms",
+"id": "011-012042",
+"title": "Granjero/a",
+"town": "Tordera",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/tordera/granjero-a-011-012042",
+"published": "2026-12-01",
+"modified": "",
+"company": "",
+"salary": "",
+"text": "Seleccionamos un/a Granjero/a para empresa situada en el Alt Maresme. La persona seleccionada realizará las siguientes funciones:\n Atención, cura y tratamiento a los animales.\n Apoyar a controles veterinarios.\n Procurar por la salud y bienestar animal.\n Limpieza y mantenimiento de instalaciones.\n Entre otras tareas propias del puesto de trabajo.",
+"flags": [],
+"why": {},
+"first_seen": "2026-12-01 21:54"
 },
 {
 "src": "eurofirms",
