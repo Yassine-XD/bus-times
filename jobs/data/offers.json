@@ -1,47 +1,47 @@
 {
-"built": "2026-12-02 22:45 UTC",
+"built": "2026-12-03 03:01 UTC",
 "sources": {
 "xaloc": {
 "ok": true,
-"count": 166,
-"secs": 348,
-"at": "2026-12-02 22:51"
+"count": 165,
+"secs": 453,
+"at": "2026-12-03 03:08"
 },
 "feinaactiva": {
 "ok": true,
-"count": 716,
-"secs": 8,
-"at": "2026-12-02 22:51"
+"count": 708,
+"secs": 7,
+"at": "2026-12-03 03:08"
 },
 "eurofirms": {
 "ok": true,
 "count": 84,
-"secs": 5,
-"at": "2026-12-02 22:51"
+"secs": 37,
+"at": "2026-12-03 03:09"
 },
 "randstad": {
 "ok": true,
-"count": 162,
-"secs": 165,
-"at": "2026-12-02 22:54"
+"count": 158,
+"secs": 162,
+"at": "2026-12-03 03:12"
 },
 "iman": {
 "ok": true,
 "count": 268,
-"secs": 158,
-"at": "2026-12-02 22:56"
+"secs": 55,
+"at": "2026-12-03 03:12"
 },
 "ras": {
 "ok": true,
 "count": 66,
-"secs": 7,
-"at": "2026-12-02 22:56"
+"secs": 5,
+"at": "2026-12-03 03:13"
 },
 "meditempus": {
 "ok": true,
-"count": 38,
+"count": 37,
 "secs": 1,
-"at": "2026-12-02 22:57"
+"at": "2026-12-03 03:13"
 }
 },
 "offers": [
@@ -2213,50 +2213,6 @@
 "flags": [],
 "why": {},
 "first_seen": "2026-12-01 17:25"
-},
-{
-"src": "feinaactiva",
-"id": "FA92323995",
-"title": "AUXILIAR ADMINISTRATIU/IVA CENTRES EDUCATIUS BARCELONÈS (SUBSTITUCIONS CURTA DURADA)",
-"town": "Badalona",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92323995",
-"published": "2026-09-03",
-"modified": "",
-"company": "Empresa de l'administració",
-"salary": "1840-1840 €/mes",
-"text": "- Arxiu i classificació de la documentació del centre; Despatx de la correspondència (recepció, registre, classificació, tramesa, compulsa, franqueig, etc.);Transcripció de documents i elaboració i transcripció de llistes i relacions; Gestió informàtica de dades (domini de l’aplicació informàtica que correspongui en cada cas).; Atenció telefònica i personal sobre els assumptes propis de la secretaria administrativa del centre; Recepció i comunicació d’avisos, encàrrecs interns i incidències del personal (baixes, permisos, etc.); Realització de comandes de material, comprovació d’albarans, etc., d’acord amb l’encàrrec rebut per la direcció o la secretaria del centre; Manteniment de l’inventari; Control de documents comptables simples; Exposició i distribució de la documentació d’interès general que estigui al seu abast (disposicions, comunicats, etc.).\nExperiència: Experiència 6 mesos. 6 mesos en tasques similars.. Competències / coneixements: Els requisits per ocupar aquest lloc de treball són: titulació de graduat escolar, de formació professional de primer grau o equivalent i, certificat de coneixements de nivell de suficiència de llengua catalana (C1).\nRequisits: català (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral temporal (1 mesos)\nJornada completa",
-"flags": [
-"lang_level",
-"diploma",
-"exp:6"
-],
-"why": {
-"lang_level": "titulacio de graduat escolar de formacio professional de primer grau o equivalent i certificat de coneixements de nivell de suficiencia de llengua catalana c1",
-"diploma": "titulacio de graduat escolar de formacio professional de primer grau o equivalent i certificat de coneixements de nivell de suficiencia de llengua catalana c1"
-},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92323996",
-"title": "SUBALTERN/A A CENTRE EDUCATIU BARCELONÈS (SUBSTITUCIÓ DE CURTA DURADA)",
-"town": "Badalona",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92323996",
-"published": "2026-09-03",
-"modified": "",
-"company": "GENERALITAT DE CATALUNYA",
-"salary": "1660-1660 €/mes",
-"text": "Corresponen al personal funcionari del cos subaltern adscrit als centres educatius, com a funcions:\nvigilar les instal·lacions del centre;\ncontrolar els accessos i rebre les persones que accedeixen al centre;\ncustodiar el material, el mobiliari i les instal·lacions del centre;\nutilitzar i manipular màquines reproductores, fotocopiadores i similars;\natendre l'alumnat; donar suport al funcionament i a l'estructura del centre i també a l'equip directiu.\nExperiència: Experiència 1 mesos. En llocs similars a consergeria. Competències / coneixements: És requisit disposar del Nivell B2 de Català.\nRequisits: Disponibilitat de vehicle. català (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral temporal (1 mesos)\nJornada completa",
-"flags": [
-"lang_level",
-"exp:1"
-],
-"why": {
-"lang_level": "es requisit disposar del nivell b2 de catala"
-},
-"first_seen": ""
 },
 {
 "src": "feinaactiva",
@@ -5019,24 +4975,6 @@
 ],
 "why": {},
 "first_seen": "2026-12-01 08:45"
-},
-{
-"src": "feinaactiva",
-"id": "FA92323877",
-"title": "TÈCNICS/ES DE NÒMINES / ADMINISTRACIÓ LABORAL",
-"town": "Granollers",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92323877",
-"published": "2026-09-03",
-"modified": "",
-"company": "LABORLAB LEGAL I CONSULTORS ASSOCIATS,S.L.",
-"salary": "1750-2000 €/mes",
-"text": "Tasques propies del departament laboral. Participació en el cicle complet de nòmines dins d'una consultoria laboral.\nExperiència: Experiència 12 mesos. Experiència en gestoria, assessoria o consultoria empresarial o en departaments RRHH d'empreses.\nRequisits: \nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"exp:12"
-],
-"why": {},
-"first_seen": ""
 },
 {
 "src": "feinaactiva",
@@ -8468,24 +8406,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "FA92323908",
-"title": "RECEPCIONISTA",
-"town": "Mataró",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92323908",
-"published": "2026-09-03",
-"modified": "",
-"company": "TEXTILPUNT IMP Y EXP S.L.",
-"salary": "",
-"text": "Las principales funciones serán atender a los clientes físicos, los mensajes y correos. También a la tramitación de pedidos.\nExperiència: Competències / coneixements: Se valorará conocimientos y experiencia previa en el sector textil y de la personalización.\nRequisits: espanyol (parlat Superior, escrit Superior), català (parlat Superior, escrit Superior), anglès (parlat Mitjà, escrit Mitjà)\nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"english"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
 "id": "FA92324020",
 "title": "LIMPIADOR/A CENTRO COMERCIAL / MATARÓ",
 "town": "Mataró",
@@ -9969,24 +9889,6 @@
 "text": "Es busca una persona preparada, amb qualitats manual per desenvolupar tasques d'ebenisteria i poder innovar productes relacionats.\nExperiència: Experiència 24 mesos. Fabricació d'escales, prendre mides fer plantilles i mecanitzat els esglaons necessaris depenent de l'obra en qüestió i interpretar planells de detall.\nHa de tenir capacitat de poder gestionar sol la feina.\nTambé haurà de fabricar peces de melamina i de mdf per arribar a obtenir mobiliari de màrqueting per l'empresa.\nRequisits: Permisos de conduir: b\nEstudis: \nContracte laboral indefinit\nJornada completa",
 "flags": [
 "exp:24"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92323938",
-"title": "PERSONA DE LIMPIEZA EN MONTMELÓ SUSTITUCIÓN DE VACACIONES(H/M)",
-"town": "Montmeló",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92323938",
-"published": "2026-09-03",
-"modified": "",
-"company": "Empresa de serveis personals",
-"salary": "",
-"text": "Funciones de mantenimiento de limpieza general\nExperiència: Experiència 1 anys. Limpieza\nRequisits: \nEstudis: \nContracte laboral temporal (1 mesos)\nJornada parcial (6 hores - jornada anual)",
-"flags": [
-"exp:1"
 ],
 "why": {},
 "first_seen": ""
@@ -11510,66 +11412,6 @@
 ],
 "why": {},
 "first_seen": "2026-11-27 14:53"
-},
-{
-"src": "feinaactiva",
-"id": "FA92323914",
-"title": "MECÀNIC/A 26.086",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92323914",
-"published": "2026-09-03",
-"modified": "",
-"company": "CENTRE METAL.LÚRGIC",
-"salary": "",
-"text": "Mecànica en general , sistema de fred ,glp\nExperiència: Experiència 2 anys. 2 años\nRequisits: Disponibilitat de vehicle. espanyol (parlat Superior, escrit Mitjà), català (parlat Mitjà, escrit Mitjà)\nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"lang_level",
-"exp:2"
-],
-"why": {
-"lang_level": "espanyol parlat superior escrit mitja catala parlat mitja escrit mitja"
-},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92323917",
-"title": "MECÀNIC/A 26.029",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92323917",
-"published": "2026-09-03",
-"modified": "",
-"company": "CENTRE METAL.LÚRGIC",
-"salary": "",
-"text": "Reparacions de maquinària electroportàtil, pneumàtica i de bateria\nExperiència: Experiència 2 anys. .\nRequisits: espanyol (parlat Superior, escrit Mitjà), català (parlat Mitjà, escrit Mitjà)\nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"lang_level",
-"exp:2"
-],
-"why": {
-"lang_level": "espanyol parlat superior escrit mitja catala parlat mitja escrit mitja"
-},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92323990",
-"title": "TALLERISTA RISOTERÀPIA-SABADELL",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92323990",
-"published": "2026-09-03",
-"modified": "",
-"company": "JAN BCS, S.L",
-"salary": "100-100 €/mes",
-"text": "Dinamització i conducció de sessió de risoteràpia\nExperiència: Experiència 6 mesos. Experiència conduïnt grups i fent dinàmiques amb gent gran\nRequisits: \nEstudis: \nContracte laboral temporal (9 mesos)\nJornada parcial matí (1 hores - jornada setmanal)",
-"flags": [
-"exp:6"
-],
-"why": {},
-"first_seen": ""
 },
 {
 "src": "feinaactiva",
@@ -20358,7 +20200,7 @@
 "town": "Sabadell",
 "town_note": "",
 "url": "https://empleo.imancorp.es/jobs/vigilantes-de-seguridad-indefinido",
-"published": "2025-12-05",
+"published": "2026-12-05",
 "modified": "",
 "company": "",
 "salary": "",
@@ -20800,28 +20642,6 @@
 "text": "Operario/a carpintería madera - Meditempus Operario/a carpintería madera - Meditempus Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto Login Empleado Cliente Home Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto Operario/a carpintería madera Funciones Empresa dedicada a la fabricación de muebles de madera precisa incorporar operarios/as con experiencia en el sector de la madera. Requisitos Experiencia mínima de 2 años en el puesto. Disponibilidad de vehículo para llegar al puesto de trabajo. Disponibilidad de hacer turno partido. Se ofrece Incorporación por ETT. Horario partido 8-17h. Precio hora 12,45 euros bruto. Detalles de la oferta Publicación 15/10/2026 Fecha límite 14/12/2026 Población Lliçà de Vall Provincia Barcelona Número de vacantes 1 Inscribirme a esta oferta ¡Síguenos en LinkedIn! SOY EMPRESA BUSCO",
 "flags": [],
 "why": {},
-"first_seen": ""
-},
-{
-"src": "meditempus",
-"id": "aux-administrativa-o-mataro",
-"title": "AUX. ADMINISTRATIVA /O MATARO",
-"town": "Mataró",
-"town_note": "",
-"url": "https://www.meditempus.com/oferta/aux-administrativa-o-mataro/",
-"published": "2026-11-04",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "AUX. ADMINISTRATIVA /O MATARO - Meditempus AUX. ADMINISTRATIVA /O MATARO - Meditempus Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto Login Empleado Cliente Home Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto AUX. ADMINISTRATIVA /O MATARO Funciones Buscamos para empresa del sector Metal situada en Mataro un/a Aux. Administrativa/o para realizar una sustitución - Realizará tareas de facturación. - Contabilización y entradas de facturas - Atención a clientes - Resolución de incidencias - Control de stock Requisitos Buscamos una persona con experiencia como administrativo/a de al menos 3 años Formación en PF Grado Medio en Administración Imprescindible vehículo propio Se ofrece Inicial ETT Horario partido de lunes a viernes de 09:00 a 13:00 y de 15:00 a 19:00 Salario B/M 1700€ aprox. Detalles de la oferta Publicación 04/11/2026 Fecha límite 03/12/2026 Población MATARO Provincia Barcelona Número de vacantes 1 Inscribirme a esta oferta ¡Síguenos en LinkedIn! SOY EMPRESA BUSCO EMPLEO",
-"flags": [
-"car",
-"diploma"
-],
-"why": {
-"car": "control de stock requisitos buscamos una persona con experiencia como administrativo a de al menos 3 anos formacion en pf grado medio en administracion impresci",
-"diploma": "control de stock requisitos buscamos una persona con experiencia como administrativo a de al menos 3 anos formacion en pf grado medio en administracion impresci"
-},
 "first_seen": ""
 },
 {
@@ -21322,29 +21142,6 @@
 "diploma": "grado medio o superior … ciclo formativo grado medio"
 },
 "first_seen": "2026-11-27 09:42"
-},
-{
-"src": "randstad",
-"id": "3019803",
-"title": "Operario u operaria sector textil",
-"town": "Argentona",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-u-operaria-sector-textil-3019803/",
-"published": "2026-11-03",
-"modified": "",
-"company": "",
-"salary": "10.04-10.04 EUR/HOUR",
-"text": "Máquinas corte - soldado - straps. Control de calidad del producto acabado\nMáquinas de Revisado y tapeado. Preparar materias primas necesarias, conducir el proceso de revisado y tapeado y preparar el material fabricado para su envío.\nMáquinas de adhesivado Hotmelt. Preparar materias primas necesarias, dar soporte en la conducción del proceso de adhesivado y enrollado y preparar el material fabricado para su envío.\nConducir máquina de aprestar, interpretar especificaciones e instrucciones de proceso, interpretar planes y tareas de fabricación. Requisitos del puesto: - experiencia previa en manipulación textil\n- Carnet de conducir y vehículo propio\n- Se trabaja con gafas de protección ocular toda la jornada Formación: Sin estudios\n Idiomas: Catalán\n: C1\n, Castellano\n: C1\n Conocimientos: Sin requisitos\n Experiencia: 1 año\nTus beneficios: Contrato inicial hasta el 4/12/2026, con continuidad por trabajo temporal y posibilidad de incorporación por empresa.\nIncorporación miercoles 4 de noviembre\nHorario rotativo semanal de mañanas (6-14) y tardes (14-22)\n- Salario 10,04 euros b /h",
-"flags": [
-"car",
-"lang_level",
-"exp:1"
-],
-"why": {
-"car": "carnet de conducir y vehiculo propio",
-"lang_level": "c1 … c1"
-},
-"first_seen": ""
 },
 {
 "src": "randstad",
@@ -23306,71 +23103,6 @@
 "why": {
 "lang_level": "b2",
 "diploma": "personas con formacion universitaria o formacion profesional … ciclo formativo grado medio … fp grado medio"
-},
-"first_seen": ""
-},
-{
-"src": "randstad",
-"id": "3019797",
-"title": "Operario/a mezclas y compresión/lacado farma",
-"town": "Mollet del Vallès",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-a-mezclas-y-compresion-lacado-farma-3019797/",
-"published": "2026-11-03",
-"modified": "",
-"company": "",
-"salary": "27000-28000 EUR/YEAR",
-"text": "Fabricar el principio activo (API) o el producto farmacéutico en grandes volúmenes antes de que sea dosificado, envasado o acondicionado para su venta final.\nIncluye control de calidad de procesos y GMps. Requisitos del puesto: - Formación en ciclo superior fabricacion de productos farmaceuticos y afines o similar\n- Experiencia demostrable en posición similar\n- Disponibilidad horaria para poder trabajar en todos los turnos (Turnos rotativos de mañana-tarde-noche, y disponibilidad para trabajar en cuarto y quinto turno)\n- Vehiculo propio Formación: Ciclo Formativo Grado Superior\n Conocimientos: Permiso de conducir clase B, Coche propio\nTus beneficios: Contrato suplencia médica (previsión mínima hasta fin de año)\nTurnos rotativos de mañana-tarde-noche, y disponibilidad para trabajar en cuarto y quinto turno\nSalario inicial 27000K con escalado salarial en función de la duración del contrato.\nComedor en la empresa a precio muy asequible\nReconocimiento médico",
-"flags": [
-"car",
-"diploma"
-],
-"why": {
-"car": "vehiculo propio formacion … permiso de conducir clase b coche propio",
-"diploma": "ciclo formativo grado superior"
-},
-"first_seen": ""
-},
-{
-"src": "randstad",
-"id": "3019798",
-"title": "Operario/a Packaging sector farmacéutico",
-"town": "Mollet del Vallès",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-a-packaging-sector-farmaceutico-3019798/",
-"published": "2026-11-03",
-"modified": "",
-"company": "",
-"salary": "22500-22500 EUR/YEAR",
-"text": "- Actividades de acondicionado y/o envasado\n- Actividades de Fabricación del producto\n- Cambios de ajustes y de formatos\n- Operario en linea Requisitos del puesto: - CFGM/CFGS Productos Famacéuticos y Afines y/o similar\n- Experiencia en el sector farmacéutico\n- Valorable carnet de carretillero frontal y Apiladora con experiencia demostrable\n- Persona responsable, proactiva y organizada\n- Disponibilidad total de horario para hacer turnos rotativos de mañanas/tardes/noches y/o T4 (cuarto turno). Formación: Ciclo Formativo Grado Medio\n, FP Grado Superior\n, Ciclo Formativo Grado Superior\n: Química\n Experiencia: 1 año\nTus beneficios: - Contrato 3 meses + 3 meses\n- Turnos rotativos de mañana, tarde y noche y 4º turno",
-"flags": [
-"forklift?",
-"diploma",
-"exp:1"
-],
-"why": {
-"forklift": "valorable carnet de carretillero frontal y apiladora con experiencia demostrable",
-"diploma": "cfgm cfgs productos famaceuticos y afines y o similar … ciclo formativo grado medio … fp grado superior"
-},
-"first_seen": ""
-},
-{
-"src": "randstad",
-"id": "3019819",
-"title": "Conductor o Conductora de Reparto Mollet del Valles",
-"town": "Mollet del Vallès",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/conductor-o-conductora-reparto-mollet-del-valles-3019819/",
-"published": "2026-11-03",
-"modified": "",
-"company": "",
-"salary": "10.12-10.12 EUR/HOUR",
-"text": "Realizar el reparto y la entrega de paquetería en las rutas asignadas.\nEjecutar las labores de carga, descarga y gestión eficiente de la ruta mediante el uso de la aplicación móvil corporativa.\nConducir y mantener en óptimas condiciones la furgoneta de la empresa, garantizando un uso responsable del vehículo.\nVelar por la correcta conservación de las herramientas de trabajo asignadas. Requisitos del puesto: - Experiencia y conducción: Permiso de conducir clase B con un mínimo obligatorio de 1 año de antigüedad.\n- Documentación requerida: DNI o NIE en vigor. Si utilizas carné digital, se deberá presentar la captura de pantalla directa de la app oficial. Para candidatos/as extracomunitarios con tarjeta roja o verde de residencia/trabajo, es imprescindible aportar el pasaporte completo.\n- Disponibilidad para formación: Disponibilidad completa los martes para la realización de las capacitaciones online obligatorias (PRL + Safety) en el rango horario asignado (entre las 8:30 y las 18:00 h).\n- Compromiso contractual: Aceptación de las normas de custodia de equipos (vehículo exclusivo de uso laboral y dispositivo móvil corporativo) y responsabilidad individual sobre la gestión de infracciones de tráfico y mantenimiento por uso negligente. Formación: Sin estudios\n Conocimientos: Conductor\nTus beneficios: Retribución: Salario fijado según el convenio colectivo aplicable, retribuyendo las horas efectivas de trabajo.\nJornada laboral: Configurada en turnos de 9 horas de presencia (compuestas por 8,25 horas efectivas retribuidas y 45 minutos de descanso programado). Nota: Las jornadas inferiores a 6 horas no contemplan descanso programado.\nHerramientas de trabajo: Puesta a disposición de vehículo de empresa y herramientas tecnológicas para la ejecución operativa.",
-"flags": [
-"car"
-],
-"why": {
-"car": "permiso de conducir clase b con un minimo obligatorio de 1 ano de antiguedad"
 },
 "first_seen": ""
 },
@@ -29396,28 +29128,6 @@
 ],
 "why": {
 "diploma": "1 400euros nets mensuals capacitats requerides formacio fp cfgm o cfgs en perruqueria … experiencia 2 3 anys requisits obligatoris nivell academic fp i experiencia en l ocupacio mesos 48 recomanables titulacio fpi"
-},
-"first_seen": ""
-},
-{
-"src": "xaloc",
-"id": "397008",
-"title": "Dependent/a botiga i xarcuteria",
-"town": "Vilassar de Mar",
-"town_note": "",
-"url": "https://xaloc.diba.cat/ofertes-de-feina/397008",
-"published": "2026-11-02",
-"modified": "2026-11-26",
-"company": "",
-"salary": "",
-"text": "Atenció i venda cara el públic. Organització i neteja de la botiga i aparador. En moments puntuals, ajudant a l'obrador própi amb el·laboracions senzilles de menjar per emportar. Capacitats requerides Es valorarà carnet de manipulador d'aliments, nocions bàsiques d'informàtica (caixa registradora i bàscula), bona educació i capacitat d'aprenentatge. Horari: Tardes de dilluns a divendres de 17 a 20:30, dimecres 9 a 14 i dissabte 9 a 14:30. Requisits Obligatoris Llengua Castellà - Nivell Independent B2 . Català - Nivell Independent B2 Informació d'interès Data d’incorporació 24/11/2026 Salari mensual 1093€ Horari 28h a la setmana. Contracte Tipus Temps parcial: temporal Durada Durada indeterminada per obra o servei",
-"flags": [
-"lang_level",
-"kitchen_meat_alcohol"
-],
-"why": {
-"lang_level": "nivell independent b2 … nivell independent b2 informacio d interes data dincorporacio 24 11 2026 salari mensual 1093 horari 28h a la setmana",
-"kitchen_meat_alcohol": "dependent a botiga i xarcuteria"
 },
 "first_seen": ""
 },
