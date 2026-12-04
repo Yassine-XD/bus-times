@@ -1,47 +1,46 @@
 {
-"built": "2026-12-03 16:50 UTC",
+"built": "2026-12-04 02:00 UTC",
 "sources": {
 "xaloc": {
 "ok": true,
-"count": 173,
-"secs": 374,
-"at": "2026-12-03 16:56"
+"count": 171,
+"secs": 326,
+"at": "2026-12-04 02:06"
 },
 "feinaactiva": {
-"ok": true,
-"count": 715,
-"secs": 5,
-"at": "2026-12-03 16:56"
+"ok": false,
+"error": "HTTPError: HTTP Error 502: Bad Gateway",
+"at": "2026-12-04 02:06"
 },
 "eurofirms": {
 "ok": true,
-"count": 80,
-"secs": 3,
-"at": "2026-12-03 16:56"
+"count": 78,
+"secs": 2,
+"at": "2026-12-04 02:06"
 },
 "randstad": {
 "ok": true,
-"count": 162,
-"secs": 213,
-"at": "2026-12-03 17:00"
+"count": 158,
+"secs": 171,
+"at": "2026-12-04 02:09"
 },
 "iman": {
 "ok": true,
 "count": 268,
-"secs": 54,
-"at": "2026-12-03 17:01"
+"secs": 46,
+"at": "2026-12-04 02:09"
 },
 "ras": {
 "ok": true,
 "count": 67,
-"secs": 22,
-"at": "2026-12-03 17:01"
+"secs": 4,
+"at": "2026-12-04 02:10"
 },
 "meditempus": {
 "ok": true,
-"count": 37,
-"secs": 2,
-"at": "2026-12-03 17:01"
+"count": 39,
+"secs": 20,
+"at": "2026-12-04 02:10"
 }
 },
 "offers": [
@@ -60,22 +59,6 @@
 "flags": [],
 "why": {},
 "first_seen": "2026-12-01 17:25"
-},
-{
-"src": "eurofirms",
-"id": "021-022227",
-"title": "Inspector/a de gas | Contrato por empresa",
-"town": "Badalona",
-"town_note": "",
-"url": "https://jobs.eurofirms.com/es/es/badalona/inspector-a-de-gas---contrato-por-empresa-021-022227",
-"published": "2026-11-26",
-"modified": "",
-"company": "",
-"salary": "28.0-30.0 EUR/YEAR",
-"text": "En Eurofirms necesitamos incorporar de forma estable (contrato directamente por empresa) un/a Técnico/a de Revisiones de Gas para trabajar en empresa del sector instalaciones ubicada en Granollers. Las tareas que tendrá que realizar son las siguientes:\n Revisión y comprobación de instalaciones de gas natural, propano y butano.\n Verificación de la estanqueidad de tuberías y conexiones mediante equipos de detección de fugas.\n Comprobación del correcto funcionamiento de contadores, reguladores y llaves de paso.\n Inspección de calderas, calentadores y aparatos de consumo de gas.\n Medición de niveles de combustión, tiro y emisiones de los equipos.\n Detección y diagnóstico de anomalías en instalaciones domésticas e industriales.\n Elaboración de informes técnicos y certificados de inspección.\n Entre otras tareas propias del puesto de trabajo.",
-"flags": [],
-"why": {},
-"first_seen": "2026-11-25 15:26"
 },
 {
 "src": "eurofirms",
@@ -298,6 +281,22 @@
 },
 {
 "src": "eurofirms",
+"id": "021-022227",
+"title": "Inspector/a de gas | Contrato por empresa",
+"town": "Granollers",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/granollers/inspector-a-de-gas---contrato-por-empresa-021-022227",
+"published": "2026-12-03",
+"modified": "",
+"company": "",
+"salary": "28000-30000 EUR/YEAR",
+"text": "En Eurofirms necesitamos incorporar de forma estable (contrato directamente por empresa) un/a Técnico/a de Revisiones de Gas para trabajar en empresa del sector instalaciones ubicada en Granollers. Las tareas que tendrá que realizar son las siguientes:\n Revisión y comprobación de instalaciones de gas natural, propano y butano.\n Verificación de la estanqueidad de tuberías y conexiones mediante equipos de detección de fugas.\n Comprobación del correcto funcionamiento de contadores, reguladores y llaves de paso.\n Inspección de calderas, calentadores y aparatos de consumo de gas.\n Medición de niveles de combustión, tiro y emisiones de los equipos.\n Detección y diagnóstico de anomalías en instalaciones domésticas e industriales.\n Elaboración de informes técnicos y certificados de inspección.\n Entre otras tareas propias del puesto de trabajo.",
+"flags": [],
+"why": {},
+"first_seen": "2026-11-25 15:26"
+},
+{
+"src": "eurofirms",
 "id": "021-022237",
 "title": "Mecánico/a de Mantenimiento",
 "town": "Granollers",
@@ -458,26 +457,6 @@
 "flags": [],
 "why": {},
 "first_seen": ""
-},
-{
-"src": "eurofirms",
-"id": "062-017236",
-"title": "Empleo de Preparador/a de pedidos, Llinars Del Vallès",
-"town": "Llinars del Vallès",
-"town_note": "",
-"url": "https://jobs.eurofirms.com/es/es/llinars-del-valles/preparador-a-de-pedidos-062-017236",
-"published": "",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "Oferta de Empleo de Preparador/a de pedidos - 10/11/2026\n Volver a la página principal\n Volver a inicio\n Idioma\n Español\n Català\n Login empresas\n Login candidatos\n Contacta\n Accede\n Login empresas\n Login candidatos\n Contacta\n Área privada\n Perfil\n Configuración\n Cerrar sesión\n ES\n Català\n Volver a ofertas\n Volver\n Preparador/a de pedidos\n Llinars Del Vallès, Barcelona\n Empleo de Preparador/a de pedidos, Llinars Del Vallès\n Fecha de publicación:\n 10/11/2026\n Horario:\n Jornada completa de 40 horas semanales entre lunes y viernes en turno mañana en horario entre 07:00h y 15:00h con los descansos establecidos por ley.\n Vacantes:\n1\n Salario:\n 9,61€ Bruto/hora\n Población:\n Llinars Del Vallès\n Iniciar sesión para inscribirte\n Comparte esta oferta\n Descripción de la oferta de empleo de Preparador/a de pedidos en Llinars Del Vallès\n 👕 PREPARADOR/A DE PEDIDOS - SECTOR TEXTIL\n📍 Llinars del Vallès\nImportante empresa del sector textil busca incorporar Preparadores/as de Pedidos para su almacén logístico.\n- Se ofrece servicio de autobús para llegar a la empresa.\n - Preparación de pedidos (picking).\n- Uso de PDA para la gestión y validación de pedidos.\n- Preparación y acondicionamiento de palés.\n- Ubicación y movimiento de mercancía con carretilla manual.\n- Control y organización del almacén.\n- Verificación de referencias y productos.\n- Entre otras tareas propias del puesto de trabajo.\n Función:\n Preparador/a de pedidos\n Requisitos:\n ✔Experiencia previa en preparación de pedidos.\n✔ Imprescindible experiencia en el uso de PDA.\n✔ Experiencia en la preparación y manejo de palés.\n✔ Persona activa, ágil y acostumbrada a trabajar con objetivos.\n✔ Perfil polivalente y con capacidad para realizar diferentes tareas dentro del almacén.\n✔ Valorable experiencia previa en entornos del sector textil.\n Formación:\n - ESO finalizada\n Idiomas:\n Castellano: Alto\nCatalán: Medio\n Iniciar sesión para inscribirte\n 149\n inscritos\n Otras ofertas de empleo de Preparador/a de pedidos en Barcelona",
-"flags": [
-"forklift"
-],
-"why": {
-"forklift": "ubicacion y movimiento de mercancia con carretilla manual"
-},
-"first_seen": "2026-11-21"
 },
 {
 "src": "eurofirms",
@@ -1223,22 +1202,6 @@
 "first_seen": "2026-12-03 16:50",
 "repost_of": "eurofirms:021-021860",
 "repost_first_seen": "2026-11-26 13:04"
-},
-{
-"src": "eurofirms",
-"id": "011-012039",
-"title": "Mozo/a carga descarga para día puntual",
-"town": "Palafolls",
-"town_note": "",
-"url": "https://jobs.eurofirms.com/es/es/palafolls/mozo-a-carga-descarga-para-dia-puntual-011-012039",
-"published": "2026-11-27",
-"modified": "",
-"company": "",
-"salary": "A convenir EUR/YEAR",
-"text": "En Eurofirms buscamos un/a Mozo/a de Descarga para importante empresa situada en la zona de Palafolls para trabajar el miércoles 09/12/2026. Las tareas que tendrá que realizar son:\n Descarga manual de camiones.\n Limpieza y adecuación.\n Entre otras tareas propias del puesto de trabajo.",
-"flags": [],
-"why": {},
-"first_seen": "2026-11-27 13:02"
 },
 {
 "src": "eurofirms",
@@ -20918,6 +20881,22 @@
 },
 {
 "src": "meditempus",
+"id": "administrativo-a-nominas-sabadell",
+"title": "ADMINISTRATIVO/A NÓMINAS SABADELL",
+"town": "Sabadell",
+"town_note": "",
+"url": "https://www.meditempus.com/oferta/administrativo-a-nominas-sabadell/",
+"published": "2026-12-03",
+"modified": "",
+"company": "",
+"salary": "",
+"text": "ADMINISTRATIVO/A NÓMINAS SABADELL - Meditempus ADMINISTRATIVO/A NÓMINAS SABADELL - Meditempus Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto Login Empleado Cliente Home Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto ADMINISTRATIVO/A NÓMINAS SABADELL Funciones -Elaborar las nóminas mensuales de los trabajadores de las empresas clientes. -Calcular salarios, complementos salariales, pluses, incentivos y horas extraordinarias. -Calcular las pagas extraordinarias y sus prorratas. -Aplicar retenciones de IRPF y cotizaciones a la Seguridad Social. -Gestionar atrasos salariales y regularizaciones de nóminas. -Calcular finiquitos e indemnizaciones por despido. -Revisar y corregir posibles errores en las nóminas. -Asesoría legal y laboral. -Gestión administrativa y documental. -Gestión en Seguridad social. Requisitos -Experiencia mínima de 4 años en el sector y realizando las tareas descritas -Incorporación inmediata -Residencia en Sabadell o alrededores -Experiencia previa con A3 Se ofrece -Vacante estable (incorporación inicial por ETT pero contratación final con empresa) -Horario L-J de 9:00 a 14:00 y de 15:00 a 18:00h y V 8:00 a 15:00h -Salario de 37 a 40k anuales Detalles de la oferta Publicación 03/12/2026 Fecha límite 15/01/2027 Población SABADELL Provincia Barcelona Número de vacantes 1 Inscribirme a esta oferta ¡Síguenos en LinkedIn! SOY EMPRESA BUSCO EMPL",
+"flags": [],
+"why": {},
+"first_seen": "2026-12-04 02:00"
+},
+{
+"src": "meditempus",
 "id": "operario-a-almacen-y-apoyo-a-produccion-sabadell",
 "title": "OPERARIO/A ALMACÉN Y APOYO A PRODUCCIÓN SABADELL",
 "town": "Sabadell",
@@ -21136,6 +21115,26 @@
 "first_seen": ""
 },
 {
+"src": "meditempus",
+"id": "manipulador-a-en-vilassar-de-mar-dias-sueltos",
+"title": "MANIPULADOR/A EN VILASSAR DE MAR (DIAS SUELTOS)",
+"town": "Vilassar de Mar",
+"town_note": "",
+"url": "https://www.meditempus.com/oferta/manipulador-a-en-vilassar-de-mar-dias-sueltos/",
+"published": "2026-12-03",
+"modified": "",
+"company": "",
+"salary": "",
+"text": "MANIPULADOR/A EN VILASSAR DE MAR (DIAS SUELTOS) - Meditempus MANIPULADOR/A EN VILASSAR DE MAR (DIAS SUELTOS) - Meditempus Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto Login Empleado Cliente Home Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto MANIPULADOR/A EN VILASSAR DE MAR (DIAS SUELTOS) Funciones Buscamos para empresa situada en Vilassar de Mar , manipuladores/as para realizar tareas de envasado, acondicionado, etiquetado y encajado de producto. Requisitos Experiencia de al menos 1 año Turno intensivo de mañana Disponer de vehículo propio Incorporación inmediata Se ofrece Trabajo por ETT ( campañas) Salario B/mensual 1.500€ aprox. Detalles de la oferta Publicación 03/12/2026 Fecha límite 03/01/2027 Población Vilassar de Mar Provincia Barcelona Número de vacantes 2 Inscribirme a esta oferta ¡Síguenos en LinkedIn! SOY EMPRESA BUS",
+"flags": [
+"car"
+],
+"why": {
+"car": "requisitos experiencia de al menos 1 ano turno intensivo de manana disponer de vehiculo propio incorporacion inmediata se ofrece trabajo por ett campanas salari"
+},
+"first_seen": "2026-12-04 02:00"
+},
+{
 "src": "randstad",
 "id": "3024647",
 "title": "Personal para limpieza de cocina incorporación inmediata",
@@ -21202,29 +21201,6 @@
 "diploma": "grado medio o superior … ciclo formativo grado medio"
 },
 "first_seen": "2026-11-27 09:42"
-},
-{
-"src": "randstad",
-"id": "3020560",
-"title": "Carretillero o carretillera retráctil y/o transpaleta eléctrica",
-"town": "Argentona",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/carretillero-o-carretillera-retractil-y-o-transpaleta-ectrica-3020560/",
-"published": "2026-11-04",
-"modified": "",
-"company": "",
-"salary": "9.95-9.95 EUR/HOUR",
-"text": "Formando parte del equipo de almacén, vas a realizar las siguientes tareas:\n- Preparación de pedidos con radiofrecuencia\n- Ubicación de material con carretilla retráctil, trilateral y transpaleta eléctrica. Requisitos del puesto: - Experiencia previa con la carretilla retráctil, trilateral y transpaleta eléctrica, hay opción de entrada si solo hay manejo de la transpaleta ágilmente\n- Carnet vigente\n- Disponibilidad horaria y para trabajar horas extras Formación: Ciclo Formativo Grado Medio\n Experiencia: 1 año\nTus beneficios: - Trabajar en una empresa logística muy reconocida en el sector\n- Salario segun convenio: 17.437,94 euros brutos anules (9,95 euros brutos hora)\n- Disponibilidad de hacer horas extras entre semana, trabajar sábados alternos, y festivos alternos\n- Diferentes horarios de trabajo, inicialmente podría ser de 10h a 19h o 8h a 17h\n- Contrato incial por 3 meses, con opción de continuidad + incorporación por empresa",
-"flags": [
-"forklift",
-"diploma",
-"exp:1"
-],
-"why": {
-"forklift": "carretillero o carretillera retractil y o transpaleta electrica … ubicacion de material con carretilla retractil trilateral y transpaleta electrica … experiencia previa con la carretilla retractil trilateral y transpaleta electrica hay opcion de entrada si solo hay manejo de la transpaleta agilmente",
-"diploma": "ciclo formativo grado medio"
-},
-"first_seen": ""
 },
 {
 "src": "randstad",
@@ -22774,26 +22750,6 @@
 },
 {
 "src": "randstad",
-"id": "3020821",
-"title": "Telefonista/Atención Cliente/ Y Manejo Ofimática",
-"town": "Lliçà de Vall",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/telefonista-atencion-cliente-y-manejo-ofimatica-3020821/",
-"published": "2026-11-04",
-"modified": "",
-"company": "",
-"salary": "12.66-12.66 EUR/HOUR",
-"text": "¿ Atención de consultas por teléfono y correo electrónico\n¿ Registro y actualización de datos en el sistema\n¿ Gestión y seguimiento de solicitudes con otros equipos\n¿ Resolución ágil de incidencias con trato cercano Requisitos del puesto: ¿ Manejo fluido de herramientas informáticas y email\n¿ Actitud resolutiva, empatía y orientación al cliente\n¿ Vehículo propio para acudir al puesto Formación: Educación primaria\n Conocimientos: Atención al cliente\nTus beneficios: ¿ Horario: Partido rotativo (8:00 a 18:00 / 9:00 a 19:00, con 2h para comer)\n¿ Contrato: 3 meses + 3 meses + Indefinido\n¿ Entrevista previa fechas: 4 al 6 de noviembre",
-"flags": [
-"car"
-],
-"why": {
-"car": "vehiculo propio para acudir al puesto formacion"
-},
-"first_seen": ""
-},
-{
-"src": "randstad",
 "id": "3021124",
 "title": "Administrativo/A De Tráfico En Lliçà De Vall",
 "town": "Lliçà de Vall",
@@ -22921,27 +22877,6 @@
 },
 {
 "src": "randstad",
-"id": "3020546",
-"title": "Mozo/a experiencia transpaleta y picking- cto inicial 1 mes",
-"town": "Martorelles",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/mozo-a-experiencia-transpaleta-y-picking-cto-inicial-1-mes-3020546/",
-"published": "2026-11-04",
-"modified": "",
-"company": "",
-"salary": "17437.59-17437.59 EUR/YEAR",
-"text": "- Ubicación de la mercancía con transpaleta eléctrica.\n- Actividad de picking con experiencia en el uso de las pistolas de radiofrecuencia\n- Tareas básicas de la posición. Requisitos del puesto: - Indispensable disponer de experiencia realizando preparación de pedidos mediante pincking ( mínimo 1 año)\n- Indispensable disponer de carnet vigente y experiencia con la transpaleta eléctrica ( mínimo 1 año).\n- Carnet de conducir y vehículo propio. Formación: Educación Secundaria Obligatoria\n Conocimientos: Transpaleta\n, Transpaleta eléctrica\n, Preparación de pedidos (picking)\n, Manejo de PDA\n Experiencia: 1 año\nTus beneficios: - Contrato inicial de un mes a través de Randstad mas posibilidades de continuidad e incluso incorporación a plantilla.\n- Horario de lunes a viernes de 7:00 a 16:00\n- Salario bruto anual de 17.437,59¿/b anual.\n- Incorporación inmediata",
-"flags": [
-"car",
-"exp:1"
-],
-"why": {
-"car": "carnet de conducir y vehiculo propio"
-},
-"first_seen": ""
-},
-{
-"src": "randstad",
 "id": "3024471",
 "title": "Descarga puntual del 19.11 al 23.11!!!!!!",
 "town": "Martorelles",
@@ -23003,27 +22938,6 @@
 "why": {
 "lang_level": "b2",
 "diploma": "personas con formacion universitaria o formacion profesional … ciclo formativo grado medio … fp grado medio"
-},
-"first_seen": ""
-},
-{
-"src": "randstad",
-"id": "3020674",
-"title": "Carretillero Carretillera RETRÁCTIL FINES DE SEMANA (almacén productos cosméticos). INCORPORACIÓN INMEDIATA",
-"town": "Mataró",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/carretillero-carretillera-retractil-fines-semana-almacen-productos-cosmeticos-incorporacion-inmediata-3020674/",
-"published": "2026-11-04",
-"modified": "",
-"company": "",
-"salary": "15-15 EUR/HOUR",
-"text": "Reportando al responsable de almacén, tus principales responsabilidades serán:\n- Conducción de carretilla retráctil para la ubicación de mercancía en suelo y estanterías.\n- Realización de picking tanto de caja como unitario.\n- Preparación de pedidos: flejado, verificación y etiquetado de mercancía.\n- Mantenimiento del orden y seguridad en el flujo de entrada de mercancía. Requisitos del puesto: Carné de carretillero en vigor (imprescindible Curso de Carretilla).\nExperiencia previa en funciones de picking y ubicación de mercancía en altura.\nDisponibilidad para trabajar en turnos de lunes a viernes.\nPersona responsable, dinámica y con capacidad de trabajo bajo ritmos altos de producción.\nDisponibilidad de incorporación inmediata\nDisponibilidad fines de semana Formación: Educación primaria\n Conocimientos: Carné de carretilla elevadora\n Experiencia: 1 año\nTus beneficios: Contrato inicial de 1 mes con posibilidad de renovación.\n- Horario: Turnos de 12h sábados y domingos.",
-"flags": [
-"forklift",
-"exp:1"
-],
-"why": {
-"forklift": "carretillero carretillera retractil fines de semana almacen productos cosmeticos … conduccion de carretilla retractil para la ubicacion de mercancia en suelo y estanterias … carne de carretillero en vigor imprescindible curso de carretilla"
 },
 "first_seen": ""
 },
@@ -23723,19 +23637,25 @@
 },
 {
 "src": "randstad",
-"id": "3020432",
-"title": "Promotor o promotora perfumería-cosmética BLACK FRIDAY - SABADELL",
+"id": "3017225",
+"title": "Responsable de Prevención de Riesgos Laborales - Sector Industrial",
 "town": "Sabadell",
 "town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/promotor-o-promotora-perfumeria-cosmetica-black-friday-sabadell-3020432/",
-"published": "2026-11-04",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/responsable-prevencion-riesgos-laborales-sector-industrial-3017225/",
+"published": "2026-10-23",
 "modified": "",
 "company": "",
-"salary": "9.47-9.47 EUR/HOUR",
-"text": "Formando parte del equipo de ventas, tus principales funciones serán:\n- Promocionar productos de perfumería, cosmética y maquillaje\n- Asesoramiento personalizado al cliente\n- Demostraciones de producto\n- Control, reposición y gestión de stock Requisitos del puesto: Buscamos una persona entusiasta, comprometida, resolutiva y con pasión por la belleza.\n- Experiencia previa en el sector de la perfumería y cosmética\n- Valorable formación en estética, imagen personal, maquillaje o similares\n- Persona proactiva, con habilidades comunicativas y orientación al cliente\n- Buena presencia y actitud positiva Formación: Educación Secundaria Obligatoria\n Conocimientos: Actitud optimista, Desarrollo personal, Afán de mejora continua\nTus beneficios: - Contrato fijo-discontinuo para dar continuidad en las campañas\n- Fechas: fin de semana del black friday, del 26 al 29 de noviembre\n- Jornadas completas, parciales, mañanas, tarde, partido...\n- Salario 9,47 eur/brutos hora\n- Uniforme propio total black\n- Formación online previa a incorporación",
-"flags": [],
-"why": {},
-"first_seen": ""
+"salary": "",
+"text": "- Liderazgo Estratégico: Definir y ejecutar el plan anual de prevención, traduciendo la estrategia global en planes de acción concretos y monitorizando indicadores para la toma de decisiones directivas.\n- Transformación Cultural: Liderar el cambio hacia una cultura de implicación (accountability), integrando la prevención en las rutinas de gestión diaria e impulsando herramientas de participación para los empleados.\n- Ingeniería y Prevención en Origen: Participar activamente en la modificación de procesos e instalaciones aplicando el principio de prevención desde el diseño (Safety by Design), priorizando medidas que eliminen el riesgo en origen.\n-Gestión de Riesgos Críticos: Identificar, evaluar y controlar riesgos laborales e industriales, poniendo especial foco en los riesgos críticos y en aquellas actividades con potencial de lesiones graves o fatales.\n-Desarrollo de Personas y Coordinación: Liderar, desarrollar y hacer crecer a tu propio equipo interno de prevención, además de coordinar la gestión de contratistas en actividades de alto riesgo y trabajos simultáneos.\n-Mejora Continua: Investigar incidentes y analizar tendencias de datos para identificar oportunidades de mejora, replicando buenas prácticas a nivel corporativo. Requisitos del puesto: Formación universitaria o equivalente, preferiblemente en Ingeniería, Ciencias,\nPrevención de Riesgos Laborales, Seguridad, Medio Ambiente u otras\ndisciplinas técnicas afines.\n¿ Máster en Prevención de Riesgos Laborales, contando con las especialidades\nrequeridas para el desempeño del puesto.\n¿ Experiencia mínima de 7 años en posiciones de Prevención de Riesgos\nLaborales en entornos industriales.\n¿ Experiencia contrastada en entornos productivos.\n¿ Nivel de inglés mínimo B2.\n¿ Conocimientos sólidos en legislación de PRL y Seguridad Industrial.\n¿ Conocimientos de sistemas de gestión de PRL, valorándose preferentemente la\nnorma ISO 45001.\n¿ Experiencia demostrable en transformación de la cultura preventiva,\ncompromiso del liderazgo y gestión de riesgos.\n¿ Experiencia previa en el liderazgo de equipos y en el trabajo transversal con\ndepartamentos como Operaciones, Producción, Ingeniería, Mantenimiento y\nRecursos Humanos.\n¿ Buen nivel en el uso de herramientas digitales y en el análisis de datos.\n¿ Se valorará positivamente la experiencia en la implantación de sistemas de\ngestión, realización de auditorías, gestión de riesgos críticos e iniciativas de\nmejora continua. Formación: Grado\n Idiomas: Inglés\n: B2\n Conoc",
+"flags": [
+"lang_level",
+"english",
+"exp:7"
+],
+"why": {
+"lang_level": "nivel de ingles minimo b2 … b2"
+},
+"first_seen": "2026-11-28 08:44"
 },
 {
 "src": "randstad",
@@ -25880,30 +25800,6 @@
 "car": "nivell independent b2 recomanables nivell academic cicle formatiu grau mitja vehicle propi si experiencia en l ocupacio mesos 12 informacio d interes data dinco",
 "lang_level": "nivell independent b2 … nivell independent b2 recomanables nivell academic cicle formatiu grau mitja vehicle propi si experiencia en l ocupacio mesos 12 informacio d interes data dinco",
 "diploma": "nivell independent b2 recomanables nivell academic cicle formatiu grau mitja vehicle propi si experiencia en l ocupacio mesos 12 informacio d interes data dinco"
-},
-"first_seen": ""
-},
-{
-"src": "xaloc",
-"id": "396505",
-"title": "MUNTADOR/A D'EQUIPS ELECTRÒNICS",
-"town": "Argentona",
-"town_note": "",
-"url": "https://xaloc.diba.cat/ofertes-de-feina/396505",
-"published": "2026-10-19",
-"modified": "2026-11-26",
-"company": "",
-"salary": "",
-"text": "MUNTADOR/A D'EQUIPS ELECTRÒNICS amb les funcions de verificar, muntar i manipular petits dispositius d'electrònica. Contracte indefinit a jornada completa. Treball de dilluns a divendres 8h diàries amb horari flexible. Retribució de 25.000/26.000e b/anual. SI T'INTERESSA: 1) INSCRIU-TE 2) ENVIA EL TEU CURRÍCULUM a sempre@argentona.cat indicant el número d'oferta. Capacitats requerides Es requereix d'una persona amb coneixements d'electrònica, soldadura SMD i ofimàtica. Cal que la persona tingui bona disposició per aprendre així com bona capacitat d'organització i de treball en equip. Requisits Obligatoris Nivell acadèmic Cicle formatiu grau mitjà Experiència en l'ocupació (mesos) 12 Branca C.Formatiu Grau Mitjà Electricitat i Electrònica Llengua Català - Nivell Experimentat C1 . Castellà - Nivell Experimentat C1 Recomanables Llengua Anglès - Nivell Independent B1 Informació d'interès Data d’incorporació 09/11/2026 Contracte Tipus Indefinit: ordinari Durada Indefinit",
-"flags": [
-"lang_level",
-"diploma",
-"english",
-"exp:12"
-],
-"why": {
-"lang_level": "nivell experimentat c1 … nivell experimentat c1 recomanables llengua angles … nivell independent b1 informacio d interes data dincorporacio 09 11 2026 contracte tipus indefinit",
-"diploma": "requisits obligatoris nivell academic cicle formatiu grau mitja experiencia en l ocupacio mesos 12 branca c formatiu grau mitja electricitat i electronica lleng"
 },
 "first_seen": ""
 },
@@ -29449,22 +29345,6 @@
 "why": {
 "diploma": "1 400euros nets mensuals capacitats requerides formacio fp cfgm o cfgs en perruqueria … experiencia 2 3 anys requisits obligatoris nivell academic fp i experiencia en l ocupacio mesos 48 recomanables titulacio fpi"
 },
-"first_seen": ""
-},
-{
-"src": "xaloc",
-"id": "397059",
-"title": "Professor/a de reforç escolar",
-"town": "Vilassar de Mar",
-"town_note": "",
-"url": "https://xaloc.diba.cat/ofertes-de-feina/397059",
-"published": "2026-11-03",
-"modified": "2026-11-10",
-"company": "",
-"salary": "",
-"text": "REFORÇ ESCOLAR DE PRIMÀRIA Dilluns i dimecres de 17 a 18,30h (més gestió) al local del PDC- Total 4,0h &#10003; REFORÇ ESCOLAR DE SECUNDÀRIA Dimarts i Dijous de 16,30 a 18,00h (més gestió) al local de Can Jorba ¿ Total 4,0h Capacitats requerides Graduats/es que tinguin coneixements per donar classes en àmbits d'humanitats, ciències socials o carreres científiques. Informació d'interès Data d’incorporació 24/11/2026 Horari 8 hores setmanals Contracte Tipus Temporals bonificats Durada Més de 6 i menys de 12 mesos",
-"flags": [],
-"why": {},
 "first_seen": ""
 },
 {
