@@ -1,47 +1,47 @@
 {
-"built": "2026-12-04 22:09 UTC",
+"built": "2026-12-05 08:44 UTC",
 "sources": {
 "xaloc": {
 "ok": true,
-"count": 176,
-"secs": 362,
-"at": "2026-12-04 22:15"
+"count": 171,
+"secs": 352,
+"at": "2026-12-05 08:50"
 },
 "feinaactiva": {
 "ok": true,
 "count": 723,
-"secs": 15,
-"at": "2026-12-04 22:15"
+"secs": 4,
+"at": "2026-12-05 08:50"
 },
 "eurofirms": {
 "ok": true,
 "count": 78,
-"secs": 5,
-"at": "2026-12-04 22:15"
+"secs": 1,
+"at": "2026-12-05 08:50"
 },
 "randstad": {
 "ok": true,
-"count": 165,
-"secs": 225,
-"at": "2026-12-04 22:19"
+"count": 159,
+"secs": 178,
+"at": "2026-12-05 08:53"
 },
 "iman": {
 "ok": true,
 "count": 269,
-"secs": 51,
-"at": "2026-12-04 22:20"
+"secs": 49,
+"at": "2026-12-05 08:54"
 },
 "ras": {
 "ok": true,
 "count": 67,
-"secs": 19,
-"at": "2026-12-04 22:20"
+"secs": 4,
+"at": "2026-12-05 08:54"
 },
 "meditempus": {
 "ok": true,
 "count": 39,
 "secs": 1,
-"at": "2026-12-04 22:20"
+"at": "2026-12-05 08:54"
 }
 },
 "offers": [
@@ -22416,29 +22416,6 @@
 },
 {
 "src": "randstad",
-"id": "3021126",
-"title": "Operario/a envasado cadena producción (turnos rotativos)",
-"town": "Granollers",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-a-envasado-cadena-produccion-turnos-rotativos-3021126/",
-"published": "2026-11-05",
-"modified": "",
-"company": "",
-"salary": "12-12 EUR/HOUR",
-"text": "Como parte de nuestro equipo en planta, te encargarás de desempeñar las siguientes tareas clave para el correcto funcionamiento de la producción:\n- Manipulación de material en la línea de envasado, asegurando el flujo continuo del proceso\n- Empaquetado y acondicionamiento del producto final bajo los estándares establecidos\n- Control de calidad del producto, realizando las verificaciones necesarias para garantizar que cumple con los requisitos de la compañía\n- Conducción de transpaleta eléctrica para el traslado seguro de materiales y mercancías dentro de las instalaciones Requisitos del puesto: - Experiencia mínima de 2 años desempeñando funciones similares en el sector de envasado de producto cosmético o farmacéutico\n- Experiencia demostrable en la conducción de transpaleta eléctrica\n- Actitud proactiva, con muchas ganas, rápida capacidad de aprendizaje y alta capacidad de adaptación a entornos dinámicos de producción\n- Disponibilidad horaria para trabajar en turnos rotativos (mañana, tarde y noche), en los tres turnos\n- Disponibilidad de vehículo propio para acceder a las instalaciones de la empresa Formación: Educación Secundaria Obligatoria\n Idiomas: Catalán\n: B1\n, Castellano\n: B1\n Conocimientos: Envasado\n, Cadena de producción industrial\n Experiencia: 2 años\nTus beneficios: - Retribución competitiva: salario de 12,02 ¿ brutos/hora, complementado con plus de nocturnidad y plus de rotación\n- Jornada y turnos: trabajo en turnos rotativos de mañana, tarde y noche, lo que te permitirá compaginar tu rutina con dinamismo\n- Entorno de trabajo: formarás parte de una empresa multinacional líder en su sector, con un buen ambiente de trabajo basado en la colaboración y el desarrollo profesional",
-"flags": [
-"car",
-"lang_level",
-"exp:2"
-],
-"why": {
-"car": "disponibilidad de vehiculo propio para acceder a las instalaciones de la empresa formacion",
-"lang_level": "b1 … b1"
-},
-"first_seen": ""
-},
-{
-"src": "randstad",
 "id": "3023770",
 "title": "Carretillero o carretillera picking pda /recogepedidos Granollers",
 "town": "Granollers",
@@ -22655,50 +22632,6 @@
 "car": "imprescindible disposar de vehicle propi per accedir al centre de treball poligon industrial font del radium granollers"
 },
 "first_seen": "2026-12-04 22:09"
-},
-{
-"src": "randstad",
-"id": "3020989",
-"title": "Chófer/a Tráiler - Sector Alimentario",
-"town": "La Roca del Vallès",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/chofer-a-trailer-sector-alimentario-3020989/",
-"published": "2026-11-05",
-"modified": "",
-"company": "",
-"salary": "30000-30000 EUR/YEAR",
-"text": "- Conducir llevando género a los diferentes centros\n- Preparación de pedidos y ubicación de género con la carretilla Requisitos del puesto: - Experiencia en puesto similar de 2-3 años\n- Disponer de carnet de carretilla (frontal y retráctil) en vigor\n- Disponer de carnet C+E Formación: Sin estudios\n Idiomas: Castellano\n: C1\n Experiencia: 2 años\nTus beneficios: - Salario según convenio 30000¿ anuales, con un salario fijo mensual por 12 pagas\n- Contrato inicial de 2 meses, con posibilidad de prórroga\n- Fácil aparcamiento.\n- Inicio y final de jornada: La Roca del Vallés.",
-"flags": [
-"forklift",
-"lang_level",
-"exp:2"
-],
-"why": {
-"forklift": "preparacion de pedidos y ubicacion de genero con la carretilla requisitos del puesto … disponer de carnet de carretilla frontal y retractil en vigor",
-"lang_level": "c1"
-},
-"first_seen": ""
-},
-{
-"src": "randstad",
-"id": "3021236",
-"title": "Mozo/a",
-"town": "La Roca del Vallès",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/mozo-a-3021236/",
-"published": "2026-11-05",
-"modified": "",
-"company": "",
-"salary": "9.5-11 EUR/HOUR",
-"text": "Manipulación\nPicking Requisitos del puesto: Experiencia en Picking\nUso de PDA (radiofrecuencia)\nExperiencia en Almacén Formación: FP Grado Medio\n Conocimientos: -pda\n Experiencia: 2 años\nTus beneficios: Contrato mensual y posterior contrato por empresa\nHorario de 8 a 16h",
-"flags": [
-"diploma",
-"exp:2"
-],
-"why": {
-"diploma": "fp grado medio"
-},
-"first_seen": ""
 },
 {
 "src": "randstad",
@@ -23024,26 +22957,6 @@
 },
 {
 "src": "randstad",
-"id": "3021124",
-"title": "Administrativo/A De Tráfico En Lliçà De Vall",
-"town": "Lliçà de Vall",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/administrativo-a-trafico-llica-vall-3021124/",
-"published": "2026-11-05",
-"modified": "",
-"company": "",
-"salary": "25000-25000 EUR/YEAR",
-"text": "¿ Atención y comunicación: Gestionar llamadas y correos electrónicos con clientes, proveedores y conductores.\n¿ Gestión documental: Emitir, revisar y archivar albaranes, cartas de porte, hojas de ruta y facturas de transporte.\n¿ Control de la flota: Supervisar la entrada, salida y disponibilidad de los vehículos, así como verificar el cumplimiento de horarios por parte del personal.\n¿ Resolución de incidencias: Atender y solucionar retrasos, averías o imprevistos durante los trayectos.\n¿ Presupuestos y tarifas: Elaborar presupuestos de transportes y cotizaciones para los servicios solicitados Requisitos del puesto: Experineica mínima de 2 años\nvehiculo propio Formación: Educación primaria\nTus beneficios: horario fijo de 6 a 14 o flexible partido",
-"flags": [
-"car"
-],
-"why": {
-"car": "vehiculo propio formacion"
-},
-"first_seen": ""
-},
-{
-"src": "randstad",
 "id": "3023521",
 "title": "Operario/a de impresión",
 "town": "Lliçà de Vall",
@@ -23234,27 +23147,6 @@
 "why": {
 "lang_level": "b2",
 "diploma": "personas con formacion universitaria o formacion profesional … ciclo formativo grado medio … fp grado medio"
-},
-"first_seen": ""
-},
-{
-"src": "randstad",
-"id": "3020927",
-"title": "Auxiliar Cocina 25H",
-"town": "Mataró",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/auxiliar-cocina-25h-3020927/",
-"published": "2026-11-05",
-"modified": "",
-"company": "",
-"salary": "9.55-9.55 EUR/HOUR",
-"text": "Elaboración de platos: Preparación de nuestras famosas pastas, pizzas, ensaladas y postres siguiendo nuestras fichas técnicas.\nReposición constante: Asegurar que el buffet nunca esté vacío, controlando los tiempos de salida de los platos.\nMantenimiento y limpieza: Mantener tu zona de trabajo y la maquinaria (hornos, cocedores) en perfectas condiciones de higiene.\nGestión de stock: Apoyo en la recepción de mercancía y control de caducidades (sistema FIFO). Requisitos del puesto: Agilidad mental y física: En hora punta el buffet vuela, ¡necesitamos rapidez y precisión!\nPasión por la cocina: No hace falta que seas un chef con estrella, pero sí que te guste lo que haces.\nHigiene impecable: Conocimientos de seguridad alimentaria (APPCC) y manipulación de alimentos.\nFlexibilidad horaria: Disponibilidad para turnos rotativos, incluyendo fines de semana y festivos.\nExperiencia previa: Valoramos mucho si ya has trabajado en cocinas de gran volumen o fast-food. Formación: Sin estudios\n Conocimientos: Ayudante de cocina\n Experiencia: 1 año",
-"flags": [
-"kitchen_meat_alcohol",
-"exp:1"
-],
-"why": {
-"kitchen_meat_alcohol": "auxiliar cocina 25h … pasion por la cocina … valoramos mucho si ya has trabajado en cocinas de gran volumen o fast food"
 },
 "first_seen": ""
 },
@@ -24690,28 +24582,6 @@
 },
 {
 "src": "randstad",
-"id": "3021094",
-"title": "Comercial",
-"town": "Vilassar de Dalt",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/comercial-3021094/",
-"published": "2026-11-05",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "Reportando directamente a Gerencia y colaborando con el equipo de ventas, serás responsable de la gestión comercial integral, atención a clientes y dinamización del stock de vehículos.\nAsesoramiento y venta presencial de VO a clientes nacionales e internacionales (promedio objetivo de 12 a 14 ventas mensuales).\nCaptación y generación de clientes a través de redes sociales y portales especializados (creación y publicación de contenido comercial de los vehículos).\nGestión rigurosa y ordenada de todo el ciclo documental y administrativo (contratos, reservas, cambios de titularidad y financiación) sin errores de trámite.\nRegistro y seguimiento de la actividad y oportunidades comerciales mediante plataforma CRM.\nSeguimiento postventa y fidelización de clientes. Requisitos del puesto: Experiencia demostrable de mínimo 2 a 3 años en venta de vehículos de ocasión (VO) o automoción.\nImprescindible dominio de idiomas: Catalán y Castellano nativo/bilingüe, e Inglés intermedio-alto (B2) para la atención a compradores extranjeros.\nPerfil proactivo, orientado a resultados, metódico y meticuloso en la gestión documental y administrativa.\nHabilidad y soltura en el manejo de redes sociales para captación/promoción y herramientas CRM.\nResidencia en zonas/municipios cercanos del Maresme. Formación: Grado\n Idiomas: Inglés\n: B2\n Experiencia: 2 años\nTus beneficios: Atractivo paquete retributivo\nContratación indefinida y posición de larga duración.\nOportunidad de incorporarte a una empresa consolidada y cercana, en un entorno dinámico y con trato muy personalizado.\nJornada presencial en Vilassar de Dalt.",
-"flags": [
-"lang_level",
-"english",
-"exp:2"
-],
-"why": {
-"lang_level": "catalan y castellano nativo bilingue e ingles intermedio alto b2 para la atencion a compradores extranjeros … b2"
-},
-"first_seen": ""
-},
-{
-"src": "randstad",
 "id": "3026429",
 "title": "Operario/a electrónico SMD",
 "town": "Vilassar de Dalt",
@@ -26116,31 +25986,6 @@
 },
 {
 "src": "xaloc",
-"id": "396084",
-"title": "AUXILIAR ADMINISTRATIU/VA",
-"town": "Argentona",
-"town_note": "",
-"url": "https://xaloc.diba.cat/ofertes-de-feina/396084",
-"published": "2026-10-05",
-"modified": "2026-12-01",
-"company": "",
-"salary": "",
-"text": "AUXILIAR ADMINISTRATIU/VA amb tasques de suport comercial. S'encarregarà de l'atenció telefònica i presencial, de tasques administratives bàsiques i actualització de dades, així com telemàrqueting i captació de nous clients particulars i empreses. Jornada parcial amb horari de dilluns a dijous de 10 a 12H i de 16:30 a 19:00H, divendres de 10 a 12H. Salari mensual 1005,63e bruts. SI T'INTERESSA 1) INSCRIU-TE 2) ENVIA EL TEU CV a sempre@argentona.cat indicant el número d'oferta Capacitats requerides Es requereix d'una persona que domini les eines ofimàtiques i sàpiga gestionar bases de dades utilitzant eines i programes de gestió. Es cerca que la persona tingui una bona capacitat comunicativa i comercial, orientada al client, amb iniciativa i capacitat de persuasió. Es important que sigui una persona organitzada, resolutiva i amb capacitat de treball autònom. Requisits Importants Informàtica Programari d'Ofimàtica - Usuari Mitjà . Programari de Bases de dades - Usuari Mitjà Llengua Català - Nivell Independent B2 . Castellà - Nivell Independent B2 Recomanables Nivell acadèmic Cicle formatiu grau mitjà Vehicle propi Sí Experiència en l'ocupació (mesos) 12 Informació d'interès Data d’incorporació 12/10/2026 Contracte Tipus Fix discontinu Durada Indefinit",
-"flags": [
-"car",
-"lang_level",
-"diploma",
-"exp:12"
-],
-"why": {
-"car": "nivell independent b2 recomanables nivell academic cicle formatiu grau mitja vehicle propi si experiencia en l ocupacio mesos 12 informacio d interes data dinco",
-"lang_level": "nivell independent b2 … nivell independent b2 recomanables nivell academic cicle formatiu grau mitja vehicle propi si experiencia en l ocupacio mesos 12 informacio d interes data dinco",
-"diploma": "nivell independent b2 recomanables nivell academic cicle formatiu grau mitja vehicle propi si experiencia en l ocupacio mesos 12 informacio d interes data dinco"
-},
-"first_seen": ""
-},
-{
-"src": "xaloc",
 "id": "397345",
 "title": "VENEDOR/A",
 "town": "Argentona",
@@ -26339,29 +26184,6 @@
 "flags": [],
 "why": {},
 "first_seen": "2026-11-30 14:20"
-},
-{
-"src": "xaloc",
-"id": "396092",
-"title": "Professor de piano en idioma anglès",
-"town": "Cabrera de Mar",
-"town_note": "",
-"url": "https://xaloc.diba.cat/ofertes-de-feina/396092",
-"published": "2026-10-05",
-"modified": "2026-10-05",
-"company": "",
-"salary": "",
-"text": "Professor de piano de parla ANGLESA Docent encarregat del desenvolupament de les habilitats musicals dels estudiants, preparant-los per als exàmens i donant suport a actuacions i esdeveniments escolars. Fer un seguiment i un informe del progrés dels estudiants, incloent-hi informes anuals, registres d'assistència i comunicació amb els pares. Gestió d'horaris Capacitats requerides Es requereix titulació d'ensenyament de piano o experiència equivalent en un rol similar. (2 anys d'experiència com a professo de Piano). Es requereix un nivell suficient d'anglès per impartir classes en anglès. Desenvolupar les habilitats de lectura musical i auditiva dels estudiants d'acord amb l'estratègia musical de BSB i els requisits d'ABRSM, Rockschool o altres tribunals pertinents. Requisits Obligatoris Vehicle propi Sí Llengua Anglès - Nivell Experimentat C1 . Castellà Informació d'interès Data d’incorporació 12/10/2026 Contracte Tipus Treballador autònom Durada Més de 6 i menys de 12 mesos",
-"flags": [
-"car",
-"lang_level",
-"english"
-],
-"why": {
-"car": "requisits obligatoris vehicle propi si llengua angles",
-"lang_level": "nivell experimentat c1"
-},
-"first_seen": ""
 },
 {
 "src": "xaloc",
@@ -26824,27 +26646,6 @@
 "diploma": "nivell experimentat c1 recomanables nivell academic llicenciatura enginyeria grau categoria comandament intermedi experiencia en l ocupacio mesos 12 titulacio d"
 },
 "first_seen": "2026-12-04 22:09"
-},
-{
-"src": "xaloc",
-"id": "396560",
-"title": "Monitor de menjador i lleure",
-"town": "Cardedeu",
-"town_note": "",
-"url": "https://xaloc.diba.cat/ofertes-de-feina/396560",
-"published": "2026-10-20",
-"modified": "2026-11-19",
-"company": "",
-"salary": "",
-"text": "MONITOR DE LLEURE A DESENVOLUPANT TASQUES: * PROMOURE ESTIL DE VIDA SALUDABLE ENTRE ELS INFANTS * PROGRAMAR I EXECUTAR LES ACTIVITATS DE LLEURE EDUCATIU * EDUCAR BONS HÀBITS DE MENJAR I COMPORTAMENT A LA TAULA * GARANTIR UN ESPAI RESPECTUÓS AMB I PER ALS INFANTS Capacitats requerides Persona motivada per treballar en l'àmbit educatiu i del lleure. Responsable i amb iniciativa LES PERSONES INTERESSADES HAN DE: 1.- APUNTAR-SE A L'OFERTA A TRAVÉS DE L'APLICATIU XALOC 2.- IMPRESCINDIBLE: ENVIAR EL SEU CURRICULUM ACTUALITZAT A girofc@cardedeu.cat INDICANT EL NÚM D'OFERTA 396560 Requisits Obligatoris Experiència en l'ocupació (mesos) 6 Llengua Català - Nivell Independent B2 . Castellà - Nivell Independent B2 Molt importants Formació de manipulació d'aliments Sí Informació d'interès Data d’incorporació 02/11/2026 Salari mensual 511€ Horari DE 12:30 A 15 H. Atenció al públic Sí Esforç físic Sí Contracte Tipus Relleu Durada Més de 6 i menys de 12 mesos Prorrogable Sí Jornada Jornada 1 Indiferent de dilluns a divendres",
-"flags": [
-"lang_level",
-"exp:6"
-],
-"why": {
-"lang_level": "nivell independent b2 … nivell independent b2 molt importants formacio de manipulacio d aliments si informacio d interes data dincorporacio 02 11 2026 salari mensual 511 horari de 12 3"
-},
-"first_seen": ""
 },
 {
 "src": "xaloc",
@@ -28882,27 +28683,6 @@
 },
 {
 "src": "xaloc",
-"id": "396059",
-"title": "Comercial B2B - Vodafone empresas",
-"town": "Montornès del Vallès",
-"town_note": "",
-"url": "https://xaloc.diba.cat/ofertes-de-feina/396059",
-"published": "2026-10-05",
-"modified": "2026-11-09",
-"company": "",
-"salary": "",
-"text": "Un/a Comercial B2B per ampliar la cartera de clients. TASQUES: -captació i prospecció de clients. -Visites comercials a empreses i comerços. -Assessorament personalitzat. -Presentació de solucions de Vodafone a empresas. -Negociació i tancament de contractes.-Venda creuada d'altres serveis de l'empresa. -Seguiment i fidelització de clients.-Creació i desenvolupament de la teva propia cartera comercial.SALARI: 1200+comissions Comissió: 500 euros per contracte tancat amb el client segons l'operació. Capacitats requerides Persona Comercial dinàmica i orientada a resultats. Amb iniciativa i autonomia. Facilitat per comunicarse negociar i tancar vendes. Ambició i ganes d'aumentar els teus infressos segons els teus resultats. Capacitats per crear i desenvolupar una cartera propia de clients.Es valorarà experència en telecomunicacions, emergia, asseguramces o serveis B2B. HORARI:Són 30 hores.dll-div de 9h a 15h. Requisits Obligatoris Vehicle propi Sí Experiència en l'ocupació (mesos) 24 Llengua Català . Castellà Informació d'interès Data d’incorporació 02/11/2026 Horari 30 h. Setmanals .Horari flexible Contracte Tipus Indefinit: ordinari Durada Indefinit Prorrogable Sí",
-"flags": [
-"car",
-"exp:24"
-],
-"why": {
-"car": "requisits obligatoris vehicle propi si experiencia en l ocupacio mesos 24 llengua catala"
-},
-"first_seen": ""
-},
-{
-"src": "xaloc",
 "id": "397085",
 "title": "Operari i conductor C + E",
 "town": "Montornès del Vallès",
@@ -29759,29 +29539,6 @@
 ],
 "why": {
 "diploma": "1 400euros nets mensuals capacitats requerides formacio fp cfgm o cfgs en perruqueria … experiencia 2 3 anys requisits obligatoris nivell academic fp i experiencia en l ocupacio mesos 48 recomanables titulacio fpi"
-},
-"first_seen": ""
-},
-{
-"src": "xaloc",
-"id": "397567",
-"title": "Dependenta Xarcuteria de dilluns a dissabte (matins)",
-"town": "Vilassar de Mar",
-"town_note": "",
-"url": "https://xaloc.diba.cat/ofertes-de-feina/397567",
-"published": "2026-11-19",
-"modified": "2026-12-03",
-"company": "",
-"salary": "",
-"text": "Depèndenta xarcuteria., de dilluns a dissabte matins. 30 hores setmananls. Sou: 1.015 Euros /mes (12 pagues ) Capacitats requerides Es valorarà do de gent, saber atendre al públic, responsabilitat, adaptació a les situacions diàries i capacitat de resolució, manipulació d'aliments, reposador/a, netejar ... Requisits Obligatoris Experiència en l'ocupació (mesos) 6 Llengua Castellà - Nivell Experimentat C1 Molt importants Formació de manipulació d'aliments Sí Llengua Català - Nivell Experimentat C1 Informació d'interès Data d’incorporació 01/12/2026 Atenció al públic Sí Contracte Tipus Indefinit: ordinari Durada Indefinit",
-"flags": [
-"lang_level",
-"kitchen_meat_alcohol",
-"exp:6"
-],
-"why": {
-"lang_level": "nivell experimentat c1 molt importants formacio de manipulacio d aliments si llengua catala … nivell experimentat c1 informacio d interes data dincorporacio 01 12 2026 atencio al public si contracte tipus indefinit",
-"kitchen_meat_alcohol": "dependenta xarcuteria de dilluns a dissabte matins … dependenta xarcuteria de dilluns a dissabte matins"
 },
 "first_seen": ""
 },
