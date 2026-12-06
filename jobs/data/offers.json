@@ -1,47 +1,47 @@
 {
-"built": "2026-12-06 14:18 UTC",
+"built": "2026-12-06 22:02 UTC",
 "sources": {
 "xaloc": {
 "ok": true,
 "count": 161,
-"secs": 312,
-"at": "2026-12-06 14:23"
+"secs": 364,
+"at": "2026-12-06 22:08"
 },
 "feinaactiva": {
 "ok": true,
 "count": 723,
 "secs": 5,
-"at": "2026-12-06 14:23"
+"at": "2026-12-06 22:08"
 },
 "eurofirms": {
 "ok": true,
 "count": 72,
 "secs": 1,
-"at": "2026-12-06 14:23"
+"at": "2026-12-06 22:08"
 },
 "randstad": {
 "ok": true,
 "count": 157,
-"secs": 173,
-"at": "2026-12-06 14:26"
+"secs": 184,
+"at": "2026-12-06 22:11"
 },
 "iman": {
 "ok": true,
 "count": 269,
-"secs": 46,
-"at": "2026-12-06 14:27"
+"secs": 54,
+"at": "2026-12-06 22:12"
 },
 "ras": {
 "ok": true,
 "count": 67,
 "secs": 0,
-"at": "2026-12-06 14:27"
+"at": "2026-12-06 22:12"
 },
 "meditempus": {
 "ok": true,
 "count": 38,
 "secs": 1,
-"at": "2026-12-06 14:27"
+"at": "2026-12-06 22:12"
 }
 },
 "offers": [
@@ -23654,27 +23654,6 @@
 },
 {
 "src": "randstad",
-"id": "3016955",
-"title": "Administrador-a de fincas horizontal",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/administrador-a-fincas-horizontal-3016955/",
-"published": "2026-10-22",
-"modified": "",
-"company": "",
-"salary": "30000-40000 EUR/YEAR",
-"text": "- Gestión de las fincas aprox unas 40 comunidades de propietarios\n- Apoyo en la parte contable del departamento interno\n- Realización de las reuniones de comunidades de propietarios ( se valorará retribuirlas como extra) Requisitos del puesto: - Experiencia previa en posición similar mínima de 3 años\n- Castellano/ Catalán\n- Valorable dominio del sistema CfinH de CISI.\n- Formación: Ciclo Formativo Grado Medio\n Experiencia: 4 años\nTus beneficios: - Contrato indefinido directamente en plantilla\n- horario 3 dias a la semana salida a las 15h\n- sba a valorar en función de la experiencia rango 28.000-40.000 sba",
-"flags": [
-"diploma",
-"exp:4"
-],
-"why": {
-"diploma": "ciclo formativo grado medio"
-},
-"first_seen": "2026-12-06 08:44"
-},
-{
-"src": "randstad",
 "id": "3017035",
 "title": "Médico Neurología",
 "town": "Sabadell",
@@ -23693,6 +23672,27 @@
 "diploma": "licenciado … licenciado"
 },
 "first_seen": "2026-12-06 08:44"
+},
+{
+"src": "randstad",
+"id": "3017059",
+"title": "Médico Reumatólogo/A",
+"town": "Sabadell",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/medico-reumatologo-a-3017059/",
+"published": "2026-10-22",
+"modified": "",
+"company": "",
+"salary": "75000-85000 EUR/YEAR",
+"text": "Como Médico/a Especialista en Reumatología, te integrarás en un servicio dinámico llevando a cabo las siguientes responsabilidades:\n- Diagnóstico y tratamiento: Evaluar, diagnosticar y realizar el seguimiento de pacientes con enfermedades reumáticas, autoinmunes y del aparato locomotor.\n- Planes de tratamiento: Definir y supervisar planes terapéuticos personalizados, incluyendo el uso y ajuste de medicación especializada y terapias avanzadas.\n- Procedimientos clínicos: Realizar técnicas diagnósticas y terapéuticas propias de la especialidad, como infiltraciones y ecografías musculoesqueléticas.\n- Coordinación médica: Trabajar conjuntamente con otras especialidades y profesionales sanitarios para ofrecer una atención integral al paciente.\n- Atención y seguimiento: Realizar la valoración continua del paciente, ofreciendo asesoramiento sobre su patología y velando por su calidad de vida. Requisitos del puesto: - Formación: título de Médico Especialista en Reumatología (vía MIR o título debidamente homologado en España).\n- Estar inscrito/a en el Colegio Oficial de Médicos correspondiente (colegiación en vigor).\n- Se valorará capacidad de adaptación y soltura en el manejo de herramientas digitales para la telemedicina.\n- Perfil proactivo, con excelentes habilidades de comunicación, orientación al paciente y capacidad para el trabajo en equipo Formación: Licenciado\n, Licenciado\n: Medicina\n Conocimientos: especialista en reumat\n Experiencia: 1 año\nTus beneficios: - Máxima flexibilidad: Innovador modelo de trabajo que permite combinar la dedicación presencial con la teleasistencia.\n- Jornada a tu medida: Flexibilidad de dedicación desde un mínimo de un módulo hasta la posibilidad de realizar jornada completa, en función de tu disponibilidad.\n- Atractivo paquete retributivo: Banda salarial altamente competitiva de entre 75.000¿ y 85.000¿ brutos anuales (calculado para jornada completa, ajustable proporcionalmente a la dedicación real).\n- Contratación adaptada a ti: Posibilidad de establecer una relación profesional mediante contrato laboral o bien a través de contrato mercantil, según tus preferencias.\n- Desarrollo profesional y estabilidad en un entorno de trabajo puntero y con gran volumen de pacientes.",
+"flags": [
+"diploma",
+"exp:1"
+],
+"why": {
+"diploma": "licenciado … licenciado"
+},
+"first_seen": "2026-12-06 22:02"
 },
 {
 "src": "randstad",
