@@ -1,46 +1,47 @@
 {
-"built": "2026-12-07 14:07 UTC",
+"built": "2026-12-07 16:50 UTC",
 "sources": {
 "xaloc": {
 "ok": true,
 "count": 159,
-"secs": 358,
-"at": "2026-12-07 14:13"
+"secs": 312,
+"at": "2026-12-07 16:56"
 },
 "feinaactiva": {
 "ok": true,
-"count": 710,
-"secs": 5,
-"at": "2026-12-07 14:13"
+"count": 708,
+"secs": 6,
+"at": "2026-12-07 16:56"
 },
 "eurofirms": {
-"ok": false,
-"error": "TypeError: expected string or bytes-like object, got 'NoneType'",
-"at": "2026-12-07 14:13"
+"ok": true,
+"count": 71,
+"secs": 4,
+"at": "2026-12-07 16:56"
 },
 "randstad": {
 "ok": true,
-"count": 157,
-"secs": 199,
-"at": "2026-12-07 14:17"
+"count": 158,
+"secs": 181,
+"at": "2026-12-07 16:59"
 },
 "iman": {
 "ok": true,
 "count": 269,
-"secs": 54,
-"at": "2026-12-07 14:18"
+"secs": 46,
+"at": "2026-12-07 17:00"
 },
 "ras": {
 "ok": true,
 "count": 67,
-"secs": 8,
-"at": "2026-12-07 14:18"
+"secs": 5,
+"at": "2026-12-07 17:00"
 },
 "meditempus": {
 "ok": true,
 "count": 38,
 "secs": 1,
-"at": "2026-12-07 14:18"
+"at": "2026-12-07 17:00"
 }
 },
 "offers": [
@@ -464,26 +465,6 @@
 },
 {
 "src": "eurofirms",
-"id": "036-023336",
-"title": "Empleo de Preparador/a de pedidos textil, Lliçà D'amunt",
-"town": "Lliçà d'Amunt",
-"town_note": "",
-"url": "https://jobs.eurofirms.com/es/es/llica-d-amunt/preparador-a-de-pedidos-textil-036-023336",
-"published": "",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "Oferta de Empleo de Preparador/a de pedidos textil - 30/10/2026\n Volver a la página principal\n Volver a inicio\n Idioma\n Español\n Català\n Login empresas\n Login candidatos\n Contacta\n Accede\n Login empresas\n Login candidatos\n Contacta\n Área privada\n Perfil\n Configuración\n Cerrar sesión\n ES\n Català\n Volver a ofertas\n Volver\n Preparador/a de pedidos textil\n Lliçà D'amunt, Barcelona\n Empleo de Preparador/a de pedidos textil, Lliçà D'amunt\n Fecha de publicación:\n 30/10/2026\n Horario:\n - Jornada completa de 40 horas semanales entre lunes y domingo en turno rotativo de mañana y tarde en horario entre 06:00h y 22:00h con los descansos establecidos por ley.\n Vacantes:\n30\n Salario:\n 10,56€ Bruto/hora\n Población:\n Lliçà D'amunt\n Iniciar sesión para inscribirte\n Comparte esta oferta\n Descripción de la oferta de empleo de Manipulador/a en Lliçà D'amunt\n Empresa del sector textil busca un/a Mozo/a de Almacén para trabajar en una empresa textil de Lliçà d'Amunt y realizar las siguientes tareas:\n - Manipulación de prendas textiles.\n- Picking con PDA.\n- Alarmar y desalarmar.\n- Envasar, etiquetar, embolsar y perchar.\n- Preparación de cajas.\n- Control de calidad.\n- Preparación de pedidos.\n- Entre otras tareas propias del puesto de trabajo.\n Función:\n Manipulador/a\n Requisitos:\n - Imprescindible nivel fluido de castellano hablado y leído.\n- Valorable experiencia realizando las tareas descritas en la vacante.\n- Buscamos a una persona proactiva y responsable.\n- Valorable residencia cercana al puesto de trabajo.\n Formación:\n ESO finalizada.\n Idiomas:\n - Castellano hablado y escrito correctamente.\n Iniciar sesión para inscribirte\n 312\n inscritos\n Otras ofertas de empleo de Manipulador/a en Barcelona\n Empleo de Manipulador/a en L'hospitalet De Llobregat, Barcelona\n L'hospitalet De Llobregat, Barcelona\n Salario 25.000€ Bruto/año\n 19/11/2026\n Empleo de Manipulador/a en Montornès Del Vallès, Barcelona\n Montornès Del Vallès, Barcelona\n Salario de 11,25€",
-"flags": [
-"lang_level"
-],
-"why": {
-"lang_level": "castellano hablado y escrito correctamente"
-},
-"first_seen": "2026-11-21"
-},
-{
-"src": "eurofirms",
 "id": "036-023337",
 "title": "Empleo de Preparador/a de ropa y pedidos, Lliçà D'amunt",
 "town": "Lliçà d'Amunt",
@@ -600,28 +581,6 @@
 },
 {
 "src": "eurofirms",
-"id": "036-023426",
-"title": "Empleo de Preparador/a pedidos Incorporación inmediata, Lliçà D'amunt",
-"town": "Lliçà d'Amunt",
-"town_note": "",
-"url": "https://jobs.eurofirms.com/es/es/llica-d-amunt/preparador-a-pedidos-incorporacion-inmediata-036-023426",
-"published": "",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "Oferta de Empleo de Preparador/a pedidos Incorporación inmediata - 28/10/2026\n Volver a la página principal\n Volver a inicio\n Idioma\n Español\n Català\n Login empresas\n Login candidatos\n Contacta\n Accede\n Login empresas\n Login candidatos\n Contacta\n Área privada\n Perfil\n Configuración\n Cerrar sesión\n ES\n Català\n Volver a ofertas\n Volver\n Preparador/a pedidos Incorporación inmediata\n Lliçà D'amunt, Barcelona\n Empleo de Preparador/a pedidos Incorporación inmediata, Lliçà D'amunt\n Fecha de publicación:\n 28/10/2026\n Horario:\n - Jornada completa de 40 horas semanales entre lunes y domingo en turno rotativo de mañana y tarde en horario entre 06:00h y 22:00h con los descansos establecidos por ley.\n Vacantes:\n30\n Salario:\n 10,51€ Bruto/hora\n Población:\n Lliçà D'amunt\n Iniciar sesión para inscribirte\n Comparte esta oferta\n Descripción de la oferta de empleo de Manipulador/a en Lliçà D'amunt\n ¿Te interesa desarrollarte en el sector logístico dentro de una reconocida empresa textil? Desde Eurofirms seleccionamos Preparadores/as de Pedidos para un importante centro logístico ubicado en Lliçà d'Amunt. Las tareas a realizar serán las siguientes:\n - Preparación de pedidos mediante PDA.\n-\nClasificación y manipulación de prendas de ropa.\n- Doblado, perchado y etiquetado de artículos.\n- Verificación de referencias y control de calidad básico.\n- Entre otras tareas propias del puesto de trabajo.\n Función:\n Manipulador/a\n Requisitos:\n - Castellano fluido, tanto hablado como escrito.\n- Disponibilidad de incorporación inmediata.\n- Vehículo propio o facilidad para desplazarse hasta Lliçà d'Amunt.\n- Necesita vehículo para desplazarse.\n- Valorable residencia cercana al puesto de trabajo.\n Formación:\n Idiomas:\n - Castellano hablado y escrito correctamente.\n Iniciar sesión para inscribirte\n 183\n inscritos\n Otras ofertas de empleo de Manipulador/a en Barcelona\n Empleo de Manipulador/a en L'hospitalet De Llobregat, Barcelona\n L'hospitalet De Llobregat, Barcelona\n Salario 25.",
-"flags": [
-"car",
-"lang_level"
-],
-"why": {
-"car": "vehiculo propio o facilidad para desplazarse hasta llica d amunt",
-"lang_level": "castellano fluido tanto hablado como escrito … castellano hablado y escrito correctamente"
-},
-"first_seen": "2026-11-21"
-},
-{
-"src": "eurofirms",
 "id": "036-023478",
 "title": "Empleo de Preparador/a de pedidos, Lliçà D'amunt",
 "town": "Lliçà d'Amunt",
@@ -632,26 +591,6 @@
 "company": "",
 "salary": "",
 "text": "Oferta de Empleo de Preparador/a de pedidos - 03/11/2026\n Volver a la página principal\n Volver a inicio\n Idioma\n Español\n Català\n Login empresas\n Login candidatos\n Contacta\n Accede\n Login empresas\n Login candidatos\n Contacta\n Área privada\n Perfil\n Configuración\n Cerrar sesión\n ES\n Català\n Volver a ofertas\n Volver\n Preparador/a de pedidos\n Lliçà D'amunt, Barcelona\n Empleo de Preparador/a de pedidos, Lliçà D'amunt\n Fecha de publicación:\n 03/11/2026\n Horario:\n Jornada completa de 40 horas semanales entre lunes y domingo en turno rotativo de mañana y tarde en horario entre 06:00h y 22:00h con los descansos establecidos por ley.\n Vacantes:\n30\n Salario:\n 10,56€ Bruto/hora\n Población:\n Lliçà D'amunt\n Iniciar sesión para inscribirte\n Comparte esta oferta\n Descripción de la oferta de empleo de Operario/a textil en Lliçà D'amunt\n ¿Buscas una oportunidad en un entorno dinámico dentro del sector textil?\n Seleccionamos personal como Preparador/a de Pedidos Textil para un importante centro logístico ubicado en Lliçà d'Amunt. Las tareas a realizar serán las siguientes:\n - Preparación de pedidos con PDA.\n- Clasificación de prendas de ropa.\n- Doblado y perchado de ropa.\n- Etiquetado y verificación de artículos.\n- Ubicación y organización de mercancía.\n- Mantenimiento del orden en la zona de trabajo.\n- Entre otras tareas propias del puesto de trabajo.\n Función:\n Operario/a textil\n Requisitos:\n - Imprescindible nivel fluido de castellano hablado y leído.\n- Valorable residencia cercana al puesto de trabajo.\n Formación:\n Idiomas:\n - Castellano hablado y escrito correctamente.\n Iniciar sesión para inscribirte\n 208\n inscritos\n Otras ofertas de empleo de Operario/a textil en Barcelona\n Empleo de Operario/a textil en Lliçà D'amunt, Barcelona\n Lliçà D'amunt, Barcelona\n Salario 10,56€ Bruto/hora\n 20/11/2026\n Empleo de Operario/a de almacén textil en Gavà, Barcelona\n Gavà, Barcelona\n Salario 9,46€ Bruto/hora\n 19/11/2026\n Empleo",
-"flags": [
-"lang_level"
-],
-"why": {
-"lang_level": "castellano hablado y escrito correctamente"
-},
-"first_seen": "2026-11-21"
-},
-{
-"src": "eurofirms",
-"id": "062-017293",
-"title": "Empleo de Operario/a textil, Lliçà D'amunt",
-"town": "Lliçà d'Amunt",
-"town_note": "",
-"url": "https://jobs.eurofirms.com/es/es/llica-d-amunt/operario-a-textil-062-017293",
-"published": "",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "Oferta de Empleo de Operario/a textil - 20/11/2026\n Volver a la página principal\n Volver a inicio\n Idioma\n Español\n Català\n Login empresas\n Login candidatos\n Contacta\n Accede\n Login empresas\n Login candidatos\n Contacta\n Área privada\n Perfil\n Configuración\n Cerrar sesión\n ES\n Català\n Volver a ofertas\n Volver\n Operario/a textil\n Lliçà D'amunt, Barcelona\n Empleo de Operario/a textil, Lliçà D'amunt\n Fecha de publicación:\n 20/11/2026\n Horario:\n Jornada completa de 40 horas semanales entre lunes y domingo en turno rotativo de mañana y tarde en horario entre 06:00h y 22:00h con los descansos establecidos por ley.\n Vacantes:\n30\n Salario:\n 10,56€ Bruto/hora\n Población:\n Lliçà D'amunt\n Iniciar sesión para inscribirte\n Comparte esta oferta\n Descripción de la oferta de empleo de Operario/a textil en Lliçà D'amunt\n Empresa del sector textil busca un/a Mozo/a de Almacén para trabajar en una empresa textil de Lliçà d'Amunt y realizar las siguientes tareas:\n - Manipulación de prendas textiles.\n- Picking con PDA.\n- Alarmar y desalarmar.\n- Envasar, etiquetar, embolsar y perchar.\n- Preparación de cajas.\n- Control de calidad.\n- Preparación de pedidos.\n- Entre otras tareas propias del puesto de trabajo.\n Función:\n Operario/a textil\n Requisitos:\n - Imprescindible nivel fluido de castellano hablado y leído.\n- Valorable experiencia realizando las tareas descritas en la vacante.\n- Buscamos a una persona proactiva y responsable.\n- Valorable residencia cercana al puesto de trabajo.\n Formación:\n ESO finalizada.\n Idiomas:\n - Castellano hablado y escrito correctamente.\n Iniciar sesión para inscribirte\n 68\n inscritos\n Otras ofertas de empleo de Operario/a textil en Barcelona\n Empleo de Operario/a de almacén textil en Gavà, Barcelona\n Gavà, Barcelona\n Salario 9,46€ Bruto/hora\n 19/11/2026\n Empleo de Operario/a textil en Mataró, Barcelona\n Mataró, Barcelona\n Salario 10,28€ Bruto/hora\n 10/11/2026\n Empleo de Preparador/a de pedidos en Lliçà D",
 "flags": [
 "lang_level"
 ],
@@ -956,6 +895,26 @@
 },
 {
 "src": "eurofirms",
+"id": "062-017359",
+"title": "Ayudante de camarero/a",
+"town": "Mataró",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/mataro/ayudante-de-camarero-a-062-017359",
+"published": "2026-12-07",
+"modified": "",
+"company": "",
+"salary": "11.12-13.9 EUR/HOUR",
+"text": "Buscamos un/a ayudante de camarero/a para trabajar en empresa del sector hostelería ubicada en el centro de Mataró. Las tareas que tendrá que realizar son las siguientes:\n Recepción de clientes.\n Gestión de reservas.\n Atención y recepción de pedidos en mesa.\n Servicio al cliente de bebidas y comida.\n Gestión del cobro al cliente.\n Inventario de productos de servicio al cliente 1 vez por semana.",
+"flags": [
+"kitchen_meat_alcohol"
+],
+"why": {
+"kitchen_meat_alcohol": "ayudante de camarero a … buscamos un a ayudante de camarero a para trabajar en empresa del sector hosteleria ubicada en el centro de mataro"
+},
+"first_seen": "2026-12-07 16:50"
+},
+{
+"src": "eurofirms",
 "id": "036-023278",
 "title": "Empleo de Técnico/a laboral, Mollet Del Vallès",
 "town": "Mollet del Vallès",
@@ -1035,22 +994,6 @@
 "forklift": "valorable carne de carretilla",
 "lang_level": "castellano hablado y escrito correctamente"
 },
-"first_seen": "2026-11-21"
-},
-{
-"src": "eurofirms",
-"id": "021-022154",
-"title": "Empleo de Mozo/a almacén, Montornès Del Vallès",
-"town": "Montornès del Vallès",
-"town_note": "",
-"url": "https://jobs.eurofirms.com/es/es/montornes-del-valles/mozo-a-almacen-021-022154",
-"published": "",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "Oferta de Empleo de Mozo/a almacén - 17/11/2026\n Volver a la página principal\n Volver a inicio\n Idioma\n Español\n Català\n Login empresas\n Login candidatos\n Contacta\n Accede\n Login empresas\n Login candidatos\n Contacta\n Área privada\n Perfil\n Configuración\n Cerrar sesión\n ES\n Català\n Volver a ofertas\n Volver\n Mozo/a almacén\n Montornès Del Vallès, Barcelona\n Empleo de Mozo/a almacén, Montornès Del Vallès\n Fecha de publicación:\n 17/11/2026\n Horario:\n Jornada completa de 40 horas semanales entre lunes y viernes en turno tarde en horario entre 14:00h y 22:00h con los descansos establecidos por ley.\n Vacantes:\n1\n Salario:\n de 14€ a 15€ Bruto/hora\n Población:\n Montornès Del Vallès\n Iniciar sesión para inscribirte\n Comparte esta oferta\n Descripción de la oferta de empleo de Mozo/a almacén en Montornès Del Vallès\n Desde eurofirms buscamos incorporar un/a Mozo/a de Almacén para una empresa del sector logístico ubicada en Montornes del Valles. Las tareas a realizar serán las siguientes:\n - Realizar trabajos de carga y descarga de mercancías, preparación de pedidos, manipulación de cargas, etc para garantizar la correcta gestión de la mercancía del cliente, en base a las indicaciones dadas por su superior.\n- Sacar el picking con el objetivo de sacar los pedidos diariamente. Extracción y colocación de Picking.\n- Realizar manipulaciones especiales que sean requeridas por el cliente.\n- Ordenar y limpiar el espacio de trabajo en el almacén, con el fin de mantener el orden y limpieza facilitando el trabajo de extracción del picking.\n- Actuar de acuerdo con los procedimientos y normas de calidad, seguridad y medio ambiente, y seguir las instrucciones facilitadas por su responsable en estas materias.\n- Utilizar correctamente, según las instrucciones facilitadas, los equipos de trabajo y de protección individual, garantizando su seguridad y la del resto de personal.\n- Colaborar en la implicación del equipo en la implantación de la Cultura LEAN en su centro de trabajo.\n- Actuar de acuerdo con los procedimientos y normas de calidad, seguridad y medio a",
-"flags": [],
-"why": {},
 "first_seen": "2026-11-21"
 },
 {
@@ -1291,6 +1234,44 @@
 },
 {
 "src": "eurofirms",
+"id": "062-017243",
+"title": "Electromecánico/a SAT con inglés",
+"town": "Vilassar de Dalt",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/vilassar-de-dalt/electromecanico-a-sat-con-ingles-062-017243",
+"published": "2026-12-07",
+"modified": "",
+"company": "",
+"salary": "28800 EUR/YEAR",
+"text": "Seleccionamos un/a Electromecánico/a SAT con inglés para empresa del sector metal, ubicada en Vilassar de Dalt. La persona seleccionada incorporará al equipo de asistencia técnica y realizará las siguientes funciones:\n Montaje y puesta en marcha de maquinaria.\n Instalaciones, mantenimiento y asistencia técnica en clientes.\n Diagnóstico y resolución de incidencias.\n Entre otras tareas propias del puesto de trabajo.",
+"flags": [
+"english"
+],
+"why": {},
+"first_seen": "2026-11-21"
+},
+{
+"src": "eurofirms",
+"id": "062-017244",
+"title": "Empleo de Electromecánico/a, Vilassar De Dalt",
+"town": "Vilassar de Dalt",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/vilassar-de-dalt/electromecanico-a-062-017244",
+"published": "",
+"modified": "",
+"company": "",
+"salary": "",
+"text": "Oferta de Empleo de Electromecánico/a - 06/11/2026\n Volver a la página principal\n Volver a inicio\n Idioma\n Español\n Català\n Login empresas\n Login candidatos\n Contacta\n Accede\n Login empresas\n Login candidatos\n Contacta\n Área privada\n Perfil\n Configuración\n Cerrar sesión\n ES\n Català\n Volver a ofertas\n Volver\n Selección\n Electromecánico/a\n Vilassar De Dalt, Barcelona\n Empleo de Electromecánico/a, Vilassar De Dalt\n Fecha de publicación:\n 06/11/2026\n Horario:\n Jornada completa de 40 horas semanales entre lunes y viernes en turno mañana en horario entre 07:00h y 15:00h con los descansos establecidos por ley.\n Vacantes:\n1\n Salario:\n 28.000€ Bruto/año\n Población:\n Vilassar De Dalt\n Iniciar sesión para inscribirte\n Comparte esta oferta\n Descripción de la oferta de empleo de Electromecánico/a en Vilassar De Dalt\n Eurofirms selecciona un/a Electromecànico/a para empresa del sector metal situada en Vilassar de Dalt. La persona seleccionada desempeñará las siguientes funciones:\n - Montaje mecánico, eléctrico y neumático de maquinaria industrial.\n- Ajustes, verificaciones y pruebas funcionales.\n- Puesta a punto de equipos en fábrica.\n- Entre otras funciones propias del puesto.\n Función:\n Electromecánico/a\n Requisitos:\n - Experiencia mínima de 2 años en las funciones de la posición.\n- Buscamos a una persona responsable y dinámica.\n- Valorable residencia cercana al puesto de trabajo.\n Formación:\n - GM/ GS en Electromecánica o similar.\n Idiomas:\n Castellano y catalán hablado y escrito correctamente.\n Iniciar sesión para inscribirte\n 18\n inscritos\n Otras ofertas de empleo de Electromecánico/a en Barcelona\n Selección\n Empleo de Electromecánico/a en Sant Pere Sallavinera, Barcelona\n Sant Pere Sallavinera, Barcelona\n Salario de 30.000€ a 32.000€ Bruto/año\n 19/11/2026\n Selección\n Empleo de Electromecánico/a en Sant Cugat Sesgarrigues, Barcelona\n Sant Cugat Sesgarrigues, Barcelona\n Salario de 33.000€ a 40.000€ Bruto/año\n 17/11/2026",
+"flags": [
+"lang_level"
+],
+"why": {
+"lang_level": "castellano y catalan hablado y escrito correctamente"
+},
+"first_seen": "2026-11-21"
+},
+{
+"src": "eurofirms",
 "id": "062-017314",
 "title": "Mozo/a almacén",
 "town": "Vilassar de Dalt",
@@ -1406,24 +1387,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "FA92327782",
-"title": "EDUCADOR/A SOCIAL 25H - RESIDENCIA ALELLA MAR",
-"town": "Alella",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327782",
-"published": "2026-10-28",
-"modified": "",
-"company": "Assistència residencial",
-"salary": "900-900 €/mes",
-"text": "- Diseño y desarrollo de planes de intervención individualizados y grupales orientados a potenciar las capacidades y la autonomía de los residentes.\n- Planificación y ejecución de actividades ocupacionales, talleres de ocio, tiempo libre y estimulación para fomentar la socialización y participación activa.\n- Escucha activa y acompañamiento a los residentes y a sus familias, facilitando la adaptación al centro.\n- Coordinación interdisciplinar.\nExperiència: Experiència 1 anys. Experiencia previa en el sector sociosanitario, residencial o con colectivos en situación de vulnerabilidad.. Competències / coneixements: - Habilidades comunicativas\n- Trabajo en equipo\n- Vocación y empatia\n- Creatividad y dinamismo\n- Grado o Diplomatura en Educación Social (o titulación homologada equivalente)\n- Experiencia previa en el sector sociosanitario, residencial o con colectivos en situación de vulnerabilidad (valorable).\n- Habilidades para la mediación, la gestión de grupos y la resolución de conflictos.\n- Actitud empática, proactiva y vocación de servicio.\nRequisits: \nEstudis: Grado o Diplomatura en Educación Social\nContracte laboral indefinit\nJornada parcial (25 hores - jornada setmanal)",
-"flags": [
-"exp:1"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
 "id": "FA92327994",
 "title": "LIMPIADOR/A EN ALELLA",
 "town": "Alella",
@@ -1443,24 +1406,6 @@
 "car": "imprescindible vehiculo propio si no eres de alella",
 "lang_level": "espanyol parlat superior escrit superior catala parlat mitja escrit mitja"
 },
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92328332",
-"title": "OFICIAL/A DE MANTENIMIENTO (SUSTITUCIÓN) - ALELLA MAR Y BON ESTAR",
-"town": "Alella",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328332",
-"published": "2026-11-05",
-"modified": "",
-"company": "ANSOL GERIATRICS SL",
-"salary": "1221-1221 €/mes",
-"text": "- Realizar las operaciones definidas en los reglamentos de las instalaciones o en las instrucciones técnicas que las desarrollan.\n- Elaborar planes de mantenimiento preventivo y correctivo en las instalaciones, equipos, vehículos e infraestructuras del centro.\n- Mantener en adecuado estado de limpieza y funcionamiento la sala de máquinas, instalaciones, cuadros eléctricos, transformadores, taller y aquellos materiales que correspondan.\n- Tener control del montaje, funcionamiento y desmontaje de distintos equipos que sean necesarios para el normal desenvolvimiento de actividades del centro.\nExperiència: Experiència 1 anys. Requisitos:\n- Conocimientos o formación relacionada con el mantenimiento, electricidad...\n- Experiencia previa en un puesto similar\n- Incorporación inmediata\n- Disponibilidad para realizar contrato de 40h en dos centros distintos.\nRequisits: \nEstudis: \nContracte laboral temporal (2 mesos)\nJornada completa",
-"flags": [
-"exp:1"
-],
-"why": {},
 "first_seen": ""
 },
 {
@@ -22499,6 +22444,28 @@
 "forklift": "carretillero con experiencia dos semanas y horario partido … 80 carga y descarga de camiones y ubicacion del material con carretilla frontal y 20 picking con pda requisitos del puesto … minimo 5 anos imprescindible carnet carretilla y mucha habilidad con ella ya que movera sacas que no son 100 estables formacion"
 },
 "first_seen": "2026-12-04 22:09"
+},
+{
+"src": "randstad",
+"id": "3029614",
+"title": "Operario/A Químico y Frontal Les franqueses",
+"town": "Les Franqueses del Vallès",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-a-quimico-y-frontal-les-franqueses-3029614/",
+"published": "2026-12-07",
+"modified": "",
+"company": "",
+"salary": "13.4-13.4 EUR/HOUR",
+"text": "Dosificación y Pesaje: Realizar el pesaje y la dosificación de materias primas (polvos, resinas, aditivos químicos) siguiendo las fórmulas exactas de la empresa.\nCarga de Reactores/Mezcladoras: Introducir los componentes en las máquinas industriales de mezcla de forma segura.\nControl del Proceso: Vigilar los parámetros de las máquinas (temperatura, tiempo de mezclado, presión) para asegurar que el producto químico se fabrique correctamente.\nUso de la Carretilla Frontal (Toro): Transportar palets con materias primas desde el almacén hasta la zona de producción, y mover el producto terminado (sacos, bidones o botes) hacia el almacén de expedición. Requisitos del puesto: Carnet de carretilla\nExperiencia en química Formación: Educación primaria\n Conocimientos: Carretillas elevadoras\nTus beneficios: Lunes a viernes: 6 a 14h\nPosibilidad de pasar a plantilla después de 3 meses",
+"flags": [
+"forklift"
+],
+"why": {
+"forklift": "uso de la carretilla frontal toro … carnet de carretilla … carretillas elevadoras"
+},
+"first_seen": "2026-12-07 16:50",
+"repost_of": "randstad:3022009",
+"repost_first_seen": ""
 },
 {
 "src": "randstad",
