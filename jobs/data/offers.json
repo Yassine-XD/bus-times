@@ -1,47 +1,47 @@
 {
-"built": "2026-12-07 16:50 UTC",
+"built": "2026-12-08 03:45 UTC",
 "sources": {
 "xaloc": {
 "ok": true,
-"count": 159,
-"secs": 312,
-"at": "2026-12-07 16:56"
+"count": 156,
+"secs": 297,
+"at": "2026-12-08 03:50"
 },
 "feinaactiva": {
 "ok": true,
-"count": 708,
-"secs": 6,
-"at": "2026-12-07 16:56"
+"count": 702,
+"secs": 4,
+"at": "2026-12-08 03:50"
 },
 "eurofirms": {
 "ok": true,
-"count": 71,
-"secs": 4,
-"at": "2026-12-07 16:56"
+"count": 72,
+"secs": 2,
+"at": "2026-12-08 03:50"
 },
 "randstad": {
 "ok": true,
 "count": 158,
-"secs": 181,
-"at": "2026-12-07 16:59"
+"secs": 170,
+"at": "2026-12-08 03:53"
 },
 "iman": {
 "ok": true,
 "count": 269,
-"secs": 46,
-"at": "2026-12-07 17:00"
+"secs": 48,
+"at": "2026-12-08 03:54"
 },
 "ras": {
 "ok": true,
 "count": 67,
-"secs": 5,
-"at": "2026-12-07 17:00"
+"secs": 3,
+"at": "2026-12-08 03:54"
 },
 "meditempus": {
 "ok": true,
-"count": 38,
-"secs": 1,
-"at": "2026-12-07 17:00"
+"count": 39,
+"secs": 24,
+"at": "2026-12-08 03:54"
 }
 },
 "offers": [
@@ -101,6 +101,22 @@
 "diploma": "ciclo formativo grado superior"
 },
 "first_seen": "2026-11-21"
+},
+{
+"src": "eurofirms",
+"id": "024-007906",
+"title": "Promotor/a",
+"town": "Badalona",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/badalona/promotor-a-024-007906",
+"published": "2026-12-07",
+"modified": "",
+"company": "",
+"salary": "8.87 EUR/HOUR",
+"text": "¿Te gusta el trato con el público? Buscamos una persona dinámica y con buena actitud para realizar la promoción de una reconocida marca de cápsulas de café en Carrefour La Maquinista.\n Promoción y degustación de cápsulas de café en el punto de venta.\n Atención y asesoramiento a clientes sobre las características y ventajas del producto.\n Impulso de ventas y captación de nuevos consumidores.\n Preparación y mantenimiento del espacio promocional.\n Control y reposición del material promocional y del stock de producto.\n Resolución de dudas de los clientes y orientación en el proceso de compra.\n Cumplimentación de reportes de actividad y ventas realizadas.\n Entre otras tareas propias del puesto de trabajo.",
+"flags": [],
+"why": {},
+"first_seen": "2026-12-08 03:45"
 },
 {
 "src": "eurofirms",
@@ -1931,29 +1947,6 @@
 ],
 "why": {},
 "first_seen": "2026-12-07 14:07"
-},
-{
-"src": "feinaactiva",
-"id": "FA92324239",
-"title": "JEFE/FA DE SALA - ENCARGADO/DA PARA RTE BADALONA",
-"town": "Badalona",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324239",
-"published": "2026-09-08",
-"modified": "",
-"company": "Restaurante Oriental Badalona",
-"salary": "1500-1900 €/mes",
-"text": "Organizar el servicio, coordinar sala y cocina, atender y fidelizar clientes, resolver incidencias, supervisar reservas y caja, y garantizar calidad, orden y limpieza.\nExperiència: Experiència 2 anys. .. Competències / coneixements: Buscamos experiencia coordinando equipos, profesionalidad, responsabilidad, implicación y proactividad. Español fluido; catalán y experiencia en restauración oriental valorables.\nRequisits: Disponibilitat de vehicle. espanyol (parlat Superior, escrit Superior), català (parlat Mitjà, escrit Mitjà)\nEstudis: títol fp de grau mig - hostaleria i turisme\nContracte laboral indefinit\nJornada completa",
-"flags": [
-"lang_level",
-"kitchen_meat_alcohol",
-"exp:2"
-],
-"why": {
-"lang_level": "espanol fluido … espanyol parlat superior escrit superior catala parlat mitja escrit mitja",
-"kitchen_meat_alcohol": "organizar el servicio coordinar sala y cocina atender y fidelizar clientes resolver incidencias supervisar reservas y caja y garantizar calidad orden y limpieza"
-},
-"first_seen": ""
 },
 {
 "src": "feinaactiva",
@@ -8171,22 +8164,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "FA92324297",
-"title": "TERAPEUTA OCUPACIONAL (SABADELL)",
-"town": "Mataró",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324297",
-"published": "2026-09-08",
-"modified": "",
-"company": "Fundació Suport",
-"salary": "",
-"text": "Les pròpies de la teràpia ocupacional en persones grans.\nExperiència: \nRequisits: \nEstudis: Terapeuta Ocupacional\nContracte laboral indefinit\nJornada parcial (12 hores - jornada setmanal)",
-"flags": [],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
 "id": "FA92324481",
 "title": "TÉCNICA/O ESTÉTICA/O",
 "town": "Mataró",
@@ -10882,24 +10859,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "FA92324213",
-"title": "ADMINISTRATIVO/A",
-"town": "Premià de Mar",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324213",
-"published": "2026-09-08",
-"modified": "",
-"company": "Empresa de serveis",
-"salary": "",
-"text": "- Emisión, registro y cotejo de facturas (clientes y proveedores).\n- Seguimiento básico de cobros y pagos.\n- Atención telefónica y gestión de correo electrónico corporativo.\n- Archivo documental y mantenimiento ordenado de expedientes y contratos.\n- Soporte en la redacción de presupuestos.\n- Coordinación gestión con asesoría externa.\nExperiència: Experiència 2 anys. Experiencia: Mínimo de 2 años en un puesto administrativo similar.. Competències / coneixements: Herramientas: Dominio del paquete Office (especialmente Excel) y familiaridad con programas de gestión contable/ERP.\nValoraremos, formación en Administración, Gestión Administrativa o equivalente.\nRequisits: Disponibilitat de vehicle, Permisos de conduir: b\nEstudis: \nContracte laboral temporal (6 mesos)\nJornada parcial (4 hores - jornada anual)",
-"flags": [
-"exp:2"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
 "id": "FA92324898",
 "title": "AYUDANTE E OFICIO / CHAPISTA PREMIÀ DE MAR (H/D)",
 "town": "Premià de Mar",
@@ -11234,64 +11193,6 @@
 "forklift": "diagnosi d avaries manteniment preventiu i reparacio de carretons elevadors electrics i diesel tant al taller com a les installacions dels clients … electromecanic a de carretons elevadors"
 },
 "first_seen": "2026-12-04 08:44"
-},
-{
-"src": "feinaactiva",
-"id": "FA92324295",
-"title": "ADMINISTRATIUS/IVES COMPTABLES",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324295",
-"published": "2026-09-08",
-"modified": "",
-"company": "CENTRE METAL.LÚRGIC",
-"salary": "",
-"text": "Tasques corresponents al departament d´administració i comptabilitat\nExperiència: Experiència 5 anys. 5 anys\nRequisits: català (parlat Superior, escrit Mitjà), espanyol (parlat Superior, escrit Mitjà)\nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"lang_level",
-"exp:5"
-],
-"why": {
-"lang_level": "catala parlat superior escrit mitja espanyol parlat superior escrit mitja"
-},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92324320",
-"title": "TALLERISTA FRANCÈS CONVERSA-SABADELL",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324320",
-"published": "2026-09-08",
-"modified": "",
-"company": "JAN BCS, S.L",
-"salary": "",
-"text": "Acompanyar i fer seguiment de les persones usuàries del taller\nExperiència: \nRequisits: \nEstudis: \nContracte laboral temporal (9 mesos)\nJornada parcial tarda (1 hores - jornada setmanal)",
-"flags": [],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92324337",
-"title": "AGENT COMERCIAL AUTOMOCIÓ 26.019",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324337",
-"published": "2026-09-08",
-"modified": "",
-"company": "CENTRE METAL.LÚRGIC",
-"salary": "",
-"text": "Venda i assessorament als clients\nExperiència: Experiència 3 anys. Coneixements en maquinària i eines per l´automoció. Competències / coneixements: Grau superior d'automoció\nRequisits: espanyol (parlat Superior, escrit Mitjà)\nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"diploma",
-"exp:3"
-],
-"why": {
-"diploma": "grau superior d automocio"
-},
-"first_seen": ""
 },
 {
 "src": "feinaactiva",
@@ -20432,6 +20333,26 @@
 },
 {
 "src": "meditempus",
+"id": "auxiliar-de-jardineria",
+"title": "Auxiliar de Jardineria",
+"town": "Martorelles",
+"town_note": "",
+"url": "https://www.meditempus.com/oferta/auxiliar-de-jardineria/",
+"published": "2026-12-04",
+"modified": "",
+"company": "",
+"salary": "",
+"text": "Auxiliar de Jardineria - Meditempus Auxiliar de Jardineria - Meditempus Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto Login Empleado Cliente Home Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto Auxiliar de Jardineria Funciones Empresa líder de mantenimiento integral precisa incorporar a su equipo 3 auxiliares de jardinería con experiencia en el cuidado y mantenimiento de jardines, zonas verdes y exteriores. El centro de trabajo se ubica en Martorelles Como auxiliar de jardinería tus responsabilidades principales son: Desbrozar y recoger los restos. Otras tareas que nos puedan delegar Requisitos Experiencia previa en trabajos de jardinería (mínimo 1 año). Manejo de desbrozadora Responsabilidad, puntualidad y capacidad de trabajo en equipo. Vehículo propio Se ofrece Contrato temporal por ETT del 9 al 23 de diciembre Jornada de 40 horas semanales de lunes a viernes Horario de 06:00 a 14:00 Salario 12.20€ brutos / hora Detalles de la oferta Publicación 04/12/2026 Fecha límite 31/12/2026 Población Martorelles Provincia Barcelona Número de vacantes 3 Inscribirme a esta oferta ¡Síguenos en LinkedIn! SOY EMPRESA BUSCO E",
+"flags": [
+"car"
+],
+"why": {
+"car": "vehiculo propio se ofrece contrato temporal por ett del 9 al 23 de diciembre jornada de 40 horas semanales de lunes a viernes horario de 06 00 a 14 00 salario 1"
+},
+"first_seen": "2026-12-08 03:45"
+},
+{
+"src": "meditempus",
 "id": "electromecanico-a-industrial",
 "title": "Electromecánico/a Industrial",
 "town": "Mollet del Vallès",
@@ -25913,29 +25834,6 @@
 },
 {
 "src": "xaloc",
-"id": "396212",
-"title": "Operari/ària instal·lació de parquet",
-"town": "Caldes d'Estrac",
-"town_note": "list town Caldes d'Estrac, location Caldes de Montbui",
-"url": "https://xaloc.diba.cat/ofertes-de-feina/396212",
-"published": "2026-10-08",
-"modified": "2026-12-03",
-"company": "",
-"salary": "",
-"text": "Empresa de Caldes requereix operari/ària d'instal·lació de parquet, per fer les tasques de col·locació, manteniment, restauració i acabat de paviments de fusta o materials derivats. S'ofereix jornada completa, treballant en horari intensiu. Possibilitats d'incorporació estable. Sou brut anual: 21.800 euros. Capacitats requerides Es valorarà experiència fent tasques similars. Carnet B imprescindible. Competències valorades per l'empresa: coneixement dels materials i eines, interpretació de plànols i, en el seu efecte, bona disposició per aprendre aquests coneixements i com aplicar-los. Orientació al client, atenció al detall, resistència física (ja que requereix passar moltes hores ajupit o fent càrrega i descàrrega) Requisits Obligatoris Permís de conduir B Molt importants Llengua Català - Nivell Experimentat C1 . Castellà - Nivell Experimentat C1 Recomanables Experiència en l'ocupació (mesos) 12 Informació d'interès Data d’incorporació 26/10/2026 Contracte Tipus Eventuals per circumstàncies de la producció Durada Durada indeterminada per obra o servei Jornada Jornada 1 Indiferent de dilluns a divendres Jornada 2 Només jornada intensiva",
-"flags": [
-"car",
-"lang_level",
-"exp:12"
-],
-"why": {
-"car": "carnet b imprescindible … orientacio al client atencio al detall resistencia fisica ja que requereix passar moltes hores ajupit o fent carrega i descarrega requisits obligatoris permis d",
-"lang_level": "nivell experimentat c1 … nivell experimentat c1 recomanables experiencia en l ocupacio mesos 12 informacio d interes data dincorporacio 26 10 2026 contracte tipus eventuals per circumst"
-},
-"first_seen": ""
-},
-{
-"src": "xaloc",
 "id": "396428",
 "title": "Comptable",
 "town": "Caldes d'Estrac",
@@ -26784,26 +26682,6 @@
 "first_seen": "2026-11-27 08:44",
 "repost_of": "xaloc:395662",
 "repost_first_seen": ""
-},
-{
-"src": "xaloc",
-"id": "396211",
-"title": "Jardiner i peó agrícola",
-"town": "Les Franqueses del Vallès",
-"town_note": "",
-"url": "https://xaloc.diba.cat/ofertes-de-feina/396211",
-"published": "2026-10-08",
-"modified": "2026-11-27",
-"company": "",
-"salary": "",
-"text": "Jardiner / Peó agrícola: Encarregat de gestionar una finca on haurà de fer el control i tractament de plagues, conreu, gestió de cultius, abonaments, reg, poda, maneig de maquinaria de jardineria, sistemes de reg... Salari entre 24.000 i 26.000 euros anuals bruts. INTERESSATS/ADES: enviar currículum a borsatreball@lesfranqueses.cat indicant número d'oferta 396211 i apuntar-se a l'oferta a través d'aquesta web. Capacitats requerides Formació agrícola o en jardineria. Parlar català i castellà. Vehicle propi per arribar al lloc de feina Informació d'interès Data d’incorporació 02/11/2026 Horari 40 hores setmanals Contracte Tipus Indefinit: ordinari Durada Indefinit Jornada Jornada 1 Indiferent de dilluns a divendres",
-"flags": [
-"car"
-],
-"why": {
-"car": "vehicle propi per arribar al lloc de feina informacio d interes data dincorporacio 02 11 2026 horari 40 hores setmanals contracte tipus indefinit"
-},
-"first_seen": ""
 },
 {
 "src": "xaloc",
@@ -28303,24 +28181,6 @@
 "salary": "",
 "text": "Manteniment de parc aquàtic en temes paleteria. Si t'interessa APUNTA'T i ENVIA el teu CV a prmd.pdb.orientacio@premiadedalt.cat Capacitats requerides Experiència, compromís amb la feina. Informació d'interès Data d’incorporació 01/12/2026 Horari a l'hivern de 8 a 16h de dl a dv, a l'estiu varia Contracte Tipus Indefinit: ordinari Durada Indefinit",
 "flags": [],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "xaloc",
-"id": "396194",
-"title": "Socorrista Aquàtic",
-"town": "Premià de Mar",
-"town_note": "",
-"url": "https://xaloc.diba.cat/ofertes-de-feina/396194",
-"published": "2026-10-08",
-"modified": "2026-12-07",
-"company": "",
-"salary": "",
-"text": "Professional amb formació i coneixements en vigilància i supervisió d'instal·lacions aquàtiques, especialment piscines i espais d'aigua. Responsable de la vigilància contínua de les instal·lacions, vetllant pel compliment de les normes de seguretat i pel bon ús dels espais aquàtics. Enviar CV actualitzat a: ocupacio@premiademar.cat, indicant el núm. d'oferta 396194. Capacitats requerides Capacitat per garantir la seguretat dels usuaris, prevenir situacions de risc i actuar davant possibles incidències o emergències. Persona atenta, responsable, dinàmica i amb capacitat de reacció, orientada al tracte amb els usuaris i al treball en equip. Requisits Obligatoris Experiència en l'ocupació (mesos) 12 Recomanables Nivell acadèmic ESO Informació d'interès Data d’incorporació 09/12/2026 Salari mensual 1350€ Horari 14:00 a 22:00 h Contracte Tipus Eventuals per circumstàncies de la producció Durada Entre 1 i 3 mesos",
-"flags": [
-"exp:12"
-],
 "why": {},
 "first_seen": ""
 },
