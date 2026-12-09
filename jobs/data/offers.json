@@ -1,47 +1,47 @@
 {
-"built": "2026-12-08 16:32 UTC",
+"built": "2026-12-09 00:57 UTC",
 "sources": {
 "xaloc": {
 "ok": true,
-"count": 156,
-"secs": 314,
-"at": "2026-12-08 16:37"
+"count": 153,
+"secs": 298,
+"at": "2026-12-09 01:02"
 },
 "feinaactiva": {
 "ok": true,
-"count": 702,
-"secs": 5,
-"at": "2026-12-08 16:37"
+"count": 686,
+"secs": 6,
+"at": "2026-12-09 01:02"
 },
 "eurofirms": {
 "ok": true,
 "count": 72,
 "secs": 1,
-"at": "2026-12-08 16:37"
+"at": "2026-12-09 01:02"
 },
 "randstad": {
 "ok": true,
-"count": 158,
-"secs": 166,
-"at": "2026-12-08 16:40"
+"count": 155,
+"secs": 182,
+"at": "2026-12-09 01:05"
 },
 "iman": {
 "ok": true,
 "count": 269,
-"secs": 48,
-"at": "2026-12-08 16:41"
+"secs": 45,
+"at": "2026-12-09 01:06"
 },
 "ras": {
 "ok": true,
 "count": 67,
-"secs": 2,
-"at": "2026-12-08 16:41"
+"secs": 6,
+"at": "2026-12-09 01:06"
 },
 "meditempus": {
 "ok": true,
 "count": 39,
 "secs": 1,
-"at": "2026-12-08 16:41"
+"at": "2026-12-09 01:06"
 }
 },
 "offers": [
@@ -4749,40 +4749,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "FA92324421",
-"title": "TÉCNICO/A DE ADMINISTRACIÓN DE PERSONAL – CONTRATO TEMPORAL",
-"town": "Granollers",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324421",
-"published": "2026-09-09",
-"modified": "",
-"company": "DLLEURE GESTIO D'EXTRAESCOLARS SLU",
-"salary": "1916-2000 €/mes",
-"text": "Gestionar la administración de personal: contratos, altas, bajas, documentación laboral y seguimiento de incidencias.\nDar soporte en la gestión de nóminas, trabajando de forma coordinada con nuestra gestoría externa.\nAtender y resolver consultas de los trabajadores y trabajadoras, ofreciendo un trato cercano y profesional.\nGestionar y realizar el seguimiento de contratos fijos discontinuos y temporales.\nAplicar y realizar el seguimiento de la legislación laboral vigente en los diferentes procesos de administración de personal.\nCoordinarte con la gestoría externa para garantizar el correcto tratamiento de las incidencias y procesos laborales.\nDar soporte en procesos básicos de selección: publicación de ofertas, cribado de candidaturas, contacto con candidatos/as y coordinación de entrevistas.\nColaborar en otras tareas y proyectos propios del área de Recursos Humanos.\nExperiència: Experiència 2 anys. Experiencia previa en administración de personal y gestión laboral.\nBuenos conocimientos de legislación laboral y capacidad para aplicarlos en la gestión diaria.\nConocimientos de nóminas y capacidad para identificar y gestionar incidencias, trabajando conjuntamente con una gestoría externa.\nExperiencia o conocimientos en la gestión de contratos fijos discontinuos y temporales.\nSe valorará experiencia o conocimientos en selección de personal.\nBuenas habilidades de comunicación y trato interpersonal, con orientación      a las personas.\nPersona organizada, autónoma, resolutiva y con atención al detalle.\nSe valorará especialmente el conocimiento del Convenio Colectivo del Sector del Lleure Educatiu i Sociocultural de Catalunya.\nRequisits: espanyol (parlat Superior, escrit Superior), català (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral temporal (12 mesos)\nJornada completa",
-"flags": [
-"exp:2"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92324445",
-"title": "DOCENTE DE PELUQUERIA",
-"town": "Granollers",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324445",
-"published": "2026-09-09",
-"modified": "",
-"company": "C.F. Estudi Imatge S.L.",
-"salary": "",
-"text": "Impartición de clases teóricas y prácticas de peluquería.\nPreparación y seguimiento de actividades formativas.\nEvaluación y seguimiento del alumnado.\nCoordinación con el equipo de formación.\nCumplimiento de la programación y documentación asociada al curso.\nExperiència: \nRequisits: \nEstudis: \nContracte laboral indefinit\nJornada parcial (5 hores - jornada diaria)",
-"flags": [],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
 "id": "FA92324616",
 "title": "OPERARIS/ÀRIES DE DEIXALLERIES (TEMPORAL)",
 "town": "Granollers",
@@ -9218,22 +9184,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "FA92324469",
-"title": "COORDINADORS/ES I MONITORS/ES JOVENTUT ESPORTIVA - MOLLET DEL VALLÈS",
-"town": "Mollet del Vallès",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324469",
-"published": "2026-09-09",
-"modified": "",
-"company": "Puntuajocs SL",
-"salary": "",
-"text": "Dinamitzar activitats esportives amb adolescents i joves.\nFer captació i contacte amb joves al carrer, instituts i entitats.\nDetectar interessos i necessitats i proposar activitats adaptades.\nCoordinar-se amb l’equip i amb agents esportius, educatius i socials del municipi.\nParticipar en el seguiment i avaluació del programa. En el cas de la persona coordinadora, també assumirà la programació, coordinació de l’equip, relació amb serveis municipals i elaboració de memòries.\nExperiència: \nRequisits: \nEstudis: Ciències de l’Activitat Física i de l’Esport (CAFE)\nContracte laboral indefinit\nJornada parcial (23 hores - jornada setmanal)",
-"flags": [],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
 "id": "FA92324825",
 "title": "OPERARIO/A DE LIMPIEZA",
 "town": "Mollet del Vallès",
@@ -11193,244 +11143,6 @@
 "forklift": "diagnosi d avaries manteniment preventiu i reparacio de carretons elevadors electrics i diesel tant al taller com a les installacions dels clients … electromecanic a de carretons elevadors"
 },
 "first_seen": "2026-12-04 08:44"
-},
-{
-"src": "feinaactiva",
-"id": "FA92324363",
-"title": "TALLERISTA PER IMPARTIR TALLER DE \"TEATRE HUMORÍSTIC\" A UN CASAL CÍVIC DE SABADELL",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324363",
-"published": "2026-09-09",
-"modified": "",
-"company": "Estudi 6 Gestió Socioeducativa",
-"salary": "",
-"text": "Les pròpies del lloc de treball\nExperiència: Experiència 3 mesos. Cal tenir experiència.. Competències / coneixements: Bona capacitat de comunicació. \nBon coneixement de la matèria que s'imparteix. \nBona capacitat d'empatia.\nRequisits: \nEstudis: \nContracte laboral indefinit\nJornada parcial matí (1 hores - jornada setmanal)",
-"flags": [
-"exp:3"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92324365",
-"title": "TALLERISTA PER IMPARTIR TALLER DE \"PODCAST: VEUS DEL BARRI\" A UN CASAL CÍVIC DE SABADELL",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324365",
-"published": "2026-09-09",
-"modified": "",
-"company": "Estudi 6 Gestió Socioeducativa",
-"salary": "",
-"text": "Les pròpies del lloc de treball\nExperiència: Experiència 3 mesos. Cal tenir experiència.. Competències / coneixements: Bona capacitat de comunicació. \nBon coneixement de la matèria que s'imparteix. \nBona capacitat d'empatia.\nRequisits: \nEstudis: \nContracte laboral indefinit\nJornada parcial tarda (1 hores - jornada setmanal)",
-"flags": [
-"exp:3"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92324369",
-"title": "TALLERISTA PER IMPARTIR TALLER D' \"APRENEM A BALLAR SALSA\" A UN CASAL CÍVIC DE SABADELL",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324369",
-"published": "2026-09-09",
-"modified": "",
-"company": "Estudi 6 Gestió Socioeducativa",
-"salary": "",
-"text": "Les pròpies del lloc de treball\nExperiència: Experiència 3 mesos. Cal tenir experiència.. Competències / coneixements: Bona capacitat de comunicació. \nBon coneixement de la matèria que s'imparteix. \nBona capacitat d'empatia.\nRequisits: \nEstudis: \nContracte laboral indefinit\nJornada parcial tarda (1 hores - jornada setmanal)",
-"flags": [
-"exp:3"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92324371",
-"title": "TALLERISTA PER IMPARTIR TALLER D' \"APRENEM DE PSICOLOGÍA: EL CERVELL AL DESCOBERT\" A UN CASAL CÍVIC DE SABADELL",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324371",
-"published": "2026-09-09",
-"modified": "",
-"company": "Estudi 6 Gestió Socioeducativa",
-"salary": "",
-"text": "Les pròpies del lloc de treball\nExperiència: Experiència 3 mesos. Cal tenir experiència.. Competències / coneixements: Bona capacitat de comunicació. \nBon coneixement de la matèria que s'imparteix. \nBona capacitat d'empatia.\nRequisits: \nEstudis: \nContracte laboral indefinit\nJornada parcial tarda (1 hores - jornada setmanal)",
-"flags": [
-"exp:3"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92324374",
-"title": "TALLERISTA PER IMPARTIR TALLER DE \"PARLEM DE LES EMOCIONS\" A UN CASAL CÍVIC DE SABADELL",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324374",
-"published": "2026-09-09",
-"modified": "",
-"company": "Estudi 6 Gestió Socioeducativa",
-"salary": "",
-"text": "Les pròpies del lloc de treball\nExperiència: Experiència 3 mesos. Cal tenir experiència.. Competències / coneixements: Bona capacitat de comunicació. \nBon coneixement de la matèria que s'imparteix. \nBona capacitat d'empatia.\nRequisits: \nEstudis: \nContracte laboral indefinit\nJornada parcial tarda (1 hores - jornada setmanal)",
-"flags": [
-"exp:3"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92324376",
-"title": "TALLERISTA PER IMPARTIR TALLER D' \"EMOCIONS I BENESTAR\" A UN CASAL CÍVIC DE SABADELL",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324376",
-"published": "2026-09-09",
-"modified": "",
-"company": "Estudi 6 Gestió Socioeducativa",
-"salary": "",
-"text": "Les pròpies del lloc de treball\nExperiència: Experiència 3 mesos. Cal tenir experiència.. Competències / coneixements: Bona capacitat de comunicació. \nBon coneixement de la matèria que s'imparteix. \nBona capacitat d'empatia.\nRequisits: \nEstudis: \nContracte laboral indefinit\nJornada parcial matí (1 hores - jornada setmanal)",
-"flags": [
-"exp:3"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92324378",
-"title": "TALLERISTA PER IMPARTIR TALLER D' \"ESPAI EMOCIONS\" A UN CASAL CÍVIC DE SABADELL",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324378",
-"published": "2026-09-09",
-"modified": "",
-"company": "Estudi 6 Gestió Socioeducativa",
-"salary": "",
-"text": "Les pròpies del lloc de treball\nExperiència: Experiència 3 mesos. Cal tenir experiència.. Competències / coneixements: Bona capacitat de comunicació. \nBon coneixement de la matèria que s'imparteix. \nBona capacitat d'empatia.\nRequisits: \nEstudis: \nContracte laboral indefinit\nJornada parcial matí (1 hores - jornada setmanal)",
-"flags": [
-"exp:3"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92324410",
-"title": "TALLERISTA PER IMPARTIR TALLER D' \"ANGLÈS BÀSIC PER A PERSONES GRANS\" A UN CASAL CÍVIC DE SABADELL",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324410",
-"published": "2026-09-09",
-"modified": "",
-"company": "Estudi 6 Gestió Socioeducativa",
-"salary": "",
-"text": "Les pròpies del lloc de treball\nExperiència: Experiència 3 mesos. Cal tenir experiència.. Competències / coneixements: Altres competències/coneixements\nBona capacitat de comunicació. \nBon coneixement de la matèria que s'imparteix. \nBona capacitat d'empatia.\nRequisits: \nEstudis: \nContracte laboral indefinit\nJornada parcial matí (1 hores - jornada setmanal)",
-"flags": [
-"english",
-"exp:3"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92324412",
-"title": "TALLERISTA PER IMPARTIR TALLER DE \"PATCHWORK\" A UN CASAL CÍVIC DE SABADELL",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324412",
-"published": "2026-09-09",
-"modified": "",
-"company": "Estudi 6 Gestió Socioeducativa",
-"salary": "",
-"text": "Les pròpies del lloc de treball\nExperiència: Experiència 3 mesos. Cal tenir experiència.. Competències / coneixements: Bona capacitat de comunicació. \nBon coneixement de la matèria que s'imparteix. \nBona capacitat d'empatia.\nRequisits: \nEstudis: \nContracte laboral indefinit\nJornada parcial matí (1 hores - jornada setmanal)",
-"flags": [
-"exp:3"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92324414",
-"title": "TALLERISTA PER IMPARTIR TALLER D' \"ESCRIPTURA CREATIVA\" A UN CASAL CÍVIC DE SABADELL",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324414",
-"published": "2026-09-09",
-"modified": "",
-"company": "Estudi 6 Gestió Socioeducativa",
-"salary": "",
-"text": "Les pròpies del lloc de treball\nExperiència: Experiència 3 mesos. Cal tenir experiència.. Competències / coneixements: Bona capacitat de comunicació. \nBon coneixement de la matèria que s'imparteix. \nBona capacitat d'empatia.\nRequisits: \nEstudis: \nContracte laboral indefinit\nJornada parcial tarda (1 hores - jornada setmanal)",
-"flags": [
-"exp:3"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92324415",
-"title": "TALLERISTA PER IMPARTIR TALLER DE \"SEVILLANES\" A UN CASAL CÍVIC DE SABADELL",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324415",
-"published": "2026-09-09",
-"modified": "",
-"company": "Estudi 6 Gestió Socioeducativa",
-"salary": "",
-"text": "Les pròpies del lloc de treball\nExperiència: Experiència 3 mesos. Cal tenir experiència.. Competències / coneixements: Bona capacitat de comunicació. \nBon coneixement de la matèria que s'imparteix. \nBona capacitat d'empatia.\nRequisits: \nEstudis: \nContracte laboral indefinit\nJornada parcial tarda (1 hores - jornada setmanal)",
-"flags": [
-"exp:3"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92324417",
-"title": "MECÀNIC/A OFICIAL 1ª",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324417",
-"published": "2026-09-09",
-"modified": "",
-"company": "CENTRE METAL.LÚRGIC",
-"salary": "2000-3000 €/mes",
-"text": "Reparació d'automòvils i furgonetes\nExperiència: Experiència 5 anys. Experiència demostrable. Competències / coneixements: Cicle Formatiu de Grau Superior en Electromecànica d´automòbils o experiencia demostrable\nRequisits: espanyol (parlat Mitjà, escrit Baix)\nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"diploma",
-"exp:5"
-],
-"why": {
-"diploma": "cicle formatiu de grau superior en electromecanica d automobils o experiencia demostrable"
-},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92324474",
-"title": "ADMINISTRATIVOS/AS COMERCIALES Y ATENCIÓN AL CLIENTE",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324474",
-"published": "2026-09-09",
-"modified": "",
-"company": "EVEREST GLOBAL, S.A.",
-"salary": "1600-2000 €/mes",
-"text": "Atención y gestión de consultas de clientes por teléfono y correo electrónico, proporcionando información y derivando solicitudes cuando sea necesario.\nSoporte administrativo al equipo comercial: preparación, envío y seguimiento de ofertas, contratos y documentación asociada.\nRegistro y actualización de datos de clientes, servicios y ofertas en los sistemas internos (ERP/CRM).\nGestión administrativa de solicitudes de servicios (altas, cambios, retiradas), en coordinación con operaciones, logística y planta.\nSeguimiento administrativo de los servicios y comunicación de incidencias o necesidades detectadas.\nOrganización y mantenimiento de la documentación comercial y administrativa.\nColaboración en la mejora de los procesos de atención al cliente y soporte comercial.\nGarantizar una comunicación fluida entre clientes, comerciales y departamentos internos.\nExperiència: Experiència 1 anys. Experiencia en sector servicios, industrial o gestión de residuos.\nExperiencia de apoyo a departamentos comerciales o licitaciones.. Competències / coneixements: Formación en administración, gestión comercial o similar (FP o experiencia equivalente).\nConocimiento de ERP o CRM.\nConocimientos básicos de facturación o documentación comercial.\nRequisits: català (parlat Superior, escrit Superior), espanyol (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"exp:1"
-],
-"why": {},
-"first_seen": ""
 },
 {
 "src": "feinaactiva",
@@ -19506,7 +19218,7 @@
 "town": "Sabadell",
 "town_note": "",
 "url": "https://empleo.imancorp.es/jobs/control-de-accesos-zona-sabadell-polinya",
-"published": "2025-12-11",
+"published": "2026-12-11",
 "modified": "",
 "company": "",
 "salary": "",
@@ -22284,26 +21996,6 @@
 },
 {
 "src": "randstad",
-"id": "3022009",
-"title": "Operario/A Químico y Frontal Les franqueses",
-"town": "Les Franqueses del Vallès",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-a-quimico-y-frontal-les-franqueses-3022009/",
-"published": "2026-11-09",
-"modified": "",
-"company": "",
-"salary": "13.4-13.4 EUR/HOUR",
-"text": "Dosificación y Pesaje: Realizar el pesaje y la dosificación de materias primas (polvos, resinas, aditivos químicos) siguiendo las fórmulas exactas de la empresa.\nCarga de Reactores/Mezcladoras: Introducir los componentes en las máquinas industriales de mezcla de forma segura.\nControl del Proceso: Vigilar los parámetros de las máquinas (temperatura, tiempo de mezclado, presión) para asegurar que el producto químico se fabrique correctamente.\nUso de la Carretilla Frontal (Toro): Transportar palets con materias primas desde el almacén hasta la zona de producción, y mover el producto terminado (sacos, bidones o botes) hacia el almacén de expedición. Requisitos del puesto: Carnet de carretilla\nExperiencia en química Formación: Educación primaria\n Conocimientos: Carretillas elevadoras\nTus beneficios: Lunes a viernes: 6 a 14h\nPosibilidad de pasar a plantilla después de 3 meses",
-"flags": [
-"forklift"
-],
-"why": {
-"forklift": "uso de la carretilla frontal toro … carnet de carretilla … carretillas elevadoras"
-},
-"first_seen": ""
-},
-{
-"src": "randstad",
 "id": "3023749",
 "title": "Operarios/a maquinista líneas envasado (sector farma veterinaria) Contrato inicial 6 meses",
 "town": "Les Franqueses del Vallès",
@@ -22646,28 +22338,6 @@
 "why": {
 "lang_level": "b2",
 "diploma": "personas con formacion universitaria o formacion profesional … ciclo formativo grado medio … fp grado medio"
-},
-"first_seen": ""
-},
-{
-"src": "randstad",
-"id": "3021828",
-"title": "Atención al Cliente banca en MARESME",
-"town": "Mataró",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/atencion-al-cliente-banca-maresme-3021828/",
-"published": "2026-11-09",
-"modified": "",
-"company": "",
-"salary": "12-13 EUR/HOUR",
-"text": "- Atención al cliente en la zona de caja y gestión de operativa básica.\n - Apoyo en la comercialización de productos y servicios financieros.\n - Resolución de incidencias y consultas administrativas.\n - Soporte operativo general al equipo de la oficina para garantizar la excelencia en el servicio. Requisitos del puesto: - Formación académica: Grado Universitario o formación superior de la rama administrativa\n- Disponibilidad: Incorporación inmediata\n- Competencias: Orientación al cliente, capacidad de aprendizaje y dotes comunicativas.\n- Imprescindible catalán C2 Formación: Grado\n Conocimientos: atencion al cliente banca\nTus beneficios: - Horario de lunes a viernes 8:00 a 15:00 y jueves por la tarde hasta las 19h.\n- Contratos temporales por sustitución de vacaciones o bajas médicas.\n- Formación: Formación especializada a cargo de la empresa antes de la incorporación (no remunerada) para garantizar tu éxito en el puesto de trabajo.\n- Proyección: Proyección profesional dentro de la entidad tras los periodos temporales.",
-"flags": [
-"lang_level",
-"diploma"
-],
-"why": {
-"lang_level": "imprescindible catalan c2 formacion",
-"diploma": "grado universitario o formacion superior de la rama administrativa"
 },
 "first_seen": ""
 },
@@ -23044,24 +22714,6 @@
 },
 {
 "src": "randstad",
-"id": "3021909",
-"title": "Auxiliar Contable",
-"town": "Parets del Vallès",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/auxiliar-contable-3021909/",
-"published": "2026-11-09",
-"modified": "",
-"company": "",
-"salary": "15.08-15.08 EUR/HOUR",
-"text": "Las funciones principales son:\n- Gestionar Proveedores y departamento de compras.\n- Gestionar reclamaciones\n- Facturación / comprobación de entradas en la plataforma\n- Gestión del departamento técnico\n- Gestionar pagos\n- Archivo\n- Atención al cliente Requisitos del puesto: - Saber Catalán y Castellano\n- Tener conocimiento o haber hecho practicas del sector de la producción.\n- Conocer la app A3ERP ( opcional )\n- Tener disponibilidad tanto de mañana como de tarde\n- Vehículo Formación: Grado\n Idiomas: Catalán\n: A1\n, Castellano\n: A1\n Conocimientos: Contabilidad\n Experiencia: 1 año\nTus beneficios: Jornada laboral de 9h a 13h y de 15h a 19h.\nAmbiente de trabajo cercano y agradable.",
-"flags": [
-"exp:1"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "randstad",
 "id": "3022156",
 "title": "Operario producción (envasado) turno rotativo",
 "town": "Parets del Vallès",
@@ -23303,6 +22955,49 @@
 },
 {
 "src": "randstad",
+"id": "2977833",
+"title": "Médico Endocrino",
+"town": "Sabadell",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/medico-endocrino-2977833/",
+"published": "2026-05-19",
+"modified": "",
+"company": "",
+"salary": "65000-80000 EUR/YEAR",
+"text": ". Actividad Ambulatoria y Consultas Externas\nEs el núcleo de la actividad diaria, enfocado en el diagnóstico, tratamiento y seguimiento a largo plazo de patologías crónicas y agudas:\nGestión de la patología tiroidea: Diagnóstico y seguimiento de hipotiroidismo, hipertiroidismo y bocio nodular, incluyendo la realización o interpretación de ecografías tiroideas y punciones (PAAF).\nControl avanzado de la Diabetes Mellitus: Manejo de Diabetes Tipo 1, Tipo 2 y gestacional. Implementación y seguimiento de nuevas tecnologías (sistemas de monitorización continua de glucosa y bombas de insulina).\nTrastornos metabólicos y de lípidos: Tratamiento de dislipemias complejas, síndrome metabólico e hipertensión de origen endocrino.\nAlteraciones del eje hipofisario y suprarrenal: Diagnóstico y manejo de adenomas hipofisarios, hipercortisolismo, insuficiencia suprarrenal, entre otros.\nEndocrinología ginecológica y reproductiva: Manejo del Síndrome de Ovario Poliquístico (SOP), hiperprolactinemia e infertilidad de causa endocrina.\n2. Área de Nutrición Clínica y Obesidad\nEl grupo hospitalario da un gran peso al abordaje integral del peso y la nutrición:\nTratamiento de la Obesidad Mórbida: Coordinación con el equipo de Cirugía Bariátrica y Digestiva para la evaluación preoperatoria y el seguimiento nutricional y metabólico postquirúrgico a largo plazo.\nSoporte Nutricional Artificial: Prescripción y seguimiento de nutrición enteral y parenteral para pacientes oncológicos, críticos o con disfagia, tanto a nivel hospitalario como domiciliario.\n3. Interconsultas Hospitalarias (Hospital de Día y Planta)\nAl ser centros con una alta actividad quirúrgica y de medicina interna, el endocrino actúa como consultor clave:\nControl glucémico del paciente ingresado: Optimización de niveles de glucosa en pacientes pre y postquirúrgicos para reducir complicaciones y tiempos de estancia hospitalaria.\nManejo de crisis endocrinas: Estabilización de descompensaciones agudas (cetoacidosis diabética, crisis tirotóxicas o insuficiencia suprarrenal aguda).\n4. Unidades Multidisciplinares y Comités Clínicos\nTrabajo en sinergia con otros especialistas del centro para ofrecer una medicina personalizada:\nComité de Tumores/Nódulos Tiroideos: Sesiones conjuntas con cirujanos generales o maxilofaciales, patólogos y radiólogos para decidir el abordaje de patología tumoral.\nUnidad de Riesgo Cardiovascular: Colaboración con Cardiología y Medicina Interna para el control estricto de pacientes de alto riesgo.\n5. Ge",
+"flags": [
+"diploma",
+"exp:3"
+],
+"why": {
+"diploma": "licenciado … licenciado"
+},
+"first_seen": "2026-12-09 00:57"
+},
+{
+"src": "randstad",
+"id": "3015919",
+"title": "Agente Comercial - Sabadell (Barcelona)",
+"town": "Sabadell",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/agente-comercial-sabadell-barcelona-3015919/",
+"published": "2026-10-19",
+"modified": "",
+"company": "",
+"salary": "",
+"text": "- Combinarás la formación con actividad comercial, participando activamente en la comercialización de productos y servicios del mundo asegurador y financiero.\n- Gestionarás tu propia cartera de clientes, identificando nuevas oportunidades.\n- Desarrollarás tu propio negocio como socio de una compañía internacional, sólida y referente en el mercado. Requisitos del puesto: - Personas con formación universitaria o formación profesional\n- Se valorará tu experiencia previa en ventas, negocio propio, o áreas relacionadas (no es imprescindible experiencia en seguros o servicios financieros).\n- Motivación para emprender y capacidad para trabajar de manera autónoma.\n- Excelentes habilidades de comunicación, puntos comerciales y visión de cliente.\n- Deseo de aprender y crecer profesionalmente.\n- Residencia en Sabadell o alrededores.\n- Alta como autónomo. Formación: Ciclo Formativo Grado Medio\n, FP Grado Medio\n Idiomas: Catalán\n: B2\n Conocimientos: Adaptación a productos comerciales\nTus beneficios: - Programa formativo:Programa formativo de 3 años utilizando tecnología avanzada y métodos innovadores para garantizar una experiencia formativa completa. Transcurridos estos 3 años, tendrás la oportunidad de especializarte en el ámbito financiero y de empresas.\n- Experiencia dual: Durante el programa, integrarás formación con actividades comerciales reales, promoviendo la venta de productos y servicios del sector asegurador y financiero, lo que permitirá aplicar y consolidar los conocimientos adquiridos.\n- Becas económicas durante los primeros 4 años para apoyar tu crecimiento profesional.\n- Sistema de comisiones basado en objetivos de producción a partir del cuarto mes, con oportunidades de extracomisiones.\n- Mentoría continua: Acompañamiento por un/a tutor/a con experiencia durante toda la formación y aprendiendo de los/as mejores con el soporte de líderes en la industria aseguradora.\n- Entorno de crecimiento: La formación recibida te permitirá adquirir las habilidades necesarias para tu propio desarrollo personal y profesional con las que podrás emprender tu propio negocio.\n- Respaldo de una compañía líder a nivel internacional",
+"flags": [
+"lang_level",
+"diploma"
+],
+"why": {
+"lang_level": "b2",
+"diploma": "personas con formacion universitaria o formacion profesional … ciclo formativo grado medio … fp grado medio"
+},
+"first_seen": "2026-12-09 00:57"
+},
+{
+"src": "randstad",
 "id": "3016955",
 "title": "Administrador-a de fincas horizontal",
 "town": "Sabadell",
@@ -23387,27 +23082,6 @@
 },
 {
 "src": "randstad",
-"id": "3021804",
-"title": "Manipulador/a sector packaging turnos rotativos",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/manipulador-a-sector-packaging-turnos-rotativos-3021804/",
-"published": "2026-11-09",
-"modified": "",
-"company": "",
-"salary": "11.65-11.65 EUR/HOUR",
-"text": "Alimentación y control de máquina\nGestión de la máquina\nRevisión y verificación de producto acabado\nEncajado\nControl de calidad Requisitos del puesto: Valorable experiencia en sector packaging demostrable y en control de maquinaria\nDisponibilidad para realizar turnos rotativos de mañana, tarde y noche\nIncorporación inmediata Formación: Ciclo Formativo Grado Medio\n Conocimientos: Alimentación de máquinas\n Experiencia: 3 años\nTus beneficios: Salario según convenio\nContrato renovable mensualmente con incorporación a plantilla posteriormente\nIncorporación inmediata\nBuen clima laboral",
-"flags": [
-"diploma",
-"exp:3"
-],
-"why": {
-"diploma": "ciclo formativo grado medio"
-},
-"first_seen": ""
-},
-{
-"src": "randstad",
 "id": "3021886",
 "title": "Médico/a Psiquiatría",
 "town": "Sabadell",
@@ -23425,24 +23099,6 @@
 "why": {
 "diploma": "licenciado en medicina con la especialidad de psiquiatria via mir o titulo debidamente homologado en espana … licenciado … licenciado"
 },
-"first_seen": ""
-},
-{
-"src": "randstad",
-"id": "3021973",
-"title": "Operario montaje electromecánica",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-montaje-electromecanica-3021973/",
-"published": "2026-11-09",
-"modified": "",
-"company": "",
-"salary": "15.87-15.87 EUR/HOUR",
-"text": "Funciones:\nEnsamblaje, montaje, conexiones, uso de herramientas, lectura de planos\nRevestimiento depósitos\nAdhesivado de piezas Requisitos del puesto: experiencia en taller y en tareas de electromecánica\nConocimientos de lectura de planos\ndisponibilidad inmediata\ninterpretación de planos\ncoche Formación: Grado\n Conocimientos: Componentes electromecánicos\n Experiencia: 1 año\nTus beneficios: Contratación por trabajo temporal mediante renovaciones mensuales con posibilidad de pasar a plantilla.\nHorario de Lunes a Viernes de 7 a 15h\nPresencial 100%\nSalario de 15.87 euros brutos hora",
-"flags": [
-"exp:1"
-],
-"why": {},
 "first_seen": ""
 },
 {
@@ -25606,22 +25262,6 @@
 },
 {
 "src": "xaloc",
-"id": "396245",
-"title": "AUXILIAR EDUCATIU",
-"town": "Badalona",
-"town_note": "",
-"url": "https://xaloc.diba.cat/ofertes-de-feina/396245",
-"published": "2026-10-09",
-"modified": "2026-11-25",
-"company": "",
-"salary": "",
-"text": "Donar suport en les activitats del programa d'intervenció. Seguiment i avaluació dels Plans d'Atenció Individual (PAI). Acompanyar les persones usuàries en activitats dins i fora del centre. Suport a les necessitats bàsiques (higiene, medicació, dinar, etc.). Participar en esdeveniments i tenir cura dels espais i recursos del centre. Aplicar el sistema de gestió i garantir la confidencialitat de la informació. Establir relacions de confiança i escolta activa amb les persones usuàries. Vetllar pel benestar emocional, la privacitat i els drets. Capacitats requerides Es valorarà: Coneixement del Model de Qualitat de Vida, PCP, suport actiu i suport conductual positiu. Formació especialitzada que aporti valor al projecte de centre. Experiència acreditada amb persones amb discapacitat intel·lectual. Valorable Formació en autisme 40h de dilluns a divendres amb descansos que estableix la llei de 9:00h a 17:00h Tasques desenvolupar Reunir informació sobre les necessitats de les persones i avaluar les seves destreses, punts forts i deficiències. Ajudar persones amb discapacitats i d'edat avançada a rebre serveis i a millorar la seva capacitat funcional en la societat. Ajudar les persones a identificar opcions i elaborar plans d'actuació, donant-los al mateix temps el suport i l'assistència necessaris. Ajudar les persones a identificar recursos de la comunitat i a accedir-hi, inclosos els relatius a assistència jurídica, mèdica i financera, habitatge, ocupació, transport, assistència en els desplaçaments, cures de dia i altres serveis. Informació d'interès Data d’incorporació 30/10/2026 Salari mensual 1310€ Horari de 9:00h a 17:00h dill-Dv. Atenció al públic Sí Esforç físic Sí Contracte Tipus Interinitat Durada Entre 1 i 3 mesos Prorrogable Sí",
-"flags": [],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "xaloc",
 "id": "396830",
 "title": "TÈCNIC/A ELECTROMECÀNIC",
 "town": "Badalona",
@@ -26860,50 +26500,6 @@
 "lang_level": "nivell independent b1 carnets especials cap de transport de mercaderies informacio d interes data dincorporacio 21 12 2026 contracte tipus eventuals per circums"
 },
 "first_seen": "2026-12-02 22:45"
-},
-{
-"src": "xaloc",
-"id": "396239",
-"title": "Supervisor/a de producció",
-"town": "Llinars del Vallès",
-"town_note": "",
-"url": "https://xaloc.diba.cat/ofertes-de-feina/396239",
-"published": "2026-10-09",
-"modified": "2026-11-20",
-"company": "",
-"salary": "",
-"text": "Supervisor/a de producció. Garantir la salut i seguretat de treballadors. Reportar desviacions. Assegurar que tots els equips segueixin els procediments. Promoure relacions de confiança i garantir el compliment de les polítiques de l'empresa. Gestió de l'estrès i dels conflictes. Promoure pràctiques 5S. Programar les vacances, gestionar registre horari i coordinar assignacions de feina. Registrar e informar incidències i resultats de producció. Jornada sencera, torns rotatius. Salari: 48.000 euros bruts anuals Capacitats requerides Experiència de 3 anys liderant equips en un entorn de producció industrial. Formació tècnica en producció mecànica. Coneixements de manufactura contínua i de SOPS. Habilitat per a la programaicó i assignació de recursos. Competència en resolució de problemes i análisi de conflictes, Lideratge. Coneixements d'informàtica a nivell d'usuari M365 i familiaritat amb eines de gestió de producció. Requisits Obligatoris Vehicle propi Sí Llengua Català . Castellà Recomanables Titulació Cicle formatiu grau superior - Fabricació mecànica - Programació de la Producció en Fabricació Mecànica Informació d'interès Data d’incorporació 02/11/2026 Contracte Tipus Indefinit: ordinari Durada Indefinit",
-"flags": [
-"car",
-"diploma"
-],
-"why": {
-"car": "requisits obligatoris vehicle propi si llengua catala",
-"diploma": "castella recomanables titulacio cicle formatiu grau superior"
-},
-"first_seen": ""
-},
-{
-"src": "xaloc",
-"id": "396242",
-"title": "Tècnic/a especialista manteniment industrial",
-"town": "Llinars del Vallès",
-"town_note": "",
-"url": "https://xaloc.diba.cat/ofertes-de-feina/396242",
-"published": "2026-10-09",
-"modified": "2026-11-20",
-"company": "",
-"salary": "",
-"text": "Tècnic/a especialista en manteniment maquinària industrial. Diagnosticar i resoldre problemes mecànics complexes. Reconstruir i mantenir equips clau del procés. Reparar components mecànics de gran tamany. Optimitzar els equips. Monitoritzar KPIS de manteniment i mètriques de rendiment. Aplicar estandars de seguretat. Jornada sencera, torns rotatius. Salari: forquilla salarial entre 30.000-40.000 euros bruts anuals enfunció de la valua i experinència Capacitats requerides Més de 4 anys d'experiencia en manteniment industrial. Formació tècnica en mecànica, mecatrònica o manteniment industrial. Familiaritat amb eines de gestió de producció. Reparació mecànica avançada. Diàgnòstic mecànic. Coneixements d'eines, de precisió i instruments de medició. Familiaritat de lubricació sistemes hidràulics, pneumàtics i motors i sistemes CMMS i indicadors KPIS. Requisits Obligatoris Permís de conduir B Vehicle propi Sí Llengua Castellà . Català Molt importants Nivell acadèmic Cicle formatiu grau mitjà Recomanables Titulació Cicle formatiu grau superior - Instal·lació i Manteniment - Mecatrònica Industrial Informació d'interès Data d’incorporació 02/11/2026 Contracte Tipus Indefinit: ordinari Durada Indefinit",
-"flags": [
-"car",
-"diploma"
-],
-"why": {
-"car": "requisits obligatoris permis de conduir b vehicle propi si llengua castella",
-"diploma": "catala molt importants nivell academic cicle formatiu grau mitja recomanables titulacio cicle formatiu grau superior"
-},
-"first_seen": ""
 },
 {
 "src": "xaloc",
