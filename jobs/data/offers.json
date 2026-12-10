@@ -1,46 +1,46 @@
 {
-"built": "2026-12-10 18:51 UTC",
+"built": "2026-12-10 20:44 UTC",
 "sources": {
 "xaloc": {
 "ok": false,
 "error": "URLError: <urlopen error timed out>",
-"at": "2026-12-10 18:53"
+"at": "2026-12-10 20:46"
 },
 "feinaactiva": {
 "ok": true,
 "count": 683,
-"secs": 8,
-"at": "2026-12-10 18:53"
+"secs": 5,
+"at": "2026-12-10 20:46"
 },
 "eurofirms": {
 "ok": true,
 "count": 76,
 "secs": 1,
-"at": "2026-12-10 18:53"
+"at": "2026-12-10 20:46"
 },
 "randstad": {
 "ok": true,
-"count": 160,
-"secs": 181,
-"at": "2026-12-10 18:56"
+"count": 161,
+"secs": 178,
+"at": "2026-12-10 20:49"
 },
 "iman": {
 "ok": true,
 "count": 276,
-"secs": 50,
-"at": "2026-12-10 18:57"
+"secs": 53,
+"at": "2026-12-10 20:50"
 },
 "ras": {
 "ok": true,
 "count": 69,
-"secs": 12,
-"at": "2026-12-10 18:57"
+"secs": 3,
+"at": "2026-12-10 20:50"
 },
 "meditempus": {
 "ok": true,
 "count": 39,
 "secs": 1,
-"at": "2026-12-10 18:57"
+"at": "2026-12-10 20:50"
 }
 },
 "offers": [
@@ -21456,6 +21456,22 @@
 "first_seen": "2026-12-10 15:24",
 "repost_of": "randstad:3027216",
 "repost_first_seen": "2026-11-30 09:52"
+},
+{
+"src": "randstad",
+"id": "3030425",
+"title": "Promotor o promotora cajas de experiencias BADALONA Navidad",
+"town": "Badalona",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/promotor-o-promotora-cajas-experiencias-badalona-navidad-3030425/",
+"published": "2026-12-10",
+"modified": "",
+"company": "",
+"salary": "9.36-10 EUR/HOUR",
+"text": "Como promotor/a en el punto de venta, tus responsabilidades principales serán:\n- Promocionar e incentivar la venta del catálogo de cofres de experiencias y cajas regalo de la marca.\n- Brindar un asesoramiento personalizado y ágil, detectando las necesidades del cliente para recomendar la mejor opción de ocio.\n- Captar la atención de los visitantes de forma proactiva, explicando el funcionamiento y ventajas del producto.\n- Garantizar el correcto posicionamiento de la marca, manteniendo el espacio asignado limpio, ordenado y con el stock adecuado.\n- Reportar la información comercial y de ventas a través de las herramientas indicadas por la firma. Requisitos del puesto: - Perfil comercial y orientado al público: Elevadas competencias de atención al cliente de alto nivel, comunicación fluida y empatía.\n- Proactividad y dinamismo: Facilidad para acercarse al cliente e incentivar la venta de forma natural.\n- Se valorará positivamente la experiencia previa en promociones, venta asistida o atención al cliente en grandes superficies.\n- Disponibilidad inmediata para incorporarse al puesto y adaptarse al horario fijado para los fines de semana. Formación: Sin estudios\n Conocimientos: Atención al cliente\nTus beneficios: -Periodo de campaña: del 17 de diciembre al 5 de enero, con contratación temporal vinculada a la campaña comercial navideña.\n-Jornada laboral: jornada completa\n-Salario: entre 9,00 ¿ y 10,00 ¿ brutos/hora.\n-Impulsa tu trayectoria comercial de la mano de un referente indiscutible en su sector.",
+"flags": [],
+"why": {},
+"first_seen": "2026-12-10 20:44"
 },
 {
 "src": "randstad",
