@@ -1,50 +1,72 @@
 {
-"built": "2026-12-10 05:14 UTC",
+"built": "2026-12-10 15:24 UTC",
 "sources": {
 "xaloc": {
-"ok": true,
-"count": 152,
-"secs": 334,
-"at": "2026-12-10 05:19"
+"ok": false,
+"error": "URLError: <urlopen error timed out>",
+"at": "2026-12-10 15:26"
 },
 "feinaactiva": {
 "ok": true,
-"count": 678,
-"secs": 8,
-"at": "2026-12-10 05:19"
+"count": 683,
+"secs": 4,
+"at": "2026-12-10 15:27"
 },
 "eurofirms": {
 "ok": true,
-"count": 74,
-"secs": 5,
-"at": "2026-12-10 05:19"
+"count": 76,
+"secs": 4,
+"at": "2026-12-10 15:27"
 },
 "randstad": {
 "ok": true,
-"count": 151,
-"secs": 183,
-"at": "2026-12-10 05:22"
+"count": 158,
+"secs": 214,
+"at": "2026-12-10 15:30"
 },
 "iman": {
 "ok": true,
-"count": 273,
-"secs": 53,
-"at": "2026-12-10 05:23"
+"count": 277,
+"secs": 57,
+"at": "2026-12-10 15:31"
 },
 "ras": {
 "ok": true,
-"count": 68,
-"secs": 4,
-"at": "2026-12-10 05:23"
+"count": 69,
+"secs": 13,
+"at": "2026-12-10 15:31"
 },
 "meditempus": {
 "ok": true,
 "count": 39,
 "secs": 1,
-"at": "2026-12-10 05:23"
+"at": "2026-12-10 15:31"
 }
 },
 "offers": [
+{
+"src": "eurofirms",
+"id": "062-017234",
+"title": "Empleo de Ayudante de Camarero/a, Argentona",
+"town": "Argentona",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/argentona/ayudante-de-camarero-a-062-017234",
+"published": "",
+"modified": "",
+"company": "",
+"salary": "",
+"text": "Oferta de Empleo de Ayudante de Camarero/a - 03/11/2026\n Volver a la página principal\n Volver a inicio\n Idioma\n Español\n Català\n Login empresas\n Login candidatos\n Contacta\n Accede\n Login empresas\n Login candidatos\n Contacta\n Área privada\n Perfil\n Configuración\n Cerrar sesión\n ES\n Català\n Volver a ofertas\n Volver\n Ayudante de Camarero/a\n Argentona, Barcelona\n Empleo de Ayudante de Camarero/a, Argentona\n Fecha de publicación:\n 03/11/2026\n Horario:\n Jornada completa de 8 horas diarias entre martes y martes en turno tarde en horario entre 15:00h y 23:00h con los descansos establecidos por ley.\n Vacantes:\n4\n Salario:\n de 11,9€ a 13,9€ Bruto/hora\n Población:\n Argentona\n Iniciar sesión para inscribirte\n Comparte esta oferta\n Descripción de la oferta de empleo de Ayudante de camarero/a en Argentona\n 🍽️ ¡Buscamos Camareros/as para Evento en Argentona! 🎉\n¿Tienes experiencia en eventos y te gusta el trato con las personas? ¡Esta es tu oportunidad para trabajar en un evento puntual el próximo martes 10 de noviembre!\n📍 Ubicación: Argentona\n🕒 Horario: De 15:00h a 23:00h aproximadamente (la hora de salida puede variar según las necesidades del evento)\n⏳ Jornada: Entre 8 y 9 horas\n ✅ Montaje y preparación del espacio: colocación de mesas, sillas, barras y preparación del buffet.\n✅ Servicio de bebidas en barra y atención a los asistentes.\n✅ Servicio de aperitivos y comida, realizando rondas entre los asistentes.\n✅ Recogida y acondicionamiento del espacio al finalizar el evento.\n Función:\n Ayudante de camarero/a\n Requisitos:\n ✔ Experiencia previa como camarero/a en eventos, caterings o celebraciones.\n✔ Persona amable, resolutiva y con orientación al cliente.\n✔ Buena presencia y actitud profesional.\n✔ Vehículo propio para desplazarse hasta Argentona.\n Formación:\n - ESO finalizada.\n- Estudios relacionados con hostelería.\n Idiomas:\n Castellano: Alto\nCatalán: Alto\nInglés: Valorable\n Iniciar sesión para inscribirte\n 28\n inscritos\n Otras ofertas de empleo de Ayudante de camarero/a en Barcelona",
+"flags": [
+"car",
+"kitchen_meat_alcohol",
+"english"
+],
+"why": {
+"car": "vehiculo propio para desplazarse hasta argentona",
+"kitchen_meat_alcohol": "empleo de ayudante de camarero a argentona … oferta de empleo de ayudante de camarero a … ayudante de camarero a"
+},
+"first_seen": "2026-11-21"
+},
 {
 "src": "eurofirms",
 "id": "062-017361",
@@ -76,22 +98,6 @@
 "flags": [],
 "why": {},
 "first_seen": "2026-12-01 17:25"
-},
-{
-"src": "eurofirms",
-"id": "024-007841",
-"title": "Empleo de Manipulador/a Textil (Campaña Navidad), Badalona",
-"town": "Badalona",
-"town_note": "",
-"url": "https://jobs.eurofirms.com/es/es/badalona/manipulador-a-textil--campana-navidad--024-007841",
-"published": "",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "Oferta de Empleo de Manipulador/a Textil (Campaña Navidad) - 10/11/2026\n Volver a la página principal\n Volver a inicio\n Idioma\n Español\n Català\n Login empresas\n Login candidatos\n Contacta\n Accede\n Login empresas\n Login candidatos\n Contacta\n Área privada\n Perfil\n Configuración\n Cerrar sesión\n ES\n Català\n Volver a ofertas\n Volver\n Manipulador/a Textil (Campaña Navidad)\n Badalona, Barcelona\n Empleo de Manipulador/a Textil (Campaña Navidad), Badalona\n Fecha de publicación:\n 10/11/2026\n Horario:\n Jornada completa de 40 horas semanales entre lunes y domingo en turno rotativo de mañana, tarde y noches con los descansos establecidos por ley.\n Vacantes:\n10\n Salario:\n de 1.600€ a 1.700€ Bruto/mes\n Población:\n Badalona\n Iniciar sesión para inscribirte\n Comparte esta oferta\n Descripción de la oferta de empleo de Manipulador/a en Badalona\n Para importante empresa de la zona de Badalona para Campaña de Navidad precisamos incorporar a Manipulador/a parea realizar las tareas de:\n - Preparación de pedidos de prendas\n- Etiquetado y doblado de camisetas\n- Embalaje y transporte.\n- Entre otras tareas propias del puesto de trabajo.\n Función:\n Manipulador/a\n Requisitos:\n - Experiencia mínima un año en puesto igual o similar al ofertado\n- Buscamos a una persona responsable, activa, dinámica y polivalente.\n- Valorable residencia cercana al puesto de trabajo.\n Formación:\n - ESO.\n Idiomas:\n - Castellano hablado y escrito.\n Iniciar sesión para inscribirte\n 222\n inscritos\n Otras ofertas de empleo de Manipulador/a en Barcelona\n Empleo de Manipulador/a en L'hospitalet De Llobregat, Barcelona\n L'hospitalet De Llobregat, Barcelona\n Salario 25.000€ Bruto/año\n 19/11/2026\n Empleo de Manipulador/a en Montornès Del Vallès, Barcelona\n Montornès Del Vallès, Barcelona\n Salario de 11,25€ a 12,75€ Bruto/hora\n 17/11/2026\n Empleo de Manipulador/a en Mataró, Barcelona\n Mataró, Barcelona\n Salario 11,6€ Bruto/hora\n 17/11/2026\n Emp",
-"flags": [],
-"why": {},
-"first_seen": "2026-11-21"
 },
 {
 "src": "eurofirms",
@@ -450,6 +456,26 @@
 "flags": [],
 "why": {},
 "first_seen": ""
+},
+{
+"src": "eurofirms",
+"id": "062-017236",
+"title": "Empleo de Preparador/a de pedidos, Llinars Del Vallès",
+"town": "Llinars del Vallès",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/llinars-del-valles/preparador-a-de-pedidos-062-017236",
+"published": "",
+"modified": "",
+"company": "",
+"salary": "",
+"text": "Oferta de Empleo de Preparador/a de pedidos - 10/11/2026\n Volver a la página principal\n Volver a inicio\n Idioma\n Español\n Català\n Login empresas\n Login candidatos\n Contacta\n Accede\n Login empresas\n Login candidatos\n Contacta\n Área privada\n Perfil\n Configuración\n Cerrar sesión\n ES\n Català\n Volver a ofertas\n Volver\n Preparador/a de pedidos\n Llinars Del Vallès, Barcelona\n Empleo de Preparador/a de pedidos, Llinars Del Vallès\n Fecha de publicación:\n 10/11/2026\n Horario:\n Jornada completa de 40 horas semanales entre lunes y viernes en turno mañana en horario entre 07:00h y 15:00h con los descansos establecidos por ley.\n Vacantes:\n1\n Salario:\n 9,61€ Bruto/hora\n Población:\n Llinars Del Vallès\n Iniciar sesión para inscribirte\n Comparte esta oferta\n Descripción de la oferta de empleo de Preparador/a de pedidos en Llinars Del Vallès\n 👕 PREPARADOR/A DE PEDIDOS - SECTOR TEXTIL\n📍 Llinars del Vallès\nImportante empresa del sector textil busca incorporar Preparadores/as de Pedidos para su almacén logístico.\n- Se ofrece servicio de autobús para llegar a la empresa.\n - Preparación de pedidos (picking).\n- Uso de PDA para la gestión y validación de pedidos.\n- Preparación y acondicionamiento de palés.\n- Ubicación y movimiento de mercancía con carretilla manual.\n- Control y organización del almacén.\n- Verificación de referencias y productos.\n- Entre otras tareas propias del puesto de trabajo.\n Función:\n Preparador/a de pedidos\n Requisitos:\n ✔Experiencia previa en preparación de pedidos.\n✔ Imprescindible experiencia en el uso de PDA.\n✔ Experiencia en la preparación y manejo de palés.\n✔ Persona activa, ágil y acostumbrada a trabajar con objetivos.\n✔ Perfil polivalente y con capacidad para realizar diferentes tareas dentro del almacén.\n✔ Valorable experiencia previa en entornos del sector textil.\n Formación:\n - ESO finalizada\n Idiomas:\n Castellano: Alto\nCatalán: Medio\n Iniciar sesión para inscribirte\n 149\n inscritos\n Otras ofertas de empleo de Preparador/a de pedidos en Barcelona",
+"flags": [
+"forklift"
+],
+"why": {
+"forklift": "ubicacion y movimiento de mercancia con carretilla manual"
+},
+"first_seen": "2026-11-21"
 },
 {
 "src": "eurofirms",
@@ -1250,6 +1276,22 @@
 },
 {
 "src": "eurofirms",
+"id": "500-000475",
+"title": "Agente servicio atención al cliente",
+"town": "Sabadell",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/sabadell/agente-servicio-atencion-al-cliente-500-000475",
+"published": "2026-12-10",
+"modified": "",
+"company": "",
+"salary": "18600 EUR/YEAR",
+"text": "Para importante empresa del sector energético, de la zona de Sabadell necesitamos incorporar un/a asesor/a comercial y atención al cliente para realizar las tareas siguientes:\n Atención presencial al cliente en oficina comercial.\n Gestión de reclamaciones, facturación, bonos sociales e incidencias.\n Venta cruzada de productos energéticos, servicios y telefonía.\n Comercialización de equipos de climatización y calefacción.\n Captación de colaboradores externos (llamadas, mailing, visitas, etc.).\n Entre otras tareas propias del puesto de trabajo.",
+"flags": [],
+"why": {},
+"first_seen": "2026-12-10 15:24"
+},
+{
+"src": "eurofirms",
 "id": "062-017317",
 "title": "Conductor/a",
 "town": "Teià",
@@ -1926,6 +1968,29 @@
 ],
 "why": {},
 "first_seen": "2026-12-09 12:47"
+},
+{
+"src": "feinaactiva",
+"id": "09202634470",
+"title": "3 LLOCS DE TREBALL DE SOLDADOR/A TIG",
+"town": "Badalona",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/09202634470",
+"published": "2026-12-10",
+"modified": "",
+"company": "Oficina de Treball del SOC",
+"salary": "2400-2900 €/mes",
+"text": "Realitzar treballs de soldadura TIG en canonades, estructures i components metàl·lics, així com tasques de muntatge i instal·lació de canonades industrials i treballs de caldereria. Utilitzar les eines, els equips i la maquinària específics de soldadura, caldereria i canonades, incloent-hi, quan sigui necessari, carretons elevadors i ponts grua.\nExperiència: Experiència 48 mesos. Experiència professional en treballs de soldadura TIG i muntatge de canonades. Disposar de formació en prevenció de riscos laborals, Imprescindible 20h de metal·lúrgia i carnet de conduir. \nEs requereix disponibilitat per viatjar per tot el territori espanyol. Es valorarà disposar de formació específica en l'ús de carretons elevadors,ponts grua i altres equips de treball.. Competències / coneixements: Es busca una persona responsable, seriosa, compromesa i amb capacitat per treballar en equip.\nRequisits: Disponibilitat per viatjar, Permisos de conduir: b\nEstudis: \nContracte laboral indefinit\nJornada completa",
+"flags": [
+"forklift",
+"car",
+"exp:48"
+],
+"why": {
+"forklift": "utilitzar les eines els equips i la maquinaria especifics de soldadura caldereria i canonades incloent hi quan sigui necessari carretons elevadors i ponts grua … es valorara disposar de formacio especifica en l us de carretons elevadors ponts grua i altres equips de treball",
+"car": "disposar de formacio en prevencio de riscos laborals imprescindible 20h de metallurgia i carnet de conduir"
+},
+"first_seen": "2026-12-10 15:24"
 },
 {
 "src": "feinaactiva",
@@ -3212,26 +3277,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "FA92329857",
-"title": "EDUCADOR/A SOCIAL",
-"town": "Badalona",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329857",
-"published": "2026-11-30",
-"modified": "",
-"company": "EMA GESTION DE DEPENDENCIA SL",
-"salary": "850-850 €/mes",
-"text": "Planificar ejecutar y registrar actividades realizadas con personas de tercera edad en centro de día.\nExperiència: Experiència 1 anys. Experencia en realización de actividades diriguidas a la tercera edad.\nRequisits: \nEstudis: \nContracte laboral temporal (6 mesos)\nJornada parcial matí (4 hores - jornada diaria)",
-"flags": [
-"exp:1"
-],
-"why": {},
-"first_seen": "2026-11-30 08:44",
-"repost_of": "feinaactiva:FA92324480",
-"repost_first_seen": ""
-},
-{
-"src": "feinaactiva",
 "id": "FA92330133",
 "title": "MOSSO/A DE MAGATZEM",
 "town": "Badalona",
@@ -3362,6 +3407,68 @@
 ],
 "why": {},
 "first_seen": "2026-12-09 12:47"
+},
+{
+"src": "feinaactiva",
+"id": "FA92330397",
+"title": "AUXILIAR ADMINISTRATIVO/A CONTABILIDAD",
+"town": "Badalona",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330397",
+"published": "2026-12-10",
+"modified": "",
+"company": "ASESORIA",
+"salary": "1529-1600 €/mes",
+"text": "Funciones propias del lugar de trabajo.\nExperiència: Experiència 1 anys. Se valorará experiencia previa en tareas administrativas y contables, preferiblemente en asesorías, gestorías o departamentos de contabilidad de empresas.\nConocimientos de registro de facturas y gestión documental.\nSe valorará el manejo de programas de contabilidad, especialmente A3ECO.\nNo obstante, se tendrán en cuenta candidaturas sin experiencia previa que dispongan de formación en administración y finanzas, conocimientos contables y motivación para aprender y desarrollarse profesionalmente.. Competències / coneixements: Buscamos una persona organizada, responsable, proactiva, con conocimientos básicos de contabilidad, facilidad para trabajar con herramientas digitales y ganas de aprender y desarrollarse profesionalmente.\nRequisits: català (parlat Superior, escrit Superior), espanyol (parlat Superior, escrit Superior), anglès (parlat Mitjà, escrit Mitjà)\nEstudis: \nContracte laboral indefinit\nJornada completa",
+"flags": [
+"english",
+"exp:1"
+],
+"why": {},
+"first_seen": "2026-12-10 15:24"
+},
+{
+"src": "feinaactiva",
+"id": "FA92330463",
+"title": "ADMINISTRATIU/IVA ADMISSIONS",
+"town": "Badalona",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330463",
+"published": "2026-12-10",
+"modified": "",
+"company": "Fundació Institut Guttmann",
+"salary": "1400-1600 €/mes",
+"text": "Atenció a l’usuari/ària.\nGestionar agenda de visites i fer seguiment.\nGestionar admissions dels i les usuaris/àries:\nAcollides.\nManteniment de les bases de dades.\nDigitalització d’informes.\nEtc.\nAltres.\nExperiència: Experiència 2 anys. Es valorarà experiència professional al departament d'admissions/atenció a l' usuari dins l'àmbit sanitari.. Competències / coneixements: Estudis reglats de Grau mig o Grau superior administratiu (o similar).\nRequisits: espanyol (parlat Superior, escrit Superior), català (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral indefinit\nJornada completa",
+"flags": [
+"diploma",
+"exp:2"
+],
+"why": {
+"diploma": "estudis reglats de grau mig o grau superior administratiu o similar"
+},
+"first_seen": "2026-12-10 15:24"
+},
+{
+"src": "feinaactiva",
+"id": "FA92330464",
+"title": "TÈCNIC /CA DE COMPRES I LOGISTICA",
+"town": "Badalona",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330464",
+"published": "2026-12-10",
+"modified": "",
+"company": "Fundació Institut Guttmann",
+"salary": "1500-1800 €/mes",
+"text": "Gestió de compres i proveïdors: Tramitar sol·licituds de compra, gestionar comandes, negociar amb proveïdors i fer el seguiment dels terminis de lliurament i possibles incidències.\nGestió de magatzem i logística: Controlar els estocs, supervisar el sistema Kanban, gestionar la recepció de mercaderies i coordinar la distribució de materials a les diferents unitats i serveis.\nGestió administrativa: Mantenir actualitzat el catàleg de materials, gestionar la documentació de compres i elaborar indicadors i informes de seguiment.\nMillora contínua: Participar en projectes d'optimització dels processos de compres, aprovisionament i logística interna.\nCoordinació transversal: Col·laborar amb els diferents departaments per garantir una gestió eficient dels recursos i donar resposta a les necessitats de cada servei.\nExperiència: Experiència 3 anys. Experiència: Mínim 2 anys d'experiència en gestió de compres, logística o aprovisionament.. Competències / coneixements: Formació: CFGS en Administració i Finances, Comerç Internacional, Logística i Transport o titulació equivalent.\nRequisits: espanyol (parlat Superior, escrit Superior), català (parlat Superior, escrit Superior), anglès (parlat Mitjà, escrit Mitjà)\nEstudis: \nContracte laboral indefinit\nJornada completa",
+"flags": [
+"diploma",
+"english",
+"exp:3"
+],
+"why": {
+"diploma": "cfgs en administracio i finances comerc internacional logistica i transport o titulacio equivalent"
+},
+"first_seen": "2026-12-10 15:24"
 },
 {
 "src": "feinaactiva",
@@ -4349,6 +4456,48 @@
 ],
 "why": {},
 "first_seen": "2026-12-04 22:09"
+},
+{
+"src": "feinaactiva",
+"id": "FA92330418",
+"title": "OPERARIO/A DE PRODUCCIÓN CON PROYECCIÓN A MAQUINISTA",
+"town": "Cardedeu",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330418",
+"published": "2026-12-10",
+"modified": "",
+"company": "Empresa sector industrial",
+"salary": "2250-2750 €/mes",
+"text": "Funciones\n- Preparar y abastecer la línea con los materiales necesarios y dar apoyo en las tareas de fabricación.\n- Realizar controles de calidad, registrar los datos de producción y comunicar las incidencias.\n- Mantener el orden y la limpieza del puesto de trabajo y seguir los procedimientos de calidad y seguridad.\n- Apoyar al maquinista en la puesta en marcha y la parada de los equipos, los cambios de formato y los ajustes básicos.\n- Con la formación en el puesto, asumir progresivamente el manejo de la maquinaria, el control de los parámetros de producción y la resolución de incidencias básicas.\nExperiència: Experiència 1 anys. Se valorará la experiencia en líneas de producción, especialmente en puestas en marcha, ajustes de maquinaria o cambios de formato.. Competències / coneixements: Perfil que buscamos\n- Interés por la producción industrial y por aprender a manejar maquinaria.\n- Capacidad para seguir instrucciones, trabajar en equipo y detectar y comunicar incidencias.\n- Se valorará la formación profesional en fabricación mecánica, mantenimiento industrial o electromecánica. Para los perfiles júnior, esta formación es opcional.\nRequisits: Disponibilitat de vehicle, Permisos de conduir: b. espanyol (parlat Mitjà, escrit Mitjà)\nEstudis: \nContracte laboral indefinit\nJornada completa",
+"flags": [
+"diploma?",
+"exp:1"
+],
+"why": {
+"diploma": "se valorara la formacion profesional en fabricacion mecanica mantenimiento industrial o electromecanica"
+},
+"first_seen": "2026-12-10 15:24"
+},
+{
+"src": "feinaactiva",
+"id": "FA92330474",
+"title": "CUINER/A D'ESCOLA A CARDEDEU (39H/SETMANALS INDEFINIT)",
+"town": "Cardedeu",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330474",
+"published": "2026-12-10",
+"modified": "",
+"company": "FUNDACIO PERE TARRES",
+"salary": "1300-1400 €/mes",
+"text": "Responsabilitats Principals:\nPreparació d'ingredients i elaboració dels menús diaris.\nManteniment de la neteja i l'ordre a la cuina.\nCol·laboració en la gestió de l'inventari i l'emmagatzematge d'aliments.\nCompliment de les normes de seguretat alimentària i higiene.\nExperiència: Experiència 2 anys. Experiència prèvia en cuina, preferentment en col·lectivitats o escoles.\nCapacitat de treballar en equip i en un entorn dinàmic.\nPersona organitzada, responsable i amb iniciativa.\nCompromís amb la salut i benestar dels infants.\nRequisits: català (parlat Superior, escrit Superior), espanyol (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral indefinit\nJornada completa",
+"flags": [
+"kitchen_meat_alcohol",
+"exp:2"
+],
+"why": {
+"kitchen_meat_alcohol": "cuiner a d escola a cardedeu 39h setmanals indefinit … manteniment de la neteja i l ordre a la cuina … experiencia previa en cuina preferentment en collectivitats o escoles"
+},
+"first_seen": "2026-12-10 15:24"
 },
 {
 "src": "feinaactiva",
@@ -6356,29 +6505,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "FA92329896",
-"title": "TÉCNICO/A DE MANTENIMIENTO INDUSTRIAL – TARDE FIJA",
-"town": "Les Franqueses del Vallès",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329896",
-"published": "2026-11-30",
-"modified": "",
-"company": "Empresa de mantenimiento y reparación",
-"salary": "2300-2500 €/mes",
-"text": "Detalle de las funciones del puesto de trabajo\nMantenimiento en instalaciones farmacéuticas – Les Franqueses del Vallès\nRealizar mantenimiento preventivo y general de las instalaciones industriales.\nRevisar, mantener y reparar armarios y cuadros eléctricos.\nDiagnosticar y solucionar incidencias eléctricas en las instalaciones.\nRealizar mantenimiento y supervisión de sistemas de climatización industrial (HVAC).\nControlar y verificar las condiciones de presión de las instalaciones y salas blancas.\nRevisar los sistemas de presión positiva y el correcto funcionamiento de las instalaciones técnicas.\nRealizar inspecciones periódicas y detectar posibles anomalías.\nEjecutar pequeñas reparaciones, ajustes y sustituciones de componentes.\nGarantizar el correcto estado de conservación y funcionamiento de las instalaciones.\nMantenimiento en otros centros industriales – Vallès Oriental\nRealizar tareas de mantenimiento preventivo y correctivo de instalaciones industriales.\nColaborar en intervenciones de mantenimiento eléctrico y electromecánico.\nRevisar cuadros eléctricos, motores, sensores y otros componentes industriales.\nDar soporte al equipo técnico en la resolución de incidencias.\nParticipar en tareas de conservación y mantenimiento de instalaciones logísticas automatizadas.\nRegistrar las intervenciones realizadas y cumplir los procedimientos de seguridad establecidos.\nExperiència: Experiència 2 anys. Experiencia mínima de 2 años en mantenimiento de instalaciones industriales. Experiencia en revisión, mantenimiento y reparación de cuadros y armarios eléctricos. Experiencia en mantenimiento preventivo y diagnóstico de incidencias. Valorable experiencia en instalaciones farmacéuticas, salas blancas y sistemas de control de presión. Valorable experiencia en mantenimiento electromecánico o instalaciones logísticas automatizadas.\nCompetencias / conocimientos: CFGM o CFGS en Electricidad, Mantenimiento Industrial, Electromecánica, Climatización o similar. Conocimientos sólidos de electricidad industrial. Conocimientos de climatización industrial y sistemas HVAC. Capacidad para trabajar de manera autónoma y adaptarse a diferentes centros.\nDisponibilidad de vehículo\nRequisits: Disponibilitat de vehicle, Permisos de conduir: b\nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"diploma",
-"exp:2"
-],
-"why": {
-"diploma": "cfgm o cfgs en electricidad mantenimiento industrial electromecanica climatizacion o similar"
-},
-"first_seen": "2026-11-30 14:20",
-"repost_of": "feinaactiva:FA92329364",
-"repost_first_seen": "2026-11-23 08:37"
-},
-{
-"src": "feinaactiva",
 "id": "FA92330380",
 "title": "ADMINISTRATIVO/A CONTABLE - LES FRANQUESES DEL VALLÈS",
 "town": "Les Franqueses del Vallès",
@@ -6670,6 +6796,24 @@
 ],
 "why": {},
 "first_seen": "2026-12-04 22:09"
+},
+{
+"src": "feinaactiva",
+"id": "FA92330408",
+"title": "PERSONAL DE PRODUCCIÓ (H/D)",
+"town": "Llinars del Vallès",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330408",
+"published": "2026-12-10",
+"modified": "",
+"company": "Empresa Indústria de materials de construcció.",
+"salary": "1900-1900 €/mes",
+"text": "Preparar els materials necessaris per al procés productiu.\nDur a terme tasques de manipulació i acabat del producte.\nEfectuar controls visuals i verificacions de qualitat.\nComunicar les incidències o anomalies detectades durant el procés productiu.\nAprendre el funcionament de les màquines i els equips assignats (canvis de format, ajustos i reglatges).\nExperiència: Experiència 2 anys. Es valorarà l’experiència prèvia en entorns industrials o productius.. Competències / coneixements: Es valorarà disposar de carnets professionals.\nBusquem un perfil polivalent, amb aptituds tècniques i capacitat d’aprenentatge.\nRequisits: Disponibilitat de vehicle, Permisos de conduir: b\nEstudis: \nContracte laboral indefinit\nJornada completa",
+"flags": [
+"exp:2"
+],
+"why": {},
+"first_seen": "2026-12-10 15:24"
 },
 {
 "src": "feinaactiva",
@@ -6997,26 +7141,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "FA92329366",
-"title": "TÉCNICO/A DE SALA DE CONTROL – 16H SEMANALES",
-"town": "Lliçà d'Amunt",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329366",
-"published": "2026-11-23",
-"modified": "",
-"company": "EMPRESA MANTENIMENT",
-"salary": "900-1000 €/mes",
-"text": "-Supervisar y monitorizar instalaciones automatizadas mediante sistemas SCADA.\n-Controlar el funcionamiento de los equipos y detectar posibles anomalías.\n-Identificar, analizar y gestionar alarmas e incidencias técnicas.\n-Coordinar la resolución de incidencias con los equipos de mantenimiento.\n-Registrar y realizar el seguimiento de intervenciones mediante herramientas GMAO y ERP.\n-Analizar datos operativos y realizar el seguimiento de indicadores KPI.\n-Elaborar informes y reportes mediante Excel y otras herramientas informáticas.\n-Colaborar en la mejora continua de los procesos y sistemas automatizados.\n-Garantizar el cumplimiento de los procedimientos de seguridad y calidad.\nExperiència: Experiència 1 anys.  Experiencia 1 años. Experiencia previa en salas de control, instalaciones automatizadas o entornos industriales y logísticos.. Competències / coneixements: -Conocimientos de sistemas SCADA/HMI, GMAO y ERP. \n-Buen manejo de Excel y herramientas informáticas. \n-Capacidad para interpretar información técnica y gestionar incidencias.\nRequisits: Disponibilitat de vehicle\nEstudis: \nContracte laboral indefinit\nJornada parcial (16 hores - jornada setmanal)",
-"flags": [
-"exp:1"
-],
-"why": {},
-"first_seen": "2026-11-23 08:37",
-"repost_of": "feinaactiva:FA92328953",
-"repost_first_seen": ""
-},
-{
-"src": "feinaactiva",
 "id": "FA92329713",
 "title": "XÒFERS GESTIÓ DE RESIDUS AMB CARNET C",
 "town": "Lliçà d'Amunt",
@@ -7061,50 +7185,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "FA92329890",
-"title": "ELECTROMECÁNICOS/AS INDUSTRIALES – TURNO FIJO DE NOCHE | LLIÇÀ D'AMUNT",
-"town": "Lliçà d'Amunt",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329890",
-"published": "2026-11-30",
-"modified": "",
-"company": "EMPRESA MANTENIMENT",
-"salary": "2400-2700 €/mes",
-"text": "-Realizar mantenimiento preventivo, correctivo y predictivo de maquinaria e instalaciones automatizadas.\n-Diagnosticar y reparar averías eléctricas, mecánicas, neumáticas e hidráulicas.\n-Intervenir en transportadores, motores, reductores, sensores, fotocélulas, variadores de frecuencia y cuadros eléctricos.\n-Realizar mantenimiento de sistemas automatizados como transelevadores, sorters y sistemas de transporte interno.\n-Interpretar planos eléctricos y mecánicos para localizar y solucionar incidencias.\n-Registrar intervenciones y actuaciones de mantenimiento mediante herramientas GMAO.\n-Colaborar con el equipo técnico para garantizar la continuidad operativa de las instalaciones.\nExperiència: Experiència 2 anys. Experiencia mínima de 2 años en mantenimiento industrial o electromecánica. \nValorable experiencia en almacenes automatizados, centros logísticos o instalaciones industriales.. Competències / coneixements: -Conocimientos de electricidad industrial, mecánica, neumática y diagnóstico de averías. \n-Valorable formación de CFGM o CFGS en Mantenimiento Electromecánico, Mecatrónica Industrial, Electricidad o similar.\nRequisits: Disponibilitat de vehicle, Permisos de conduir: b\nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"diploma?",
-"exp:2"
-],
-"why": {
-"diploma": "valorable formacion de cfgm o cfgs en mantenimiento electromecanico mecatronica industrial electricidad o similar"
-},
-"first_seen": "2026-11-30 14:20",
-"repost_of": "feinaactiva:FA92329371",
-"repost_first_seen": "2026-11-23 08:37"
-},
-{
-"src": "feinaactiva",
-"id": "FA92329892",
-"title": "ELECTROMECÁNICO/A INDUSTRIAL – TURNO FIJO DE TARDE | LLIÇÀ D'AMUNT",
-"town": "Lliçà d'Amunt",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329892",
-"published": "2026-11-30",
-"modified": "",
-"company": "Empresa de mantenimiento y reparación",
-"salary": "2300-2500 €/mes",
-"text": "-Ejecutar tareas de mantenimiento preventivo, correctivo y predictivo de los equipos industriales.\n-Diagnosticar y solucionar averías eléctricas, mecánicas, neumáticas e hidráulicas.\n-Realizar intervenciones en motores eléctricos, reductores, sensores, fotocélulas, electroválvulas y variadores.\n-Mantener y reparar sistemas de transporte automatizado, conveyors, transelevadores y shuttles.\n-Revisar cuadros eléctricos, conexiones y componentes electromecánicos.\n-Interpretar esquemas eléctricos y documentación técnica.\n-Registrar los trabajos realizados en el sistema de gestión de mantenimiento (GMAO).\n-Colaborar con el equipo de mantenimiento para minimizar paradas y mejorar el rendimiento de las instalaciones.\nExperiència: Experiència 2 anys. Experiencia mínima de 2 años en mantenimiento industrial, electromecánica o mantenimiento de maquinaria automatizada. \nValorable experiencia en centros logísticos automatizados o entornos de Industria 4.0.\n -Conocimientos de electricidad industrial y mecánica. \n-Valorable formación profesional en Mecatrónica Industrial, Mantenimiento Electromecánico o similar. \n-Capacidad de diagnóstico de averías y resolución de incidencias.\nDisponibilidad de vehículo\nRequisits: Disponibilitat de vehicle, Permisos de conduir: b\nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"diploma?",
-"exp:2"
-],
-"why": {
-"diploma": "valorable formacion profesional en mecatronica industrial mantenimiento electromecanico o similar"
-},
-"first_seen": "2026-11-30 14:20"
-},
-{
-"src": "feinaactiva",
 "id": "FA92329990",
 "title": "DIRECTOR/A DEL PROGRAMA ESCOLTA JOVE A LLIÇÀ D'AMUNT",
 "town": "Lliçà d'Amunt",
@@ -7144,6 +7224,29 @@
 "car": "valorable carnet de conduir i cotxe o vehicle per arribar al lloc de feina"
 },
 "first_seen": "2026-12-02 08:44"
+},
+{
+"src": "feinaactiva",
+"id": "FA92330478",
+"title": "TÉCNICO/A DE MANTENIMIENTO DE INSTALACIONES – ELECTRICIDAD, CLIMATIZACIÓN Y FONTANERÍA",
+"town": "Lliçà d'Amunt",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330478",
+"published": "2026-12-10",
+"modified": "",
+"company": "Mimmng Mantenimiento Sl.",
+"salary": "2300-2707 €/mes",
+"text": "Funciones propias del lugar de trabajo.\nExperiència: Experiència 2 anys. Valoraremos especialmente\nExperiencia en mantenimiento de edificios, instalaciones industriales, centros logísticos, hoteles, hospitales o grandes superficies.\nExperiencia en empresas de servicios integrales de mantenimiento o facility management.\nConocimientos de climatización industrial y sistemas HVAC.\nExperiencia en instalaciones eléctricas de baja tensión.\nConocimientos de instalaciones frigoríficas.\nCarnés profesionales y acreditaciones técnicas relacionadas con el puesto.\nExperiencia en sistemas de gestión de mantenimiento GMAO.. Competències / coneixements: Formación profesional en Electricidad, Electromecánica, Mantenimiento de Instalaciones, Climatización, Instalaciones, Climatización, Instalaciones Térmicas y de Fluidos o similar.\nExperiencia mínima de 2 años en mantenimiento general de instalaciones.\nConocimientos de electricidad, climatización, fontanería y aire comprimido.\nCapacidad para detectar, diagnosticar y resolver averías.\nPersona polivalente, autónoma, organizada y resolutiva.\nDisponibilidad puntual para trabajar algunos fines de semana.\nValorable disponer de vehículo propio para acceder al centro de trabajo.Buscamos profesionales con capacidad para desenvolverse en diferentes áreas del mantenimiento y con ganas de formar parte de un proyecto estable.\nRequisits: Disponibilitat de vehicle, Permisos de conduir: b\nEstudis: títol fp de grau mig - electricitat i electrònica\nContracte laboral indefinit\nJornada completa",
+"flags": [
+"car?",
+"diploma",
+"exp:2"
+],
+"why": {
+"car": "valorable disponer de vehiculo propio para acceder al centro de trabajo buscamos profesionales con capacidad para desenvolverse en diferentes areas del mantenim",
+"diploma": "formacion profesional en electricidad electromecanica mantenimiento de instalaciones climatizacion instalaciones climatizacion instalaciones termicas y de fluid"
+},
+"first_seen": "2026-12-10 15:24"
 },
 {
 "src": "feinaactiva",
@@ -7262,27 +7365,6 @@
 "exp:1"
 ],
 "why": {},
-"first_seen": "2026-11-25 13:25"
-},
-{
-"src": "feinaactiva",
-"id": "FA92329662",
-"title": "RESPONSABLE OFICINA TÈCNICA MECÀNICA I INDUSTRIALITZACIÓ",
-"town": "Lliçà de Vall",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329662",
-"published": "2026-11-25",
-"modified": "",
-"company": "PIMEC micro, petita i mitjana empresa de catalunya",
-"salary": "2857-3214 €/mes",
-"text": "La teva missió serà liderar l'oficina tècnica mecànica, garantint el desenvolupament tècnic, la fabricabilitat, la industrialització i la correcta preparació dels projectes per a producció, optimitzant recursos, costos, qualitat i terminis.\nQuines seran les teves principals funcions?\n-Dirigir, organitzar i supervisar un equip de dos enginyers i dos delineants.\n-Establir les directrius tècniques dels projectes i validar les solucions de      disseny.\n-Garantir la industrialització dels productes i projectes.\n-Revisar i validar la fabricabilitat dels plànols, proposant les modificacions      necessàries.\n-Elaborar o supervisar les ordres de fabricació, escandalls, llistes de materials i      instruccions destinades al taller.\n-Definir i implantar protocols, procediments i estàndards tècnics.\n-Planificar els recursos i optimitzar els terminis d'execució i lliurament.\n-Analitzar i resoldre incidències tècniques i de qualitat.\n-Elaborar o supervisar pressupostos, estimacions de temps i costos de fabricació.\n-Coordinar-se  amb producció, el departament de prototips, l'oficina tècnica elèctrica,      la secció d’impressió additiva i el departament de I+D\n-Impulsar millores en els processos de disseny, industrialització i fabricació.\nExperiència: Experiència 3 anys. -Experiència  mínima de 3-5 anys en entorns industrials de transformació metàl·lica.\n-Experiència  en industrialització, revisió de fabricabilitat i preparació de      documentació per a producció.\n-Experiència  en coordinació o direcció d'equips tècnics i implementació de protocols.. Competències / coneixements: -Formació  en Enginyeria Mecànica, Industrial o equivalent.\n-Coneixement sòlid i pràctic dels processos de tall làser, plegat, soldadura i      muntatge de conjunts metàl·lics.\n-Domini de programari CAD 3D (Solidworks, Autodesk...) valorable coneixements de      simulació ( Abaqus) i interpretació de plànols industrials.\n-Domini  del català i castellà, valorable l’anglès. \n-Coneixements de costos industrials, escandalls i pressupostos.\n-Capacitat de lideratge, organització, resolució de problemes i presa de decisions.\n-Carnet  de conduir i vehicle propi per accedir a les instal·lacions.\nRequisits: Disponibilitat de vehicle, Permisos de conduir: b. català (parlat Superior, escrit Superior), espanyol (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"car",
-"exp:3"
-],
-"why": {
-"car": "carnet de conduir i vehicle propi per accedir a les installacions"
-},
 "first_seen": "2026-11-25 13:25"
 },
 {
@@ -7770,24 +7852,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "09202631619",
-"title": "TÈCNICS/IQUES EN CALDERES (REF. 31619)",
-"town": "Mataró",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/09202631619",
-"published": "2026-11-06",
-"modified": "",
-"company": "Oficina de Treball del SOC",
-"salary": "2063-2063 €/mes",
-"text": "- Fer manteniment i reparació de calderes de gas i gasoil.\nExperiència: Experiència 6 mesos. Tècnics/iques en calderes i/o 24 mesos com a electricista.. Competències / coneixements: Es valoraran: carnet d'instal·lador de gas, carnet ITE, carnet d'electricista de baixa tensió i carnet d'aigua.\nRequisits: espanyol (parlat Mitjà, escrit Mitjà), català (parlat Baix, escrit Baix)\nEstudis: \nContracte laboral temporal (6 mesos)\nJornada completa",
-"flags": [
-"exp:6"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
 "id": "09202631633",
 "title": "OPERARIS/ÀRIES D' ENVASAT (31633)",
 "town": "Mataró",
@@ -7996,6 +8060,27 @@
 "diploma": "titol fp de grau superior"
 },
 "first_seen": "2026-11-27 13:02"
+},
+{
+"src": "feinaactiva",
+"id": "09202634408",
+"title": "GESTOR/A ADMINISTRATIU/IVA - COMERCIAL DE LLOGUERS - REF. 34408",
+"town": "Mataró",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/09202634408",
+"published": "2026-12-10",
+"modified": "",
+"company": "Oficina de Treball del SOC",
+"salary": "1714-2000 €/mes",
+"text": "•\tGestió i comercialització de lloguer residencial, comercial i industrial inclòs lloguer residencial de protecció oficial.\n•\tConfecció contractes d’arrendament, scoring llogaters, canvis de subministraments, pagaments impostos associats.\n•\tRenovacions de renda. Control de venciments. Renegociació de contractes.\n•\tSeguiment i gestió d’incidències traslladades per llogaters i també manteniment de les finques.\n•\tControl i revisió de despeses.\n•\tAnuncis a portals d’internet.\n•\tAnàlisi del centre de rendiment (edifici) i identificar oportunitats de millora en optimització de despesa i també la millora del servei als clients.\nExperiència: Experiència 1 anys. Experiència mínima d'un any en l'àmbit de lloguer residencial, amb capacitat analítica, bona comunicació i dots d'organització.. Competències / coneixements: •\tImprescindible tenir competències digitals i informàtiques avançades.\n•\tNivell elevat de castellà i català.\n•\tPreferiblement amb estudis de grau (no imprescindible).\n•\tAmb carnet de conduir i flexibilitat per viatjar dins del territori català.\nRequisits: Disponibilitat per viatjar, Permisos de conduir: b. espanyol (parlat Superior, escrit Superior), català (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral indefinit\nJornada completa",
+"flags": [
+"car",
+"exp:1"
+],
+"why": {
+"car": "amb carnet de conduir i flexibilitat per viatjar dins del territori catala"
+},
+"first_seen": "2026-12-10 15:24"
 },
 {
 "src": "feinaactiva",
@@ -8809,6 +8894,24 @@
 "diploma": "titulacio de cfgm en atencio a persones en situacio de dependencia tcai o equivalent"
 },
 "first_seen": "2026-12-07 09:51"
+},
+{
+"src": "feinaactiva",
+"id": "FA92330395",
+"title": "COMERCIAL Y ATT CLIENTES MATARÓ (H/D)",
+"town": "Mataró",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330395",
+"published": "2026-12-10",
+"modified": "",
+"company": "Hihired Recruitment SL",
+"salary": "2300-2500 €/mes",
+"text": "Contratación de seguros en general, gestión con aseguradoras, atención al cliente, otras propias del puesto.\nExperiència: Experiència 2 anys. Experiencia en trato con aseguradoras y atención al cliente.. Competències / coneixements: Catalán y castellano, nativos. \nOfimática. \nFormación o conocimiento en materia seguradora.\nRequisits: \nEstudis: \nContracte laboral indefinit\nJornada completa",
+"flags": [
+"exp:2"
+],
+"why": {},
+"first_seen": "2026-12-10 15:24"
 },
 {
 "src": "feinaactiva",
@@ -10459,6 +10562,24 @@
 },
 {
 "src": "feinaactiva",
+"id": "FA92330465",
+"title": "RECEPCIONISTA SUPLENCIA VACACIONES (PINEDA DE MAR)",
+"town": "Pineda de Mar",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330465",
+"published": "2026-12-10",
+"modified": "",
+"company": "SELECTIVA CATALUNYA SERVEIS AUXILIARS, S.L",
+"salary": "800-900 €/mes",
+"text": "Atención telefónica\nTareas de recepción, control de acceso, información y atención al público\nRecepción, entrega, custodia y gestión de los objetos encontrados a la vía pública\nIngresos derivados de actividades\nFacilitar la información propia de los trámites relacionados con el servicio\nAquellas otras tareas de apoyo administrativo que les puedan ser encomendadas a través del\nresponsable de la empresa\nArchivo y registro\nExperiència: Experiència 2 anys. Experiencia mínima de 2 años en un puesto similar\nRequisits: \nEstudis: \nContracte laboral temporal (1 mesos)\nJornada parcial tarda (24 hores - jornada setmanal)",
+"flags": [
+"exp:2"
+],
+"why": {},
+"first_seen": "2026-12-10 15:24"
+},
+{
+"src": "feinaactiva",
 "id": "09202631090",
 "title": "TÈCNICS/QUES EN MANTENIMENT D'EQUIPS ELECTROMECÀNICS",
 "town": "Premià de Dalt",
@@ -10952,6 +11073,27 @@
 "forklift": "diagnosi d avaries manteniment preventiu i reparacio de carretons elevadors electrics i diesel tant al taller com a les installacions dels clients … electromecanic a de carretons elevadors"
 },
 "first_seen": "2026-12-04 08:44"
+},
+{
+"src": "feinaactiva",
+"id": "09202634130",
+"title": "LAMPISTES",
+"town": "Sabadell",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/09202634130",
+"published": "2026-12-10",
+"modified": "",
+"company": "Oficina de Treball del SOC",
+"salary": "2063- €/mes",
+"text": "-\tInstal·lador/a elèctric/a, aigua, gas i climatització. \n-\tSoldar amb autògena, eines manuals i elèctriques.\n-\tConeixement dels diferents materials que s’utilitzen (cable, tub multicapa, etc.)\nExperiència: Experiència 3 anys. És valorable però no requisit obligatori tant l'experiència professional com disposar de carnet de conduir.\nRequisits: Permisos de conduir: b\nEstudis: \nContracte laboral indefinit\nJornada completa",
+"flags": [
+"car?",
+"exp:3"
+],
+"why": {
+"car": "es valorable pero no requisit obligatori tant l experiencia professional com disposar de carnet de conduir"
+},
+"first_seen": "2026-12-10 15:24"
 },
 {
 "src": "feinaactiva",
@@ -11913,27 +12055,6 @@
 ],
 "why": {
 "kitchen_meat_alcohol": "coordinar se amb cuina comercial i direccio per a assegurar una execucio coherent amb els acords"
-},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92327062",
-"title": "COMERCIAL SÈNIOR BODES",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327062",
-"published": "2026-10-19",
-"modified": "",
-"company": "HABEMUS CONSULTING",
-"salary": "2500-2500 €/mes",
-"text": "• Atendre les sol·licituds d'informació i qualificar les necessitats, preferències i disponibilitat de les parelles.\n• Realitzar visites comercials a l'espai, presentar la proposta de la masia i resoldre dubtes sobre els serveis.\n• Preparar propostes i pressupostos, realitzant un seguiment comercial actiu fins al tancament de la contractació.\n• Elaborar i fer un seguiment integral de les ordres de servei fins a la finalització de l'esdeveniment, mantenint actualitzada la informació comercial.\n• Coordinar la preparació de l'esdeveniment, la neteja i el correcte estat de l'espai directament amb l'equip operatiu.\n• Coordinar amb l'equip de cuina la definició i la correcta execució de l'oferta gastronòmica acordada.\n• Participar activament en els moments clau de bodes i esdeveniments, assegurant el desenvolupament impecable del servei (habitualment fins a l'inici del ball).\nExperiència: Experiència 3 anys. Experiència demostrable de 3 a 5 anys en funcions comercials. Es valorarà molt positivament l'experiència prèvia en el sector de bodes, organització d'esdeveniments o hostaleria.. Competències / coneixements: • Capacitat de venda consultiva, negociació, seguiment i tancament d'acords.\n• Orientació clara a resultats i objectius comercials.\n• Excel·lent tracte al client, amb una atenció cuidada, empàtica i detallista cap a les parelles.\n• Alta capacitat d'organització, proactivitat i iniciativa.\n• Bon maneig d'eines informàtiques i comercials.\nRequisits: \nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"kitchen_meat_alcohol",
-"exp:3"
-],
-"why": {
-"kitchen_meat_alcohol": "coordinar amb l equip de cuina la definicio i la correcta execucio de l oferta gastronomica acordada"
 },
 "first_seen": ""
 },
@@ -13093,25 +13214,21 @@
 },
 {
 "src": "feinaactiva",
-"id": "09202632467",
-"title": "OPERADOR/A DE CONTROL DE CENTRAL TERMOELÈCTRICA",
-"town": "Sant Adrià de Besòs",
+"id": "FA92330392",
+"title": "PROMOTOR/A PUNTO DE VENTA - CAMPAÑA DE NAVIDAD - SABADELL",
+"town": "Sabadell",
 "town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/09202632467",
-"published": "2026-11-30",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330392",
+"published": "2026-12-10",
 "modified": "",
-"company": "Oficina de Treball del SOC",
-"salary": "2931-2931 €/mes",
-"text": "Tasques: \n· Realitzar en planta les maniobres, comprovacions i el manteniment elemental necessari per assegurar el correcte funcionament dels sistemes a Centrals tipus A i Cicles Combinats\n· Realitzar operacions de control i vigilància dels sistemes de funcionament i control, supervisant les maniobres en planta.\nRequisits: \n· Certificat de discapacitat 33%\n· Coneixements bàsics de centrals elèctriques, interpretació d'esquemes elèctrics i mecànics\n· Imprescindible experiència professional en operació de centrals tèrmiques de cicle combinat. (mínim 2 anys)\nExperiència: Experiència 24 mesos. Operador/a de control de central termoelèctrica. Competències / coneixements: Coneixements bàsics de centrals elèctriques i interpretació d'esquemes elèctrics i mecànics\nFormació en prevenció de riscos laborals\nMS Office Basics/ Outlook/Communication tools/Problem solving/SAP.\nImprescindible experiència professional en operació de centrals tèrmiques de cicle combinat. (mínim 2 anys)\nRequisits: espanyol (parlat Mitjà, escrit Mitjà), català (parlat Mitjà, escrit Mitjà), anglès (parlat Mitjà, escrit Mitjà)\nEstudis: \nContracte laboral temporal (3 mesos)\nJornada completa",
+"company": "EULEN.SA",
+"salary": "1430-1430 €/mes",
+"text": "Serás el/la embajador/a de una reconocida marca, encargándote de promocionar su gran variedad de cafés en incentivando la venta de sus máquinas y accesorios.\nAcompañarás al cliente en una experiencia única, ayudándole a descubrir nuevos, sabores, aromas e intensidades, despertando todos sus sentidos y haciéndole disfrutar de un momento de relajación y desconexión.\nExperiència: Experiència 1 mesos. Experiencia previa en promociones, ventas, acciones comerciales etc.. Competències / coneixements: Habilidades para la comunicación y la venta.\nEstar familiarizado/as con el uso de dispositivos móviles y nuevas tecnologías.\nRequisits: \nEstudis: \nContracte laboral temporal (1 mesos)\nJornada completa",
 "flags": [
-"lang_level",
-"english",
-"exp:24"
+"exp:1"
 ],
-"why": {
-"lang_level": "espanyol parlat mitja escrit mitja catala parlat mitja escrit mitja angles parlat mitja escrit mitja"
-},
-"first_seen": "2026-11-30 16:46"
+"why": {},
+"first_seen": "2026-12-10 15:24"
 },
 {
 "src": "feinaactiva",
@@ -14347,6 +14464,28 @@
 "diploma": "cfgm o cfgs terminado o en ultimo curso en mecatronica industrial automatizacion y robotica mantenimiento electromecanico sistemas electrotecnicos fabricacion m"
 },
 "first_seen": "2026-12-01 17:25"
+},
+{
+"src": "feinaactiva",
+"id": "FA92330450",
+"title": "REPARTIDOR/A AUTÒNOM/A AMB FURGONETA PRÒPIA",
+"town": "Vilanova del Vallès",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330450",
+"published": "2026-12-10",
+"modified": "",
+"company": "DISPROMON SLU",
+"salary": "1221-1900 €/mes",
+"text": "Anar al magatzem situat a Vilanova del Vallès,  carregar les comandes a la furgoneta.\nRepartir ,entregar i cobrar amb efectiu o datafon, les comandes als clients.\nComunicar al comercial o  a l'empresa si hi ha incidències en l'entrega.\nUn cop feta la ruta tornar al magatzem, deixar recaptació, caixes de reparto i furgoneta.\nExperiència: Experiència 3 anys. Ha de demostrar que ha fet feines similars .. Competències / coneixements: Saber cobrar amb datafon. \nConeixer els Carrers de Barcelona.\nEstar donat d'alta d'autònom i poder facturar els serveis.\nRequisits: Disponibilitat de vehicle: furgoneta, Permisos de conduir: b+e. català (parlat Mitjà, escrit Mitjà), espanyol (parlat Mitjà, escrit Mitjà), anglès (parlat Mitjà, escrit Mitjà)\nEstudis: \nContracte mercantil (només ofertes)\nJornada completa",
+"flags": [
+"lang_level",
+"english",
+"exp:3"
+],
+"why": {
+"lang_level": "catala parlat mitja escrit mitja espanyol parlat mitja escrit mitja angles parlat mitja escrit mitja"
+},
+"first_seen": "2026-12-10 15:24"
 },
 {
 "src": "feinaactiva",
@@ -16444,6 +16583,26 @@
 "lang_level": "castellano y catalan nivel alto"
 },
 "first_seen": ""
+},
+{
+"src": "iman",
+"id": "tecnico-a-de-instalacion-de-sistemas-de-seguridad",
+"title": "TECNICO/A DE INSTALACION DE SISTEMAS DE SEGURIDAD",
+"town": "Les Franqueses del Vallès",
+"town_note": "",
+"url": "https://empleo.imancorp.es/jobs/tecnico-a-de-instalacion-de-sistemas-de-seguridad",
+"published": "2026-12-10",
+"modified": "",
+"company": "",
+"salary": "",
+"text": "Volver\n Volver\n Iniciar sesión\n ¡Aplica ahora!\n Les Franqueses del Vallès\n 27.000 € - 30.000 €\n Bruto/año\n Otros\n Sin especificar\n Material y equipo de negocios\n Completa\n Presencial\n Empleado\n Otros\n TECNICO/A DE INSTALACION DE SISTEMAS DE SEGURIDAD\n Publicada\n 10 de Diciembre\n IMAN Temporing, empresa especializada en recursos humanos, quiere acompañarte en tu trayectoria laboral.\n #ConectamosElTalentoConLasOportunidades\n Desde IMAN Temporing buscamos un/a Técnico/a de Instalación de Sistemas de Seguridad para incorporarse a una empresa, ubicada en Les Franqueses del Valles (Barcelona). Si tienes experiencia en instalaciones eléctricas o de seguridad, buscas estabilidad y quieres seguir creciendo en el sector, ¡queremos conocerte!\n Buscamos una persona con iniciativa, responsable y con ganas de aportar sus conocimientos en una empresa sólida y en plena expansión.\n ¿Qué funciones realizarás?\n Instalación y configuración de sistemas de seguridad: alarmas, sistemas de intrusión, protección contra incendios y CCTV.\n Montaje, configuración y puesta en marcha de nuevos sistemas.\n Realización de tareas de mantenimiento preventivo y correctivo.\n Detección y resolución de incidencias técnicas.\n Atención y asesoramiento al cliente durante las instalaciones y actuaciones técnicas.\n ¿Qué ofrecemos?\n Contrato indefinido desde el primer día.\n Salario de 27.000 € a 30.000 € brutos anuales, negociable según experiencia y conocimientos aportados.\n Horario de lunes a viernes, de 08:00 h a 16:30 h, con flexibilidad horaria en función de las necesidades de las instalaciones y los clientes. Puntualmente, puede ser necesario iniciar la jornada antes.\n Formación inicial y continua a cargo de la empresa.\n Incorporación a un proyecto estable, con posibilidades de desarrollo profesional.\n Formar parte de un equipo técnico y de una empresa en crecimiento.\n ¿Te interesa la oferta? ¡Inscríbete y únete al equipo!\n Requisitos mínimos\n Requisitos mínimos:\n Formación profesional en Mecatrónica Industrial, Electricidad, Electrónica, Mantenimiento Electromecánico o similar.\n Conocimientos de mecánica y electrónica.\n Capacidad para interpretar planos técnicos y esquemas eléctricos.\n Habilidad manual y destreza en trabajos montaje.\n Persona meticulosa, responsable con capacidades analíticas y resolutiva, así como",
+"flags": [
+"diploma"
+],
+"why": {
+"diploma": "formacion profesional en mecatronica industrial electricidad electronica mantenimiento electromecanico o similar"
+},
+"first_seen": "2026-12-10 15:24"
 },
 {
 "src": "iman",
@@ -18693,6 +18852,26 @@
 },
 {
 "src": "iman",
+"id": "operario-a-de-ensamblaje-662f84ee-afc4-4967-aca6-ab13f0695241",
+"title": "OPERARIO/A DE ENSAMBLAJE",
+"town": "Parets del Vallès",
+"town_note": "",
+"url": "https://empleo.imancorp.es/jobs/operario-a-de-ensamblaje-662f84ee-afc4-4967-aca6-ab13f0695241",
+"published": "2026-12-10",
+"modified": "",
+"company": "",
+"salary": "",
+"text": "Volver\n Volver\n Iniciar sesión\n ¡Aplica ahora!\n Parets del Vallès\n 15 € - 17 €\n Bruto/hora\n Compras, logística y almacén\n Almacén\n Minería y metalurgia\n Completa\n Presencial\n Empleado\n Otros\n OPERARIO/A DE ENSAMBLAJE\n Publicada\n 10 de Diciembre\n Desde IMAN Temporing, empresa especializada en RRHH, queremos acompañarte en tu trayectoria laboral. #Conectamoseltalentoconlasoportunidades\n Desde la delegación de IMAN Santa Perpetua buscamos incorporar Operarios/as de ensamblaje para importante empresa dedicada a la fabricación de ventanas de aluminio ubicada en Parets del Vallès .\n Buscamos personas dinámicas, responsables y con experiencia en entornos industriales o de almacén. Se valorará especialmente disponer de los carnets de carretilla elevadora y puente grúa.\n FUNCIONES:\n - Recepción, clasificación y ubicación de materiales mediante puente grúa.\n - Ensamblado y montaje de perfiles.\n - Carga y descarga de mercancías.\n - Manipulación y traslado de materiales dentro de las instalaciones.\n - Registro y control de movimientos de mercancías en el sistema interno.\n - Mantenimiento del orden y organización del puesto de trabajo.\n REQUISITOS:\n *Imprescindible disponer del carnet de puente grúa y carretilla.\n *Valorable experiencia previa en entornos industriales, almacenes o tareas de ensamblado.\n *Capacidad para manipular materiales y trabajar en equipo.\n *Persona responsable, organizada, ágil y con atención al detalle.\n ¿QUÉ OFRECEMOS?\n Contrato inicial a través de ETT, con renovaciones mensuales y posibilidad de posterior incorporación a empresa.\n Jornada completa de lunes a viernes, turnos rotativos cada 15 días.\n Salario: 15,88 € brutos/hora y 17,11€ brutos/hora nocturna\n Oportunidad de estabilidad laboral y continuidad en la empresa.\n Si tienes experiencia en el sector industrial, conocimientos de manipulación de materiales o dispones de los carnets de carretilla y puente grúa , ¡queremos conocerte!\n Somos una empresa comprometida con la igualdad y no discriminamos por género, etnia, orientación sexual, diversidad funcional, edad u otros aspectos protegidos por la legislación. Éste proceso de selección se basa en criterios objetivos de profesionalidad, méritos y capacidad.",
+"flags": [
+"forklift"
+],
+"why": {
+"forklift": "se valorara especialmente disponer de los carnets de carretilla elevadora y puente grua … imprescindible disponer del carnet de puente grua y carretilla … si tienes experiencia en el sector industrial conocimientos de manipulacion de materiales o dispones de los carnets de carretilla y puente grua queremos conocer"
+},
+"first_seen": "2026-12-10 15:24"
+},
+{
+"src": "iman",
 "id": "operario-a-de-expediciones-carretilla-retractil",
 "title": "OPERARIO/A DE EXPEDICIONES - CARRETILLA RETRÁCTIL",
 "town": "Parets del Vallès",
@@ -18750,6 +18929,26 @@
 "car": "carnet de conducir y vehiculo propio"
 },
 "first_seen": ""
+},
+{
+"src": "iman",
+"id": "operario-a-de-produccion-y-ensamblaje-55821f26-7c92-4b3d-ac6b-cdbb4baa0949",
+"title": "OPERARIO/A DE PRODUCCIÓN EN LÍNEA DE MONTAJE",
+"town": "Parets del Vallès",
+"town_note": "",
+"url": "https://empleo.imancorp.es/jobs/operario-a-de-produccion-y-ensamblaje-55821f26-7c92-4b3d-ac6b-cdbb4baa0949",
+"published": "2026-12-10",
+"modified": "",
+"company": "",
+"salary": "",
+"text": "Volver\n Volver\n Iniciar sesión\n ¡Aplica ahora!\n Parets del Vallès\n 15 € - 17 €\n Bruto/hora\n Compras, logística y almacén\n Distribución y logística\n Otras actividades\n Completa\n Presencial\n Empleado\n Producción\n OPERARIO/A DE PRODUCCIÓN EN LÍNEA DE MONTAJE\n Publicada\n 10 de Diciembre\n Desde IMAN Temporing, empresa especializada en RRHH, queremos acompañarte en tu trayectoria laboral. #Conectamoseltalentoconlasoportunidades\n Desde la delegación de IMAN Santa Perpetua precisamos incorporar Operarios/as de Producción para una empresa ubicada en Parets , tanto para la línea de montaje como para el centro de mecanizado de corte y tronzadora de doble cabezal.\n Se valoran personas polivalentes, responsables y con actitud positiva, con ganas de aprender y desarrollarse en un entorno industrial dinámico. El equipo está orientado a la calidad y la mejora continua, y busca colaboradores comprometidos con los procesos productivos y la excelencia en su trabajo.\n Funciones\n - Montaje y ensamble de perfiles de aluminio según especificaciones técnicas.\n - Preparación, ejecución y control de los procesos productivos, asegurando el cumplimiento de los plazos establecidos.\n - Manejo de herramientas manuales y maquinaria básica de fabricación (taladro, destornillador, etc.).\n - Verificación de piezas y control de calidad del producto, garantizando que cumplan con las especificaciones técnicas requeridas.\n ¿Qué ofrecemos?\n - Contrato inicial a través de ETT, renovable mes a mes + posterior contratación por empresa.\n - Jornada de 40 horas semanales, de Lunes a Viernes.\n - Turnos rotativos cada 15 días (mañana, tarde y noche).\n - Salario: 15,88€/h y 17,11€/h nocturna.\n - Oportunidad de estabilidad laboral.\n Requisitos mínimos\n Carnet de conducir y vehículo propio\n Carnet de puente grúa.\n Se valorará experiencia previa en carpintería de aluminio, líneas de montaje o manejo de centros de mecanizado, corte o plegadoras (no excluyente).\n Alta responsabilidad, precisión y compromiso con la calidad y la seguridad en el trabajo.\n Capacidad para trabajar en equipo con actitud positiva y enfoque en resultados.\n Agilidad, orden y dedicación al cumplimiento de procesos y estándares de producción.",
+"flags": [
+"car"
+],
+"why": {
+"car": "carnet de conducir y vehiculo propio"
+},
+"first_seen": "2026-12-10 15:24"
 },
 {
 "src": "iman",
@@ -19469,6 +19668,28 @@
 "flags": [],
 "why": {},
 "first_seen": ""
+},
+{
+"src": "iman",
+"id": "operario-a-metal-7f519914-0e50-4fd4-9c5d-b1ece8343a88",
+"title": "Operario/a metal",
+"town": "Sabadell",
+"town_note": "",
+"url": "https://empleo.imancorp.es/jobs/operario-a-metal-7f519914-0e50-4fd4-9c5d-b1ece8343a88",
+"published": "2026-12-10",
+"modified": "",
+"company": "",
+"salary": "",
+"text": "Volver\n Volver\n Iniciar sesión\n ¡Aplica ahora!\n Sabadell\n Calidad, producción e I+D\n Producción\n Fabricación de productos metálicos, hierro, acero\n Completa\n Presencial\n Empleado\n Producción\n Operario/a metal\n Publicada\n 10 de Diciembre\n Desde IMAN Temporing Sabadell , empresa especializada en RRHH, queremos acompañarte en tu trayectoria laboral.\n#Conectamoseltalentoconlasoportunidades\nBuscamos incorporar a un/a operario de montaje del sector metal para una una empresa ubicada cerda de Sabadell. Si tienes experiencia en el sector y ganas de formar parte de un equipo en crecimiento, ¡queremos conocerte!\n ¿QUE FUNCIONES REALIZARAS?\n - Carga y descarga de materiales.\n- Manipulación de piezas de metal para posterior ajuste de la estructura: corte, pulido, ensamblaje, etc.\n- Montaje de estructuras metálicas.\n- Ubicación de material con carretilla.\n- Inspección de piezas para detectar defectos y asegurar que cumplen con los estándares de producción.\n ¿QUE OFRECEMOS?\n - HORARIO: De Lunes a Viernes de 6:00h a 14:20h.\n- SALARIO: 15,87€ brutos/hora (2.660€ brutos/mes aprox.).\n- Contrato Fijo Discontinuo.\n Requisitos mínimos\n - Carnet de carretilla.\n- Experiencia en el sector del metal.\n- Capacidad para realizar tareas de exigencia física.\n Somos una empresa comprometida con la igualdad y no discriminamos por género, etnia, orientación sexual, diversidad funcional, edad u otros aspectos protegidos por la legislación. Éste proceso de selección se basa en criterios objetivos de profesionalidad, méritos y capacidad.",
+"flags": [
+"forklift"
+],
+"why": {
+"forklift": "ubicacion de material con carretilla … carnet de carretilla"
+},
+"first_seen": "2026-12-10 15:24",
+"repost_of": "iman:operario-a-metal-da4ac1e9-2da5-4afa-9f54-4da085097f68",
+"repost_first_seen": ""
 },
 {
 "src": "iman",
@@ -21093,27 +21314,6 @@
 },
 {
 "src": "randstad",
-"id": "3026080",
-"title": "Repartidor Recambios en MOTO - BADALONA",
-"town": "Badalona",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/repartidor-recambios-moto-badalona-3026080/",
-"published": "2026-11-24",
-"modified": "",
-"company": "",
-"salary": "9.85-9.85 EUR/HOUR",
-"text": "Como pieza clave de la logística diaria, te encargarás de que el material llegue en optimas condiciones. Tus funciones principales serán:\n-Ruta y distribución: Gestionar el transporte y garantizar la entrega puntual de los repuestos a la red de clientes y talleres.\n-Cargar la mercancía de forma organizada antes de salir y realizar la descarga segura en cada punto de entrega.\n-Atención al cliente: Ofrecer una atención excelente y profesional al cliente.\n-Cuidado de tu herramienta de trabajo: Mantener el vehículo de reparto asignado limpio, revisado y en perfectas condiciones. Requisitos del puesto: - Se requiere experiencia previa como de repartidor.\n- Es necesario el carnet B en vigor.\n- Se requiere muy buena orientación para trasladar paquetería.\n- Vehículo a cargo de la empresa. Formación: Educación primaria\n Conocimientos: almacen y reparto\n Experiencia: 1 año\nTus beneficios: - Se ofrece un contrato temporal\n- Salario 9,85 euros brutos/hora\n- Jornada completa de lunes a viernes\n- Horario 09:00 a 13:00 y de 15:00 a 19:00\n- Ubicación: Badalona\n- Vehículo a cargo de la empresa (MOTO)",
-"flags": [
-"car",
-"exp:1"
-],
-"why": {
-"car": "es necesario el carnet b en vigor"
-},
-"first_seen": "2026-11-24 23:37"
-},
-{
-"src": "randstad",
 "id": "3026462",
 "title": "Promotor/a comercial en estanco - Badalona",
 "town": "Badalona",
@@ -21250,6 +21450,31 @@
 },
 {
 "src": "randstad",
+"id": "3030164",
+"title": "Promotor/a (BADALONA - Turno rotativo mañana y tarde)",
+"town": "Badalona",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/promotor-a-badalona-turno-rotativo-manana-y-tarde-3030164/",
+"published": "2026-12-10",
+"modified": "",
+"company": "",
+"salary": "10-10 EUR/HOUR",
+"text": "Atención y asesoramiento al cliente: Recepción y resolución de dudas en nuestro punto de atención.\nGestión comercial activa: Captación e información de los servicios de transporte a clientes potenciales en tienda (así como atención a clientes derivados por el personal del centro o habituales).\nRegistro de datos: Toma de información y procesamiento de pedidos mediante dispositivos móviles / PDA.\nGestión de mercancía: Recogida de la compra que acerca el cliente al stand y su posterior traslado al almacén interno para la carga por parte del transportista. Requisitos del puesto: Habilidades comerciales: Buena capacidad de comunicación, perfil proactivo y facilidad de palabra.\nOrientación al cliente: Empatía, trato educado y enfoque a soluciones.\nValores: Puntualidad, responsabilidad y compromiso con el trabajo bien hecho.\nIdiomas: Dominio fluido del castellano y, como mínimo, buena comprensión del catalán.\nDocumentación en regla: Imprescindible contar con permiso de trabajo y documentación laboral en regla para el proceso de acreditación de accesos e inspección de Prevención de Riesgos Laborales (PRL) y Seguridad Social antes del inicio de la actividad. Formación: FP Grado Medio\n Idiomas: Catalán\n: B2\n, Castellano\n: C2\n Conocimientos: Promotor\n Experiencia: 2 años\nTus beneficios: Ubicación: Badalona, Poligono de Montigala\nPuestos vacantes: 1\nJornada: Parcial (25 - 30 horas semanales / 5-6 h diarias)\nHorario: De lunes a sábado (turnos rotativos semanales)\nFecha de incorporación: Enero\nEl servicio opera de lunes a sábado en horario global de 10:30 h a 20:00 h, organizado en dos turnos de 5 horas diarias que rotan semanalmente:\nTurno de Mañana: 10:30 h a 15:30 h\nTurno de Tarde: 15:00 h a 20:00 h\n(Los turnos se coordinan mediante un cuadrante mensual planificado. Existe flexibilidad para cambios de turno entre compañeros previa comunicación).",
+"flags": [
+"lang_level",
+"diploma",
+"exp:2"
+],
+"why": {
+"lang_level": "b2",
+"diploma": "fp grado medio"
+},
+"first_seen": "2026-12-10 15:24",
+"repost_of": "randstad:3027216",
+"repost_first_seen": "2026-11-30 09:52"
+},
+{
+"src": "randstad",
 "id": "3023534",
 "title": "Promotor o promotora de alimentación Cabrera de Mar 20 y 21 de Noviembre",
 "town": "Cabrera de Mar",
@@ -21267,6 +21492,44 @@
 "car": "se valorara positivamente tener carnet de manipulador de alimentos y o vehiculo propio si es necesario para el traslado entre puntos de venta … se necesita vehiculo propio porque el material llega a casa y hay que llevarlo al centro"
 },
 "first_seen": ""
+},
+{
+"src": "randstad",
+"id": "3030101",
+"title": "Promotor o promotora de alimentación Cabrera de Mar",
+"town": "Cabrera de Mar",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/promotor-o-promotora-alimentacion-cabrera-mar-3030101/",
+"published": "2026-12-10",
+"modified": "",
+"company": "",
+"salary": "9.35-10 EUR/HOUR",
+"text": "Formando parte del equipo de ventas, tus principales funciones serán:\n-Promocionar y dar a conocer nuestros productos de alimentación (ejemplo: turrones, embutidos, quesos, dulces navideños, etc.) en puntos de venta (supermercados, grandes superficies, tiendas especializadas).\nOfrecer degustaciones de producto, explicando sus características y valor diferencial.\n-Informar y asesorar a los clientes para maximizar las ventas.\n-Mantener el espacio de promoción limpio y ordenado, asegurando una imagen atractiva.\n-Reportar la actividad y resultados al equipo de coordinación. Requisitos del puesto: -Muy valorable experiencia en promociones del sector de la alimentación.\n-Excelentes habilidades comunicativas y orientación al cliente.\n-Persona proactiva, dinámica y con una actitud muy comercial.\n-Se valorará positivamente tener carnet de manipulador de alimentos y/o vehículo propio (si es necesario para el traslado entre puntos de venta).\n-Disponibilidad para trabajar en horarios comerciales. Formación: Educación Secundaria Obligatoria\n Conocimientos: Actitud optimista, Desarrollo personal, Afán de mejora continua\nTus beneficios: ¿Fechas: Del 09/12/2026 al 24/12/2026 (14 días de campaña)\n¿Horario: 75 horas totales (cuadrante disponible en Drive/buzón):\n- Del miércoles 9 al miércoles 23 de diciembre (lunes a sábado; domingos 13 y 20 no incluidos): De 15:30 a 21:00 h (5,5 horas al día / 13 días = 71,5 horas)\n- Jueves 24 de diciembre: De 14:00 a 17:30 h (3,5 horas)\n¿Salario: 9,35 ¿/hora bruta\n¿ Perfil: Promotor/a comercial para promocionar y vender cestas y lotes",
+"flags": [
+"car?"
+],
+"why": {
+"car": "se valorara positivamente tener carnet de manipulador de alimentos y o vehiculo propio si es necesario para el traslado entre puntos de venta"
+},
+"first_seen": "2026-12-10 15:24"
+},
+{
+"src": "randstad",
+"id": "3030360",
+"title": "Promotor o promotora cajas de experiencias CABRERA DE MAR Navidad",
+"town": "Cabrera de Mar",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/promotor-o-promotora-cajas-experiencias-cabrera-mar-navidad-3030360/",
+"published": "2026-12-10",
+"modified": "",
+"company": "",
+"salary": "9.36-10 EUR/HOUR",
+"text": "Como promotor/a en el punto de venta, tus responsabilidades principales serán:\n- Promocionar e incentivar la venta del catálogo de cofres de experiencias y cajas regalo de la marca.\n- Brindar un asesoramiento personalizado y ágil, detectando las necesidades del cliente para recomendar la mejor opción de ocio.\n- Captar la atención de los visitantes de forma proactiva, explicando el funcionamiento y ventajas del producto.\n- Garantizar el correcto posicionamiento de la marca, manteniendo el espacio asignado limpio, ordenado y con el stock adecuado.\n- Reportar la información comercial y de ventas a través de las herramientas indicadas por la firma. Requisitos del puesto: - Perfil comercial y orientado al público: Elevadas competencias de atención al cliente de alto nivel, comunicación fluida y empatía.\n- Proactividad y dinamismo: Facilidad para acercarse al cliente e incentivar la venta de forma natural.\n- Se valorará positivamente la experiencia previa en promociones, venta asistida o atención al cliente en grandes superficies.\n- Disponibilidad inmediata para incorporarse al puesto y adaptarse al horario fijado para los fines de semana. Formación: Sin estudios\n Conocimientos: Atención al cliente\nTus beneficios: -Periodo de campaña: del 15 de diciembre al 5 de enero, con contratación temporal vinculada a la campaña comercial navideña.\n-Jornada laboral: jornada completa o parcial en turnos de mañana o tarde, en función de las necesidades operativas del centro asignado.\n-Salario: entre 9,00 ¿ y 10,00 ¿ brutos/hora.\n-Impulsa tu trayectoria comercial de la mano de un referente indiscutible en su sector.",
+"flags": [],
+"why": {},
+"first_seen": "2026-12-10 15:24",
+"repost_of": "randstad:3019756",
+"repost_first_seen": ""
 },
 {
 "src": "randstad",
@@ -21696,6 +21959,30 @@
 "car": "imprescindible disposar de vehicle propi per accedir al centre de treball poligon industrial font del radium granollers"
 },
 "first_seen": "2026-12-04 22:09"
+},
+{
+"src": "randstad",
+"id": "3030067",
+"title": "Técnico/a de Regulatory Affairs (Cosmética / Key User Veeva)",
+"town": "Granollers",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/tecnico-a-regulatory-affairs-cosmetica-key-user-veeva-3030067/",
+"published": "2026-12-10",
+"modified": "",
+"company": "",
+"salary": "30000-35000 EUR/YEAR",
+"text": "- **Gestión avanzada de ecosistemas digitales (Veeva):** Administrar, estructurar y mantener los *Master Regulatory Dossiers* (MRDs) dentro de la plataforma Veeva, liderando tareas de migración de expedientes y garantizando la máxima calidad e integridad del dato.\n- **Referente técnico interno (*Key User*):** Actuar como primer punto de contacto y soporte operativo para resolver incidencias y dudas del equipo respecto al uso y flujos de trabajo en Veeva.\n- **Arquitectura de expedientes globales:** Recopilar, adaptar y ensamblar la documentación técnica y científica desde los distintos sistemas internos para construir los *dossiers* de registro internacional y los *Product Information Files* (PIF).\n- **Auditoría y control de calidad:** Validar la exactitud, coherencia y trazabilidad de la documentación recopilada frente a los marcos regulatorios de distintos mercados globales.\n- **Colaboración multidisciplinar:** Interactuar de forma constante con equipos de Formulación, Seguridad, Analítica, Marketing y Legal para desbloquear incidencias documentales y agilizar los tiempos de salida al mercado (*time-to-market*).\n- **Monitorización y *reporting*:** Realizar el seguimiento continuo del estado de los proyectos en las herramientas corporativas, ejecutar ediciones documentales y generar informes periódicos de avance para la toma de decisiones. Requisitos del puesto: - **Formación académica:** Grado universitario en Ciencias (Química, Farmacia, Biología, Biotecnología o afines), Administración de Empresas, o trayectoria profesional equivalente en gestión documental/regulatoria.\n- **Mentalidad *Tech-Savvy*:** Alta competencia digital, dominio avanzado del paquete Microsoft Office y rápida curva de aprendizaje en nuevos entornos de software. Se valorará muy positivamente contar con experiencia previa en **Veeva** u otros sistemas de gestión documental electrónica (EDMS).\n- **Comunicación internacional:** Dominio fluido del español y **nivel avanzado de inglés (oral y escrito)**, imprescindible para operar en un entorno global y redactar documentación técnica.\n- **Competencias clave:** Perfil altamente meticuloso, con capacidad analítica para gestionar grandes volúmenes de datos sin perder precisión, excelentes habilidades interpersonales y agilidad para adaptarse a cambios de prioridades bajo plazos exigentes.\n- **Afinidad con la industria:** Interés genuino por el sector cosmético y conocimiento de las tendencias y productos actuales del mercado (muy valorable).",
+"flags": [
+"lang_level",
+"diploma",
+"english",
+"exp:1"
+],
+"why": {
+"lang_level": "comunicacion internacional dominio fluido del espanol y nivel avanzado de ingles oral y escrito imprescindible para operar en un entorno global y redactar docum",
+"diploma": "formacion academica grado universitario en ciencias quimica farmacia biologia biotecnologia o afines administracion de empresas o trayectoria profesional equiva … ciclo formativo grado medio"
+},
+"first_seen": "2026-12-10 15:24"
 },
 {
 "src": "randstad",
@@ -22387,6 +22674,44 @@
 },
 {
 "src": "randstad",
+"id": "3030265",
+"title": "Carretillero o Carretillera - Sector Industrial / Logístico",
+"town": "Mataró",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/carretillero-o-carretillera-sector-industrial-logistico-3030265/",
+"published": "2026-12-10",
+"modified": "",
+"company": "",
+"salary": "11.57-11.57 EUR/HOUR",
+"text": "Flujo de entrada y recepción de mercancía: Garantizar la fiabilidad del stock recibido verificando cantidades declaradas frente a las recibidas, correcta identificación externa, aspecto e integridad física del material.\nPreparación de pedidos: Asegurar la satisfacción del cliente externo mediante la exacta preparación de pedidos (cantidades solicitadas vs. preparadas), embalaje adecuado e identificación de envíos para minimizar reclamaciones y devoluciones.\nEmbalaje, flejado y carga de camiones: Proteger la integridad de los materiales durante su manipulación, carga y tránsito frente a golpes, roces o roturas, controlando las cantidades a expedir según el packing list (lista de empaque).\nGestión de materias primas y producto en curso: Garantizar el abastecimiento a tiempo de los materiales requeridos en las distintas áreas de producción, antes y después de su entrada o salida de almacén, asegurando la fiabilidad del inventario.\nGestión de servicio externo: Preparar pedidos destinados a manipuladores externos y recepcionar el producto terminado devuelto por estos, verificando cantidades, estado exterior e identificación conforme a los estándares de la compañía.\nMovimiento interno de materiales: Operar carretilla elevadora (frontal y retráctil), transpaleta (manual y eléctrica) y carros para el traslado eficiente de mercancías entre almacenes y líneas de producción. Requisitos del puesto: Experiencia mínima demostrada de 2 años en entornos de almacén o logística industrial.\nDominio y experiencia de al menos 2 años en el manejo de transpaleta manual y eléctrica, así como carretilla frontal y retráctil (imprescindible carnet de carretillero/a en vigor).\nConocimientos sólidos en recepción de mercancías, control de stock, preparación de pedidos, flejado y verificación de packing list.\nAlto nivel de atención al detalle, orientación a la calidad y rigor en el cumplimiento de los procedimientos de seguridad y trazabilidad.\nCapacidad de organización y coordinación para garantizar el suministro continuo a las áreas de producción. Imprescindible disponer del carnet de carretillero o carretillera en vigor. Formación: Sin estudios\n Conocimientos: Retractilero\nTus beneficios: Incorporación a una compañía sólida con procesos operativos estructurados y estables.\nPuesto con alta autonomía y responsabilidad directa sobre el control de calidad logística y el flujo productivo.\nEntorno de trabajo profesionalizado con equipamiento técnico adecuado para el desempeño seguro de las",
+"flags": [
+"forklift"
+],
+"why": {
+"forklift": "carretillero o carretillera … operar carretilla elevadora frontal y retractil transpaleta manual y electrica y carros para el traslado eficiente de mercancias entre almacenes y lineas de pro … dominio y experiencia de al menos 2 anos en el manejo de transpaleta manual y electrica asi como carretilla frontal y retractil imprescindible carnet de carreti"
+},
+"first_seen": "2026-12-10 15:24"
+},
+{
+"src": "randstad",
+"id": "3030275",
+"title": "Promotor o promotora cajas de experiencias MATARO Navidad",
+"town": "Mataró",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/promotor-o-promotora-cajas-experiencias-mataro-navidad-3030275/",
+"published": "2026-12-10",
+"modified": "",
+"company": "",
+"salary": "9.36-10 EUR/HOUR",
+"text": "Como promotor/a en el punto de venta, tus responsabilidades principales serán:\n- Promocionar e incentivar la venta del catálogo de cofres de experiencias y cajas regalo de la marca.\n- Brindar un asesoramiento personalizado y ágil, detectando las necesidades del cliente para recomendar la mejor opción de ocio.\n- Captar la atención de los visitantes de forma proactiva, explicando el funcionamiento y ventajas del producto.\n- Garantizar el correcto posicionamiento de la marca, manteniendo el espacio asignado limpio, ordenado y con el stock adecuado.\n- Reportar la información comercial y de ventas a través de las herramientas indicadas por la firma. Requisitos del puesto: - Perfil comercial y orientado al público: Elevadas competencias de atención al cliente de alto nivel, comunicación fluida y empatía.\n- Proactividad y dinamismo: Facilidad para acercarse al cliente e incentivar la venta de forma natural.\n- Se valorará positivamente la experiencia previa en promociones, venta asistida o atención al cliente en grandes superficies.\n- Disponibilidad inmediata para incorporarse al puesto y adaptarse al horario fijado para los fines de semana. Formación: Sin estudios\n Conocimientos: Atención al cliente\nTus beneficios: -Periodo de campaña: del 15 de diciembre al 5 de enero, con contratación temporal vinculada a la campaña comercial navideña.\n-Jornada laboral: jornada completa o parcial en turnos de mañana o tarde, en función de las necesidades operativas del centro asignado.\n-Salario: entre 9,00 ¿ y 10,00 ¿ brutos/hora.\n-Impulsa tu trayectoria comercial de la mano de un referente indiscutible en su sector.",
+"flags": [],
+"why": {},
+"first_seen": "2026-12-10 15:24",
+"repost_of": "randstad:3019700",
+"repost_first_seen": ""
+},
+{
+"src": "randstad",
 "id": "3015920",
 "title": "Agente Comercial - Mollet del Vallès (Barcelona)",
 "town": "Mollet del Vallès",
@@ -22776,6 +23101,22 @@
 "diploma": "grado en cualquier ingenieria estadistica o carreras de datos formacion profesional de grado superior en un ambito tecnico o industrial"
 },
 "first_seen": "2026-12-03 16:50"
+},
+{
+"src": "randstad",
+"id": "3030362",
+"title": "Promotor o promotora cajas de experiencias PARETS Navidad",
+"town": "Parets del Vallès",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/promotor-o-promotora-cajas-experiencias-parets-navidad-3030362/",
+"published": "2026-12-10",
+"modified": "",
+"company": "",
+"salary": "9.36-10 EUR/HOUR",
+"text": "Como promotor/a en el punto de venta, tus responsabilidades principales serán:\n- Promocionar e incentivar la venta del catálogo de cofres de experiencias y cajas regalo de la marca.\n- Brindar un asesoramiento personalizado y ágil, detectando las necesidades del cliente para recomendar la mejor opción de ocio.\n- Captar la atención de los visitantes de forma proactiva, explicando el funcionamiento y ventajas del producto.\n- Garantizar el correcto posicionamiento de la marca, manteniendo el espacio asignado limpio, ordenado y con el stock adecuado.\n- Reportar la información comercial y de ventas a través de las herramientas indicadas por la firma. Requisitos del puesto: - Perfil comercial y orientado al público: Elevadas competencias de atención al cliente de alto nivel, comunicación fluida y empatía.\n- Proactividad y dinamismo: Facilidad para acercarse al cliente e incentivar la venta de forma natural.\n- Se valorará positivamente la experiencia previa en promociones, venta asistida o atención al cliente en grandes superficies.\n- Disponibilidad inmediata para incorporarse al puesto y adaptarse al horario fijado para los fines de semana. Formación: Sin estudios\n Conocimientos: Atención al cliente\nTus beneficios: -Periodo de campaña: del 15 de diciembre al 5 de enero, con contratación temporal vinculada a la campaña comercial navideña.\n-Jornada laboral: jornada completa o parcial en turnos de mañana o tarde, en función de las necesidades operativas del centro asignado.\n-Salario: entre 9,00 ¿ y 10,00 ¿ brutos/hora.\n-Impulsa tu trayectoria comercial de la mano de un referente indiscutible en su sector.",
+"flags": [],
+"why": {},
+"first_seen": "2026-12-10 15:24"
 },
 {
 "src": "randstad",
@@ -23365,20 +23706,22 @@
 {
 "src": "randstad",
 "id": "3029278",
-"title": "Monitor/a",
+"title": "Intergrador/a social",
 "town": "Sabadell",
 "town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/monitor-a-3029278/",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/intergrador-a-social-3029278/",
 "published": "2026-12-04",
 "modified": "",
 "company": "",
 "salary": "11.55-11.55 EUR/HOUR",
-"text": "¿ Apoyo en las actividades de la vida diaria de las personas residentes y organización del servicio.\n¿ Desarrollo de las actividades rehabilitadoras.\n¿ Cumplimentación del sistema de información del servicio.\n¿ Detección y comunicación de incidencias o cambios relevantes en la persona usuaria. Requisitos del puesto: Contar con el Certificado Profesional de Atención a Personas Dependientes en Instituciones Sociales o el de Técnico en Curas Auxiliares de Enfermería o equivalente. Formación: FP Grado Medio\n Conocimientos: Técnico en Cuidados Auxiliares de Enfermería\n Experiencia: 1 año\nTus beneficios: Salario de 11,55 euros brutos la hora, con pluses establecidos por ley.\nHorario; Lunes: 14:00h -18:00h; Martes: 14:00h ¿ 18:00h; Miércoles: 13:00h-17:00h; Jueves: 18:00h - 20:00h; Viernes: 13:30h - 15:30h.",
+"text": "¿ Apoyo en las actividades de la vida diaria de las personas residentes y organización del servicio.\n¿ Desarrollo de las actividades rehabilitadoras.\n¿ Cumplimentación del sistema de información del servicio.\n¿ Detección y comunicación de incidencias o cambios relevantes en la persona usuaria. Requisitos del puesto: Contar con el titulo de integrador/a social\nImprescindible vehiculo propio Formación: FP Grado Medio\n Conocimientos: Técnico en Cuidados Auxiliares de Enfermería\n Experiencia: 1 año\nTus beneficios: Salario de 11,55 euros brutos la hora, con pluses establecidos por ley.\nHorario; Lunes: 14:00h -18:00h; Martes: 14:00h ¿ 18:00h; Miércoles: 13:00h-17:00h; Jueves: 18:00h - 20:00h; Viernes: 13:30h - 15:30h.",
 "flags": [
+"car",
 "diploma",
 "exp:1"
 ],
 "why": {
+"car": "imprescindible vehiculo propio formacion",
 "diploma": "fp grado medio"
 },
 "first_seen": "2026-12-04 22:09"
@@ -23550,6 +23893,22 @@
 "car": "se valorara positivamente tener carnet de manipulador de alimentos y o vehiculo propio si es necesario para el traslado entre puntos de venta"
 },
 "first_seen": ""
+},
+{
+"src": "randstad",
+"id": "3030274",
+"title": "Promotor o promotora cajas de experiencias SANTA SUSANA Navidad",
+"town": "Santa Susanna",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/promotor-o-promotora-cajas-experiencias-santa-susana-navidad-3030274/",
+"published": "2026-12-10",
+"modified": "",
+"company": "",
+"salary": "9.36-10 EUR/HOUR",
+"text": "Como promotor/a en el punto de venta, tus responsabilidades principales serán:\n- Promocionar e incentivar la venta del catálogo de cofres de experiencias y cajas regalo de la marca.\n- Brindar un asesoramiento personalizado y ágil, detectando las necesidades del cliente para recomendar la mejor opción de ocio.\n- Captar la atención de los visitantes de forma proactiva, explicando el funcionamiento y ventajas del producto.\n- Garantizar el correcto posicionamiento de la marca, manteniendo el espacio asignado limpio, ordenado y con el stock adecuado.\n- Reportar la información comercial y de ventas a través de las herramientas indicadas por la firma. Requisitos del puesto: - Perfil comercial y orientado al público: Elevadas competencias de atención al cliente de alto nivel, comunicación fluida y empatía.\n- Proactividad y dinamismo: Facilidad para acercarse al cliente e incentivar la venta de forma natural.\n- Se valorará positivamente la experiencia previa en promociones, venta asistida o atención al cliente en grandes superficies.\n- Disponibilidad inmediata para incorporarse al puesto y adaptarse al horario fijado para los fines de semana. Formación: Sin estudios\n Conocimientos: Atención al cliente\nTus beneficios: -Periodo de campaña: del 15 de diciembre al 5 de enero, con contratación temporal vinculada a la campaña comercial navideña.\n-Jornada laboral: jornada completa o parcial en turnos de mañana o tarde, en función de las necesidades operativas del centro asignado.\n-Salario: entre 9,00 ¿ y 10,00 ¿ brutos/hora.\n-Impulsa tu trayectoria comercial de la mano de un referente indiscutible en su sector.",
+"flags": [],
+"why": {},
+"first_seen": "2026-12-10 15:24"
 },
 {
 "src": "randstad",
@@ -23742,6 +24101,26 @@
 "forklift": "descarga puntual de camiones mediante el uso de carretilla frontal … carnet de carretillero en vigor y experiencia en el manejo de carretilla frontal"
 },
 "first_seen": ""
+},
+{
+"src": "ras",
+"id": "8865440",
+"title": "CARRETILLERO/A RETRÁCTIL",
+"town": "Badalona",
+"town_note": "location field 'Barcelona', town found in text",
+"url": "https://empleo.ras-interim.es/jobs/8865440-carretillero-a-retractil",
+"published": "2026-12-10",
+"modified": "",
+"company": "",
+"salary": "13.51 EUR/HOUR",
+"text": "Desde la oficina RAS INTERIM BCN INDUSTRIAL seleccionamos CARRETILLEROS/AS RETRÁCTIL para incorporarse a una importante empresa del sector químico, dedicada a la fabricación y producción de pinturas, ubicada en Badalona.\n 👌 TUS RESPONSABILIDADES\n Recepción y expedición de mercancías.\n Carga y descarga de material.\n Ubicación y organización de mercancías en almacén.\n Preparación de pedidos.\n Control de stock e inventario.\n Abastecimiento de materiales a producción.\n Manejo de carretilla elevadora, especialmente retráctil.\n 👍 ¿QUÉ NECESITAMOS DE TI?\n Experiencia mínima de 2 años realizando tareas de almacén con carretilla retráctil.\n Carnet de carretillero en vigor.\n Persona responsable, organizada y con capacidad de trabajo en equipo.\n Disponibilidad de incorporación inmediata y para trabajar en alguno de los turnos fijos.\n 🤝 ¿QUÉ PODEMOS APORTARTE?\n Contratación inicial para cubrir sustituciones, con posibilidad de continuidad.\n Salario 13,51 € brutos/hora .\n Horarios: de 8:00h a 17:00h; de 9:00h a 18:00h; de 10:00h a 19:00h.",
+"flags": [
+"forklift"
+],
+"why": {
+"forklift": "carretillero a retractil … desde la oficina ras interim bcn industrial seleccionamos carretilleros as retractil para incorporarse a una importante empresa del sector quimico dedicada a la … manejo de carretilla elevadora especialmente retractil"
+},
+"first_seen": "2026-12-10 15:24"
 },
 {
 "src": "ras",
