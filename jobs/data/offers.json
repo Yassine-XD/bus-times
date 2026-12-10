@@ -1,46 +1,46 @@
 {
-"built": "2026-12-10 15:24 UTC",
+"built": "2026-12-10 18:51 UTC",
 "sources": {
 "xaloc": {
 "ok": false,
 "error": "URLError: <urlopen error timed out>",
-"at": "2026-12-10 15:26"
+"at": "2026-12-10 18:53"
 },
 "feinaactiva": {
 "ok": true,
 "count": 683,
-"secs": 4,
-"at": "2026-12-10 15:27"
+"secs": 8,
+"at": "2026-12-10 18:53"
 },
 "eurofirms": {
 "ok": true,
 "count": 76,
-"secs": 4,
-"at": "2026-12-10 15:27"
+"secs": 1,
+"at": "2026-12-10 18:53"
 },
 "randstad": {
 "ok": true,
-"count": 158,
-"secs": 214,
-"at": "2026-12-10 15:30"
+"count": 160,
+"secs": 181,
+"at": "2026-12-10 18:56"
 },
 "iman": {
 "ok": true,
-"count": 277,
-"secs": 57,
-"at": "2026-12-10 15:31"
+"count": 276,
+"secs": 50,
+"at": "2026-12-10 18:57"
 },
 "ras": {
 "ok": true,
 "count": 69,
-"secs": 13,
-"at": "2026-12-10 15:31"
+"secs": 12,
+"at": "2026-12-10 18:57"
 },
 "meditempus": {
 "ok": true,
 "count": 39,
 "secs": 1,
-"at": "2026-12-10 15:31"
+"at": "2026-12-10 18:57"
 }
 },
 "offers": [
@@ -18138,22 +18138,6 @@
 },
 {
 "src": "iman",
-"id": "tecnico-a-laboral-3be737e0-624b-427f-b365-00cc0be60c63",
-"title": "Técnico/a Laboral",
-"town": "Mollet del Vallès",
-"town_note": "",
-"url": "https://empleo.imancorp.es/jobs/tecnico-a-laboral-3be737e0-624b-427f-b365-00cc0be60c63",
-"published": "2026-11-05",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "Volver\n Volver\n Iniciar sesión\n ¡Aplica ahora!\n Mollet del Vallès\n Administración de empresas\n Facturación, cobros y pagos\n Actividades administrativas y auxiliares de oficina\n Completa\n Presencial\n Empleado\n Asesoría\n Técnico/a Laboral\n Publicada\n 5 de Noviembre\n ¡Únete a nuestro equipo como Técnico/a Laboral! 😊\n Desde la oficina de Iman Temporing Terrassa, buscamos un/a profesional motivado/a que se una a nuestra asesoría ubicada en Mollet. Sus funciones incluirán:\n Gestión completa del ciclo de nómina, desde el alta hasta la baja de empleados.\n Elaboración de nóminas y contrataciones.\n Gestión de impuestos (Modelo 111 y Modelo 190).\n Trámites de seguros sociales e incidencias con bajas médicas.\n Colaboración en un entorno dinámico y profesional.\n Se ofrece;\n Jornada completa\n Horario de lunes a viernes de 8 a 17:30h (Intensivo del 24/6 al 31/8, festivo 24 y 31/12)\n Contrato por ETT+ incorporación a empresa\n Salario de 23.159,48€ brutos anuales\n Ofrecemos un ambiente de trabajo positivo y oportunidades de desarrollo. ¡No te lo pierdas!\n Requisitos mínimos\n Requisitos Mínimos:\n Experiencia mínima de 1 año en el sector de asesoría.\n Conocimiento en gestión de nómina y contratación.\n Experiencia valorable en Sage Despachos.\n Capacidad para trabajar en equipo y cumplir con plazos establecidos.\n ¡Si te apasiona el mundo laboral y cumples con estos requisitos, queremos conocerte!",
-"flags": [],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "iman",
 "id": "vigilante-de-seguridad-de-lunes-a-viernes",
 "title": "Vigilante de seguridad de lunes a viernes",
 "town": "Mollet del Vallès",
@@ -21986,6 +21970,24 @@
 },
 {
 "src": "randstad",
+"id": "3030296",
+"title": "Operario de producción lácteos",
+"town": "Granollers",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-produccion-lacteos-3030296/",
+"published": "2026-12-10",
+"modified": "",
+"company": "",
+"salary": "10-15 EUR/HOUR",
+"text": "¿ Alimentación, control y supervisión de las líneas de producción, procesado y envasado de productos lácteos.\n¿ Limpieza, desinfección y orden del puesto de trabajo y la maquinaria cumpliendo estrictamente con las normativas de higiene y seguridad alimentaria (APPCC).\n¿ Detección y aviso de incidencias técnicas o desviaciones en la línea. Requisitos del puesto: Experiencia de 1-2 años Formación: Sin estudios\n Conocimientos: Líneas de producción\n, Operario\n Experiencia: 2 años\nTus beneficios: Cte. por baja de sustitución de paternidad. En un principio de 6 meses.\nHorario de 7h a 15h o de 6h a 15h de lunes a viernes. Si están contentos es muy probable que hagan un cte. estable Salario según convenio.",
+"flags": [
+"exp:2"
+],
+"why": {},
+"first_seen": "2026-12-10 18:51"
+},
+{
+"src": "randstad",
 "id": "3024433",
 "title": "Mozo/a",
 "town": "La Roca del Vallès",
@@ -23747,6 +23749,24 @@
 "first_seen": "2026-12-04 22:09",
 "repost_of": "randstad:3027072",
 "repost_first_seen": "2026-11-27 22:54"
+},
+{
+"src": "randstad",
+"id": "3030419",
+"title": "Promotor o promotora perfumería Sabadell",
+"town": "Sabadell",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/promotor-o-promotora-perfumeria-sabadell-3030419/",
+"published": "2026-12-10",
+"modified": "",
+"company": "",
+"salary": "11.03-11.03 EUR/HOUR",
+"text": "Formando parte del equipo de ventas, tus principales funciones serán:\n- Promocionar productos de perfumería, cosmética y maquillaje\n- Asesoramiento personalizado al cliente\n- Demostraciones de producto\n- Control, reposición y gestión de stock Requisitos del puesto: Buscamos una persona entusiasta, comprometida, resolutiva y con pasión por la belleza.\n- Experiencia previa en el sector de la perfumería y cosmética\n- Valorable formación en estética, imagen personal, maquillaje o similares\n- Persona proactiva, con habilidades comunicativas y orientación al cliente\n- Buena presencia y actitud positiva Formación: Educación Secundaria Obligatoria\n Conocimientos: Actitud optimista, Desarrollo personal, Afán de mejora continua\nTus beneficios: Periodo de contratación: Campaña de Navidad del 14 al 27 de diciembre de 2026.\nJornada y horarios: Turnos rotativos (mañana de 09:00 h a 15:00 h y tarde de 15:00 h a 21:00 h), comenzando en turno de mañana, con las siguientes particularidades:\nSemana del 14 de diciembre: Día libre el miércoles 16; el martes 15 se realizará jornada de 11:00 h a 20:00 h (con 1 hora para comer).\nSemana de Navidad: Días libres el 25 y el 26 de diciembre; el jueves 24 el horario será de 09:00 h a 14:30 h o de 14:30 h a 20:00 h (según turno asignado).\nSalario: 11,03 ¿ brutos/hora.",
+"flags": [],
+"why": {},
+"first_seen": "2026-12-10 18:51",
+"repost_of": "randstad:3025097",
+"repost_first_seen": ""
 },
 {
 "src": "randstad",
