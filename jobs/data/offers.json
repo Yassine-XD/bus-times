@@ -1,50 +1,66 @@
 {
-"built": "2026-12-09 18:48 UTC",
+"built": "2026-12-10 05:14 UTC",
 "sources": {
 "xaloc": {
 "ok": true,
-"count": 153,
-"secs": 339,
-"at": "2026-12-09 18:54"
+"count": 152,
+"secs": 334,
+"at": "2026-12-10 05:19"
 },
 "feinaactiva": {
 "ok": true,
-"count": 686,
-"secs": 7,
-"at": "2026-12-09 18:54"
+"count": 678,
+"secs": 8,
+"at": "2026-12-10 05:19"
 },
 "eurofirms": {
 "ok": true,
-"count": 72,
-"secs": 1,
-"at": "2026-12-09 18:54"
+"count": 74,
+"secs": 5,
+"at": "2026-12-10 05:19"
 },
 "randstad": {
 "ok": true,
-"count": 165,
-"secs": 184,
-"at": "2026-12-09 18:57"
+"count": 151,
+"secs": 183,
+"at": "2026-12-10 05:22"
 },
 "iman": {
 "ok": true,
 "count": 273,
-"secs": 54,
-"at": "2026-12-09 18:58"
+"secs": 53,
+"at": "2026-12-10 05:23"
 },
 "ras": {
 "ok": true,
 "count": 68,
-"secs": 5,
-"at": "2026-12-09 18:58"
+"secs": 4,
+"at": "2026-12-10 05:23"
 },
 "meditempus": {
 "ok": true,
 "count": 39,
 "secs": 1,
-"at": "2026-12-09 18:58"
+"at": "2026-12-10 05:23"
 }
 },
 "offers": [
+{
+"src": "eurofirms",
+"id": "062-017361",
+"title": "Administrativo/a",
+"town": "Argentona",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/argentona/administrativo-a-062-017361",
+"published": "2026-12-09",
+"modified": "",
+"company": "",
+"salary": "13.04 EUR/HOUR",
+"text": "Seleccionamos un/a Administrativo/a para empresa del sector alimentanción ubicada en Argentona. La persona seleccionada realizará las siguientes funciones:\n Atención y seguimiento de clientes.\n Gestión y entrada de pedidos.\n Introducción de pedidos destinados a producción.\n Gestión de la facturación.\n Preparación y gestión de expediciones.\n Seguimiento de las tareas administrativas vinculadas a los pedidos.\n Coordinación de la información necesaria para garantizar el correcto flujo entre pedidos, producción y expediciones.\n Entre otras tareas propias del puesto de trabajo.",
+"flags": [],
+"why": {},
+"first_seen": "2026-12-10 05:14"
+},
 {
 "src": "eurofirms",
 "id": "020-019928",
@@ -682,6 +698,22 @@
 "flags": [],
 "why": {},
 "first_seen": "2026-12-04 22:09"
+},
+{
+"src": "eurofirms",
+"id": "062-017233",
+"title": "Director/a comercial - Sector de inversión inmobiliaria (contrato directo por empresa)",
+"town": "Mataró",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/mataro/director-a-comercial---sector-de-inversion-inmobiliaria--contrato-directo-por-empresa--062-017233",
+"published": "2026-12-09",
+"modified": "",
+"company": "",
+"salary": "35000-60000 EUR/YEAR",
+"text": "Seleccionamos un/a director/a comercial para incorporar de manera estable en una empresa del sector inmobiliario a Mataró. La persona seleccionada realizará las siguientes funciones:\n Prospección de mercado.\n Captación de activos inmobiliarios.\n Posicionamiento de la marca.\n Coordinación con dirección general y marketing por el diseño y desarrollo de la estrategia de negocio.\n Gestión de ordenes de ventas.\n Supervisión y coordinación del equipo de agentes.\n Dar un servicio óptimo de atención a propietarios e inversores.\n Entre otras tareas propias del puesto de trabajo.",
+"flags": [],
+"why": {},
+"first_seen": ""
 },
 {
 "src": "eurofirms",
@@ -1894,42 +1926,6 @@
 ],
 "why": {},
 "first_seen": "2026-12-09 12:47"
-},
-{
-"src": "feinaactiva",
-"id": "FA92324480",
-"title": "EDUCADOR/A SOCIAL",
-"town": "Badalona",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324480",
-"published": "2026-09-10",
-"modified": "",
-"company": "Fundació IPSS",
-"salary": "741-741 €/mes",
-"text": "Es necessita la incorporació d'una educadora social especialista en violència masclista (mínim dos anys d’experiència demostrable en l'àmbit de l'atenció a dones víctimes de violència masclista) per incorporar-se al Servei d’Acolliment i Recuperació (SAR) de la xarxa d’atenció a les violències masclistes. \nLes funcions de la plaça consisteixen en acompanyar la dona i els seus fills i filles víctimes de violència masclista en el seu procés de recuperació i elaborar, des de l’àmbit educatiu, el pla de recuperació individual de la dona, així com fer el seguiment d’aquest. D'aquesta manera es realitzarà intervenció amb les dones per a la identificació de la violència, així com el procés de significació i comprensió d'aquesta. Alhora l'acompanyarà en la presa de decisions en pro del seu benestar i en les tasques de la seva quotidianitat. Com a funcions específiques del lloc de treball, ser la referent de les dones en l’àmbit de la inserció formativa i laboral. \nD’entre les funcions, també s’inclou l’organització d’activitats lúdiques del servei d’acolliment i atendre als infants en aquells moments en que la mare no pugui fer-ho per motius de treball, formació o gestions. \nD’entre les funcions professionals, també s’inclouen les pròpies d’un servei residencial, com ara la supervisió i de de les tasques quotidianes, la col·laboració en l’organització d’activitats, el suport a les dones en la presa de la medicació i participar de forma activa en les reunions de vida quotidiana i assemblees.\nExperiència: Experiència 2 anys. 2 anys en violència masclista i en l’àmbit de la inserció laboral. Competències / coneixements: Treball en equip. A nivell organitzatiu, caldrà ésser resolutiva, dinàmica, amb capacitat de reacció, empàtica, proactiva i prepositiva en la construcció del pla de treball de la dona i els seus fills i filles. És imprescindible la comunicació fluida amb l’equip professional i treballar per a la resolució de conflictes.\nRequisits: \nEstudis: títol de grau - educació social\nContracte laboral temporal (12 mesos)\nJornada parcial (13 hores - jornada setmanal)",
-"flags": [
-"exp:2"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92324533",
-"title": "MONITORS/ES DE PATINATGE",
-"town": "Badalona",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324533",
-"published": "2026-09-10",
-"modified": "",
-"company": "ASSOCIACIO DIVERJOC FONT D'EN FARGAS",
-"salary": "",
-"text": "La persona seleccionada s’encarregarà de dinamitzar l’activitat de patinatge amb els infants, adaptant les sessions al seu nivell i fomentant l’aprenentatge de manera lúdica, educativa i segura.\nEntre les seves funcions hi haurà:\nPreparar i dinamitzar les sessions de patinatge.\nEnsenyar i reforçar les tècniques bàsiques de patinatge.\nVetllar per la seguretat i el benestar dels infants.\nAdaptar les activitats a les diferents edats i nivells.\nFomentar un ambient positiu, participatiu i de respecte.\nMantenir coordinació amb l’equip responsable de l’activitat.\nExperiència: Experiència 1 anys. Es valorarà experiència prèvia com a monitora de patinatge, especialment en activitats extraescolars amb infants. Es requereix experiència en la dinamització i gestió de grups, així com coneixements pràctics de patinatge i capacitat per adaptar les activitats als diferents nivells dels participants.\nEs valorarà també experiència en l’àmbit del lleure educatiu, esportiu o extraescolar.\nRequisits: català (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral temporal (9 mesos)\nJornada parcial (2 hores - fix i periòdic de caràcter discontinu)",
-"flags": [
-"exp:1"
-],
-"why": {},
-"first_seen": ""
 },
 {
 "src": "feinaactiva",
@@ -6187,43 +6183,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "FA92324505",
-"title": "ADMINISTRATIU/IVA COMPTABLE",
-"town": "Les Franqueses del Vallès",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324505",
-"published": "2026-09-10",
-"modified": "",
-"company": "BAU VILA, S.L.U.",
-"salary": "2200-2285 €/mes",
-"text": "•\tComptabilitat general.\n•\tFacturació.\n•\tGestió i conciliació bancària.\n•\tIVA i IRPF.\n•\tGestió de nòmines.\n•\tGestió de factures de clients i proveïdors.\n•\tAtenció telefònica.\n•\tGestió de comandes.\n•\tTasques administratives generals.\n•\tSeguiment i organització de la documentació de l’empresa.\nExperiència: Experiència 20 anys. Busquem una persona amb experiència i autonomia, que pugui assumir les tasques administratives i comptables de l’empresa i que busqui una relació laboral estable i a llarg termini.. Competències / coneixements: PROGRAMES\n•\tXgest – facturació.\n•\tConta3 – comptabilitat.\nEs valorarà experiència prèvia amb aquests programes o amb programes similars.\nRequisits: \nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"exp:20"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92324543",
-"title": "ADMINISTRATIU/IVA COMERCIAL I CONSERGERIA",
-"town": "Les Franqueses del Vallès",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324543",
-"published": "2026-09-10",
-"modified": "",
-"company": "FUNDACIO UNIVERSITARIA MARTI L'HUMÀ",
-"salary": "1000-1200 €/mes",
-"text": "Responsabilitats principals:\n- Atendre, informar i orientar l’alumnat i les persones interessades en l’oferta formativa, tant presencialment com a través dels canals digitals.\n- Donar suport a la gestió comercial i a la promoció dels cursos i activitats formatives, així com difusió dels mateixos en coordinació amb el departament de màrqueting\n- Fer el seguiment i la captació de participants per als diferents cursos i programes.\n- Gestionar i dinamitzar les xarxes socials vinculades al centre i donar suport a la difusió de les activitats.\n- Gestionar, organitzar i preparar les aules i els espais necessaris per al correcte desenvolupament dels cursos i activitats.\n- Coordinar-se amb el professorat, professionals i altres agents implicats en els diferents programes i cursos.\n- Proposar i contribuir al desenvolupament de noves activitats, iniciatives i programes formatius.\n- Dur a terme tasques administratives vinculades a la gestió quotidiana del centre, utilitzant eines ofimàtiques habituals. No es requereixen coneixements de comptabilitat.\n- Realitzar tasques de consergeria i supervisió dels espais, vetllant per l’ordre, la cura de les instal·lacions i el bon funcionament general del centre.\n- Donar resposta a les necessitats operatives del dia a dia, amb autonomia i capacitat de resolució.\n- Participació en fires i events puntuals (3-4 dissabtes o diumenges/any)\nExperiència: Experiència 1 anys. Experiència prèvia en gestió de cursos i/o centres\nExperiència prèvia en atenció al públic i ressolució d'incidències (perfil molt resolutiu)\nExperiència prèvia en treball autònom. Competències / coneixements: Excel.lent comunicació oral / escrita\nRessolució de conflictes\nEmpatia\nEscolta activa\nIniciativa\nRequisits: Disponibilitat de vehicle. català (parlat Superior, escrit Superior), anglès (parlat Mitjà, escrit Mitjà)\nEstudis: \nContracte laboral indefinit\nJornada parcial tarda (32 hores - jornada setmanal)",
-"flags": [
-"english",
-"exp:1"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
 "id": "FA92324760",
 "title": "DEPENDENT/A D'AGROBOTIGA",
 "town": "Les Franqueses del Vallès",
@@ -7204,24 +7163,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "FA92324545",
-"title": "PERSONA TRABAJADOR/A PARA PRODUCCIÓN - PUESTO ESTABLE",
-"town": "Lliçà de Vall",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324545",
-"published": "2026-09-10",
-"modified": "",
-"company": "CISA Cedaceria Industrial.",
-"salary": "1979-2200 €/mes",
-"text": "Marcado de tamices, verificación de tamices, limpieza de equipos o tamices, empaquetado, manipulación de piezas y apoyo en trabajos de taller.\nExperiència: \nRequisits: Disponibilitat de vehicle, Permisos de conduir: b. anglès (parlat Mitjà, escrit Mitjà), espanyol (parlat Mitjà, escrit Mitjà)\nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"english"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
 "id": "FA92326119",
 "title": "AUXILIARS ADMINISTRATIUS/IVES A CENTRES EDUCATIUS AL VALLÈS ORIENTAL (SUBSTITUCIÓ DE CURTA DURADA)",
 "town": "Lliçà de Vall",
@@ -8055,24 +7996,6 @@
 "diploma": "titol fp de grau superior"
 },
 "first_seen": "2026-11-27 13:02"
-},
-{
-"src": "feinaactiva",
-"id": "FA92324481",
-"title": "TÉCNICA/O ESTÉTICA/O",
-"town": "Mataró",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324481",
-"published": "2026-09-10",
-"modified": "",
-"company": "Aloha Essence",
-"salary": "1425-1425 €/mes",
-"text": "-Tratamientos faciales y corporales.\n-Aparatología estética avanzada.\n-Masajes\n- Belleza\nExperiència: Experiència 12 mesos. Requisitos mínimos: experiencia en tratamientos faciales y corporales\nRequisits: \nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"exp:12"
-],
-"why": {},
-"first_seen": ""
 },
 {
 "src": "feinaactiva",
@@ -13192,24 +13115,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "FA92324539",
-"title": "TÈCNIC/A DE DISSENY CAD I OPERARI/ÀRIA DE MECANITZAT (TORN I/O FRESA)",
-"town": "Sant Adrià de Besòs",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324539",
-"published": "2026-09-10",
-"modified": "",
-"company": "UNIÓ PATRONAL METAL·LÚRGICA",
-"salary": "",
-"text": "Busquem un professional versàtil que pugui combinar tasques d'oficina tècnica i de taller.\nL’objectiu d'aquesta vacant és garantir la continuïtat de les tasques de disseny i\nprogramació al taller, alhora a la producció diària operant maquinària directament.\nExperiència: Experiència 1 anys. Experiència a taller: Capacitat, destresa i autonomia per treballar amb màquines\neina (ja sigui torn o fresa).. Competències / coneixements: • Disseny, interpretació i modelatge de plànols mitjançant AutoCAD, SolidWorks i\nprogramari CAD-CAM (2D i 3D).\n• Operació, preparació i mecanitzat amb maquinària de taller (torn, fresadora)\n• Col·laboració directa amb l'equip tècnic per agilitzar els processos de producció.\n• Gestió polivalent del temps, alternant entre l'oficina tècnica i la planta de\nproducció segons la càrrega de feina de cada dia.\n• Competències de disseny: Domini pràctic d'eines de dibuix tècnic industrial\n(AutoCAD, SolidWorks, entorns 3D i CAD-CAM).\n• Actitud polivalent: Busquem una persona proactiva i flexible.\n• Treball en equip: Capacitat per coordinar-se amb els companys de taller per\ndistribuir les tasques de manera eficient.\nRequisits: \nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"exp:1"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
 "id": "FA92324634",
 "title": "COMERCIAL",
 "town": "Sant Adrià de Besòs",
@@ -13740,24 +13645,6 @@
 "first_seen": "2026-11-25 08:50",
 "repost_of": "feinaactiva:FA92324646",
 "repost_first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "09202627133",
-"title": "TREBALLADOR/A FAMILIAR",
-"town": "Sant Celoni",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/09202627133",
-"published": "2026-09-10",
-"modified": "",
-"company": "Oficina de Treball del SOC",
-"salary": "693-693 €/mes",
-"text": "Treballador/a familiar per a la zona del Baix Montseny per a treballar en jornada parcial i en horari flexible de matins. Tasques: recolzament higiene personal, control alimentació, cura de la salut i medicació, servei de companyia i suport en l'ordre de la llar.\nExperiència: Experiència 6 mesos. AUXILIARS D'INFERMERIA DE GERIATRIA\nRequisits: Permisos de conduir: b. espanyol (parlat Mitjà, escrit Mitjà)\nEstudis: \nContracte laboral indefinit\nJornada parcial matí (4 hores - jornada diaria)",
-"flags": [
-"exp:6"
-],
-"why": {},
-"first_seen": ""
 },
 {
 "src": "feinaactiva",
@@ -19306,7 +19193,7 @@
 "town": "Sabadell",
 "town_note": "",
 "url": "https://empleo.imancorp.es/jobs/controladores-as-de-accesos-nocturno",
-"published": "2025-12-12",
+"published": "2026-12-12",
 "modified": "",
 "company": "",
 "salary": "",
@@ -20701,94 +20588,6 @@
 },
 {
 "src": "randstad",
-"id": "3022185",
-"title": "Operario u operaria sector textil horario nocturno",
-"town": "Argentona",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-u-operaria-sector-textil-horario-nocturno-3022185/",
-"published": "2026-11-10",
-"modified": "",
-"company": "",
-"salary": "12.07-12.07 EUR/HOUR",
-"text": "Máquinas corte - soldado - straps. Control de calidad del producto acabado\nMáquinas de Revisado y tapeado. Preparar materias primas necesarias, conducir el proceso de revisado y tapeado y preparar el material fabricado para su envío.\nMáquinas de adhesivado Hotmelt. Preparar materias primas necesarias, dar soporte en la conducción del proceso de adhesivado y enrollado y preparar el material fabricado para su envío.\nConducir máquina de aprestar, interpretar especificaciones e instrucciones de proceso, interpretar planes y tareas de fabricación. Requisitos del puesto: - experiencia previa en manipulación textil\n- Carnet de conducir y vehículo propio\n- Se trabaja con gafas de protección ocular toda la jornada Formación: Sin estudios\n Idiomas: Catalán\n: C1\n, Castellano\n: C1\n Conocimientos: Sin requisitos\n Experiencia: 1 año\nTus beneficios: Contrato inicial hasta el 26/02/2027, con continuidad por trabajo temporal y posibilidad de incorporación por empresa.\nIncorporación el lunes que viene\nHorario fijo de noche 22.00-6.00h\n- Salario 12,07 euros b /h",
-"flags": [
-"car",
-"lang_level",
-"exp:1"
-],
-"why": {
-"car": "carnet de conducir y vehiculo propio",
-"lang_level": "c1 … c1"
-},
-"first_seen": ""
-},
-{
-"src": "randstad",
-"id": "3022186",
-"title": "Tejedor o tejedora con experiencia",
-"town": "Argentona",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/tejedor-o-tejedora-con-experiencia-3022186/",
-"published": "2026-11-10",
-"modified": "",
-"company": "",
-"salary": "10.85-10.85 EUR/HOUR",
-"text": "Conducir máquinas de tejer cintas y anudar.\nAlimentar la máquina o supervisar el buen funcionamiento de la alimentación automática.\nVigilar el buen funcionamiento de las máquinas, instalaciones y accesorios y su correcto ajuste (paso de hilos, controles regulares de las piezas de la máquina, indicadores, aparatos de medida,,,,)\nConducir las máquinas e instalaciones de producción.\nIntervenir para reparar roturas u obstrucciones y corregir los desperfectos, o en caso de mal funcionamiento del dispositivo de reparación automática, volviendo a poner la máquina en funcionamiento.\nTomar las medidas necesarias para corregir las averías imprevistas que afecten a las máquinas, instalaciones, accesorios y material.\nControlar la calidad de los productos, detección de taras o desperfectos según las normas de calidad establecidas.\nParticipar en la puesta a punto, montaje o ajuste de las máquinas en los cambios de partida, averías o reparaciones.\nMantener en buen estado de limpieza la máquina\nIntervenir en el mantenimiento simple de los equipos, máquinas y herramientas.\nCumplir con las normas de seguridad de su puesto de trabajo.\nRegistrar los datos técnicos relativos al desarrollo del trabajo y a los resultados de la producción y de la calidad. Requisitos del puesto: - Experiencia previa como tejedor o tejedora\n- Vehículo para desplazarse hasta el centro de trabajo Formación: Sin estudios\n Idiomas: Catalán\n: C1\n, Castellano\n: C1\n Conocimientos: Sin requisitos\n Experiencia: 2 años\nTus beneficios: - Puesto de tejedor o tejedora, se ofrece formación\n- Contrato temporal hasta el diciembre, con continuidad con Randstad + incorproación por empresa\n- Incorporación el 2 de noviembre\n- Salario: 10,85 euros brutos hora\n- Horarios rotativos de forma semanal de Mañana (6 a 14 ) y tarde (14 a 22)\n- Oportunidad de trabajar en una empresa en expansión con buen clima laboral",
-"flags": [
-"lang_level",
-"exp:2"
-],
-"why": {
-"lang_level": "c1 … c1"
-},
-"first_seen": ""
-},
-{
-"src": "randstad",
-"id": "3022188",
-"title": "Cosedor o cosedora textil para tejeduría",
-"town": "Argentona",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/cosedor-o-cosedora-textil-tejeduria-3022188/",
-"published": "2026-11-10",
-"modified": "",
-"company": "",
-"salary": "10.85-10.85 EUR/HOUR",
-"text": "Conducir máquinas de tejer cintas y anudar.\nAlimentar la máquina o supervisar el buen funcionamiento de la alimentación automática.\nVigilar el buen funcionamiento de las máquinas, instalaciones y accesorios y su correcto ajuste (paso de hilos, controles regulares de las piezas de la máquina, indicadores, aparatos de medida,,,,)\nConducir las máquinas e instalaciones de producción.\nIntervenir para reparar roturas u obstrucciones y corregir los desperfectos, o en caso de mal funcionamiento del dispositivo de reparación automática, volviendo a poner la máquina en funcionamiento.\nTomar las medidas necesarias para corregir las averías imprevistas que afecten a las máquinas, instalaciones, accesorios y material.\nControlar la calidad de los productos, detección de taras o desperfectos según las normas de calidad establecidas.\nParticipar en la puesta a punto, montaje o ajuste de las máquinas en los cambios de partida, averías o reparaciones.\nMantener en buen estado de limpieza la máquina\nIntervenir en el mantenimiento simple de los equipos, máquinas y herramientas.\nCumplir con las normas de seguridad de su puesto de trabajo.\nRegistrar los datos técnicos relativos al desarrollo del trabajo y a los resultados de la producción y de la calidad. Requisitos del puesto: - Experiencia previa como tejedor o tejedora o como cosedor o cosedora\n- Vehículo para desplazarse hasta el centro de trabajo Formación: Sin estudios\n Idiomas: Catalán\n: C1\n, Castellano\n: C1\n Conocimientos: Sin requisitos\n Experiencia: 2 años\nTus beneficios: - Puesto de tejedor o tejedora, se ofrece formación\n- Contrato temporal hasta el diciembre/enero, con continuidad con Randstad + incorproación por empresa\n- Incorporación el lunes que viene\n- Salario: 10,85 euros brutos hora\n- Horarios rotativos de forma semanal de Mañana (6 a 14 ) y tarde (14 a 22)\n- Oportunidad de trabajar en una empresa en expansión con buen clima laboral",
-"flags": [
-"lang_level",
-"exp:2"
-],
-"why": {
-"lang_level": "c1 … c1"
-},
-"first_seen": ""
-},
-{
-"src": "randstad",
-"id": "3022242",
-"title": "Operario u operaria sector textil",
-"town": "Argentona",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-u-operaria-sector-textil-3022242/",
-"published": "2026-11-10",
-"modified": "",
-"company": "",
-"salary": "10.04-10.04 EUR/HOUR",
-"text": "Máquinas corte - soldado - straps. Control de calidad del producto acabado\nMáquinas de Revisado y tapeado. Preparar materias primas necesarias, conducir el proceso de revisado y tapeado y preparar el material fabricado para su envío.\nMáquinas de adhesivado Hotmelt. Preparar materias primas necesarias, dar soporte en la conducción del proceso de adhesivado y enrollado y preparar el material fabricado para su envío.\nConducir máquina de aprestar, interpretar especificaciones e instrucciones de proceso, interpretar planes y tareas de fabricación. Requisitos del puesto: - experiencia previa en manipulación textil\n- Carnet de conducir y vehículo propio\n- Se trabaja con gafas de protección ocular toda la jornada Formación: Sin estudios\n Idiomas: Catalán\n: C1\n, Castellano\n: C1\n Conocimientos: Sin requisitos\n Experiencia: 1 año\nTus beneficios: Contrato inicial hasta el 26/02/2027, con continuidad por trabajo temporal y posibilidad de incorporación por empresa.\nIncorporación el lunes que viene\nHorario rotativo semanal de mañanas (6-14) y tardes (14-22)\n- Salario 10,04 euros b /h",
-"flags": [
-"car",
-"lang_level",
-"exp:1"
-],
-"why": {
-"car": "carnet de conducir y vehiculo propio",
-"lang_level": "c1 … c1"
-},
-"first_seen": ""
-},
-{
-"src": "randstad",
 "id": "3023152",
 "title": "Operario u operaria sector textil horario nocturno",
 "town": "Argentona",
@@ -21187,92 +20986,6 @@
 ],
 "why": {
 "diploma": "ciclo formativo grado medio"
-},
-"first_seen": ""
-},
-{
-"src": "randstad",
-"id": "3022019",
-"title": "Promotor/a (Stand en BADALONA)",
-"town": "Badalona",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/promotor-a-stand-badalona-3022019/",
-"published": "2026-11-10",
-"modified": "",
-"company": "",
-"salary": "10-10 EUR/HOUR",
-"text": "Atención y asesoramiento al cliente: Recepción y resolución de dudas en nuestro punto de atención.\nGestión comercial activa: Captación e información de los servicios de transporte a clientes potenciales en tienda (así como atención a clientes derivados por el personal del centro o habituales).\nRegistro de datos: Toma de información y procesamiento de pedidos mediante dispositivos móviles / PDA.\nGestión de mercancía: Recogida de la compra que acerca el cliente al stand y su posterior traslado al almacén interno para la carga por parte del transportista. Requisitos del puesto: Habilidades comerciales: Buena capacidad de comunicación, perfil proactivo y facilidad de palabra.\nOrientación al cliente: Empatía, trato educado y enfoque a soluciones.\nValores: Puntualidad, responsabilidad y compromiso con el trabajo bien hecho.\nIdiomas: Dominio fluido del castellano y, como mínimo, buena comprensión del catalán.\nDocumentación en regla: Imprescindible contar con permiso de trabajo y documentación laboral en regla para el proceso de acreditación de accesos e inspección de Prevención de Riesgos Laborales (PRL) y Seguridad Social antes del inicio de la actividad. Formación: FP Grado Medio\n Idiomas: Catalán\n: B2\n, Castellano\n: C2\n Conocimientos: Promotor\n Experiencia: 2 años\nTus beneficios: Ubicación: Badalona, Poligono de Montigala\nPuestos vacantes: 2\nJornada: Parcial (25 - 30 horas semanales / 5-6 h diarias)\nHorario: De lunes a sábado (turnos rotativos semanales)\nFecha de incorporación: Alrededor 3 de Noviembre (Formación inicial)\nEl servicio opera de lunes a sábado en horario global de 10:30 h a 20:00 h, organizado en dos turnos de 5 horas diarias que rotan semanalmente:\nTurno de Mañana: 10:30 h a 15:30 h\nTurno de Tarde: 15:00 h a 20:00 h\n(Los turnos se coordinan mediante un cuadrante mensual planificado. Existe flexibilidad para cambios de turno entre compañeros previa comunicación).",
-"flags": [
-"lang_level",
-"diploma",
-"exp:2"
-],
-"why": {
-"lang_level": "b2",
-"diploma": "fp grado medio"
-},
-"first_seen": ""
-},
-{
-"src": "randstad",
-"id": "3022122",
-"title": "Entrevistador/a ¿ Sabado 21 de Noviembre (Badalona)",
-"town": "Badalona",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/entrevistador-a-sabado-21-noviembre-badalona-3022122/",
-"published": "2026-11-10",
-"modified": "",
-"company": "",
-"salary": "11.01-11.01 EUR/HOUR",
-"text": "Recepción y atención directa a los candidatos que acudan al estand.\nRealización de entrevistas de selección ágiles.\nRecogida de currículums y registro básico de candidaturas.\nRepresentación y dinamización de la imagen de la empresa ante el público asistente. Requisitos del puesto: Don de gentes y soltura comunicativa: perfil proactivo, empático y habituado al trato cara a cara con el público.\nExperiencia: muy valorable haber realizado entrevistas previas de selección o contar con experiencia en atención al cliente, eventos o ferias.\nDisponibilidad total para la jornada del sábado 21 de noviembre (presencia requerida desde las 11:00 h).\nIdiomas: castellano y catalán fluidos. Formación: Sin estudios\n Idiomas: Catalán\n: C1\n, Castellano\n: C1\n Conocimientos: Entrevistas de personal\n Experiencia: 2 años\nTus beneficios: Contratación puntual: Sábado, 21 de noviembre.\nRemuneración total de la jornada: Se pagan las 7 horas efectivas más las 2 horas de descanso del mediodía (un total de 9 horas computables). De 11:00 h a 14:00h, y de 16:00h a 20:00h.\nSalario: 11,01euros brutos/hora (99,09 euros brutos en total).\nExcelente ambiente de trabajo en un entorno ferial dinámico.",
-"flags": [
-"lang_level",
-"exp:2"
-],
-"why": {
-"lang_level": "c1 … c1"
-},
-"first_seen": ""
-},
-{
-"src": "randstad",
-"id": "3022268",
-"title": "Gerocultor/a",
-"town": "Badalona",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/gerocultor-a-3022268/",
-"published": "2026-11-10",
-"modified": "",
-"company": "",
-"salary": "9.65-9.65 EUR/HOUR",
-"text": "-Aseo a los usuarios.\n-Soporte en la alimentación\n-Cuidados y ayuda psicológica / acompañamiento Requisitos del puesto: FP grado medio en sanidad o certificado de profesionalidad Formación: FP Grado Medio\n Conocimientos: Salud\n Experiencia: 1 año\nTus beneficios: Salario de 9,65 euros la hora , plus de 21,78 por domingo cubierto.\nTurno de mañana (7:05-14:40h) o Turno de tarde (14:25-22:00h)\nLibranzas rotativas segun cuadrante",
-"flags": [
-"diploma",
-"exp:1"
-],
-"why": {
-"diploma": "fp grado medio en sanidad o certificado de profesionalidad formacion … fp grado medio"
-},
-"first_seen": ""
-},
-{
-"src": "randstad",
-"id": "3022285",
-"title": "Cajero/a 24H semanales",
-"town": "Badalona",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/cajero-a-24h-semanales-3022285/",
-"published": "2026-11-10",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "Asegurar la correcta atención al cliente y la venta según el Plan de Ventas.\nAsegurar la satisfacción del cliente mediante la eficacia del paso por caja. Acogida y fluidez.\nRealizar un cobro fiable y eficaz.\nCumplir con los procedimientos de cajas y control de demarca.\nContribuir con el cumplimiento de los objetivos de cajas.\nColaborar en equipo en el marco de los valores de la compañía.\nParticipar en la vida del almacén y empresa. Requisitos del puesto: Experiencia en cajas, cobro, gestión de devoluciones, arqueo, facturas...\nExperiencia previa en atención al cliente.\nCarnet B y vehículo propio Formación: Educación primaria\n Conocimientos: Ventas\n Experiencia: 1 año\nTus beneficios: Contrato directamente en una empresa de sólidos resultados, con un plan de expansión ambicioso a nivel nacional e internacional, y que forma parte de uno de los grupos líderes en la distribución en Europa\nSalario fijo + variable\nConviértete en accionista.\n25 días hábiles de vacaciones.\nDía de tu cumpleaños libre.\n10% de descuento en tus compras.\n50% del seguro de salud pagado por la empresa.\nPlan de retribución Flexible\nCesta de Navidad.\nSeguro de vida.\nDescuentos en tus compras de Ocio, Belleza, Tecnología... Gracias a nuestro programa de fidelización \"Te lo mereces\".\nPlan personalizado de formación para potenciar las oportunidades de crecimiento dentro de la Compañía.",
-"flags": [
-"car",
-"exp:1"
-],
-"why": {
-"car": "carnet b y vehiculo propio formacion"
 },
 "first_seen": ""
 },
@@ -22282,27 +21995,6 @@
 },
 {
 "src": "randstad",
-"id": "3022108",
-"title": "Carretillero/a retráctil turno tarde (contrato de 6 meses)",
-"town": "Llinars del Vallès",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/carretillero-a-retractil-turno-tarde-contrato-6-meses-3022108/",
-"published": "2026-11-10",
-"modified": "",
-"company": "",
-"salary": "13.51-13.51 EUR/HOUR",
-"text": "- Gestión integral de mercancías: Supervisión de entradas, salidas y flujo de stock en planta.\n- Ubicación, carga y descarga de materiales con carretilla frontal, retráctil y transpaleta eléctrica.\n- Gestión de inventario digital: Confección de expediciones mediante lectura de código de barras y terminales RF (radiofrecuencia).\n- Organización del espacio: Almacenamiento, reposición y ordenación de palés en estanterías en altura. Requisitos del puesto: Contar con al menos 12 meses de experiencia en funciones similares de almacén y logística.\nAcreditar la certificación oficial de carretillero/a (carnet en regla y homologado).\nDestreza demostrable en el apilamiento y maniobrabilidad a gran altura con carretilla retráctil.\nSoltura en el ciclo completo de almacén: sistemas informáticos de picking por RF (pistola lectora), expedición de pedidos y recepción de mercancía. Formación: Educación Secundaria Obligatoria\n Conocimientos: Carné de carretilla elevadora\n Experiencia: 1 año\nTus beneficios: - Contrato inicial de 6 meses.\n- Salario: 13,51 euros brutos por hora.\n- Horario intensivo fijo de tarde.",
-"flags": [
-"forklift",
-"exp:1"
-],
-"why": {
-"forklift": "carretillero a retractil turno tarde contrato de 6 meses … ubicacion carga y descarga de materiales con carretilla frontal retractil y transpaleta electrica … acreditar la certificacion oficial de carretillero a carnet en regla y homologado"
-},
-"first_seen": ""
-},
-{
-"src": "randstad",
 "id": "3023214",
 "title": "Comercial",
 "town": "Llinars del Vallès",
@@ -22785,27 +22477,6 @@
 },
 {
 "src": "randstad",
-"id": "3022015",
-"title": "Personal Técnico en Mecanizado por Electroerosión",
-"town": "Montgat",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/personal-tecnico-mecanizado-por-electroerosion-3022015/",
-"published": "2026-11-10",
-"modified": "",
-"company": "",
-"salary": "31000-35000 EUR/YEAR",
-"text": "Si te incorporas al equipo, tu día a día consistirá en:\n-Operar y preparar centros de mecanizado por electroerosión (tanto líneas con CNC básico como maquinaria manual y automática avanzada).\n-Realizar el mecanizado de piezas técnicas de alta precisión, herramientas de corte y sierras, cuidando cada detalle de acabado.\n-Configurar, alimentar y supervisar máquinas dotadas de cargador automatizado para optimizar los ciclos continuos de trabajo.\n-Interpretar planos técnicos y especificaciones de fabricación para garantizar los estándares requeridos.\n-Ejecutar mediciones y controles dimensionales rigurosos mediante herramientas de metrología.\n-Llevar a cabo los ajustes y la programación de parámetros a pie de máquina (con apoyo de herramientas de diseño/programación). Requisitos del puesto: Mínimos:\n-Formación técnica: FP Grado Superior o Ciclo Formativo de Grado Medio en Fabricación Mecánica, Mecanizado o similar.\n-Experiencia mínima demostrable en mecanizado (se valorará desde perfiles con base en CNC básico hasta perfiles con más de 3 años en electroerosión de hilo o penetración).\n-Capacidad sólida de interpretación de planos técnicos y destreza en el uso de instrumentos de metrología.\n-Residencia en Montgat o comarca del Maresme / Barcelona con facilidad de desplazamiento al centro de trabajo.\nDeseables:\n-Experiencia en manejo de maquinaria con cargador automático y tareas delicadas de pieza única.\n-Conocimientos de diseño o programación con AutoCAD. Formación: FP Grado Medio\n Conocimientos: Máquinas de electroerosión por hilo\n Experiencia: 2 años\nTus beneficios: Por ser parte de este proyecto, disfrutarás de:\n-Estabilidad laboral: Contratación indefinida directamente con la empresa.\n-Paquete retributivo competitivo: Salario bruto anual situado entre 31.000 ¿ y 35.000 ¿, negociable según el nivel de experiencia, autonomía técnica y área asignada (perfiles junior/básicos o expertos).\n-Horario: Jornada completa en horario central (de 08:00 a 14:00 y de 16:00 a 18:00 h, con 1-2 horas de pausa).\n-Entorno técnico especializado: Instalaciones modernas, excelente clima de trabajo y proyectos en piezas exclusivas de alta exigencia técnica.",
-"flags": [
-"diploma",
-"exp:2"
-],
-"why": {
-"diploma": "fp grado superior o ciclo formativo de grado medio en fabricacion mecanica mecanizado o similar … fp grado medio"
-},
-"first_seen": ""
-},
-{
-"src": "randstad",
 "id": "3023509",
 "title": "Data Analyst",
 "town": "Montmeló",
@@ -22990,29 +22661,6 @@
 ],
 "why": {
 "lang_level": "c1"
-},
-"first_seen": ""
-},
-{
-"src": "randstad",
-"id": "3022156",
-"title": "Operario producción (envasado) turno rotativo",
-"town": "Parets del Vallès",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-produccion-envasado-turno-rotativo-3022156/",
-"published": "2026-11-10",
-"modified": "",
-"company": "",
-"salary": "9.76-9.76 EUR/HOUR",
-"text": "Formando parte del equipo de producción, tus funciones principales se desarrollarán en diferentes posiciones en las líneas de producción, realizando:\n- Manipulación de material y producto\n- Encajado manual\n- Abastecimiento de materiales a las líneas de producción\n- Revisión y recuperación del producto\n- Paletización del producto\n- Manejo de la transpaleta eléctrica\n- Funciones auxiliares de producción\n¡Tu ritmo de trabajo vendrá marcado por la velocidad de la línea! Requisitos del puesto: - Imprescindible carné transpaleta manual y eléctrica\n- Carné manipulación alimentos\n- Experiencia en el puesto de operario en línea de producción\n- Vehículo propio para llegar al puesto de trabajo\n- Disponibilidad horaria total para trabajar en los tres turnos. Son rotativos de mañana, tarde y noche\n- Actitud y ganas de aprender Formación: Educación primaria\n Idiomas: Catalán\n: B1\n, Castellano\n: B1\n Conocimientos: Comida\n Experiencia: 1 año\nTus beneficios: - Contrato FD a través de Randstad\n- Salario de 9.76 euros brutos/hora FD\n- IMPRESCINDIBLE disponibilidad para trabajar a turnos rotativos de mañana, tarde y noche (es necesario poder hacerlos todos)",
-"flags": [
-"car",
-"lang_level",
-"exp:1"
-],
-"why": {
-"car": "vehiculo propio para llegar al puesto de trabajo",
-"lang_level": "b1 … b1"
 },
 "first_seen": ""
 },
@@ -23379,66 +23027,6 @@
 ],
 "why": {
 "diploma": "licenciado en medicina con la especialidad de psiquiatria via mir o titulo debidamente homologado en espana … licenciado … licenciado"
-},
-"first_seen": ""
-},
-{
-"src": "randstad",
-"id": "3022189",
-"title": "Operario",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-3022189/",
-"published": "2026-11-10",
-"modified": "",
-"company": "",
-"salary": "10.2-10.2 EUR/HOUR",
-"text": "- Alimentación, preparación y supervisión de la maquinaria textil (tejeduría, hilatura, tintorería o acabado).\n- Control de calidad visual del hilo o tejido durante el proceso productivo para detectar fallos o taras.\n- Retirada de bobinas, rollos o piezas de tela terminadas y cambio de canillas/subidas.\n- Envasado, empaquetado y etiquetado del producto final para su posterior almacenamiento.\n- Limpieza, mantenimiento básico y orden de la maquinaria y zona de trabajo asignada. Requisitos del puesto: - Experiencia previa mínima de 1 año en fábricas o talleres del sector textil (muy valorable) o en líneas de producción industrial.\n- Acostumbrado/a al trabajo en plantas de producción y ritmos continuados.\n- Disponibilidad para trabajar en turno fijo de tarde (14:00 a 22:00 h).\n- Residencia en Sabadell o poblaciones cercanas.\n- Agilidad manual, buena capacidad visual para detectar imperfecciones y dinamismo. Formación: Educación Secundaria Obligatoria\n Conocimientos: operario text\n Experiencia: 1 año\nTus beneficios: - Salario: 10,20 ¿/hora brutos.\n- Horario: Turno fijo de tarde, de 14:00 a 22:00 h de lunes a viernes (fines de semana libres).\n- Contratación: Contratos temporales a través de ETT con posibilidades de continuidad e incorporación.\n- Entorno de trabajo en una importante empresa del sector textil en Sabadell.",
-"flags": [
-"exp:1"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "randstad",
-"id": "3022300",
-"title": "Vendedor/a Experto/a Ferretería",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/vendedor-a-experto-a-ferreteria-3022300/",
-"published": "2026-11-10",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "Asegurar la correcta atención al cliente y la venta según el Plan de Ventas.\nColaborar y poner en marcha las operaciones comerciales y realizar sugerencias de mejora para dar una mejor respuesta a las necesidades de los clientes.\nMantener tu sección poniendo el foco en la colocación, reposición y el balizaje de la mercancía.\nGestionar el stock de la sección según las indicaciones de tu Manager.\nAtender a la normativa de seguridad.\nColaborar con tu equipo en el marco de valores de la compañía.\nParticipar en la vida del almacén, vivir y hacer vivir el proyecto de empresa. Requisitos del puesto: Experiencia mínima de 2 años como en la venta de productos relacionados.\nExperiencia previa en atención al cliente.\nImprescindible residir en la provincia del puesto vacante, tener carnet B y vehículo propio. Formación: Educación primaria\n Conocimientos: Ventas\n, Cerrajería\n, Ferretería\n, amaestramientos\n Experiencia: 1 año\nTus beneficios: Contrato temporal a jornada completa en una empresa de sólidos resultados, con un plan de expansión ambicioso a nivel nacional e internacional, y que forma parte de uno de los grupos líderes en la distribución en Europa\nConviértete en accionista.\n25 días hábiles de vacaciones.\nDía de tu cumpleaños libre.\n10% de descuento en tus compras.\n50% del seguro de salud pagado por la empresa.\nPlan de retribución Flexible\nCesta de Navidad.\nSeguro de vida.\nDescuentos en tus compras de Ocio, Belleza, Tecnología... Gracias a nuestro programa de fidelización \"Te lo mereces\".\nPlan personalizado de formación para potenciar las oportunidades de crecimiento dentro de la Compañía.",
-"flags": [
-"car",
-"exp:1"
-],
-"why": {
-"car": "imprescindible residir en la provincia del puesto vacante tener carnet b y vehiculo propio"
-},
-"first_seen": ""
-},
-{
-"src": "randstad",
-"id": "3022351",
-"title": "Vendedor/a Experto/a Materiales de Construcción",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/vendedor-a-experto-a-materiales-construccion-3022351/",
-"published": "2026-11-10",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "¿CUÁL SERÁ TU MISIÓN?\nEn dependencia del Jefe/a de Sector tendrás la misión de contribuir por ti mismo a la satisfacción de los clientes y al desarrollo de las ventas, asegurando una excelente experiencia de compra:\n¡ERES UNA PIEZA FUNDAMENTAL EN EL EQUIPO! Tus funciones serán :\nAsegurar la correcta atención al cliente y la venta según el Plan de Ventas.\nColaborar y poner en marcha las operaciones comerciales y realizar sugerencias de mejora para dar una mejor respuesta a las necesidades de los clientes.\nMantener tu sección poniendo el foco en la colocación, reposición y el balizaje de la mercancía.\nGestionar el stock de la sección según las indicaciones de tu Manager.\nAtender a la normativa de seguridad.\nColaborar con tu equipo en el marco de valores de la compañía.\nParticipar en la vida del almacén, vivir y hacer vivir el proyecto de empresa. Requisitos del puesto: ¿CUÁL ES NUESTRO PERFIL IDEAL?\nCarnet de conducir y vehículo propio.\nExperiencia mínima de 2-3 años, ya sea en venta técnica de materiales de construcción o como profesional del oficio (reformas, obras o instalaciones).\nSe requiere un profundo conocimiento de los productos y las marcas líderes del mercado en el sector de materiales de construcción, así como orientación al comercio, a las ventas y al cliente. Formación: Educación primaria\n Conocimientos: Materiales de construcción\n Experiencia: 2 años\nTus beneficios: ¿QUÉ TE OFRECEMOS POR TENER LA SANGRE NARANJA?\nContrato indefinido a jornada completa en una empresa de sólidos resultados, con un plan de expansión ambicioso a nivel nacional e internacional, y que forma parte de uno de los grupos líderes en la distribución en Europa\nConviértete en accionista del grupo ADEO.\n25 días laborables de vacaciones.\nDía de tu cumpleaños libre.\n10% de descuento en tus compras OBRAMAT.\n50% del seguro de salud pagado por la empresa.\nCesta de Navidad.\nSeguro de vida.\nDescuentos en tus compras de Ocio, Belleza, Tecnología... Gracias a nuestro programa de fidelización \"Te lo mereces\".\nPlan personalizado de formación para potenciar las oportunidades de crecimiento dentro de la Compañía\nPlan Premium de TaxDown con revisión de expertos fiscales y protección total\nStream: Control total de tus finanzas. Puedes disponer de parte de tu salario de forma inmediata\nWellwo: Plataforma de salud (nutrición, actividad física y bienestar emocional)\nObramat es una empresa firmemente comprometida con la igualdad de oportunidades y la diversidad. Nuestra cultura se basa en el re",
-"flags": [
-"car",
-"exp:2"
-],
-"why": {
-"car": "carnet de conducir y vehiculo propio"
 },
 "first_seen": ""
 },
@@ -28553,22 +28141,6 @@
 "diploma": "requisits recomanables nivell academic cicle formatiu grau mitja titulacio cicle formatiu grau mitja"
 },
 "first_seen": "2026-12-04 22:09"
-},
-{
-"src": "xaloc",
-"id": "397691",
-"title": "CUIDADOR/A PERSONA GRAN",
-"town": "Vilassar de Dalt",
-"town_note": "",
-"url": "https://xaloc.diba.cat/ofertes-de-feina/397691",
-"published": "2026-11-24",
-"modified": "2026-11-25",
-"company": "",
-"salary": "",
-"text": "Atenció i cura diària del senyor, vetllant pel seu benestar.Realització de canvis posturals per prevenir molèsties, lesions i úlceres per pressió.Mobilitzacions i transferències, aplicant les tècniques adequades. Higiene personal completa al llit. Canvi de bolquers i cura de la higiene personal al llit.Ajuda en l'alimentació i assistència durant els àpats. Atenció a les necessitats bàsiques i cura general. Vacances i festius segons la normativa laboral vigent.Salari brut:890 euros. Persones interessades apuntar-se a l'oferta i enviar CV a: ocupacio@vilassardedalt.cat (Fer les dues coses) Capacitats requerides Experiència mínima 3 anys en llocs de treball similars (atenció a persones enllitades o mobilitat reduïda). Es valorarà titulació d'atenció sociosanitària, auxiliar d'infermeria o equivalent. Persona responsable, afectuosa, pacient, compromesa i amb bon tracte envers les persones grans. Es valorarà disposar de vehicle. Contracte laboral en el règim especial de treballadors de la llar Requisits Obligatoris Llengua Castellà Informació d'interès Data d’incorporació 01/12/2026 Horari dill a div de 14-19h. Hores puntuals cap de setm. Contracte Tipus Altres Durada Indefinit",
-"flags": [],
-"why": {},
-"first_seen": "2026-11-24 14:12"
 },
 {
 "src": "xaloc",
