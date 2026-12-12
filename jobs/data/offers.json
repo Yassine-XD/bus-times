@@ -1,47 +1,47 @@
 {
-"built": "2026-12-11 21:51 UTC",
+"built": "2026-12-12 07:13 UTC",
 "sources": {
 "xaloc": {
 "ok": true,
-"count": 160,
-"secs": 361,
-"at": "2026-12-11 21:57"
+"count": 158,
+"secs": 328,
+"at": "2026-12-12 07:18"
 },
 "feinaactiva": {
 "ok": true,
 "count": 683,
-"secs": 6,
-"at": "2026-12-11 21:58"
+"secs": 4,
+"at": "2026-12-12 07:18"
 },
 "eurofirms": {
 "ok": true,
-"count": 74,
+"count": 73,
 "secs": 1,
-"at": "2026-12-11 21:58"
+"at": "2026-12-12 07:18"
 },
 "randstad": {
 "ok": true,
-"count": 159,
-"secs": 166,
-"at": "2026-12-11 22:00"
+"count": 156,
+"secs": 176,
+"at": "2026-12-12 07:21"
 },
 "iman": {
 "ok": true,
 "count": 275,
-"secs": 54,
-"at": "2026-12-11 22:01"
+"secs": 49,
+"at": "2026-12-12 07:22"
 },
 "ras": {
 "ok": true,
 "count": 70,
-"secs": 5,
-"at": "2026-12-11 22:01"
+"secs": 2,
+"at": "2026-12-12 07:22"
 },
 "meditempus": {
 "ok": true,
-"count": 38,
-"secs": 1,
-"at": "2026-12-11 22:01"
+"count": 40,
+"secs": 29,
+"at": "2026-12-12 07:23"
 }
 },
 "offers": [
@@ -967,26 +967,6 @@
 ],
 "why": {
 "diploma": "grado medio o grado superior en administracion y finanzas o similares"
-},
-"first_seen": "2026-11-21"
-},
-{
-"src": "eurofirms",
-"id": "021-022055",
-"title": "Empleo de Comercial de remolques | Contrato indefinido, Montmeló",
-"town": "Montmeló",
-"town_note": "",
-"url": "https://jobs.eurofirms.com/es/es/montmelo/comercial-de-remolques---contrato-indefinido-021-022055",
-"published": "",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "Oferta de Empleo de Comercial de remolques | Contrato indefinido - 12/11/2026\n Volver a la página principal\n Volver a inicio\n Idioma\n Español\n Català\n Login empresas\n Login candidatos\n Contacta\n Accede\n Login empresas\n Login candidatos\n Contacta\n Área privada\n Perfil\n Configuración\n Cerrar sesión\n ES\n Català\n Volver a ofertas\n Volver\n Selección\n Comercial de remolques | Contrato indefinido\n Montmeló, Barcelona\n Empleo de Comercial de remolques | Contrato indefinido, Montmeló\n Fecha de publicación:\n 12/11/2026\n Horario:\n Jornada completa de 40 horas semanales entre lunes y viernes en horario entre 09:00h y 18:00h con los descansos establecidos por ley.\n Vacantes:\n1\n Salario:\n de 26.000€ a 28.000€ Bruto/año\n Población:\n Montmeló\n Iniciar sesión para inscribirte\n Comparte esta oferta\n Descripción de la oferta de empleo de Comercial en Montmeló\n En Eurofirms estamos en búsqueda de un/a comercial de remolques para incorporar de forma estable (contrato indefinido) en una empresa del sector metal dedicada a la exportación de camiones, equipos agrícolas y de construcción a todo el mundo. La persona seleccionada realizará las siguientes funciones:\n - Identificar oportunidades de negocio.\n- Cerrar acuerdos comerciales.\n- Mantener relaciones sólidas con los clientes.\n- Prospección de mercado.\n- Ofertar, realizar el seguimiento y analizar las operaciones comerciales con clientes.\n Función:\n Comercial\n Requisitos:\n - Experiencia en puerta fría, habilidades de comunicación y capacidad de trabajar de forma autónoma.\n- Buscamos a una persona responsable y dinámica.\n- Valorable residencia cercana al puesto de trabajo.\n Formación:\n - Valorable formación relacionada con la posición.\n Idiomas:\n Castellano y catalán hablado y escrito correctamente.\n Iniciar sesión para inscribirte\n 53\n inscritos\n Otras ofertas de empleo de Comercial en Barcelona\n Selección\n Empleo de Comercial en Parets Del Vallès, Barcelona\n Parets Del Vallès, Barcelona\n Salario A concretar",
-"flags": [
-"lang_level"
-],
-"why": {
-"lang_level": "castellano y catalan hablado y escrito correctamente"
 },
 "first_seen": "2026-11-21"
 },
@@ -19930,26 +19910,27 @@
 },
 {
 "src": "meditempus",
-"id": "tecnico-a-electronico",
-"title": "TECNICO/A ELECTRONICO",
+"id": "soldador-a-lapiz-de-estano-placas-electronicas-2",
+"title": "SOLDADOR/A LAPIZ DE ESTAÑO PLACAS ELECTRÓNICAS",
 "town": "Argentona",
 "town_note": "",
-"url": "https://www.meditempus.com/oferta/tecnico-a-electronico/",
-"published": "2026-10-13",
+"url": "https://www.meditempus.com/oferta/soldador-a-lapiz-de-estano-placas-electronicas-2/",
+"published": "2026-12-10",
 "modified": "",
 "company": "",
 "salary": "",
-"text": "TECNICO/A ELECTRONICO - Meditempus TECNICO/A ELECTRONICO - Meditempus Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto Login Empleado Cliente Home Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto TECNICO/A ELECTRONICO Funciones Estamos buscando un/a TECNICO/A ELECTRONICO para empresa del sector telecomunicaciones para realizar las siguientes funciones: - Montaje de componentes electrónicos pequeños SMB - Soldadura de componentes en placas ( soldar piezas en placa ) - Introducción de programas - Participación en creación y productos nuevos en Dpto. de Ingeniería Requisitos Buscamos un/apersona con Grado Superior FP en Electrónica. Persona acostumbrada a trabajar con componentes pequeños y atención al detalle ( soldar piezas en placas) Buen manejo a nivel Ofimática Catalán y castellano y muy valorable nivel de ingles medio /alto Vehículo propio Trabajo de l-v en turno partido ( con flexibilidad horaria) Disponibilidad Inmediata Se ofrece Inicial ETT + incorporación a empresa ( trabajo estable) Banda salarial de 28 a 30.000€ B/A Detalles de la oferta Publicación 13/10/2026 Fecha límite 12/12/2026 Población Argentona Provincia Barcelona Número de vacantes 1 Inscribirme a esta oferta ¡Síguenos en LinkedIn! SOY EMPRESA BUSCO EMP",
+"text": "SOLDADOR/A LAPIZ DE ESTAÑO PLACAS ELECTRÓNICAS - Meditempus SOLDADOR/A LAPIZ DE ESTAÑO PLACAS ELECTRÓNICAS - Meditempus Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto Login Empleado Cliente Home Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto SOLDADOR/A LAPIZ DE ESTAÑO PLACAS ELECTRÓNICAS Funciones Estamos seleccionando para empresa situada en Argentona soldadores/as con lápiz de estaño y montaje con componentes SMD de placas electrónicas. Las tareas a realizar son: - Montaje de componentes electrónicos pequeños SMD - Soldadura de componentes en placas ( soldar piezas en placa ) - Introducción de programas Requisitos Buscamos personas con experiencia en este tipo de montajes y soldadura o Grado Medio en Electrónica. Persona acostumbrada a trabajar con componentes pequeños y atención al detalle ( soldar piezas en placas) Buen manejo a nivel Ofimática Catalán y castellano Vehículo propio Trabajo de l-v en turno partido ( con flexibilidad horaria) puede ser de 8 a 16 Disponibilidad Inmediata Se ofrece inicial ETT + incorporación a empresa ( trabajo estable) Banda salarial 1900/1950 B/M. Detalles de la oferta Publicación 10/12/2026 Fecha límite 09/01/2027 Población Argentona Provincia Barcelona Número de vacantes 2 Inscribirme a esta oferta ¡Síguenos en LinkedIn! SOY EMPRESA BUSCO EMP",
 "flags": [
-"car?",
-"diploma",
-"english"
+"car",
+"diploma"
 ],
 "why": {
-"car": "persona acostumbrada a trabajar con componentes pequenos y atencion al detalle soldar piezas en placas buen manejo a nivel ofimatica catalan y castellano y muy ",
-"diploma": "de ingenieria requisitos buscamos un apersona con grado superior fp en electronica"
+"car": "persona acostumbrada a trabajar con componentes pequenos y atencion al detalle soldar piezas en placas buen manejo a nivel ofimatica catalan y castellano vehicu",
+"diploma": "introduccion de programas requisitos buscamos personas con experiencia en este tipo de montajes y soldadura o grado medio en electronica"
 },
-"first_seen": ""
+"first_seen": "2026-12-12 07:13",
+"repost_of": "meditempus:soldador-a-lapiz-de-estano-placas-electronicas",
+"repost_first_seen": ""
 },
 {
 "src": "meditempus",
@@ -20445,6 +20426,24 @@
 },
 {
 "src": "meditempus",
+"id": "tecnico-a-nominas-sabadell-2",
+"title": "TÉCNICO/A NÓMINAS SABADELL",
+"town": "Sabadell",
+"town_note": "",
+"url": "https://www.meditempus.com/oferta/tecnico-a-nominas-sabadell-2/",
+"published": "2026-12-09",
+"modified": "",
+"company": "",
+"salary": "",
+"text": "TÉCNICO/A NÓMINAS SABADELL - Meditempus TÉCNICO/A NÓMINAS SABADELL - Meditempus Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto Login Empleado Cliente Home Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto TÉCNICO/A NÓMINAS SABADELL Funciones -Elaborar las nóminas mensuales de los trabajadores de las empresas clientes. -Calcular salarios, complementos salariales, pluses, incentivos y horas extraordinarias. -Calcular las pagas extraordinarias y sus prorratas. -Aplicar retenciones de IRPF y cotizaciones a la Seguridad Social. -Gestionar atrasos salariales y regularizaciones de nóminas. -Calcular finiquitos e indemnizaciones por despido. -Revisar y corregir posibles errores en las nóminas. -Asesoría legal y laboral. -Gestión administrativa y documental. -Gestión en Seguridad social. Requisitos -Experiencia mínima de 4 años en el sector y realizando las tareas descritas -Incorporación inmediata -Residencia en Sabadell o alrededores -Experiencia previa con A3 Se ofrece -Vacante estable (incorporación inicial por ETT pero contratación final con empresa) -Horario L-J de 9:00 a 14:00 y de 15:00 a 18:00h y V 8:00 a 15:00h -Salario a partir de 35k anuales Detalles de la oferta Publicación 09/12/2026 Fecha límite 23/12/2026 Población SABADELL Provincia Barcelona Número de vacantes 1 Inscribirme a esta oferta ¡Síguenos en LinkedIn! SOY EMPRESA BUSCO EMPL",
+"flags": [],
+"why": {},
+"first_seen": "2026-12-12 07:13",
+"repost_of": "meditempus:tecnico-a-nominas-sabadell",
+"repost_first_seen": "2026-11-27 08:44"
+},
+{
+"src": "meditempus",
 "id": "tecnico-a-operario-a-de-produccion-sabadell",
 "title": "TÉCNICO/A-OPERARIO/A DE PRODUCCIÓN SABADELL",
 "town": "Sabadell",
@@ -20633,6 +20632,26 @@
 "car": "requisitos experiencia de al menos 1 ano turno intensivo de manana disponer de vehiculo propio incorporacion inmediata se ofrece trabajo por ett campanas salari"
 },
 "first_seen": "2026-12-04 02:00"
+},
+{
+"src": "meditempus",
+"id": "mozo-de-almacen-turno-partido-en-vilassar-de-mar-hmx",
+"title": "MOZO DE ALMACÉN TURNO PARTIDO en Vilassar de Mar (HMX)",
+"town": "Vilassar de Mar",
+"town_note": "",
+"url": "https://www.meditempus.com/oferta/mozo-de-almacen-turno-partido-en-vilassar-de-mar-hmx/",
+"published": "2026-12-10",
+"modified": "",
+"company": "",
+"salary": "",
+"text": "MOZO DE ALMACÉN TURNO PARTIDO en Vilassar de Mar (HMX) - Meditempus MOZO DE ALMACÉN TURNO PARTIDO en Vilassar de Mar (HMX) - Meditempus Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto Login Empleado Cliente Home Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto MOZO DE ALMACÉN TURNO PARTIDO en Vilassar de Mar (HMX) Funciones Buscamos mozos de almacén con carné de carretillero en vigor para trabajar en empresa de Vilassar de mar Realizará funciones de: Preparación de pedidos Ubicación de material Introducción de pedidos en sistema informático Uso de carretillas elevadoras Requisitos Experiencia mínima de 3 años en puesto similar al descrito. Experiencia probada con PDA Carné de carretilla en vigor (experiencia probada) Disponibilidad para trabajar turno de 08:15h a 17:45h viernes intensivo Valorable disponibilidad para hacer turnos rotativos de mañana y tarde Disponibilidad de vehículo para llegar al puesto de trabajo. Se ofrece Incorporación por ETT + incorporación a empresa. turno de 08:15h a 17:45h viernes intensivo Incorporación inmediata Salario 1900€ B/mensual Detalles de la oferta Publicación 10/12/2026 Fecha límite 10/01/2027 Población VILASSAR DE MAR Provincia Barcelona Número de vacantes 2 Inscribirme a esta oferta ¡Síguenos en LinkedIn! SOY EMPRESA BUS",
+"flags": [
+"forklift"
+],
+"why": {
+"forklift": "meditempus soy empresa busco empleo franquiciados sobre nosotros contacto login empleado cliente home soy empresa busco empleo franquiciados sobre nosotros cont … preparacion de pedidos ubicacion de material introduccion de pedidos en sistema informatico uso de carretillas elevadoras requisitos experiencia minima de 3 ano … experiencia probada con pda carne de carretilla en vigor experiencia probada disponibilidad para trabajar turno de 08 15h a 17 45h viernes intensivo valorable d"
+},
+"first_seen": "2026-12-12 07:13"
 },
 {
 "src": "randstad",
@@ -21112,27 +21131,6 @@
 },
 {
 "src": "randstad",
-"id": "3022876",
-"title": "Recepcionista en Badalona (2 dias)",
-"town": "Badalona",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/recepcionista-badalona-2-dias-3022876/",
-"published": "2026-11-12",
-"modified": "",
-"company": "",
-"salary": "10.01-10.01 EUR/HOUR",
-"text": "- Tareas de recepción y administración. Requisitos del puesto: Experiencia previa en un puesto de recepción Formación: Ciclo Formativo Grado Medio\n, FP Grado Superior\n Idiomas: Castellano\n: C2\n Conocimientos: Microsoft Office\n Experiencia: 1 año\nTus beneficios: Salario según convenio de 10,01.\nUbicación: Badalona (cerca del Parque de can solei i ca l'Arnús).\nHorario: 17 noviembre (de 8:00 a 17:00 con 1h para comer) + 19 noviembre (de 9:30 a 13:30).",
-"flags": [
-"diploma",
-"exp:1"
-],
-"why": {
-"diploma": "ciclo formativo grado medio … fp grado superior"
-},
-"first_seen": ""
-},
-{
-"src": "randstad",
 "id": "3024119",
 "title": "Administrativo Badalona (Guixeres)",
 "town": "Badalona",
@@ -21285,50 +21283,6 @@
 },
 {
 "src": "randstad",
-"id": "3029375",
-"title": "Conductor/a VTC jornada completa turno tarde-noche (Barcelona)",
-"town": "Badalona",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/conductor-a-vtc-jornada-completa-turno-tarde-noche-barcelona-3029375/",
-"published": "2026-12-04",
-"modified": "",
-"company": "",
-"salary": "1400-1800 EUR/MONTH",
-"text": "Te encargarás de recoger clientes con puntualidad asegurando que lleguen correctamente a su destino. Requisitos del puesto: - Carnet de conducir tipo b con 8 o más puntos.\n- 2 años de antigüedad en el carnet de conducir.\n- Se valorará conocimientos en navegador Waze, así como de la ciudad de Barcelona. Formación: Sin estudios\n Conocimientos: Permiso de conducir clase B\nTus beneficios: - Contrato indefinido (directamente con la empresa).\n- Sueldo fijo: 1.424,50¿ brutos / mes + incentivos mensuales por facturación, bonos semanales y propinas.\n- En jornada completa: dos días libres a la semana (Lunes a Jueves) y cada 5 semanas (Domingo y Lunes)\n- Sistema de descansos especiales cada 6 meses y 12 meses.\n- Vehículos de empresa, Todos los coches son CERO o ECO, y cuentan con coches tanto manuales como automáticos.\n - Tarjeta gasolina, seguro para tramitación de multas y teléfono móvil.\n- Formación a cargo de la empresa.\n- Promoción interna y desarrollo dentro de la compañía.\n- Puntos concertados de limpieza de vehículo.\n- Vehículo de empresa, tarjeta gasolina, seguro para tramitación de multas y teléfono móvil.\n- Promoción interna y desarrollo dentro de la compañía.\n- Sesiones de fisioterapia: a domicilio por 8¿ (la compañía pagará el 80% de la sesión)",
-"flags": [
-"car"
-],
-"why": {
-"car": "carnet de conducir tipo b con 8 o mas puntos … 2 anos de antiguedad en el carnet de conducir … permiso de conducir clase b"
-},
-"first_seen": "2026-12-04 22:09",
-"repost_of": "randstad:3027007",
-"repost_first_seen": "2026-11-27 22:54"
-},
-{
-"src": "randstad",
-"id": "3029376",
-"title": "Conductor/a VTC jornada completa turno tarde-noche (Barcelona)",
-"town": "Badalona",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/conductor-a-vtc-jornada-completa-turno-tarde-noche-barcelona-3029376/",
-"published": "2026-12-04",
-"modified": "",
-"company": "",
-"salary": "1400-1800 EUR/MONTH",
-"text": "Te encargarás de recoger clientes con puntualidad asegurando que lleguen correctamente a su destino. Requisitos del puesto: - Carnet de conducir tipo b con 8 o más puntos.\n- 2 años de antigüedad en el carnet de conducir.\n- Se valorará conocimientos en navegador Waze, así como de la ciudad de Barcelona. Formación: Sin estudios\n Conocimientos: Permiso de conducir clase B\nTus beneficios: - Contrato indefinido (directamente con la empresa).\n- Sueldo fijo: 1.424,50¿ brutos / mes + incentivos mensuales por facturación, bonos semanales y propinas.\n- En jornada completa: dos días libres a la semana (Lunes a Jueves) y cada 5 semanas (Domingo y Lunes)\n- Sistema de descansos especiales cada 6 meses y 12 meses.\n- Vehículos de empresa, Todos los coches son CERO o ECO, y cuentan con coches tanto manuales como automáticos.\n - Tarjeta gasolina, seguro para tramitación de multas y teléfono móvil.\n- Formación a cargo de la empresa.\n- Promoción interna y desarrollo dentro de la compañía.\n- Puntos concertados de limpieza de vehículo.\n- Vehículo de empresa, tarjeta gasolina, seguro para tramitación de multas y teléfono móvil.\n- Promoción interna y desarrollo dentro de la compañía.\n- Sesiones de fisioterapia: a domicilio por 8¿ (la compañía pagará el 80% de la sesión)",
-"flags": [
-"car"
-],
-"why": {
-"car": "carnet de conducir tipo b con 8 o mas puntos … 2 anos de antiguedad en el carnet de conducir … permiso de conducir clase b"
-},
-"first_seen": "2026-12-04 22:09",
-"repost_of": "randstad:3027007",
-"repost_first_seen": "2026-11-27 22:54"
-},
-{
-"src": "randstad",
 "id": "3030164",
 "title": "Promotor/a (BADALONA - Turno rotativo mañana y tarde)",
 "town": "Badalona",
@@ -21367,6 +21321,28 @@
 "flags": [],
 "why": {},
 "first_seen": "2026-12-10 20:44"
+},
+{
+"src": "randstad",
+"id": "3030587",
+"title": "Conductor/a VTC jornada completa turno tarde-noche (Barcelona)",
+"town": "Badalona",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/conductor-a-vtc-jornada-completa-turno-tarde-noche-barcelona-3030587/",
+"published": "2026-12-12",
+"modified": "",
+"company": "",
+"salary": "1400-1800 EUR/MONTH",
+"text": "Te encargarás de recoger clientes con puntualidad asegurando que lleguen correctamente a su destino. Requisitos del puesto: - Carnet de conducir tipo b con 8 o más puntos.\n- 2 años de antigüedad en el carnet de conducir.\n- Se valorará conocimientos en navegador Waze, así como de la ciudad de Barcelona. Formación: Sin estudios\n Conocimientos: Permiso de conducir clase B\nTus beneficios: - Contrato indefinido (directamente con la empresa).\n- Sueldo fijo: 1.424,50¿ brutos / mes + incentivos mensuales por facturación, bonos semanales y propinas.\n- En jornada completa: dos días libres a la semana (Lunes a Jueves) y cada 5 semanas (Domingo y Lunes)\n- Sistema de descansos especiales cada 6 meses y 12 meses.\n- Vehículos de empresa, Todos los coches son CERO o ECO, y cuentan con coches tanto manuales como automáticos.\n - Tarjeta gasolina, seguro para tramitación de multas y teléfono móvil.\n- Formación a cargo de la empresa.\n- Promoción interna y desarrollo dentro de la compañía.\n- Puntos concertados de limpieza de vehículo.\n- Vehículo de empresa, tarjeta gasolina, seguro para tramitación de multas y teléfono móvil.\n- Promoción interna y desarrollo dentro de la compañía.\n- Sesiones de fisioterapia: a domicilio por 8¿ (la compañía pagará el 80% de la sesión)",
+"flags": [
+"car"
+],
+"why": {
+"car": "carnet de conducir tipo b con 8 o mas puntos … 2 anos de antiguedad en el carnet de conducir … permiso de conducir clase b"
+},
+"first_seen": "2026-12-12 07:13",
+"repost_of": "randstad:3029376",
+"repost_first_seen": "2026-12-04 22:09"
 },
 {
 "src": "randstad",
@@ -23281,24 +23257,6 @@
 },
 {
 "src": "randstad",
-"id": "3022869",
-"title": "Manipulador/a TARDE",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/manipulador-a-tarde-3022869/",
-"published": "2026-11-12",
-"modified": "",
-"company": "",
-"salary": "13.49-13.49 EUR/HOUR",
-"text": "Tus funciones principales serán:\n-Ubicación de material en almacén.\n-Carga y descarga.\n-Preparación de pedidos con PDA. Requisitos del puesto: Disponibilidad completa de lunes a domingo\nExperiencia previa de con PDA. Formación: Educación primaria\n Idiomas: Castellano\n: A1\n Conocimientos: Terminal PDA\n Experiencia: 1 año\nTus beneficios: Salario según convenio 13, 49 euros brutos la hora.\nTurno de 14:00 a 22:00.",
-"flags": [
-"exp:1"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "randstad",
 "id": "3023759",
 "title": "Mozo/a especialista con PDA",
 "town": "Sabadell",
@@ -23636,28 +23594,6 @@
 },
 {
 "src": "randstad",
-"id": "3029287",
-"title": "Conductor/a VTC jornada completa turno tarde-noche (Barcelona)",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/conductor-a-vtc-jornada-completa-turno-tarde-noche-barcelona-3029287/",
-"published": "2026-12-04",
-"modified": "",
-"company": "",
-"salary": "1400-1800 EUR/MONTH",
-"text": "Te encargarás de recoger clientes con puntualidad asegurando que lleguen correctamente a su destino. Requisitos del puesto: - Carnet de conducir tipo b con 8 o más puntos.\n- 2 años de antigüedad en el carnet de conducir.\n- Se valorará conocimientos en navegador Waze, así como de la ciudad de Barcelona. Formación: Sin estudios\n Conocimientos: Permiso de conducir clase B\nTus beneficios: - Contrato indefinido (directamente con la empresa).\n- Sueldo fijo: 1.424,50 euros brutos / mes + incentivos mensuales por facturación, bonos semanales y propinas.\n- En jornada completa: dos días libres a la semana (Lunes a Jueves) y cada 5 semanas (Domingo y Lunes)\n- Sistema de descansos especiales cada 6 meses y 12 meses.\n- Vehículos de empresa, Todos los coches son CERO o ECO, y cuentan con coches tanto manuales como automáticos.\n - Tarjeta gasolina, seguro para tramitación de multas y teléfono móvil.\n- Formación a cargo de la empresa.\n- Promoción interna y desarrollo dentro de la compañía.\n- Puntos concertados de limpieza de vehículo.\n- Vehículo de empresa, tarjeta gasolina, seguro para tramitación de multas y teléfono móvil.\n- Promoción interna y desarrollo dentro de la compañía.\n- Sesiones de fisioterapia: a domicilio por 8¿ (la compañía pagará el 80% de la sesión)",
-"flags": [
-"car"
-],
-"why": {
-"car": "carnet de conducir tipo b con 8 o mas puntos … 2 anos de antiguedad en el carnet de conducir … permiso de conducir clase b"
-},
-"first_seen": "2026-12-04 22:09",
-"repost_of": "randstad:3027072",
-"repost_first_seen": "2026-11-27 22:54"
-},
-{
-"src": "randstad",
 "id": "3030419",
 "title": "Promotor o promotora perfumería Sabadell",
 "town": "Sabadell",
@@ -23673,6 +23609,28 @@
 "first_seen": "2026-12-10 18:51",
 "repost_of": "randstad:3025097",
 "repost_first_seen": ""
+},
+{
+"src": "randstad",
+"id": "3030494",
+"title": "Conductor/a VTC jornada completa turno tarde-noche (Barcelona)",
+"town": "Sabadell",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/conductor-a-vtc-jornada-completa-turno-tarde-noche-barcelona-3030494/",
+"published": "2026-12-12",
+"modified": "",
+"company": "",
+"salary": "1400-1800 EUR/MONTH",
+"text": "Te encargarás de recoger clientes con puntualidad asegurando que lleguen correctamente a su destino. Requisitos del puesto: - Carnet de conducir tipo b con 8 o más puntos.\n- 2 años de antigüedad en el carnet de conducir.\n- Se valorará conocimientos en navegador Waze, así como de la ciudad de Barcelona. Formación: Sin estudios\n Conocimientos: Permiso de conducir clase B\nTus beneficios: - Contrato indefinido (directamente con la empresa).\n- Sueldo fijo: 1.424,50 euros brutos / mes + incentivos mensuales por facturación, bonos semanales y propinas.\n- En jornada completa: dos días libres a la semana (Lunes a Jueves) y cada 5 semanas (Domingo y Lunes)\n- Sistema de descansos especiales cada 6 meses y 12 meses.\n- Vehículos de empresa, Todos los coches son CERO o ECO, y cuentan con coches tanto manuales como automáticos.\n - Tarjeta gasolina, seguro para tramitación de multas y teléfono móvil.\n- Formación a cargo de la empresa.\n- Promoción interna y desarrollo dentro de la compañía.\n- Puntos concertados de limpieza de vehículo.\n- Vehículo de empresa, tarjeta gasolina, seguro para tramitación de multas y teléfono móvil.\n- Promoción interna y desarrollo dentro de la compañía.\n- Sesiones de fisioterapia: a domicilio por 8¿ (la compañía pagará el 80% de la sesión)",
+"flags": [
+"car"
+],
+"why": {
+"car": "carnet de conducir tipo b con 8 o mas puntos … 2 anos de antiguedad en el carnet de conducir … permiso de conducir clase b"
+},
+"first_seen": "2026-12-12 07:13",
+"repost_of": "randstad:3029287",
+"repost_first_seen": "2026-12-04 22:09"
 },
 {
 "src": "randstad",
@@ -28574,26 +28532,6 @@
 },
 {
 "src": "xaloc",
-"id": "397333",
-"title": "Tècnic/a auxiliar de manteniments d'extintors",
-"town": "Tordera",
-"town_note": "",
-"url": "https://xaloc.diba.cat/ofertes-de-feina/397333",
-"published": "2026-11-11",
-"modified": "2026-12-03",
-"company": "",
-"salary": "",
-"text": "1.- Tècnic/a auxiliar de manteniment d'extintors1- 2.- Tècnics en la instal·lació i el manteniment de sistemes de telecomunicacions i seguretat Capacitats requerides Persona neta, polida, curiosa i ordenada Responsable curosa i amb ganes de treballar Bon actitud i predisposició per aprendre Nocions en l'ús d'eines manuals i elèctriques Requisits Obligatoris Permís de conduir B Llengua Català . Castellà Informació d'interès Data d’incorporació 01/12/2026 Contracte Tipus Eventuals per circumstàncies de la producció Durada Durada indeterminada per obra o servei Jornada Jornada 1 Indiferent",
-"flags": [
-"car"
-],
-"why": {
-"car": "tecnics en la installacio i el manteniment de sistemes de telecomunicacions i seguretat capacitats requerides persona neta polida curiosa i ordenada responsable"
-},
-"first_seen": ""
-},
-{
-"src": "xaloc",
 "id": "397995",
 "title": "Treballador/a Familiar - Matins",
 "town": "Vilanova del Vallès",
@@ -28651,27 +28589,6 @@
 "diploma": "requisits recomanables nivell academic cicle formatiu grau mitja titulacio cicle formatiu grau mitja"
 },
 "first_seen": "2026-12-04 22:09"
-},
-{
-"src": "xaloc",
-"id": "396797",
-"title": "PERRUQUERA",
-"town": "Vilassar de Mar",
-"town_note": "",
-"url": "https://xaloc.diba.cat/ofertes-de-feina/396797",
-"published": "2026-10-27",
-"modified": "2026-11-24",
-"company": "",
-"salary": "",
-"text": "PERRUQUERA Contracte Indefinit 40h/setmanals Horari:de dilluns a dissabte de 09 a 13h i de 16 a 19h (flexiblitat en l'horari i jornada). Salari segons conveni. 1.400EUROS NETS MENSUALS Capacitats requerides Formació FP/ CFGM o CFGS en PERRUQUERIA. Valorable formació complementèria en estètica. Persona agradable, amb orientació al públic, discreta i amb ganes de continuar formant-se. Experiència 2-3 anys Requisits Obligatoris Nivell acadèmic FP I Experiència en l'ocupació (mesos) 48 Recomanables Titulació FPI - - Estètica Informació d'interès Data d’incorporació 03/11/2026 Horari Dill-Dissabte 09 a 13h i de 16 a 19h (a convenir) Atenció al públic Sí Contracte Tipus Indefinit: ordinari Durada Indefinit",
-"flags": [
-"diploma",
-"exp:2"
-],
-"why": {
-"diploma": "1 400euros nets mensuals capacitats requerides formacio fp cfgm o cfgs en perruqueria … experiencia 2 3 anys requisits obligatoris nivell academic fp i experiencia en l ocupacio mesos 48 recomanables titulacio fpi"
-},
-"first_seen": ""
 },
 {
 "src": "xaloc",
