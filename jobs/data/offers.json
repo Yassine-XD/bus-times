@@ -1,47 +1,47 @@
 {
-"built": "2026-12-13 05:43 UTC",
+"built": "2026-12-13 14:28 UTC",
 "sources": {
 "xaloc": {
 "ok": true,
-"count": 158,
-"secs": 321,
-"at": "2026-12-13 05:48"
+"count": 157,
+"secs": 302,
+"at": "2026-12-13 14:33"
 },
 "feinaactiva": {
 "ok": true,
 "count": 683,
-"secs": 5,
-"at": "2026-12-13 05:48"
+"secs": 6,
+"at": "2026-12-13 14:33"
 },
 "eurofirms": {
 "ok": true,
-"count": 73,
+"count": 72,
 "secs": 1,
-"at": "2026-12-13 05:48"
+"at": "2026-12-13 14:33"
 },
 "randstad": {
 "ok": true,
 "count": 155,
-"secs": 151,
-"at": "2026-12-13 05:51"
+"secs": 167,
+"at": "2026-12-13 14:36"
 },
 "iman": {
 "ok": true,
 "count": 275,
-"secs": 49,
-"at": "2026-12-13 05:52"
+"secs": 43,
+"at": "2026-12-13 14:36"
 },
 "ras": {
 "ok": true,
 "count": 70,
 "secs": 0,
-"at": "2026-12-13 05:52"
+"at": "2026-12-13 14:36"
 },
 "meditempus": {
 "ok": true,
 "count": 40,
 "secs": 1,
-"at": "2026-12-13 05:52"
+"at": "2026-12-13 14:36"
 }
 },
 "offers": [
@@ -1200,22 +1200,6 @@
 "first_seen": "2026-12-01 21:54",
 "repost_of": "eurofirms:042-015098",
 "repost_first_seen": ""
-},
-{
-"src": "eurofirms",
-"id": "042-015524",
-"title": "Dependiente/a",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://jobs.eurofirms.com/es/es/sabadell/dependiente-a-042-015524",
-"published": "2026-11-13",
-"modified": "",
-"company": "",
-"salary": "1.276 EUR/MONTH",
-"text": "Empresa del sector hostelería busca un/a Dependiente/a para trabajar en Sabadell y realizar las siguientes tareas:\n Venta de productos de pan y bollería\n Horneado de pan y bollería\n Atención al cliente\n Cobro y gestión de caja\n Preparación de pedidos\n Preparación de bebidas fría y calientes\n Orden y limpieza del local\n Entre otras tareas propias del puesto de trabajo.",
-"flags": [],
-"why": {},
-"first_seen": ""
 },
 {
 "src": "eurofirms",
@@ -25555,22 +25539,6 @@
 "why": {
 "diploma": "cicle formatiu de grau mitja o superior en manteniment electromecanic mecatronica industrial o automatitzacio"
 },
-"first_seen": ""
-},
-{
-"src": "xaloc",
-"id": "396944",
-"title": "RECEPCIONISTA",
-"town": "Badalona",
-"town_note": "",
-"url": "https://xaloc.diba.cat/ofertes-de-feina/396944",
-"published": "2026-10-29",
-"modified": "2026-11-19",
-"company": "",
-"salary": "",
-"text": "Recepció de clients, gestió i administració de cobraments. Experiència en tasques similars. Capacitats requerides . Tasques desenvolupar Acollir i rebre els visitants, convidats o clients. Concertar cites per a clients. Informació d'interès Data d’incorporació 09/11/2026 Salari mensual 698€ Horari De 16 a 20h Atenció al públic Sí Esforç físic No Contracte Tipus Temps parcial: temporal Durada Més de 3 i menys de 6 mesos Jornada Jornada 1 Indiferent de dilluns a divendres Jornada 2 Només jornada parcial",
-"flags": [],
-"why": {},
 "first_seen": ""
 },
 {
