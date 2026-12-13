@@ -1,47 +1,47 @@
 {
-"built": "2026-12-12 20:35 UTC",
+"built": "2026-12-13 05:43 UTC",
 "sources": {
 "xaloc": {
 "ok": true,
 "count": 158,
-"secs": 397,
-"at": "2026-12-12 20:42"
+"secs": 321,
+"at": "2026-12-13 05:48"
 },
 "feinaactiva": {
 "ok": true,
 "count": 683,
-"secs": 6,
-"at": "2026-12-12 20:42"
+"secs": 5,
+"at": "2026-12-13 05:48"
 },
 "eurofirms": {
 "ok": true,
 "count": 73,
 "secs": 1,
-"at": "2026-12-12 20:42"
+"at": "2026-12-13 05:48"
 },
 "randstad": {
 "ok": true,
-"count": 156,
-"secs": 170,
-"at": "2026-12-12 20:45"
+"count": 155,
+"secs": 151,
+"at": "2026-12-13 05:51"
 },
 "iman": {
 "ok": true,
 "count": 275,
-"secs": 52,
-"at": "2026-12-12 20:45"
+"secs": 49,
+"at": "2026-12-13 05:52"
 },
 "ras": {
 "ok": true,
 "count": 70,
-"secs": 3,
-"at": "2026-12-12 20:45"
+"secs": 0,
+"at": "2026-12-13 05:52"
 },
 "meditempus": {
 "ok": true,
 "count": 40,
 "secs": 1,
-"at": "2026-12-12 20:46"
+"at": "2026-12-13 05:52"
 }
 },
 "offers": [
@@ -20743,27 +20743,6 @@
 "first_seen": "2026-12-04 22:09",
 "repost_of": "randstad:3019733",
 "repost_first_seen": ""
-},
-{
-"src": "randstad",
-"id": "3023152",
-"title": "Operario u operaria sector textil horario nocturno",
-"town": "Argentona",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-u-operaria-sector-textil-horario-nocturno-3023152/",
-"published": "2026-11-13",
-"modified": "",
-"company": "",
-"salary": "12.07-12.07 EUR/HOUR",
-"text": "Máquinas corte - soldado - straps. Control de calidad del producto acabado\nMáquinas de Revisado y tapeado. Preparar materias primas necesarias, conducir el proceso de revisado y tapeado y preparar el material fabricado para su envío.\nMáquinas de adhesivado Hotmelt. Preparar materias primas necesarias, dar soporte en la conducción del proceso de adhesivado y enrollado y preparar el material fabricado para su envío.\nConducir máquina de aprestar, interpretar especificaciones e instrucciones de proceso, interpretar planes y tareas de fabricación. Requisitos del puesto: - experiencia previa en manipulación textil\n- Carnet de conducir y vehículo propio\n- Se trabaja con gafas de protección ocular toda la jornada Formación: Educación Secundaria Obligatoria\n Conocimientos: operario industiral\n Experiencia: 1 año\nTus beneficios: Contrato inicial hasta el 26/02/2027, con continuidad por trabajo temporal y posibilidad de incorporación por empresa.\nIncorporación el lunes que viene\nHorario fijo de noche 22.00-6.00h\n- Salario 12,07 euros b /h",
-"flags": [
-"car",
-"exp:1"
-],
-"why": {
-"car": "carnet de conducir y vehiculo propio"
-},
-"first_seen": ""
 },
 {
 "src": "randstad",
