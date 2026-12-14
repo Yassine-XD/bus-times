@@ -1,47 +1,47 @@
 {
-"built": "2026-12-14 15:40 UTC",
+"built": "2026-12-14 19:57 UTC",
 "sources": {
 "xaloc": {
 "ok": true,
 "count": 154,
 "secs": 326,
-"at": "2026-12-14 15:45"
+"at": "2026-12-14 20:02"
 },
 "feinaactiva": {
 "ok": true,
 "count": 665,
 "secs": 7,
-"at": "2026-12-14 15:45"
+"at": "2026-12-14 20:03"
 },
 "eurofirms": {
 "ok": true,
-"count": 74,
-"secs": 5,
-"at": "2026-12-14 15:46"
+"count": 73,
+"secs": 4,
+"at": "2026-12-14 20:03"
 },
 "randstad": {
 "ok": true,
 "count": 157,
-"secs": 178,
-"at": "2026-12-14 15:49"
+"secs": 166,
+"at": "2026-12-14 20:05"
 },
 "iman": {
 "ok": true,
 "count": 276,
 "secs": 52,
-"at": "2026-12-14 15:49"
+"at": "2026-12-14 20:06"
 },
 "ras": {
 "ok": true,
 "count": 70,
-"secs": 19,
-"at": "2026-12-14 15:50"
+"secs": 9,
+"at": "2026-12-14 20:06"
 },
 "meditempus": {
 "ok": true,
 "count": 35,
 "secs": 1,
-"at": "2026-12-14 15:50"
+"at": "2026-12-14 20:06"
 }
 },
 "offers": [
@@ -508,26 +508,6 @@
 },
 {
 "src": "eurofirms",
-"id": "036-023337",
-"title": "Empleo de Preparador/a de ropa y pedidos, Lliçà D'amunt",
-"town": "Lliçà d'Amunt",
-"town_note": "",
-"url": "https://jobs.eurofirms.com/es/es/llica-d-amunt/preparador-a-de-ropa-y-pedidos-036-023337",
-"published": "",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "Oferta de Empleo de Preparador/a de ropa y pedidos - 30/10/2026\n Volver a la página principal\n Volver a inicio\n Idioma\n Español\n Català\n Login empresas\n Login candidatos\n Contacta\n Accede\n Login empresas\n Login candidatos\n Contacta\n Área privada\n Perfil\n Configuración\n Cerrar sesión\n ES\n Català\n Volver a ofertas\n Volver\n Preparador/a de ropa y pedidos\n Lliçà D'amunt, Barcelona\n Empleo de Preparador/a de ropa y pedidos, Lliçà D'amunt\n Fecha de publicación:\n 30/10/2026\n Horario:\n Jornada completa de 40 horas semanales entre lunes y domingo en turno rotativo de mañana y tarde en horario entre 06:00h y 22:00h con los descansos establecidos por ley.\n Vacantes:\n30\n Salario:\n 10,56€ Bruto/hora\n Población:\n Lliçà D'amunt\n Iniciar sesión para inscribirte\n Comparte esta oferta\n Descripción de la oferta de empleo de Manipulador/a en Lliçà D'amunt\n ¿Buscas una oportunidad en un entorno dinámico dentro del sector textil?\nSeleccionamos personal para un importante centro logístico ubicado en Lliçà d'Amunt. Las funciones principales estarán relacionadas con la preparación de pedidos mediante PDA, así como tareas sencillas de manipulación y clasificación de prendas.\nNo se requiere experiencia previa, aunque se valorará experiencia en almacén o logística.\n - Preparación de pedidos con PDA.\n- Clasificación de prendas de ropa.\n- Doblado y perchado de ropa.\n- Etiquetado y verificación de artículos.\n- Ubicación y organización de mercancía.\n- Mantenimiento del orden en la zona de trabajo.\n Función:\n Manipulador/a\n Requisitos:\n - Imprescindible nivel fluido de castellano hablado y leído.\n- Valorable experiencia en preparación de pedidos o almacén.\n- Valorable residencia cercana al puesto de trabajo.\n Formación:\n Estudios minimos - ESO\n Idiomas:\n - Castellano hablado y escrito correctamente.\n Iniciar sesión para inscribirte\n 328\n inscritos\n Otras ofertas de empleo de Manipulador/a en Barcelona\n Empleo de Manipulador/a en L'hospitalet De Llobregat, Barcelona\n L'hospitalet De",
-"flags": [
-"lang_level"
-],
-"why": {
-"lang_level": "castellano hablado y escrito correctamente"
-},
-"first_seen": "2026-11-21"
-},
-{
-"src": "eurofirms",
 "id": "036-023340",
 "title": "Empleo de Preparador/a de pedidos textil (PDA) - Lliçà d'Amunt, Lliçà D'amunt",
 "town": "Lliçà d'Amunt",
@@ -974,6 +954,26 @@
 },
 {
 "src": "eurofirms",
+"id": "062-017369",
+"title": "Promotor/a",
+"town": "Mataró",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/mataro/promotor-a-062-017369",
+"published": "2026-12-14",
+"modified": "",
+"company": "",
+"salary": "10.54 EUR/HOUR",
+"text": "🍔 ¡Buscamos Promotor/a para acción de hamburguesas en Importante supermercado en de Vallromanes! 🍔\n ¿Te gusta el trato con el público y te desenvuelves bien en eventos promocionales? ¡Esta oportunidad es para ti!\n ✅ Preparación y cocinado de hamburguesas.\n ✅ Atención al público y promoción del producto.\n ✅ Servicio y entrega de degustaciones.\n ✅ Mantenimiento del espacio de trabajo limpio y ordenado.\n ✅ Entre otras tareas propias del puesto de trabajo.",
+"flags": [
+"kitchen_meat_alcohol"
+],
+"why": {
+"kitchen_meat_alcohol": "preparacion y cocinado de hamburguesas"
+},
+"first_seen": "2026-12-14 19:57"
+},
+{
+"src": "eurofirms",
 "id": "036-023278",
 "title": "Empleo de Técnico/a laboral, Mollet Del Vallès",
 "town": "Mollet del Vallès",
@@ -1169,25 +1169,19 @@
 },
 {
 "src": "eurofirms",
-"id": "036-023563",
-"title": "Empleo de Mozo/a almacén, Parets Del Vallès",
-"town": "Parets del Vallès",
+"id": "011-012046",
+"title": "Limpiador/a",
+"town": "Palafolls",
 "town_note": "",
-"url": "https://jobs.eurofirms.com/es/es/parets-del-valles/mozo-a-almacen-036-023563",
-"published": "",
+"url": "https://jobs.eurofirms.com/es/es/palafolls/limpiador-a-011-012046",
+"published": "2026-12-14",
 "modified": "",
 "company": "",
-"salary": "",
-"text": "Oferta de Empleo de Mozo/a almacén - 12/11/2026\n Volver a la página principal\n Volver a inicio\n Idioma\n Español\n Català\n Login empresas\n Login candidatos\n Contacta\n Accede\n Login empresas\n Login candidatos\n Contacta\n Área privada\n Perfil\n Configuración\n Cerrar sesión\n ES\n Català\n Volver a ofertas\n Volver\n Mozo/a almacén\n Parets Del Vallès, Barcelona\n Empleo de Mozo/a almacén, Parets Del Vallès\n Fecha de publicación:\n 12/11/2026\n Horario:\n Jornada completa de 40 horas semanales entre lunes y viernes en turno partido en horario entre 07:00h y 16:30h con los descansos establecidos por ley.\n Vacantes:\n1\n Salario:\n de 12€ a 13€ Bruto/hora\n Población:\n Parets Del Vallès\n Iniciar sesión para inscribirte\n Comparte esta oferta\n Descripción de la oferta de empleo de Mozo/a almacén en Parets Del Vallès\n En Eurofirms buscamos un/a Mozo/a de almacén para una empresa de Parets del Vallés especializada en comercialización y distribución de materias primas para la industria de la alimentación para realizar las siguientes funciones:\n - Carga y descarga manual de mercancías (sacos de 25 kilos de productos alimenticios.\n- Recepción y ubicación de material\n.\n- Movimiento de mercancías y ubicación del material.\n- Uso de carretillas y transpaleta\n.\n- Aspecto clave de la posición\n-\nEmpresa muy exigente con la limpieza y el orden del almacén\n.\n- Entre otras funciones propias del puesto.\n Función:\n Mozo/a almacén\n Requisitos:\n - Experiencia previa como Mozo de almacén mínima de 1 año.\n- Buscamos a una persona cuidadosa, ordenada y metódica\n- Valorable residencia cercana al puesto de trabajo.\n Formación:\n - ESO\n Idiomas:\n Castellano hablado y escrito correctamente.\n Iniciar sesión para inscribirte\n 523\n inscritos\n Otras ofertas de empleo de Mozo/a almacén en Barcelona\n Empleo de Mozo/a almacén en Castellbisbal, Barcelona\n Castellbisbal, Barcelona\n Salario de 9,74€ a 12,12€ Bruto/hora\n 19/11/2026\n Empleo de Mozo/a almacén en Castellbisbal, Barcelona",
-"flags": [
-"forklift",
-"lang_level"
-],
-"why": {
-"forklift": "uso de carretillas y transpaleta",
-"lang_level": "castellano hablado y escrito correctamente"
-},
-"first_seen": "2026-11-21"
+"salary": "1600-1700 EUR/MONTH",
+"text": "Eurofirms selecciona uno/a Limpiador/a para empresa del sector servicios, situada en la zona de Palafolls. La persona seleccionada ejercerá las siguientes funciones:\n Limpieza de las instalaciones.\n Limpieza de las zonas de producción\n Orden y mantenimiento.\n Entre otras tareas propias del puesto de trabajo.",
+"flags": [],
+"why": {},
+"first_seen": "2026-12-14 19:57"
 },
 {
 "src": "eurofirms",
@@ -1312,24 +1306,6 @@
 "flags": [],
 "why": {},
 "first_seen": "2026-12-01 21:54"
-},
-{
-"src": "eurofirms",
-"id": "062-017243",
-"title": "Electromecánico/a SAT con inglés",
-"town": "Vilassar de Dalt",
-"town_note": "",
-"url": "https://jobs.eurofirms.com/es/es/vilassar-de-dalt/electromecanico-a-sat-con-ingles-062-017243",
-"published": "2026-12-07",
-"modified": "",
-"company": "",
-"salary": "28800 EUR/YEAR",
-"text": "Seleccionamos un/a Electromecánico/a SAT con inglés para empresa del sector metal, ubicada en Vilassar de Dalt. La persona seleccionada incorporará al equipo de asistencia técnica y realizará las siguientes funciones:\n Montaje y puesta en marcha de maquinaria.\n Instalaciones, mantenimiento y asistencia técnica en clientes.\n Diagnóstico y resolución de incidencias.\n Entre otras tareas propias del puesto de trabajo.",
-"flags": [
-"english"
-],
-"why": {},
-"first_seen": "2026-11-21"
 },
 {
 "src": "eurofirms",
@@ -20672,6 +20648,52 @@
 },
 {
 "src": "randstad",
+"id": "3031096",
+"title": "Personal para fábrica turno diurno",
+"town": "Argentona",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/personal-fabrica-turno-diurno-3031096/",
+"published": "2026-12-14",
+"modified": "",
+"company": "",
+"salary": "10.04-10.04 EUR/HOUR",
+"text": "Máquinas corte - soldado - straps. Control de calidad del producto acabado\nMáquinas de Revisado y tapeado. Preparar materias primas necesarias, conducir el proceso de revisado y tapeado y preparar el material fabricado para su envío.\nMáquinas de adhesivado Hotmelt. Preparar materias primas necesarias, dar soporte en la conducción del proceso de adhesivado y enrollado y preparar el material fabricado para su envío.\nConducir máquina de aprestar, interpretar especificaciones e instrucciones de proceso, interpretar planes y tareas de fabricación. Requisitos del puesto: - experiencia previa en manipulación textil\n- Carnet de conducir y vehículo propio\n- Se trabaja con gafas de protección ocular toda la jornada Formación: Educación Secundaria Obligatoria\n Conocimientos: operario industiral\n Experiencia: 1 año\nTus beneficios: Contrato inicial hasta el 26 de febrero 2027, con continuidad por trabajo temporal y posibilidad de incorporación por empresa.\nIncorporación el próximo miércoles\nHorario rotativo semanal de mañanas (6-14h) y tardes (14-22h)\n- Salario 10,04 euros brutos hora",
+"flags": [
+"car",
+"exp:1"
+],
+"why": {
+"car": "carnet de conducir y vehiculo propio"
+},
+"first_seen": "2026-12-14 19:57",
+"repost_of": "randstad:3026421",
+"repost_first_seen": "2026-11-25 15:26"
+},
+{
+"src": "randstad",
+"id": "3031167",
+"title": "Operario u operaria sector textil",
+"town": "Argentona",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-u-operaria-sector-textil-3031167/",
+"published": "2026-12-14",
+"modified": "",
+"company": "",
+"salary": "10.04-10.04 EUR/HOUR",
+"text": "Máquinas de Revisado y tapeado. Preparar materias primas necesarias, conducir el proceso de revisado y tapeado y preparar el material fabricado para su envío.\nMáquinas de Troquelar plano. Preparar materias primas necesarias, montar troquel correspondiente, conducir el proceso de precos y preparar el material fabricado para su envío. Requisitos del puesto: - experiencia previa en manipulación textil\n- Carnet de conducir y vehículo propio\n- Se trabaja con gafas de protección ocular toda la jornada Formación: Educación Secundaria Obligatoria\n Conocimientos: operario industiral\n Experiencia: 1 año\nTus beneficios: Contrato inicial hasta el 26 de febrero 2027, con continuidad por trabajo temporal y posibilidad de incorporación por empresa.\nIncorporación el próximo miércoles\nHorario rotativo semanal de mañanas (6-14h) y tardes (14-22h)\n- Salario 10,04 euros brutos hora",
+"flags": [
+"car",
+"exp:1"
+],
+"why": {
+"car": "carnet de conducir y vehiculo propio"
+},
+"first_seen": "2026-12-14 19:57",
+"repost_of": "randstad:3029964",
+"repost_first_seen": "2026-12-09 12:47"
+},
+{
+"src": "randstad",
 "id": "3008280",
 "title": "Jefe De Obra",
 "town": "Badalona",
@@ -21706,50 +21728,6 @@
 },
 {
 "src": "randstad",
-"id": "3023749",
-"title": "Operarios/a maquinista líneas envasado (sector farma veterinaria) Contrato inicial 6 meses",
-"town": "Les Franqueses del Vallès",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operarios-a-maquinista-lineas-envasado-sector-farma-veterinaria-contrato-inicial-6-meses-3023749/",
-"published": "2026-11-17",
-"modified": "",
-"company": "",
-"salary": "13.51-13.51 EUR/HOUR",
-"text": "- Carga del producto.Acondicionamiento secundario .\n- Estuchado.Limpieza de las salas, el manejo y limpieza de la maquinaria siguiendo los procedimientos establecidos.\n- Preparación de las salas y los equipos realizando el despeje de línea, así como los elementos necesarios para la fabricación.\n- Realización de cambios de formato y ajustes necesarios para el correcto funcionamiento de la máquina y el proceso.\n-Aplicar los principios de \"Lean Manufacturing\" adaptados a la linea en cuestión: 5'S, QCO, etc.  Requisitos del puesto: - Experiencia demostrable en el manejo, ajuste y operación de etiquetadoras, marcadoras y estuchadoras.\n- Capacidad analítica frente problemas complejos para analizar causas, proponer soluciones e implementarlas. \n- Conocimiento y ejecución de los módulos de Lean Manufacturing para las actividades del departamento. alta capacidad de aprendizaje y gestión de problemas complejos.\n- Capacidad de trabajo en equipo con capacidad de trabajo autónomo. \n- Conocimiento en seguridad de maquinas principalmente en líneas de envasado y paletizadoras, así como los procedimientos necesarios para cumplirlas. Formación: Ciclo Formativo Grado Medio\n Conocimientos: Ingeniería mecatrónica\n Experiencia: 2 años\nTus beneficios: - Contrato temporal jornada completa. (mientras dure la implantación/fase del proyecto SAP S/4HANA).\n- Retribución de 13,51 euros.\n- Horario de lunes a viernes turno fijo de mañana de 06 a 14:15 y turno fijo de tarde de 14:00 a 22:15\n- Comedor semibonificado",
-"flags": [
-"diploma",
-"exp:2"
-],
-"why": {
-"diploma": "ciclo formativo grado medio"
-},
-"first_seen": ""
-},
-{
-"src": "randstad",
-"id": "3023750",
-"title": "Operario/a de Logística Interna y Preparación de pedidos-SAP-(Sector Farma/Veterinaria)",
-"town": "Les Franqueses del Vallès",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-a-logistica-interna-y-preparacion-pedidos-sap-sector-farma-veterinaria-3023750/",
-"published": "2026-11-17",
-"modified": "",
-"company": "",
-"salary": "13.51-13.51 EUR/HOUR",
-"text": "Preparación de pedidos y surtido de materiales para las líneas de producción o expediciones mediante el sistema SAP.\nVerificación precisa de código de producto, número de lote y fecha de caducidad en las entradas, movimientos y salidas.\nManejo de transpaleta eléctrica para el desplazamiento y ubicación de palés y mercancías.\nControl de stock, inventarios periódicos y registro diario de movimientos en sistema.\nMantener el orden y la limpieza de las zonas asignadas dentro del almacén. Requisitos del puesto: Imprescindible dominio y experiencia previa con SAP en gestión de almacén y ubicación/salida de mercancía.\nExperiencia demostrable en preparación de pedidos (picking) y movimientos de logística interna.\nGran atención al detalle: capacidad crítica para la verificación exhaustiva de números de lote y fechas de caducidad.\nManejo de transpaleta eléctrica (carnet/experiencia en vigor).\nValorable (no imprescindible) experiencia y carnet en manejo de carretilla elevadora.\nValorable experiencia previa en sector farmacéutico, veterinario o químico regulado (cumplimiento de buenas prácticas de fabricación / distribución). Formación: FP Grado Medio\n: Instalación y Mto electromecánico maquinaria\n Conocimientos: Capacidad de organización, Gestión de tareas logísticas\n, Herramientas digitales, Visual Studio Code, Entorno de desarrollo\n Experiencia: 2 años\nTus beneficios: - Contrato temporal 6 meses (proyecto SAP)\n- Retribución de 13,51 euros.\n- Horario y Turno: Turno fijo de Mañana (de 06:00 h a 14:15 h).\n- Comedor semibonificado",
-"flags": [
-"forklift?",
-"diploma",
-"exp:2"
-],
-"why": {
-"forklift": "valorable no imprescindible experiencia y carnet en manejo de carretilla elevadora",
-"diploma": "fp grado medio"
-},
-"first_seen": ""
-},
-{
-"src": "randstad",
 "id": "3029426",
 "title": "Carretillero Con Experiencia Dos Semanas Y Horario Partido",
 "town": "Les Franqueses del Vallès",
@@ -21827,6 +21805,27 @@
 "first_seen": "2026-12-09 17:17",
 "repost_of": "randstad:3017489",
 "repost_first_seen": ""
+},
+{
+"src": "randstad",
+"id": "3031082",
+"title": "Operarios/a maquinista líneas envasado tarde (Farma Veterinaria) inicio 07/1/2027",
+"town": "Les Franqueses del Vallès",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operarios-a-maquinista-lineas-envasado-tarde-farma-veterinaria-inicio-07-1-2027-3031082/",
+"published": "2026-12-14",
+"modified": "",
+"company": "",
+"salary": "13.51-13.51 EUR/HOUR",
+"text": "- Carga del producto.Acondicionamiento secundario .\n- Estuchado.Limpieza de las salas, el manejo y limpieza de la maquinaria siguiendo los procedimientos establecidos.\n- Preparación de las salas y los equipos realizando el despeje de línea, así como los elementos necesarios para la fabricación.\n- Realización de cambios de formato y ajustes necesarios para el correcto funcionamiento de la máquina y el proceso.\n-Aplicar los principios de \"Lean Manufacturing\" adaptados a la linea en cuestión: 5'S, QCO, etc.  Requisitos del puesto: - Experiencia demostrable en el manejo, ajuste y operación de etiquetadoras, marcadoras y estuchadoras.\n- Capacidad analítica frente problemas complejos para analizar causas, proponer soluciones e implementarlas. \n- Conocimiento y ejecución de los módulos de Lean Manufacturing para las actividades del departamento. alta capacidad de aprendizaje y gestión de problemas complejos.\n- Capacidad de trabajo en equipo con capacidad de trabajo autónomo. \n- Conocimiento en seguridad de maquinas principalmente en líneas de envasado y paletizadoras, así como los procedimientos necesarios para cumplirlas. Formación: Ciclo Formativo Grado Medio\n Conocimientos: Ingeniería mecatrónica\n Experiencia: 2 años\nTus beneficios: - Contrato temporal jornada completa. (mientras dure la implantación/fase del proyecto SAP S/4HANA) mínimo 6 meses.\n- Fecha de incorporación 07 de enero del 2027.\n- Retribución de 13,51 euros.\n- Horario de lunes a viernes turno fijo de tarde de 14:00 a 22:15\n- Comedor semibonificado",
+"flags": [
+"diploma",
+"exp:2"
+],
+"why": {
+"diploma": "ciclo formativo grado medio"
+},
+"first_seen": "2026-12-14 19:57"
 },
 {
 "src": "randstad",
@@ -22023,27 +22022,6 @@
 "first_seen": "2026-12-09 17:17",
 "repost_of": "randstad:3025163",
 "repost_first_seen": ""
-},
-{
-"src": "randstad",
-"id": "3030146",
-"title": "Repartidor Recambios en Furgoneta - MALGRAT DE MAR",
-"town": "Malgrat de Mar",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/repartidor-recambios-furgoneta-malgrat-mar-3030146/",
-"published": "2026-12-09",
-"modified": "",
-"company": "",
-"salary": "9.85-9.85 EUR/HOUR",
-"text": "Como pieza clave de la logística diaria, te encargarás de que el material llegue en optimas condiciones. Tus funciones principales serán:\n-Ruta y distribución: Gestionar el transporte y garantizar la entrega puntual de los repuestos a la red de clientes y talleres.\n-Cargar la mercancía de forma organizada antes de salir y realizar la descarga segura en cada punto de entrega.\n-Atención al cliente: Ofrecer una atención excelente y profesional al cliente.\n-Cuidado de tu herramienta de trabajo: Mantener el vehículo de reparto asignado limpio, revisado y en perfectas condiciones. Requisitos del puesto: - Se requiere experiencia previa como de repartidor.\n- Es necesario el carnet B en vigor.\n- Se requiere muy buena orientación para trasladar paquetería.\n- Vehículo a cargo de la empresa. Formación: Educación primaria\n Conocimientos: almacen y reparto\n Experiencia: 1 año\nTus beneficios: - Se ofrece un contrato temporal\n- Salario 9,85 euros brutos/hora\n- Jornada completa de lunes a viernes\n- Horario 8h a 13h y de 15h a 18h\n- Ubicación: MALGRAT DE MAR\n- Vehículo a cargo de la empresa\n-Contrato temporal, para cubrir una baja de IT.",
-"flags": [
-"car",
-"exp:1"
-],
-"why": {
-"car": "es necesario el carnet b en vigor"
-},
-"first_seen": "2026-12-09 17:17"
 },
 {
 "src": "randstad",
@@ -25222,7 +25200,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/397761",
 "published": "2026-11-25",
-"modified": "2026-12-11",
+"modified": "2026-12-14",
 "company": "",
 "salary": "",
 "text": "Gestionar les operacions de transport internacional per carretera. Planificar i coordinar la flota pròpia i els transportistes subcontractats. Buscar càrregues i negociar tarifes amb clients i transportistes. Coordinar recollides i lliuraments, realitzar el seguiment dels serveis i resoldre incidències. Controlar costos, marges i rendibilitat. Gestionar la documentació de transport i mantenir una comunicació diària amb clients, proveïdors i conductors. Capacitats requerides Valorable formació en Transport i Logística, Comerç Internacional o similar. Es valorarà l'experiència pràctica en un lloc equivalent. Experiència en gestió de transport terrestre, planificació de rutes, contractació de transportistes i negociació de tarifes. Capacitat per a gestionar operacions de manera autònoma. IMPORTANT: Nivell d'Anglès professional 2250¿ + bonus per resultats Requisits Molt importants Llengua Castellà - Nivell Experimentat C1 . Anglès - Nivell Independent B2 Recomanables Informàtica Programari d'Ofimàtica - Usuari Avançat Informació d'interès Data d’incorporació 07/12/2026 Salari mensual 2250€ Horari 08:00 a 17:00 Esforç físic No Contracte Tipus Indefinit: ordinari Durada Indefinit Jornada Jornada 1 Indiferent de dilluns a divendres",
@@ -26416,7 +26394,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/396672",
 "published": "2026-10-23",
-"modified": "2026-11-10",
+"modified": "2026-12-14",
 "company": "",
 "salary": "",
 "text": "Ajudant de cuina. Tasques general de cuina. Jornada laboral de 30 hores setmanals Horari: de dimarts a diumenge de 18:00 a 23:00 Salari: 1420 euros bruts mensuals Capacitats requerides Experiència en cuina Informació d'interès Data d’incorporació 01/12/2026 Contracte Tipus Temps parcial: indefinit Durada Indefinit",
@@ -26436,7 +26414,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/396674",
 "published": "2026-10-23",
-"modified": "2026-11-09",
+"modified": "2026-12-14",
 "company": "",
 "salary": "",
 "text": "Repartidor/a de menjar a domicili Jornada parcial de 19 hores Horari: de dimarts a diumenge de 19:00 a 22:30 Salari: 1020 euros bruts mensuals Capacitats requerides Permís de conduir per motocicleta 125 Requisits Obligatoris Permís de conduir A1 Informació d'interès Data d’incorporació 01/12/2026 Contracte Tipus Temps parcial: indefinit Durada Indefinit",
@@ -26552,7 +26530,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398065",
 "published": "2026-12-04",
-"modified": "2026-12-11",
+"modified": "2026-12-14",
 "company": "",
 "salary": "",
 "text": "Expenedor/a venedor/a en estació de servei a l'autopista. Atenció al públic, venda de carburants, cobrament a caixa, recepció i reposició i articles de la botiga de la benzinera Horari: torn de matí de 06:00 a 14:00 i torn de tarda 14:00 a 22:00 Dos llocs de treball, un indefint i l'altre contracte de suplència per baixa per IT de llarga durada, amb possibilitats de continuïtat. Salari: 1.200 euros nets + 3 pagues extres i variables a part Capacitats requerides Experiència atenció al públic Coneixements bàsics d'ofimàtica Recomanable tenir vehicle per arribar al lloc de feina Informació d'interès Data d’incorporació 16/12/2026 Contracte Tipus Indefinit: ordinari Durada Indefinit",
