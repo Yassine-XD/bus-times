@@ -1,12 +1,12 @@
 {
- "built": "2026-12-10T18:15Z",
- "start": "2026-12-10",
+ "built": "2026-12-14T19:19Z",
+ "start": "2026-12-14",
  "days": 28,
  "sources": {
   "gencat": "https://territori.gencat.cat/web/.content/home/serveis/visors-cartografia/bases-cartografiques/infraestructures-mobilitat/autobusos-interurbans/busos-interurbans-GTFS.zip",
   "renfe": "https://ssl.renfe.com/ftransit/Fichero_CER_FOMENTO/fomento_transit.zip"
  },
  "stops": 2577,
- "trips": 32530,
- "routes": 233
+ "trips": 32490,
+ "routes": 231
 }
