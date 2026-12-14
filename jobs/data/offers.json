@@ -1,47 +1,47 @@
 {
-"built": "2026-12-13 19:51 UTC",
+"built": "2026-12-14 05:17 UTC",
 "sources": {
 "xaloc": {
 "ok": true,
 "count": 157,
-"secs": 323,
-"at": "2026-12-13 19:56"
+"secs": 318,
+"at": "2026-12-14 05:23"
 },
 "feinaactiva": {
 "ok": true,
-"count": 683,
-"secs": 7,
-"at": "2026-12-13 19:56"
+"count": 669,
+"secs": 11,
+"at": "2026-12-14 05:23"
 },
 "eurofirms": {
 "ok": true,
 "count": 72,
 "secs": 1,
-"at": "2026-12-13 19:56"
+"at": "2026-12-14 05:23"
 },
 "randstad": {
 "ok": true,
 "count": 155,
-"secs": 170,
-"at": "2026-12-13 19:59"
+"secs": 154,
+"at": "2026-12-14 05:25"
 },
 "iman": {
 "ok": true,
 "count": 275,
-"secs": 49,
-"at": "2026-12-13 20:00"
+"secs": 51,
+"at": "2026-12-14 05:26"
 },
 "ras": {
 "ok": true,
 "count": 70,
-"secs": 3,
-"at": "2026-12-13 20:00"
+"secs": 1,
+"at": "2026-12-14 05:26"
 },
 "meditempus": {
 "ok": true,
-"count": 40,
+"count": 35,
 "secs": 1,
-"at": "2026-12-13 20:00"
+"at": "2026-12-14 05:26"
 }
 },
 "offers": [
@@ -1671,27 +1671,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "FA92324668",
-"title": "CONDUCTOR/A AMB CARNET C + CAP (MARESME)",
-"town": "Argentona",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324668",
-"published": "2026-09-14",
-"modified": "",
-"company": "L' Arca Serveis Ambientals",
-"salary": "",
-"text": "- Conducció del vehicle recol·lector per la recollida de residus municipals per la realització de la feina encomanada a través dels fulls de ruta. Recepció i emissió dels fulls de ruta amb les anotacions pertinents. \n- Conducció del vehicle assignat per la realització de la feina de càrrega  i descàrrega dels materials o contenidors mitjançant sistema de ganxo del camió, preparació del contenidor realitzar la seva retirada i buidatge per la posterior valorització del residu. \n- Recollida de contenidors soterrats amb ploma. \n- Recollida dels residus i transport al gestor final. \n- Reportar incidències que repercuteixin en el servei  al superior directe en temps i forma. \n- Responsable del correcte manteniment del vehicle i equipaments  assignat (nivells, oli, mecànica bàsica, ordre i neteja).\nExperiència: Experiència 6 mesos. Es valora experiència en el maneig de camió ganxo i/o altres camions.. Competències / coneixements: Disposar del carnet C adient per el vehicle assignat i estar al corrent de la normativa vigent. En possessió del CAP\nRequisits: Permisos de conduir: c1. espanyol (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral temporal (1 mesos)\nJornada completa",
-"flags": [
-"lang_level",
-"exp:6"
-],
-"why": {
-"lang_level": "c1"
-},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
 "id": "09202630616",
 "title": "COMERCIAL DE VENDES",
 "town": "Badalona",
@@ -1918,40 +1897,6 @@
 "car": "disposar de formacio en prevencio de riscos laborals imprescindible 20h de metallurgia i carnet de conduir"
 },
 "first_seen": "2026-12-10 15:24"
-},
-{
-"src": "feinaactiva",
-"id": "FA92324559",
-"title": "FUSTER/A",
-"town": "Badalona",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324559",
-"published": "2026-09-14",
-"modified": "",
-"company": "Decus Parquet Projectes e Interiorisme, S.L.",
-"salary": "",
-"text": "Tasques pròpies del lloc de feina.\nExperiència: \nRequisits: \nEstudis: títol fp de grau mig - fusta i moble\nContracte laboral indefinit\nJornada completa",
-"flags": [],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92324672",
-"title": "ADMINISTRATIU/IVA DE GESTIÓ – FACTURACIÓ, PROVEÏDORS I COBRAMENTS",
-"town": "Badalona",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324672",
-"published": "2026-09-14",
-"modified": "",
-"company": "BUILDING STORE BDN SL",
-"salary": "1600-2000 €/mes",
-"text": "Gestió i seguiment de proveïdors.\nRecepció, revisió i control de factures de proveïdors.\nEmissió i gestió de factures a clients.\nSeguiment de venciments i gestió de cobraments.\nControl administratiu de pagaments i documentació.\nAtenció telefònica a clients, proveïdors i col·laboradors.\nGestió del correu electrònic.\nArxiu i organització de documentació.\nActualització de dades de clients i proveïdors.\nSuport administratiu a direcció i a la gestió diària de les obres.\nSeguiment de temes administratius pendents fins a la seva resolució.\nExperiència: Experiència 3 anys. Experiència mínima de 3 anys en un lloc administratiu amb responsabilitat directa en facturació de clients i proveïdors, seguiment de cobraments, control de venciments, gestió documental i atenció telefònica.\nBusquem una persona amb experiència contrastada, acostumada a treballar de manera autònoma, organitzada i resolutiva, que pugui assumir les tasques administratives del dia a dia des de la seva incorporació.\nEs valorarà especialment experiència prèvia en empreses de reformes, construcció, instal·lacions o sectors similars.. Competències / coneixements: Domini d’Excel, correu electrònic i programes de facturació. Es valoraran especialment coneixements de FACTUSOL o software similar.\nÉs imprescindible tenir capacitat d’organització, seguiment de tasques, control de cobraments, tracte amb proveïdors i clients, i autonomia en la gestió administrativa.\nBusquem una persona amb experiència real, criteri propi i capacitat per resoldre incidències administratives sense necessitat de supervisió constant.\nRequisits: espanyol (parlat Superior, escrit Superior), català (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"exp:3"
-],
-"why": {},
-"first_seen": ""
 },
 {
 "src": "feinaactiva",
@@ -3835,28 +3780,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "09202627270",
-"title": "COMERCIAL",
-"town": "Canovelles",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/09202627270",
-"published": "2026-09-14",
-"modified": "",
-"company": "Oficina de Treball del SOC",
-"salary": "1914-1915 €/mes",
-"text": "Empresa de Canovelles cerca a un-a comercial amb experiència mínima de 5 anys en el sector de transport -logística, amb un nivell alt de castellà , anglès, ofimàtica, CMR i ERP, carnet de conduir, vehicle propi i amb flexibilitat horària.\nExperiència: Experiència 60 mesos. Experiència mínima de 5 anys en captació de nous clients, fidelització, elaboració de pressupostos i ofertes...\nRequisits: Disponibilitat de vehicle, Permisos de conduir: b. espanyol (parlat Superior, escrit Superior), anglès (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"car",
-"english",
-"exp:60"
-],
-"why": {
-"car": "empresa de canovelles cerca a un a comercial amb experiencia minima de 5 anys en el sector de transport logistica amb un nivell alt de castella angles ofimatica"
-},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
 "id": "09202627428",
 "title": "EDUCADOR/A SOCIAL",
 "town": "Canovelles",
@@ -4100,24 +4023,6 @@
 "first_seen": "2026-12-04 22:09",
 "repost_of": "feinaactiva:FA92326927",
 "repost_first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92324651",
-"title": "OFICIAL DE 1 DE FRESADOR/A",
-"town": "Cardedeu",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324651",
-"published": "2026-09-14",
-"modified": "",
-"company": "Tornimatic SL",
-"salary": "2100-2520 €/mes",
-"text": "Preparación de centro de mecanizado CNC control Fanuc\nPreparación de fresas convencional\nMedición de piezas\nInterpretar planos\nExperiència: Experiència 3 anys. Preparación de fresas convencionales y centros de mecanizado\nRequisits: \nEstudis: \nContracte laboral temporal (6 mesos)\nJornada completa",
-"flags": [
-"exp:3"
-],
-"why": {},
-"first_seen": ""
 },
 {
 "src": "feinaactiva",
@@ -4763,24 +4668,6 @@
 ],
 "why": {},
 "first_seen": "2026-12-01 08:45"
-},
-{
-"src": "feinaactiva",
-"id": "FA92324616",
-"title": "OPERARIS/ÀRIES DE DEIXALLERIES (TEMPORAL)",
-"town": "Granollers",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324616",
-"published": "2026-09-14",
-"modified": "",
-"company": "Serveis Ambientals del Vallès Oriental",
-"salary": "",
-"text": "•\tObrir i tancar la deixalleria a les hores establertes.\n•\tAtendre les persones usuàries amb amabilitat i cordialitat i aclarir els seus dubtes respecte el funcionament de la instal·lació. \n•\tAjudar a descarregar, si és necessari, els residus que porten els usuaris a la deixalleria.\n•\tInformar del lloc i la manera correcte de dipositar cada tipus de residu, també a les brigades dels ajuntaments\n•\tRegistrar les entrades i sortides de residus.\n•\tMantenir la instal·lació neta i endreçada.\n•\tRevisar i reportar diàriament les incidències (abocaments a la porta, forats, fuites d’aigua, desperfectes, etc)\n•\tAvisar els supervisors si sorgeix qualsevol tipus d’incident.\n•\tCobrar el preu públic corresponent quan sigui necessari\nExperiència: Experiència 1 anys. - Experiència en llocs de treball que impliquin atenció al client o estar de cara al públic (hostaleria, restauració, recepció...).\n- Experiència en magatzems o departaments logístics que impliquin tasques de classificació, carga i descàrrega de materials, control dels registres d’entrada, manteniment de l’ordre i neteja de l’espai...\n- Experiència en el sector de residus realitzant tasques relacionades amb la gestió de residus, neteja viària o serveis mediambientals.\n- Experiència en l’ús de tecnologies dins de l’àmbit laboral (ordinador o PDA).\nRequisits: Disponibilitat de vehicle, Permisos de conduir: b. català (parlat Superior, escrit Superior), espanyol (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral temporal (3 mesos)\nJornada completa",
-"flags": [
-"exp:1"
-],
-"why": {},
-"first_seen": ""
 },
 {
 "src": "feinaactiva",
@@ -8030,27 +7917,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "FA92324563",
-"title": "DOCENTS DE CERTIFICATS PROFESSIONALS",
-"town": "Mataró",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324563",
-"published": "2026-09-14",
-"modified": "",
-"company": "Responsables Serveis per Empreses 2009, SL",
-"salary": "2000-3200 €/mes",
-"text": "Les funcions a realitzar inclouen la preparació del temari, la realització de les classes, l’assistència ocasional a Mataró i la gestió documental. La tècnica de formació dona àmplia assistència en la gestió documental i en la utilització de l’eina TEAMS. Els certificats s’executen en el marc de programes finançats pel SOC, dirigits a persones en situació d’atur. El docent, apart de ser expert en la matèria, ha de ser una persona amb vocació d’atenció als alumnes.\nExperiència: Experiència 1 anys. És imprescindible complir els requisits exigits normativament per poder impartir els diversos mòduls d’aquests certificats (excepte el d’anglès):\n1. Capacitat docent per impartir formació de certificats professionals. Aquesta capacitat es disposa si es compleix una de les opcions següents: Certificat professional SSCE0110 de Docència, Màster del professorat, Titulació universitària en Pedagogia o Mestre, o bé 600 hores d’experiència docent.\n2. Titulació universitària (en alguns casos també valen determinats CFGS o certificats professional de nivell 3). En el cas de COMT0110 ATENCIÓ AL CLIENT, CONSUMIDOR O USUARI, la titulació ha d’estar relacionada amb sistemes d’informació de consum i gestió de queixes i reclamacions.\n3. Experiència laboral en les corresponents matèries de cada certificat (de 1 a 4 anys segons el cas).. Competències / coneixements: Repetim, és imprescindible complir els requisits exigits normativament per poder impartir els diversos mòduls d’aquests certificats (excepte el d’anglès):\n1. Capacitat docent per impartir formació de certificats professionals. Aquesta capacitat es disposa si es compleix una de les opcions següents: Certificat professional SSCE0110 de Docència, Màster del professorat, Titulació universitària en Pedagogia o Mestre, o bé 600 hores d’experiència docent.\n2. Titulació universitària (en alguns casos també valen determinats CFGS o certificats professional de nivell 3). En el cas de COMT0110 ATENCIÓ AL CLIENT, CONSUMIDOR O USUARI, la titulació ha d’estar relacionada amb sistemes d’informació de consum i gestió de queixes i reclamacions.\n3. Experiència laboral en les corresponents matèries de cada certificat (de 1 a 4 anys segons el cas).\nRequisits: \nEstudis: \nContracte laboral temporal (4 mesos)\nJornada parcial matí (25 hores - jornada setmanal)",
-"flags": [
-"diploma",
-"exp:1"
-],
-"why": {
-"diploma": "certificat professional ssce0110 de docencia master del professorat titulacio universitaria en pedagogia o mestre o be 600 hores dexperiencia docent … titulacio universitaria en alguns casos tambe valen determinats cfgs o certificats professional de nivell 3 … certificat professional ssce0110 de docencia master del professorat titulacio universitaria en pedagogia o mestre o be 600 hores dexperiencia docent"
-},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
 "id": "FA92324744",
 "title": "PSICÒLEG/PSICÒLOGA A CRAE",
 "town": "Mataró",
@@ -11008,60 +10874,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "FA92324571",
-"title": "TALLERISTA PER IMPARTIR TALLER DE \"SOM VEU, INICIACIÓ AL CANT GRUPAL\" A UN CASAL CÍVIC DE SABADELL",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324571",
-"published": "2026-09-14",
-"modified": "",
-"company": "Estudi 6 Gestió Socioeducativa",
-"salary": "",
-"text": "Les pròpies del lloc de treball\nExperiència: Experiència 3 mesos. Cal tenir experiència.. Competències / coneixements: Bona capacitat de comunicació. \nBon coneixement de la matèria que s'imparteix. \nBona capacitat d'empatia.\nRequisits: \nEstudis: \nContracte laboral indefinit\nJornada parcial tarda (2 hores - jornada setmanal)",
-"flags": [
-"exp:3"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92324644",
-"title": "DINAMITZADOR/A DE PARTICIPACIÓ CIUTADANA I PROJECTES INTERGENERACIONALS – SABADELL",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324644",
-"published": "2026-09-14",
-"modified": "",
-"company": "Puntuajocs SL",
-"salary": "",
-"text": "Preparar i dinamitzar sessions del Consell d’Infants i Adolescents i del Consell Consultiu de Gent Gran.\nPlanificar i executar tallers educatius sobre edatisme i relacions intergeneracionals.\nDissenyar dinàmiques i materials participatius adaptats als diferents grups.\nFer seguiment i avaluació de les sessions i elaborar actes o registres de les activitats.\nCoordinar-se amb l’equip tècnic i els referents municipals del projecte.\nExperiència: Experiència 3 anys. Experiència acreditada en dinamització de grups d’infants i adolescents, i/o grups de persones gran. Competències / coneixements: Monitor/a o director/a de lleure.\nRequisits: català (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral indefinit\nJornada parcial (10 hores - jornada setmanal)",
-"flags": [
-"exp:3"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92324662",
-"title": "CONDUCTOR/A DE CAMIÓN RÍGIDO 3 EJES CON SISTEMA DE GANCHO",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324662",
-"published": "2026-09-14",
-"modified": "",
-"company": "Empresa del sector de la construcció",
-"salary": "",
-"text": "•\tConducción y maniobra de camión rígido de 3 ejes.\n•\tCarga, descarga, intercambio y transporte de contenedores mediante el sistema de gancho Multilift.\n•\tAsegurar el correcto anclaje y la seguridad de la carga antes de iniciar la marcha.\n•\tCumplimentación de albaranes de transporte y partes de trabajo diarios.\n•\tMantenimiento básico, limpieza y revisión visual del vehículo asignado.\nExperiència: Experiència 3 anys. Experiencia: Mínima de 2-3 años demostrable conduciendo camiones de 3 ejes y operando sistemas de gancho o cadenas.. Competències / coneixements: •\tPermisos de conducir indispensables: Clase C.\n•\tCertificaciones obligatorias: CAP (Tarjeta de Cualificación del Conductor) en vigor y Tarjeta de Tacógrafo Digital.\nRequisits: \nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"exp:3"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
 "id": "FA92324769",
 "title": "OPERARIO/A DE REPOSICIÓN DE CARROS",
 "town": "Sabadell",
@@ -13165,24 +12977,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "FA92324634",
-"title": "COMERCIAL",
-"town": "Sant Adrià de Besòs",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324634",
-"published": "2026-09-14",
-"modified": "",
-"company": "PIMEC micro, petita i mitjana empresa de catalunya",
-"salary": "",
-"text": "Sus principales responsabilidades serán:\n•\tProspección y captación de nuevas empresas clientes.\n•\tRealización de visitas comerciales y seguimiento de potenciales oportunidades de negocio.\n•\tAsesoramiento personalizado sobre los servicios de la organización.\n•\tIdentificación de necesidades y elaboración de propuestas adaptadas a cada cliente.\n•\tGestión y actualización de la actividad comercial mediante las herramientas corporativas.\nLa persona contará con apoyo en la concertación de visitas y acceso a una base de datos de potenciales clientes.\nExperiència: Experiència 1 anys. Experiencia comercial demostrable en entornos B2B.\nRequisits: \nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"exp:1"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
 "id": "FA92324689",
 "title": "ADMINISTRATIU/IVA",
 "town": "Sant Adrià de Besòs",
@@ -13594,47 +13388,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "FA92324593",
-"title": "EMPLEADO/A DEL HOGAR + CUIDADO DE NIÑOS",
-"town": "Sant Andreu de Llavaneres",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324593",
-"published": "2026-09-14",
-"modified": "",
-"company": "Particular",
-"salary": "",
-"text": "Las principales funciones serán:\n- Cuidado y supervisión de los niños.\n- Acompañarlos en sus rutinas diarias.\n- Preparar todas las comidas del día.\n- Jugar con ellos y acompañarlos en sus actividades.\n- Mantener ordenadas sus cosas y habitaciones.\n- Limpieza y mantenimiento general de la casa.\n- Lavadoras, ropa y plancha.\n- Limpieza de cocina y baños.\n- Mantener la casa organizada y en buenas condiciones.\nBuscamos a alguien con iniciativa y autonomía, que vea qué hace falta en casa y pueda organizarse sin necesidad de recibir instrucciones constantemente.\nExperiència: Experiència 8 anys. Se requiere experiencia mínimo de 8 años trabajando como empleada del hogar y cuidando a niños o ancianos. Hay que poder aportar referencias verificables.. Competències / coneixements: Es imprescindible tener:\n- Experiencia trabajando como empleada del hogar.\n- Experiencia cuidando niños o ancianos.\n- Referencias de familias anteriores que podamos contactar y verificar.\n- Idiomas: Ilocano, Filipino, Inglés y Hebreo.\nNecesitamos que la persona pueda comunicarse y enseñar los idiomas requeridos.\nRequisits: anglès (parlat Superior, escrit Superior), hebreu (parlat Superior, escrit Superior), tagal (filipí) (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"kitchen_meat_alcohol",
-"english",
-"exp:8"
-],
-"why": {
-"kitchen_meat_alcohol": "limpieza de cocina y banos"
-},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92324646",
-"title": "MONITOR/MONITORA ESPAI MIGDIA ESCOLA A LLAVANERES.",
-"town": "Sant Andreu de Llavaneres",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324646",
-"published": "2026-09-14",
-"modified": "",
-"company": "SANED",
-"salary": "412-412 €/mes",
-"text": "Les tasques seran les pròpies d'un/a monitor/monitora del temps del migdia: educar en hàbits higiènics i alimentaris, dinamitzar el grup a través de jocs i activitats, i vetllar pel grup d'infants. Parlar en anglès-.\nExperiència: Experiència 1 anys. Experiència en el temps del migdia, centre obert, casals. Nivell alt d'anglés. Competències / coneixements: Estudiants de l'àmbit educatiu.\nTítol de monitors/monitores o directors/directores d'educació en el lleure infantil i juvenil.\nIntegradors/es socials. TEI.\nCapacitat de treball en equip, responsable, amb iniciativa, resolutiu i amb habilitats comunicatives efectives/assertives i aptitud pedagògica.\nImprescindible nocions d'anglès.\nRequisits: Permisos de conduir: b. català (parlat Superior, escrit Superior), espanyol (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral indefinit\nJornada parcial (10 hores - jornada setmanal)",
-"flags": [
-"english",
-"exp:1"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
 "id": "FA92328315",
 "title": "JEFE/A DE SALA",
 "town": "Sant Andreu de Llavaneres",
@@ -13695,27 +13448,6 @@
 "first_seen": "2026-11-25 08:50",
 "repost_of": "feinaactiva:FA92324646",
 "repost_first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92324598",
-"title": "ADMINISTRATIU/IVA",
-"town": "Sant Celoni",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324598",
-"published": "2026-09-14",
-"modified": "",
-"company": "Escola L'Avet Roig S.L.",
-"salary": "",
-"text": "Donar resposta a les preguntes de les famílies; organitzar el transport (autobusos) i els serveis de tercers com les extraescolars, el menjador i altres activitats; gestionar cobraments i pagaments mitjançant remeses; gestionar matriculacions i expedició de títols; facility management i consergeria.\nExperiència: Experiència 1 anys. Preferible experiència a escoles o experiència d'atenció al públic. Competències / coneixements: Ofimàtica, entorn google, i entorn Microsoft, Programa escolar Alexia o similar\nRequisits: català (parlat Mitjà, escrit Mitjà), espanyol (parlat Mitjà, escrit Mitjà)\nEstudis: \nContracte laboral indefinit\nJornada parcial (6 hores - jornada setmanal)",
-"flags": [
-"lang_level",
-"exp:1"
-],
-"why": {
-"lang_level": "catala parlat mitja escrit mitja espanyol parlat mitja escrit mitja"
-},
-"first_seen": ""
 },
 {
 "src": "feinaactiva",
@@ -20022,26 +19754,6 @@
 },
 {
 "src": "meditempus",
-"id": "operario-a-corte-laser-m-t-n",
-"title": "Operario/a corte láser (M-T-N)",
-"town": "Les Franqueses del Vallès",
-"town_note": "",
-"url": "https://www.meditempus.com/oferta/operario-a-corte-laser-m-t-n/",
-"published": "2026-10-08",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "Operario/a corte láser (M-T-N) - Meditempus Operario/a corte láser (M-T-N) - Meditempus Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto Login Empleado Cliente Home Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto Operario/a corte láser (M-T-N) Funciones Empresa del sector metalúrgico ubicada en el Vallés Oriental precisa incorporar un operario/apara sección de mecanizados y corte láser. Las principales funciones sería; alimentar y vaciar el material de la máquina de corte láser de chapa metálica. Requisitos Experiencia mínima de 3 años en corte láser de chapa. Valorable experiencia llevando fresadora, sierra cinta, plegadora, cizalla, taladro de columna y mandrinadora. Disponibilidad de hacer turno rotativos mañana, tarde y noche. Disponibilidad inmediata. Disponibilidad de vehículo propio para llegar al puesto de trabajo Se ofrece Incorporación inmediata. Contrato temporal 1 mes con posibilidad de prorrogar. Horario rotativo mañana, tarde y noche. 16,05 brutos hora. Detalles de la oferta Publicación 08/10/2026 Fecha límite 14/12/2026 Población Les Franqueses del Valles Provincia Barcelona Número de vacantes 1 Inscribirme a esta oferta ¡Síguenos en LinkedIn! SOY E",
-"flags": [
-"car"
-],
-"why": {
-"car": "disponibilidad de vehiculo propio para llegar al puesto de trabajo se ofrece incorporacion inmediata"
-},
-"first_seen": ""
-},
-{
-"src": "meditempus",
 "id": "operario-a-montaje-sector-metal-turnos-manana-y-tarde-2",
 "title": "Operario/a montaje sector metal - turnos mañana y tarde",
 "town": "Les Franqueses del Vallès",
@@ -20108,22 +19820,6 @@
 "company": "",
 "salary": "",
 "text": "Maquinista sector farmacéutico - Blister y estuchadora - Meditempus Maquinista sector farmacéutico - Blister y estuchadora - Meditempus Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto Login Empleado Cliente Home Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto Maquinista sector farmacéutico - Blister y estuchadora Funciones Laboratorios farmacéuticos ubicados en el Vallès Oriental precisan incorporar un/a maquinista para llevar una máquina Blister y estuchadora. Las principales funciones serían hacer los cambios de formato y ajustes en éstas máquinas. Requisitos Imprescindible experiencia mínima de 2 años llevando máquina Blister y estuchadora. Experiencia en sector farmacéutico. Disponibilidad de hacer turnos rotativos mañana y tarde y fijo de tarde. Disponibilidad de vehículo para llegar al puesto de trabajo. Se ofrece Contrato inicial por ETT. Horario rotativos mañana y tarde. Franja salarial 24.000-26.000 euros brutos anuales (según experiencia del candidato) Detalles de la oferta Publicación 04/11/2026 Fecha límite 31/12/2026 Población Lliçà de Vall Provincia Barcelona Número de vacantes 1 Inscribirme a esta oferta ¡Síguenos en LinkedIn! SOY EMPRESA BUSCO",
-"flags": [],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "meditempus",
-"id": "operario-a-carpinteria-madera",
-"title": "Operario/a carpintería madera",
-"town": "Lliçà de Vall",
-"town_note": "",
-"url": "https://www.meditempus.com/oferta/operario-a-carpinteria-madera/",
-"published": "2026-10-15",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "Operario/a carpintería madera - Meditempus Operario/a carpintería madera - Meditempus Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto Login Empleado Cliente Home Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto Operario/a carpintería madera Funciones Empresa dedicada a la fabricación de muebles de madera precisa incorporar operarios/as con experiencia en el sector de la madera. Requisitos Experiencia mínima de 2 años en el puesto. Disponibilidad de vehículo para llegar al puesto de trabajo. Disponibilidad de hacer turno partido. Se ofrece Incorporación por ETT. Horario partido 8-17h. Precio hora 12,45 euros bruto. Detalles de la oferta Publicación 15/10/2026 Fecha límite 14/12/2026 Población Lliçà de Vall Provincia Barcelona Número de vacantes 1 Inscribirme a esta oferta ¡Síguenos en LinkedIn! SOY EMPRESA BUSCO",
 "flags": [],
 "why": {},
 "first_seen": ""
@@ -20362,38 +20058,6 @@
 },
 {
 "src": "meditempus",
-"id": "operario-a-almacen-y-apoyo-a-produccion-sabadell",
-"title": "OPERARIO/A ALMACÉN Y APOYO A PRODUCCIÓN SABADELL",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://www.meditempus.com/oferta/operario-a-almacen-y-apoyo-a-produccion-sabadell/",
-"published": "2026-11-30",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "OPERARIO/A ALMACÉN Y APOYO A PRODUCCIÓN SABADELL - Meditempus OPERARIO/A ALMACÉN Y APOYO A PRODUCCIÓN SABADELL - Meditempus Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto Login Empleado Cliente Home Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto OPERARIO/A ALMACÉN Y APOYO A PRODUCCIÓN SABADELL Funciones Desde Meditempus precisamos incorporara un/a operario/a de almacén y apoyo de producción para empresa ubicada en Sabadell. Las principales funciones serian: - Recepción, identificación, comprobación y ubicación de materiales. - Preparación y suministro de materiales a producción. - Preparación de pedidos, embalaje y expedición de producto. - Gestión y organización del almacén. - Control de entradas y salidas de materiales. - Inventarios y control de stock. - Movimiento y organización de materiales entre almacén y producción. - Mantenimiento del orden, limpieza y correcta organización del almacén. - Preparación y suministro de materiales y componentes necesarios para los procesos productivos. - Apoyo en tareas de montaje y producción cuando sea necesario. - Colaboración en la preparación y acondicionamiento de equipos y componentes. - Apoyo en la organización y mejora del flujo de materiales entre almacén y producción. · Colaboración con el equipo de producción en las necesidades operativas del día a día. Requisitos - Experiencia previa en producción y realizando tareas de almacén - Disponibilidad de incorporación inmediata Se ofrece Contracto inicial a través de Meditempus + contrato por empresa Horario de Lunes a Viernes de 8:30h-17:30h , 1 hora para comer. Salario 2180 euros brutos mensuales aprox. Detalles de la oferta Publicación 30/11/2026 Fecha límite 14/12/2026 Población SABADELL Provincia Barcelona Número de vacantes 1 Inscribirme a esta oferta ¡Síguenos en LinkedIn! SOY EMPRESA BUSCO EMPL",
-"flags": [],
-"why": {},
-"first_seen": "2026-12-01 04:59"
-},
-{
-"src": "meditempus",
-"id": "operario-a-de-montaje-turno-manana-sabadell",
-"title": "OPERARIO/A DE MONTAJE TURNO MAÑANA SABADELL",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://www.meditempus.com/oferta/operario-a-de-montaje-turno-manana-sabadell/",
-"published": "2026-11-30",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "OPERARIO/A DE MONTAJE TURNO MAÑANA SABADELL - Meditempus OPERARIO/A DE MONTAJE TURNO MAÑANA SABADELL - Meditempus Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto Login Empleado Cliente Home Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto OPERARIO/A DE MONTAJE TURNO MAÑANA SABADELL Funciones Desde Meditempus precisamos incorporar a un/a operario/a de montaje para empresa ubicada en Sabadell. Las principales funciones serán: - Montaje del sacacorchos en todas sus fases, remachar y confeccionar la pieza acabada por embolsar. - Posibilidad de personalizar con tampografía. - Posibilidad de personalizar con maquina a láser, (Grabado). - Posibilidad de preparar pedidos a granel y manipulados de cajas. Requisitos Disponibilidad de incorporación inmediata Experiencia previa en las funciones descritas anteriormente Se ofrece Contrato a través de Meditempus + posición estable Horario de Lunes a Viernes de 6:00 a 14:00 horas Salario 2100 euros brutos mensuales aprox (12,35 euros brutos hora) Detalles de la oferta Publicación 30/11/2026 Fecha límite 14/12/2026 Población SABADELL Provincia Barcelona Número de vacantes 1 Inscribirme a esta oferta ¡Síguenos en LinkedIn! SOY EMPRESA BUSCO EMPL",
-"flags": [],
-"why": {},
-"first_seen": "2026-12-01 04:59"
-},
-{
-"src": "meditempus",
 "id": "tecnico-a-nominas-sabadell",
 "title": "TÉCNICO/A NÓMINAS SABADELL",
 "town": "Sabadell",
@@ -20425,27 +20089,6 @@
 "first_seen": "2026-12-12 07:13",
 "repost_of": "meditempus:tecnico-a-nominas-sabadell",
 "repost_first_seen": "2026-11-27 08:44"
-},
-{
-"src": "meditempus",
-"id": "tecnico-a-operario-a-de-produccion-sabadell",
-"title": "TÉCNICO/A-OPERARIO/A DE PRODUCCIÓN SABADELL",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://www.meditempus.com/oferta/tecnico-a-operario-a-de-produccion-sabadell/",
-"published": "2026-11-30",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "cidencias. - Mantenimiento de la correcta trazabilidad de los equipos y productos. - Propuesta de mejoras y acciones preventivas para evitar incidencias y no conformidades. - Colaboración en la puesta en marcha de nuevos productos y procesos. - Apoyo en la creación y actualización de instrucciones de trabajo bajo la supervisión del Responsable de Producción. - Colaboración en la mejora y optimización de los procesos productivos. - Colaboración con los técnicos de SAT en el análisis y reparación de incidencias cuando sea necesario. - Apoyo a almacén y organización - Colaboración con almacén para la preparación y suministro de materiales a producción. - Identificación, organización y movimiento de materiales cuando sea necesario. - Apoyo en la preparación y embalaje de equipos y producto terminado. - Colaboración en inventarios y control de materiales relacionados con producción. - Mantenimiento del orden y limpieza de las zonas de producción, taller, laboratorio y verificación. - Mantenimiento de los instrumentos y máquinas en correcto estado y comunicación de cualquier incidencia. Requisitos - Formación de grado medio o superior en electricidad, electrónica, electromecánica, electromedicina o similar. - Experiencia previa en producción, montaje, reparación o mantenimiento de equipos. - Se valorará experiencia en dispositivos médicos, médico-estéticos o entornos industriales similares. - Capacidad para interpretar instrucciones de montaje y documentación técnica. - Se valorará conocimiento de inglés técnico. Se ofrece Contracto inicial a través de Meditempus + contrato por empresa Horario de Lunes a Viernes de 8:30h-17:30h , 1 hora para comer. Salario 2180 euros brutos mensuales aprox. Formación y acompañamiento inicial Posibilidad de evolución y crecimiento profesional Detalles de la oferta Publicación 30/11/2026 Fecha límite 14/12/2026 Población SABADELL Provincia Barcelona Número de vacantes 1 Inscribirme a esta oferta ¡Síguenos en LinkedIn! SOY EMPRESA BUSCO EMPL",
-"flags": [
-"diploma",
-"english"
-],
-"why": {
-"diploma": "formacion de grado medio o superior en electricidad electronica electromecanica electromedicina o similar"
-},
-"first_seen": "2026-12-01 04:59"
 },
 {
 "src": "meditempus",
