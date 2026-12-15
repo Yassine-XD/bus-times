@@ -1,47 +1,47 @@
 {
-"built": "2026-12-15 20:21 UTC",
+"built": "2026-12-15 23:44 UTC",
 "sources": {
 "xaloc": {
 "ok": true,
-"count": 160,
-"secs": 331,
-"at": "2026-12-15 20:26"
+"count": 159,
+"secs": 294,
+"at": "2026-12-15 23:49"
 },
 "feinaactiva": {
 "ok": true,
-"count": 659,
+"count": 650,
 "secs": 4,
-"at": "2026-12-15 20:26"
+"at": "2026-12-15 23:49"
 },
 "eurofirms": {
 "ok": true,
 "count": 72,
-"secs": 10,
-"at": "2026-12-15 20:26"
+"secs": 1,
+"at": "2026-12-15 23:49"
 },
 "randstad": {
 "ok": true,
-"count": 159,
-"secs": 175,
-"at": "2026-12-15 20:29"
+"count": 155,
+"secs": 158,
+"at": "2026-12-15 23:52"
 },
 "iman": {
 "ok": true,
 "count": 275,
-"secs": 55,
-"at": "2026-12-15 20:30"
+"secs": 50,
+"at": "2026-12-15 23:53"
 },
 "ras": {
 "ok": true,
 "count": 70,
-"secs": 7,
-"at": "2026-12-15 20:30"
+"secs": 4,
+"at": "2026-12-15 23:53"
 },
 "meditempus": {
 "ok": true,
 "count": 34,
 "secs": 1,
-"at": "2026-12-15 20:30"
+"at": "2026-12-15 23:53"
 }
 },
 "offers": [
@@ -3714,42 +3714,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "FA92324801",
-"title": "MONITORS/MONITORES DE LLEURE ESPLAI A CANOVELLES",
-"town": "Canovelles",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324801",
-"published": "2026-09-16",
-"modified": "",
-"company": "Associació Educativa Tropezando con Suerte",
-"salary": "",
-"text": "Acompanyar als adolescents e infants, realitzar les activitats amb ells i elles durant el temps del esplai.\nExperiència: Experiència 1 anys. 1 any mínim d'experiència amb adolescents e infants en esplais o serveis similars\nRequisits: \nEstudis: \nContracte laboral indefinit\nJornada parcial tarda (3 hores - jornada setmanal)",
-"flags": [
-"exp:1"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92324820",
-"title": "TALLERISTA ROBÒTICA (CANOVELLES)",
-"town": "Canovelles",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324820",
-"published": "2026-09-16",
-"modified": "",
-"company": "L'EINA COOPERATIVA",
-"salary": "",
-"text": "Impartició de Tallers STEAM (Science, Technology, Engineering, Arts i Maths) a infants de primària i ESO.\nPassar llista d'assistència.\nTenir cura de l'espai i material.\nVetllar pels infants.\nExperiència: Experiència 1 anys. Experiència impartint tallers i/o activitats grupals de la matèria ofertada.. Competències / coneixements: - Titulació que acrediti expertesa en el taller a impartir. - Monitor/a de Lleure. - Certificat Negatiu de Delictes Sexuals.\n- Experiència impartint tallers i/o activitats grupals de la matèria ofertada.\n- Titulació que acrediti expertesa en el taller a impartir.\n- Monitor/a de lleure.\nRequisits: \nEstudis: \nContracte laboral temporal (8 mesos)\nJornada parcial (6 hores - jornada setmanal)",
-"flags": [
-"exp:1"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
 "id": "FA92326038",
 "title": "ADMINISTRATIVO/A - SUSTITUCIÓN",
 "town": "Canovelles",
@@ -4594,22 +4558,6 @@
 ],
 "why": {},
 "first_seen": "2026-12-01 08:45"
-},
-{
-"src": "feinaactiva",
-"id": "FA92324817",
-"title": "REDACTOR/A ACADÉMICO/A DE CONTENIDOS ONLINE",
-"town": "Granollers",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324817",
-"published": "2026-09-16",
-"modified": "",
-"company": "C.F. Estudi Imatge S.L.",
-"salary": "",
-"text": "Redactar contenidos educativos claros, estructurados y adaptados al aprendizaje online, elaborar temarios, actividades, ejercicios, cuestionarios y recursos didácticos, revisar y corregir materiales existentes y adaptar los contenidos a diferentes perfiles de alumnado y plataformas e-learning.\nExperiència: Competències / coneixements: Buscamos una persona con excelente capacidad de redacción y ortografía, habilidad para investigar, sintetizar y estructurar información, experiencia en creación de contenidos educativos, académicos o formativos y manejo habitual de herramientas digitales. Se valorará especialmente experiencia con plataformas de formación online como Moodle, creación de contenidos e-learning y conocimientos de metodologías didácticas.\nRequisits: \nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [],
-"why": {},
-"first_seen": ""
 },
 {
 "src": "feinaactiva",
@@ -8897,24 +8845,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "FA92324825",
-"title": "OPERARIO/A DE LIMPIEZA",
-"town": "Mollet del Vallès",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324825",
-"published": "2026-09-16",
-"modified": "",
-"company": "ramcon empresa de servicios, sa",
-"salary": "659-659 €/mes",
-"text": "•\tLimpieza de suelos, muebles y cristales. Generalmente esto se basa en barrer, fregar, quitar el polvo, entre otros.\n•\tVaciado de papeleras o eliminación de residuos.\n•\tReposición de materiales, como papel higiénico o servilletas.\n•\tMantenimiento de equipos.\nExperiència: Experiència 1 anys. Experiencia mínima de 1 año en el sector de la limpieza\nRequisits: espanyol (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral temporal (3 mesos)\nJornada parcial (20 hores - jornada setmanal)",
-"flags": [
-"exp:1"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
 "id": "FA92325570",
 "title": "TÈCNICS/ES PROGRAMA DE PROJECTES INNOVADORS I EXPERIMENTALS",
 "town": "Mollet del Vallès",
@@ -9414,29 +9344,6 @@
 "diploma": "titulacio universitaria en enginyeria industrial"
 },
 "first_seen": "2026-12-15 20:21"
-},
-{
-"src": "feinaactiva",
-"id": "FA92324847",
-"title": "CHOFER CAMIÓN SECTOR CONSTRUCCIÓN",
-"town": "Montmeló",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324847",
-"published": "2026-09-16",
-"modified": "",
-"company": "Constructora",
-"salary": "",
-"text": "Las propias de un/a conductor/a de camión de la construcción\nExperiència: Experiència 3 anys. Experiencia 3 años. Experiencia como conductor de camión, preferiblemente en el sector de la construcción. Competències / coneixements: Carnets: CAP, Tacógrafo digital (en vigor) \nPRL 20h, PRL 6 especificas movimientos de tierras\nCoche propio, carnets de conducir B, C1, C, C1E y CE.\nFormación en prevención de riesgos laborales (PRL) de mínimo 20h, PRL 6 especificas mov. tierras, valorable el de 60h (recurso preventivo). \nValorable carnet actualizado de minas (para entrar en la cantera) y experiencia con maquinaria pesada.\nRequisits: Disponibilitat de vehicle\nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"car",
-"lang_level",
-"exp:3"
-],
-"why": {
-"car": "coche propio carnets de conducir b c1 c c1e y ce",
-"lang_level": "coche propio carnets de conducir b c1 c c1e y ce"
-},
-"first_seen": ""
 },
 {
 "src": "feinaactiva",
@@ -10395,27 +10302,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "FA92324835",
-"title": "MONITORS/ES DE MENJADOR ESCOLAR - PREMIA DE DALT (SUPLENCIES)",
-"town": "Premià de Dalt",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324835",
-"published": "2026-09-16",
-"modified": "",
-"company": "TENO CATERING",
-"salary": "500-500 €/mes",
-"text": "Les tasques seran les pròpies d'un monitor de menjador: educar en hàbits higiènics i alimentaris, dinamitzar el grup a través de jocs i activitats, i vetllar pel grup d'infants assignat.\nExperiència: Experiència 6 mesos. Experiència i/o formació relacionada amb lleure (menjadors escolars, casals, extraescolars).. Competències / coneixements: Es requereix formació en lleure o similar, es valorarà residència pròxima a la zona i/o de vehicle propi.\nRequisits: català (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral temporal (1 mesos)\nJornada parcial (2 hores - jornada diaria)",
-"flags": [
-"car?",
-"exp:6"
-],
-"why": {
-"car": "es requereix formacio en lleure o similar es valorara residencia proxima a la zona i o de vehicle propi"
-},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
 "id": "FA92325483",
 "title": "AJUDANTS DE BOTIGA JOGUETERIA - PREMIA DE MAR",
 "town": "Premià de Dalt",
@@ -10535,27 +10421,6 @@
 "kitchen_meat_alcohol": "dependent a de carnisseria i xarcuteria … ajudant a de carnisseria i xarcuteria … experiencia en tasques de dependent a de carnisseria i xarcuteria"
 },
 "first_seen": "2026-12-02 08:44"
-},
-{
-"src": "feinaactiva",
-"id": "FA92324898",
-"title": "AYUDANTE E OFICIO / CHAPISTA PREMIÀ DE MAR (H/D)",
-"town": "Premià de Mar",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324898",
-"published": "2026-09-16",
-"modified": "",
-"company": "PACIFIC SPACE S.L.",
-"salary": "1870-1870 €/mes",
-"text": "•\tReparación y restauración de carrocerías de Vespas. \n•\tDesmontaje y montaje de piezas de chapa. \n•\tReparación de golpes, abolladuras y desperfectos. \n•\tPreparación de superficies: lijado, enmasillado, imprimación y aparejado. \n•\tPreparación y aplicación de pintura. \n•\tIgualación y mezcla de colores. \n•\tPulido y acabado final de las piezas. \n•\tManejo y mantenimiento básico de herramientas y equipos de chapa y pintura. \n•\tMantenimiento, limpieza y orden de la zona de trabajo. \n•\tColaboración con los equipos de chapa, mecánica e ingeniería durante el proceso de transformación de las motocicletas.\nExperiència: Experiència 1 anys. .. Competències / coneixements: •\tTitulación de Técnico en Carrocería o formación profesional equivalente relacionada con chapa, pintura, automoción o soldadura.\n•\tResidir en El Maresme.\n•\tExperiencia previa en trabajos de chapa, pintura, carrocería o preparación de superficies. \n•\tConocimientos de herramientas y procesos de chapa y pintura. \n•\tHabilidad manual y atención al detalle. \n•\tCapacidad para realizar las tareas asignadas siguiendo los procedimientos e indicaciones del responsable del taller. \n•\tCapacidad para trabajar en equipo. \n•\tPersona responsable, organizada y comprometida con el trabajo.\nRequisits: espanyol (parlat Superior, escrit Superior)\nEstudis: Carrosseria\nContracte laboral indefinit\nJornada completa",
-"flags": [
-"diploma",
-"exp:1"
-],
-"why": {
-"diploma": "titulacion de tecnico en carroceria o formacion profesional equivalente relacionada con chapa pintura automocion o soldadura"
-},
-"first_seen": ""
 },
 {
 "src": "feinaactiva",
@@ -10836,43 +10701,6 @@
 "car": "es valorable pero no requisit obligatori tant l experiencia professional com disposar de carnet de conduir"
 },
 "first_seen": "2026-12-10 15:24"
-},
-{
-"src": "feinaactiva",
-"id": "FA92324830",
-"title": "LIMPIADOR/A",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324830",
-"published": "2026-09-16",
-"modified": "",
-"company": "Caprisa Neteges SLU",
-"salary": "",
-"text": "Limpieza de oficinas, vestuarios, taller...\nExperiència: \nRequisits: Disponibilitat de vehicle, Permisos de conduir: a, b. espanyol (parlat Mitjà, escrit Mitjà)\nEstudis: \nContracte laboral indefinit\nJornada parcial (30 hores - jornada setmanal)",
-"flags": [],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92324881",
-"title": "SUBALTERN/A A CENTRES EDUCATIUS DEL VALLÈS OCCIDENTAL (SUBSTITUCIONS)",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324881",
-"published": "2026-09-16",
-"modified": "",
-"company": "GENERALITAT DE CATALUNYA",
-"salary": "1530-1530 €/mes",
-"text": "Les funcions d'aquest lloc de treball són: Vigilar les instal·lacions del centre; Controlar els accessos i rebre les persones que accedeixen al centre; Custodiar el material, el mobiliari i les instal·lacions del centre; Utilitzar i manipular màquines reproductores, fotocopiadores i similars; Atendre l’alumnat; Donar suport al funcionament i a l’estructura del centre i també a l’equip directiu.\nExperiència: Experiència 2 mesos. Experiència en llocs similars.. Competències / coneixements: Els requisits per ocupar aquest lloc són: titulació d’estudis primaris i coneixements de nivell intermedi de llengua catalana (B2). L’ocupació d’aquest lloc de treball requereix no haver estat condemnat/da per sentència ferma per algun delicte contra la llibertat i la indemnitat sexuals, així com per tràfic d’éssers humans, tal com disposa l’article 13.5 de la Llei Orgànica 1/1996, de 15 de gener, de Protecció Jurídica del Menor, modificada per la Llei 26/2015, de 28 de juliol, de modificació del sistema de protecció a la infància i l’adolescència.\nRequisits: català (parlat Mitjà, escrit Mitjà)\nEstudis: \nContracte laboral temporal (1 mesos)\nJornada completa",
-"flags": [
-"lang_level",
-"exp:2"
-],
-"why": {
-"lang_level": "titulacio destudis primaris i coneixements de nivell intermedi de llengua catalana b2 … catala parlat mitja escrit mitja"
-},
-"first_seen": ""
 },
 {
 "src": "feinaactiva",
@@ -21729,29 +21557,6 @@
 },
 {
 "src": "randstad",
-"id": "3023521",
-"title": "Operario/a de impresión",
-"town": "Lliçà de Vall",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-a-impresion-3023521/",
-"published": "2026-11-16",
-"modified": "",
-"company": "",
-"salary": "11.65-11.65 EUR/HOUR",
-"text": "Inyección de plástico y tareas de serigrafía. Requisitos del puesto: Experiencia previa, valorable conocimientos en artes gráficas.\nVehículo propio.\nDisponibilidad horaria. Formación: Ciclo Formativo Grado Medio\n Conocimientos: Operador de máquinas de moldeo por inyección\n Experiencia: 1 año\nTus beneficios: Salario de 11,65 euros/hora brutos.\nHorario rotativo (de 6 a 14, de 14 a 22).\nContrato temporal de 3 mesos con posterior incorporación a plantilla.",
-"flags": [
-"car",
-"diploma",
-"exp:1"
-],
-"why": {
-"car": "vehiculo propio",
-"diploma": "ciclo formativo grado medio"
-},
-"first_seen": ""
-},
-{
-"src": "randstad",
 "id": "3024344",
 "title": "Operario u operaria de prensa",
 "town": "Lliçà de Vall",
@@ -22107,27 +21912,6 @@
 "why": {
 "lang_level": "b2",
 "diploma": "personas con formacion universitaria o formacion profesional … ciclo formativo grado medio … fp grado medio"
-},
-"first_seen": ""
-},
-{
-"src": "randstad",
-"id": "3023428",
-"title": "Beca Finanzas",
-"town": "Mollet del Vallès",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/beca-finanzas-3023428/",
-"published": "2026-11-16",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "- Análisis financiero y control de gestión: Ejecutar análisis de pérdidas para detectar oportunidades de mejora, realizar el seguimiento de KPI mediante gráficos y participar tanto en los cierres financieros mensuales como en los controles internos.\n- Mejora continua y sostenibilidad: Coordinar proyectos enfocados en la reducción de mermas y en el ahorro del consumo energético dentro del centro productivo.\n- Digitalización y automatización de reporting: Automatizar ficheros de reporte y digitalizar las acciones derivadas de las reuniones diarias (OPS2) para transformarlas en planes de acción concretos.\n- Soporte operativo y documental: Gestionar la cartelería y documentación en campo para asegurar la correcta comunicación y trazabilidad de los indicadores en planta. Requisitos del puesto: Buscamos un perfil analítico, perfeccionista y con ganas de aprender:\n-Formación académica: Estudiante del Grado en Ingeniería de Organización Industrial o titulaciones similares, con posibilidad de formalizar convenio de prácticas curriculares o extracurriculares con su centro universitario.\n-Competencias informáticas: Dominio avanzado de Microsoft Excel (manejo de tablas dinámicas, fórmulas y análisis de datos) para la automatización de reportes y seguimiento de KPI.\n-Idiomas: Nivel medio de inglés (valorable, aunque no imprescindible).\n-Competencias personales: Persona analítica, metódica, con sentido ético, capacidad de trabajo en equipo y habilidad para desenvolverse en entornos complejos y dinámicos.\n-Ubicación y movilidad: Residencia en Mollet del Vallès o alrededores (Barcelona), permitiendo un desplazamiento diario ágil al centro productivo. Formación: Ingeniero Superior\n: Industrial\n Idiomas: Inglés\n: B1\n Conocimientos: Microsoft Excel\nTus beneficios: Al incorporarte en esta posición de Becario o Becaria en el departamento de Finanzas, disfrutarás de las siguientes condiciones:\n- Horario de mañanas compatible con tus estudios: Jornada parcial de 4 horas diarias (de lunes a viernes, de 09:00 a 13:00 h), facilitando la conciliación académica y personal.\n- Ayuda económica al estudio: Beca remunerada.\n- Duración flexible del convenio: Prácticas curriculares o extracurriculares con una duración mínima de 300 horas, ampliable hasta el máximo permitido según tu expediente académico.\n- Formación práctica y tutorización directa: Seguimiento cercano y presencial en el centro productivo de Mollet del Vallès por parte de una tutora de empresa asignada, en un entorno interna",
-"flags": [
-"lang_level",
-"english"
-],
-"why": {
-"lang_level": "b1"
 },
 "first_seen": ""
 },
@@ -23221,27 +23005,6 @@
 },
 {
 "src": "randstad",
-"id": "3023438",
-"title": "Operario/a de envasado (con experiencia en farma)",
-"town": "Sant Celoni",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-a-envasado-con-experiencia-farma-3023438/",
-"published": "2026-11-16",
-"modified": "",
-"company": "",
-"salary": "11.65-11.65 EUR/HOUR",
-"text": "Envasado del producto en sala blanca Requisitos del puesto: Al menos 2 años de experiencia previa en el sector farmacéutico\nDisponibilidad de incorporación inmediata\nDisponibilidad para trabajar en turnos rotativos Formación: FP Grado Medio\n Conocimientos: Envasado\n, Producto farmacéutico\n Experiencia: 2 años\nTus beneficios: Salario de 11,65 euros/hora\nHorario rotativo de mañana, tarde y noche",
-"flags": [
-"diploma",
-"exp:2"
-],
-"why": {
-"diploma": "fp grado medio"
-},
-"first_seen": ""
-},
-{
-"src": "randstad",
 "id": "3029877",
 "title": "Operario/a de envasado (con experiencia en farma)",
 "town": "Sant Celoni",
@@ -23299,27 +23062,6 @@
 "flags": [],
 "why": {},
 "first_seen": "2026-12-10 15:24"
-},
-{
-"src": "randstad",
-"id": "3023350",
-"title": "Camarero o camarera de eventos FIN DE SEMANA",
-"town": "Tordera",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/camarero-o-camarera-eventos-fin-semana-3023350/",
-"published": "2026-11-16",
-"modified": "",
-"company": "",
-"salary": "10-11 EUR/HOUR",
-"text": "Formando parte del equipo de camareros, tus funciones principales serán:\nServicio de alimentos y bebidas:\n -Servir alimentos y bebidas de manera profesional y de acuerdo con los estándares del evento.\n-Atender las necesidades especiales de los invitados, como restricciones dietéticas.\nMantenimiento de las mesas:\n-Retirar platos y utensilios utilizados entre platos o al final de cada comida.\n-Reponer bebidas y utensilios según sea necesario.\n-Mantener las mesas limpias y ordenadas durante todo el evento.\nColaboración con otros miembros del personal:\n-Trabajar en equipo con otros camareros y el personal del evento para garantizar un servicio fluido.\nLimpieza postevento:\n-Recoger y limpiar el área del evento después de que los invitados se hayan ido. Requisitos del puesto: INDUMENTARIA\n-Pantalón negro de pinza y camisa negra.\nExperiencia previa:\n-Preferiblemente, experiencia previa en el servicio de eventos, banquetes, o entornos similares.\nFamiliaridad con el manejo de bandejas, servicio de banquetes y protocolos de eventos.\nCapacidad para trabajar en equipo:\n-Habilidad para trabajar de manera colaborativa con otros miembros del personal, incluidos camareros, cocineros y coordinadores de eventos.\nConocimientos básicos de seguridad alimentaria:\n-Comprensión de prácticas seguras de manipulación de alimentos y normas de higiene. Formación: Sin estudios\n Conocimientos: Camarero\n Experiencia: 2 años\nTus beneficios: dias puntuales fin de semana\nHorario por confirmar\nSalario entre 10-11b/h.",
-"flags": [
-"kitchen_meat_alcohol",
-"exp:2"
-],
-"why": {
-"kitchen_meat_alcohol": "camarero o camarera de eventos fin de semana … formando parte del equipo de camareros tus funciones principales seran … trabajar en equipo con otros camareros y el personal del evento para garantizar un servicio fluido"
-},
-"first_seen": ""
 },
 {
 "src": "randstad",
@@ -25273,29 +25015,6 @@
 "diploma": "horari rotatiu caps de setmana alterns capacitats requerides obligatori tenir titol universitari d educacio social requisits obligatoris nivell academic llicenc"
 },
 "first_seen": "2026-12-15 20:21"
-},
-{
-"src": "xaloc",
-"id": "396428",
-"title": "Comptable",
-"town": "Caldes d'Estrac",
-"town_note": "list town Caldes d'Estrac, location Caldes de Montbui",
-"url": "https://xaloc.diba.cat/ofertes-de-feina/396428",
-"published": "2026-10-16",
-"modified": "2026-11-25",
-"company": "",
-"salary": "",
-"text": "PYME de Caldes requereix comptable amb experiència demostrable en comptabilitat i presentació d'impostos. Funcions: introducció i revisió comptable de societats - confecció i presentació d'impostos. S'ofereix contracte indefinit, treballant jornada completa. Horari partit flexible, presencial, de dilluns a dijous de 8 a 18h, divendres de 8 a 14h, jornada intensiva a l'estiu. Incorporació a una empresa en formació constant, que expressa bon ambient de treball i progressió laboral. Sou anual brut: 25-28.000 eur (segons experiència i coneixements aportats) Capacitats requerides Es requereixen coneixements sòlids comptables i fiscals. Es valorarà experiència en confecció de rendes. Imprescindible experiència. CFGS en administració i finances. Català i castellà alts. Valorable experiència en programa A3. Tasques desenvolupar Planificar i implantar polítiques i sistemes pressupostaris, de control de comptes i similars, i assessorar sobre aquests temes. Preparar i certificar estats financers per presentar-los a la direcció, els accionistes i els organismes públics o d'altres tipus. Preparar declaracions tributàries, assessorar sobre problemes fiscals i presentar al·legacions o reclamacions davant la Hisenda pública. Preparar pressupostos i previsions de beneficis o informar sobre aquests temes. Verificar comptes i portar registres comptables. Requisits Obligatoris Experiència en l'ocupació (mesos) 48 Informàtica Programari de gestió - Usuari Avançat . Programari d'Ofimàtica - Usuari Avançat Llengua Català - Nivell Experimentat C1 . Castellà - Nivell Experimentat C1 Molt importants Titulació Cicle formatiu grau superior - Administració i Gestió - Administració i Finances Recomanables Formació professionalitzadora Gestió comptable i gestió administrativa per a auditoria Informació d'interès Data d’incorporació 23/11/2026 Contracte Tipus Indefinit: ordinari Durada Indefinit Jornada Jornada 1 Indiferent de dilluns a divendres Jornada 2 Només jornada partida",
-"flags": [
-"lang_level",
-"diploma",
-"exp:48"
-],
-"why": {
-"lang_level": "nivell experimentat c1 … nivell experimentat c1 molt importants titulacio cicle formatiu grau superior",
-"diploma": "cfgs en administracio i finances … nivell experimentat c1 molt importants titulacio cicle formatiu grau superior … administracio i finances recomanables formacio professionalitzadora gestio comptable i gestio administrativa per a auditoria informacio d interes data dincorpor"
-},
-"first_seen": ""
 },
 {
 "src": "xaloc",
