@@ -1,47 +1,47 @@
 {
-"built": "2026-12-16 14:48 UTC",
+"built": "2026-12-16 15:54 UTC",
 "sources": {
 "xaloc": {
 "ok": true,
-"count": 163,
-"secs": 389,
-"at": "2026-12-16 14:54"
+"count": 162,
+"secs": 437,
+"at": "2026-12-16 16:01"
 },
 "feinaactiva": {
 "ok": true,
 "count": 658,
-"secs": 7,
-"at": "2026-12-16 14:55"
+"secs": 6,
+"at": "2026-12-16 16:01"
 },
 "eurofirms": {
 "ok": true,
-"count": 67,
-"secs": 2,
-"at": "2026-12-16 14:55"
+"count": 69,
+"secs": 7,
+"at": "2026-12-16 16:01"
 },
 "randstad": {
 "ok": true,
 "count": 157,
-"secs": 170,
-"at": "2026-12-16 14:58"
+"secs": 179,
+"at": "2026-12-16 16:04"
 },
 "iman": {
 "ok": true,
-"count": 275,
-"secs": 52,
-"at": "2026-12-16 14:58"
+"count": 277,
+"secs": 57,
+"at": "2026-12-16 16:05"
 },
 "ras": {
 "ok": true,
 "count": 70,
-"secs": 4,
-"at": "2026-12-16 14:58"
+"secs": 9,
+"at": "2026-12-16 16:05"
 },
 "meditempus": {
 "ok": true,
 "count": 36,
 "secs": 1,
-"at": "2026-12-16 14:58"
+"at": "2026-12-16 16:05"
 }
 },
 "offers": [
@@ -338,6 +338,26 @@
 },
 {
 "src": "eurofirms",
+"id": "021-022448",
+"title": "Mozo/a Almacén",
+"town": "La Roca del Vallès",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/roca-del-valles--la/mozo-a-almacen-021-022448",
+"published": "2026-12-16",
+"modified": "",
+"company": "",
+"salary": "11.66-15.04 EUR/HOUR",
+"text": "En Eurofirms buscamos incorporar Operarios/as de Residuos para una empresa dedicada al reciclaje en Granollers, las personas seleccionadas realizarán las siguientes funciones:\n Manipular la máquina: Se ocupan del encendido, seguimiento y apagado de la prensa y el molino de papel. Ésta es una gran máquina en la que se introducen las balas de papel, el molino las mezcla y la prensa las compacta y enfarda con un alambre. La persona maquinista, hace el seguimiento de la máquina, ocupándose de las incidencias que puedan surgir, y, a su vez, prepara las balas de las balas que se van a meter en la prensa y el molino (corta los alambres con una cizalla).\n Alimentación de la máquina: Con la ayuda de la carretilla, y sabiendo las calidades de papel, se cogen las balas de papel de sus correspondientes pilas y se meten en la máquina.\n Control de calidad: Se ocupan del último paso antes de realizar la carga de camiones. Una vez está la bala hecha, ésta siempre sale con impropios (los impropios son un tipo de papel diferente al que debe tener la bala, plásticos dónde debe haber papel,... etc). Él/la Operario/a que realiza el control de calidad, es el que, con la ayuda de una navaja y unas alicates, retira éstos impropios de la bala que está a punto de cargarse.\n Carga y descarga de camiones: Con la ayuda de la carretilla, se cargan y descargar lonas y contenedores.\n Entre otras tareas propias del puesto de trabajo.",
+"flags": [
+"forklift"
+],
+"why": {
+"forklift": "con la ayuda de la carretilla y sabiendo las calidades de papel se cogen las balas de papel de sus correspondientes pilas y se meten en la maquina … con la ayuda de la carretilla se cargan y descargar lonas y contenedores"
+},
+"first_seen": "2026-12-16 15:54"
+},
+{
+"src": "eurofirms",
 "id": "042-015587",
 "title": "Repartidor/a",
 "town": "La Roca del Vallès",
@@ -409,22 +429,6 @@
 "diploma": "ciclo formativo de grado superior"
 },
 "first_seen": "2026-11-21"
-},
-{
-"src": "eurofirms",
-"id": "021-022163",
-"title": "Operario/a de producción",
-"town": "Les Franqueses del Vallès",
-"town_note": "",
-"url": "https://jobs.eurofirms.com/es/es/franqueses-del-valles--les/operario-a-de-produccion-021-022163",
-"published": "2026-11-19",
-"modified": "",
-"company": "",
-"salary": "12.05 EUR/HOUR",
-"text": "Buscamos un/a Operario/a de Producción para trabajar en empresa del sector químico ubicada en Les Franqueses del Valles. Las tareas que tendrá que realizar son las siguientes:\n Abastecer las líneas de producción con las materias primas y materiales necesarios para el proceso productivo.\n Efectuar controles visuales y verificaciones básicas de calidad del producto durante el proceso de fabricación.\n Mantener el orden y la limpieza de la zona de trabajo y de los equipos utilizados.\n Cumplir con los procedimientos internos de trabajo, calidad, seguridad y prevención de riesgos laborales.\n Entre otras tareas propias del puesto de trabajo.",
-"flags": [],
-"why": {},
-"first_seen": ""
 },
 {
 "src": "eurofirms",
@@ -617,6 +621,22 @@
 "flags": [],
 "why": {},
 "first_seen": "2026-12-04 22:09"
+},
+{
+"src": "eurofirms",
+"id": "011-012047",
+"title": "Operario/a de Cosedora",
+"town": "Malgrat de Mar",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/malgrat-de-mar/operario-a-de-cosedora-011-012047",
+"published": "2026-12-16",
+"modified": "",
+"company": "",
+"salary": "2000 EUR/MONTH",
+"text": "Empresa del sector téxtil busca un/a cosedora para trabajar en Malgrat de Mar y realizar las siguientes tareas:\n Cortar, coser y preparar cortinas, y otros artículos textiles a medida.\n Tapicería de mobililiario.\n Otras tareas propias del puesto de trabajo.",
+"flags": [],
+"why": {},
+"first_seen": "2026-12-16 15:54"
 },
 {
 "src": "eurofirms",
@@ -1142,6 +1162,22 @@
 "flags": [],
 "why": {},
 "first_seen": "2026-12-10 15:24"
+},
+{
+"src": "eurofirms",
+"id": "011-012051",
+"title": "Operario/a con Tarjeta de Discapacidad",
+"town": "Sant Pol de Mar",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/sant-pol-de-mar/operario-a-con-tarjeta-de-discapacidad-011-012051",
+"published": "2026-12-16",
+"modified": "",
+"company": "",
+"salary": "1900-2000 EUR/MONTH",
+"text": "Por importante empresa del sector alimetació del Alt Maresme, necesitamos incorporar uno/a Operario/a con certificado de discapacidad para realizar las tareas siguientes:\n Envasado y empaquetado de producto\n Aprovisionamiento y control de la máquina\n Tareas de logística\n Tareas propias del puesto de trabajo",
+"flags": [],
+"why": {},
+"first_seen": "2026-12-16 15:54"
 },
 {
 "src": "eurofirms",
@@ -18022,6 +18058,40 @@
 },
 {
 "src": "iman",
+"id": "semielaborats",
+"title": "Operario/a de Semielaborados",
+"town": "Montornès del Vallès",
+"town_note": "",
+"url": "https://empleo.imancorp.es/jobs/semielaborats",
+"published": "2026-12-16",
+"modified": "",
+"company": "",
+"salary": "",
+"text": "Volver\n Volver\n Iniciar sesión\n ¡Aplica ahora!\n Montornès del Vallès\n Compras, logística y almacén\n Almacén\n Industria química\n Completa\n Presencial\n Empleado\n Logística\n Operario/a de Semielaborados\n Publicada\n 16 de Diciembre\n Desde IMAN TEMPORING Mollet , empresa especializada en RRHH buscamos un operario para la zona de semielaborados en una empresa ubicada en Montornés. Tu principal responsabilidad será la preparación de órdenes de fabricación y el control del proceso de producción.\n Funciones:\n Preparar órdenes de fabricación.\n Realizar mezclas y en los reactores.\n Controlar el proceso de producción.\n Recoger muestras de productos durante el proceso de fabricación.\n Analizar y comprobar que los productos cumplen los estándares de calidad.\n Realizar controles físico-químicos.\n Verificar parámetros como densidad, viscosidad, pH o humedad, según el sector.\n Registrar los resultados de los análisis.\n Comunicar posibles desviaciones al departamento de calidad o producción.\n Te ofrecemos:\n Contratación de 3 meses por ETT + Contrato indefinido por empresa\n Buen ambiente de trabajo y posibilidad de desarrollo profesional.\n Disponibilidad horaria completa - mañana / tarde / noche.\n Salario H/B 17.94€.\n Requisitos mínimos\n Requisitos mínimos:\n Experiencia previa en puestos similares.\n Conocimientos en contabilidad de parámetros físico-químicos.\n Capacidad para trabajar en equipo.\n Atención al detalle y compromiso con la calidad.\n Disponibilidad para trabajar en turnos.\n Competencias\n Trabajo en equipo\n Resolución de problemas\n trabajo bajo presión",
+"flags": [],
+"why": {},
+"first_seen": "2026-12-16 15:54"
+},
+{
+"src": "iman",
+"id": "tecnico-a-de-laboratorio-664d8234-98b2-4606-82f1-a1982647c24e",
+"title": "Técnico/a de laboratorio",
+"town": "Montornès del Vallès",
+"town_note": "",
+"url": "https://empleo.imancorp.es/jobs/tecnico-a-de-laboratorio-664d8234-98b2-4606-82f1-a1982647c24e",
+"published": "2026-12-16",
+"modified": "",
+"company": "",
+"salary": "",
+"text": "Volver\n Volver\n Iniciar sesión\n ¡Aplica ahora!\n Montornès del Vallès\n Compras, logística y almacén\n Almacén\n Industria química\n Completa\n Presencial\n Empleado\n Logística\n Técnico/a de laboratorio\n Publicada\n 16 de Diciembre\n Desde IMAN TEMPORING Mollet , empresa especializada en RRHH, estamos en búsqueda de un/a Técnico/a de laboratorio para una empresa ubicada en Montornés.\n Realizar las funciones como:\n Recoger, preparar y analizar muestras.\n Realizar pruebas y ensayos de laboratorio.\n Manejar equipos e instrumentos de análisis.\n Registrar resultados y elaborar informes.\n Controlar la calidad de los materiales y productos.\n Mantener el laboratorio limpio y cumplir las normas de seguridad.\n Te ofrecemos:\n Contrato desde Enero/Febrero hasta Septiembre aprox.\n Buen ambiente de trabajo y posibilidad de desarrollo profesional.\n Disponibilidad horaria completa - mañana / tarde / noche.\n Salario H/B 17.94€.\n Requisitos mínimos\n Somos una empresa comprometida con la igualdad y no discriminamos por género, etnia, orientación sexual, diversidad funcional, edad u otros aspectos protegidos por la legislación. Este proceso de selección se basa en criterios objetivos de profesionalidad, méritos y capacidad.\n Requisitos Mínimos:\n Formación técnica relacionada con laboratorio (FP o similar).\n Experiencia previa en un puesto similar (preferible).\n Conocimientos en manejo de equipos de laboratorio.\n Capacidad para trabajar en equipo y bajo presión.\n Atención al detalle y habilidades organizativas.\n Disponibilidad para trabajar en turnos. (Mañana/tarde/noche)\n Competencias\n Trabajo en equipo",
+"flags": [],
+"why": {},
+"first_seen": "2026-12-16 15:54",
+"repost_of": "iman:tecnico-a-de-laboratorio-de76364d-bf48-486a-8121-de58ce8cda9c",
+"repost_first_seen": ""
+},
+{
+"src": "iman",
 "id": "tecnico-a-de-laboratorio-control-de-calidad-0e8ee4ad-5315-42a8-8935-ca95bc4aa7ac",
 "title": "Técnico/a de Laboratorio – Control de Calidad",
 "town": "Montornès del Vallès",
@@ -25926,7 +25996,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/397588",
 "published": "2026-11-20",
-"modified": "2026-12-15",
+"modified": "2026-12-16",
 "company": "",
 "salary": "",
 "text": "Auxiliar de jardineria. Manteniment de jardineria en zones verdes a gran escala: parcs, vies públiques...Manteniment espais públics ajardinats. Plantació, reg, poda, eliminació de restes, sega. Utilitzar desbrossadora, segadora i tallatanques. Capacitats requerides Responsabilitat, iniciativa, capacitat d'aprenentatge. Salari: 21211,54 euros bruts/anuals Contracte: Indefinit Horari: dilluns a divendres 7h a 15h Requisits Obligatoris Nivell acadèmic ESO Permís de conduir B Experiència en l'ocupació (mesos) 12 Llengua Català - Nivell Independent B2 . Castellà - Nivell Independent B2 Molt importants Vehicle propi Sí Informació d'interès Data d’incorporació 27/11/2026 Horari dilluns a divendres 7h a 15h Contracte Tipus Indefinit: ordinari Durada Indefinit",
@@ -25940,30 +26010,6 @@
 "lang_level": "nivell independent b2 … nivell independent b2 molt importants vehicle propi si informacio d interes data dincorporacio 27 11 2026 horari dilluns a divendres 7h a 15h contracte tipus in"
 },
 "first_seen": ""
-},
-{
-"src": "xaloc",
-"id": "397669",
-"title": "Operari/a de maquinària industrial",
-"town": "La Roca del Vallès",
-"town_note": "",
-"url": "https://xaloc.diba.cat/ofertes-de-feina/397669",
-"published": "2026-11-23",
-"modified": "2026-12-15",
-"company": "",
-"salary": "",
-"text": "Màquina de tall: preparació, ajust i posada en marxa segons les ordres de producció.Controlar la qualitat del producte tallat i comprovar mesures i acabats.Manipular, carregar i descarregar materials i producte acabat amb carretó elevador.Preparació de comandes, embalatge, etiquetatge i paletització.Mantenir el lloc de treball i la maquinària nets i ordenats .Realitzar tasques bàsiques de manteniment de primer nivell de la màquina i avisar de qualsevol incidència.Complir les normes de seguretat, salut laboral i PRL .Donar suport a la resta de l¿equip quan la producció ho requereixi. Capacitats requerides Competències: Capacitat de treballar en equip i disposició per aprendre. Ordre i cura en la feina i en el manteniment del lloc de treball. Experiència prèvia en entorns de fàbrica o producció industrial (valorable en el maneig de maquinària). Contracte: Indefinit Horari: Dilluns a divendres 8h a 16h. Salari: 1340 euros mes 14 pagues Requisits Obligatoris Nivell acadèmic ESO Vehicle propi Sí Llengua Català - Nivell Independent B2 . Castellà - Nivell Independent B2 Informació d'interès Data d’incorporació 08/12/2026 Horari Dilluns a divendres 8h a 16h. Contracte Tipus Indefinit: ordinari Durada Indefinit",
-"flags": [
-"forklift",
-"car",
-"lang_level"
-],
-"why": {
-"forklift": "preparacio ajust i posada en marxa segons les ordres de produccio controlar la qualitat del producte tallat i comprovar mesures i acabats manipular carregar i d",
-"car": "1340 euros mes 14 pagues requisits obligatoris nivell academic eso vehicle propi si llengua catala",
-"lang_level": "nivell independent b2 … nivell independent b2 informacio d interes data dincorporacio 08 12 2026 horari dilluns a divendres 8h a 16h"
-},
-"first_seen": "2026-11-23 13:34"
 },
 {
 "src": "xaloc",
