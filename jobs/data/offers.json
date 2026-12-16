@@ -1,47 +1,47 @@
 {
-"built": "2026-12-16 01:00 UTC",
+"built": "2026-12-16 07:09 UTC",
 "sources": {
 "xaloc": {
 "ok": true,
 "count": 159,
-"secs": 326,
-"at": "2026-12-16 01:06"
+"secs": 360,
+"at": "2026-12-16 07:15"
 },
 "feinaactiva": {
 "ok": true,
-"count": 650,
+"count": 649,
 "secs": 6,
-"at": "2026-12-16 01:06"
+"at": "2026-12-16 07:15"
 },
 "eurofirms": {
 "ok": true,
 "count": 72,
 "secs": 1,
-"at": "2026-12-16 01:06"
+"at": "2026-12-16 07:15"
 },
 "randstad": {
 "ok": true,
 "count": 155,
-"secs": 155,
-"at": "2026-12-16 01:08"
+"secs": 163,
+"at": "2026-12-16 07:17"
 },
 "iman": {
 "ok": true,
 "count": 275,
-"secs": 51,
-"at": "2026-12-16 01:09"
+"secs": 54,
+"at": "2026-12-16 07:18"
 },
 "ras": {
 "ok": true,
 "count": 70,
-"secs": 2,
-"at": "2026-12-16 01:09"
+"secs": 4,
+"at": "2026-12-16 07:18"
 },
 "meditempus": {
 "ok": true,
 "count": 36,
-"secs": 41,
-"at": "2026-12-16 01:10"
+"secs": 1,
+"at": "2026-12-16 07:18"
 }
 },
 "offers": [
@@ -13331,24 +13331,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "09202633051",
-"title": "AUXILIAR ADMINISTRATIU/IVA, MITJA JORNADA",
-"town": "Santa Susanna",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/09202633051",
-"published": "2026-11-25",
-"modified": "",
-"company": "Oficina de Treball del SOC",
-"salary": "650-650 €/mes",
-"text": "Atenció telefònica i presencial a clients.\nGestió i resposta de correus electrònics i comunicacions.\nRecepció, organització i arxiu de documentació.\nIntroducció i actualització de dades en programes de gestió immobiliària.\nGestió d'agendes, visites i coordinació de cites comercials.\nPublicació i actualització d'anuncis d'immobles en portals immobiliaris.\nExperiència: Competències / coneixements: Capacitat d'organització i planificació.\nHabilitats de comunicació i atenció al client.\nAutonomia i treball en equip.\nRequisits: espanyol (parlat Superior, escrit Superior), anglès (parlat Baix, escrit Baix), català (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral indefinit\nJornada parcial tarda (20 hores - jornada setmanal)",
-"flags": [
-"english"
-],
-"why": {},
-"first_seen": "2026-11-25 08:50"
-},
-{
-"src": "feinaactiva",
 "id": "FA92327333",
 "title": "AJUDANTS/ANTES DE BOTIGA JOGUINES ( CAMPANYA NADAL) - SANTA SUSANA",
 "town": "Santa Susanna",
@@ -26132,7 +26114,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398035",
 "published": "2026-12-03",
-"modified": "2026-12-15",
+"modified": "2026-12-16",
 "company": "",
 "salary": "",
 "text": "Auxiliar de geriatria a domicili per servei de SAD municipal. Higiene integral: dutxa, higiene bucal i tenir cura de la pell. Assistènica per vestir-se. Assistir i col·laborar en tasques domèstiques. Control de la medicació. Suport en la mobilitat. Contracte per suplència per vacances des del 11/12/26 fins al 13/01/27 ( possibilitat de pròrroga) Horari: de 08:00 a 14:00 de dilluns a divendres. Jornada de 30 hores setmanals Salari: 1.121 euros mesuals x 14 pagues. Capacitats requerides Imprescindible titulació de atenció sociosanitària, auxiliar de geriatria, treballador/a familiar o equivalent Requisits Obligatoris Llengua Castellà Recomanables Nivell acadèmic Cicle formatiu grau mitjà Titulació Cicle formatiu grau mitjà - Serveis socioculturals i a la comunitat - Atenció sociosanitària Informació d'interès Data d’incorporació 11/12/2026 Contracte Tipus Relleu Durada Menys d'un mes Prorrogable Sí",
@@ -27729,7 +27711,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398280",
 "published": "2026-12-15",
-"modified": "2026-12-15",
+"modified": "2026-12-16",
 "company": "",
 "salary": "",
 "text": "Atenció i cura de persona gran: Higiene personal, vestit, canvis posturals i medicació (matí) Preparació d'àpats (migdia) Manteniment ordinari de la llar: escombrar, fregar, netejar, banys i cuina. Rentar, estendre i plegar roba. Capacitats requerides Responsabilitat, compromís, paciència i tracte proper. Planificació de tasques, autonomia i discreció. Actitud proactiva. Contracte indefinit de dilluns a dissabte de 09:30 a 13:30 hores. Salari entre 800 i 900 euros al mes aproximats. Requisits Molt importants Experiència en l'ocupació (mesos) 12 Importants Llengua Castellà . Català Recomanables Formació professionalitzadora Atenció sociosanitària a persones al domicili Informació d'interès Data d’incorporació 11/01/2027 Horari De dilluns a dissabte de 09:30 a 13:30 hores. Contracte Tipus Indefinit: ordinari Durada Indefinit",
@@ -27894,7 +27876,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398276",
 "published": "2026-12-15",
-"modified": "2026-12-15",
+"modified": "2026-12-16",
 "company": "",
 "salary": "",
 "text": "Empresa dedicada a la distribució de productes d'alimentació requereix incorporar un/a repartidor/a per tasques de càrrega i descàrrega, organització i realització de la ruta diària, lliurament de comandes,comprovació de la mercaderia, cobrament i gestió d'incidències. Imprescindibe carnet de conduir B en vigor i experiència prèvia. S'ofereix contracte indefinit, horari de 8.00 a 16.00h. Capacitats requerides Persona responsable, puntual i organitzada, capacitat per realitzar tasques de càrrega i descàrrega, capacitat d'organització i bon tracte amb el client. Requisits Obligatoris Permís de conduir B Informació d'interès Data d’incorporació 28/12/2026 Contracte Tipus Indefinit: ordinari Durada Indefinit",
