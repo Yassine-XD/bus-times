@@ -1,47 +1,47 @@
 {
-"built": "2026-12-16 15:54 UTC",
+"built": "2026-12-16 22:19 UTC",
 "sources": {
 "xaloc": {
 "ok": true,
 "count": 162,
-"secs": 437,
-"at": "2026-12-16 16:01"
+"secs": 325,
+"at": "2026-12-16 22:24"
 },
 "feinaactiva": {
 "ok": true,
-"count": 658,
-"secs": 6,
-"at": "2026-12-16 16:01"
+"count": 657,
+"secs": 5,
+"at": "2026-12-16 22:24"
 },
 "eurofirms": {
 "ok": true,
 "count": 69,
-"secs": 7,
-"at": "2026-12-16 16:01"
+"secs": 2,
+"at": "2026-12-16 22:24"
 },
 "randstad": {
 "ok": true,
 "count": 157,
-"secs": 179,
-"at": "2026-12-16 16:04"
+"secs": 159,
+"at": "2026-12-16 22:27"
 },
 "iman": {
 "ok": true,
-"count": 277,
-"secs": 57,
-"at": "2026-12-16 16:05"
+"count": 279,
+"secs": 48,
+"at": "2026-12-16 22:28"
 },
 "ras": {
 "ok": true,
 "count": 70,
-"secs": 9,
-"at": "2026-12-16 16:05"
+"secs": 3,
+"at": "2026-12-16 22:28"
 },
 "meditempus": {
 "ok": true,
 "count": 36,
 "secs": 1,
-"at": "2026-12-16 16:05"
+"at": "2026-12-16 22:28"
 }
 },
 "offers": [
@@ -355,6 +355,22 @@
 "forklift": "con la ayuda de la carretilla y sabiendo las calidades de papel se cogen las balas de papel de sus correspondientes pilas y se meten en la maquina … con la ayuda de la carretilla se cargan y descargar lonas y contenedores"
 },
 "first_seen": "2026-12-16 15:54"
+},
+{
+"src": "eurofirms",
+"id": "021-022449",
+"title": "Administrativo/a",
+"town": "La Roca del Vallès",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/roca-del-valles--la/administrativo-a-021-022449",
+"published": "2026-12-16",
+"modified": "",
+"company": "",
+"salary": "11.46 EUR/HOUR",
+"text": "Necesitamos un/a administrativo/a de balanza para trabajar en empresa del sector del reciclaje, de la zona de La Roca del Vallès y realizar las siguientes funciones:\n Recepción de camiones.\n Pesaje de mercadería.\n Control de documentos.\n Introducción de datos en el ordenador.",
+"flags": [],
+"why": {},
+"first_seen": "2026-12-16 22:19"
 },
 {
 "src": "eurofirms",
@@ -1111,22 +1127,6 @@
 "why": {
 "lang_level": "castellano hablado y escrito correctamente"
 },
-"first_seen": "2026-11-21"
-},
-{
-"src": "eurofirms",
-"id": "042-015224",
-"title": "Empleo de Impresor/a digital, Sabadell",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://jobs.eurofirms.com/es/es/sabadell/impresor-a-digital-042-015224",
-"published": "",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "Oferta de Empleo de Impresor/a digital - 19/11/2026\n Volver a la página principal\n Volver a inicio\n Idioma\n Español\n Català\n Login empresas\n Login candidatos\n Contacta\n Accede\n Login empresas\n Login candidatos\n Contacta\n Área privada\n Perfil\n Configuración\n Cerrar sesión\n ES\n Català\n Volver a ofertas\n Volver\n Impresor/a digital\n Sabadell, Barcelona\n Empleo de Impresor/a digital, Sabadell\n Fecha de publicación:\n 19/11/2026\n Horario:\n - Jornada completa de 40 horas semanales entre lunes y viernes en turno tarde en horario entre 14:00h y 22:00h con los descansos establecidos por ley.\n Vacantes:\n1\n Salario:\n A concretar\n Población:\n Sabadell\n Iniciar sesión para inscribirte\n Comparte esta oferta\n Descripción de la oferta de empleo de Impresor/a digital en Sabadell\n Desde Eurofirms buscamos a un/a Impresor/a digital del sector de Graficás en la zona de Sabadell, para realizar las siguientes tareas:\n - Manejo de maquina.\n- Control de calidad.\n- Organización de la zona de trabajo.\n- Entre otras tareas propias del puesto de trabajo.\n Función:\n Impresor/a digital\n Requisitos:\n - Experiencia mínima de 2 años.\n- Buscamos a una persona polivalente y responsable.\n- Valorable residencia próxima al puesto de trabajo.\n Formación:\n - Valorable en Gráficas.\n Idiomas:\n - Castellano - Muy Alto.\n- Catalán - Medio/Alto.\n Iniciar sesión para inscribirte\n 85\n inscritos\n ¿No tienes cuenta?\n Crea tu perfil en Eurofirms y descubre miles de ofertas adaptadas a ti.\n Regístrate\n Iniciar sesión para inscribirte\n Usuario\n Contraseña\n Acceso bloqueado\n Iniciar sesión\n ¿Has olvidado tu contraseña?\n ¿No tienes cuenta?\n Crea tu perfil en Eurofirms y descubre miles de ofertas adaptadas a ti.\n Regístrate\n Información para inscribirte\n Experiencia laboral\n Necesitamos más información sobre tu experiencia para completar la inscripci",
-"flags": [],
-"why": {},
 "first_seen": "2026-11-21"
 },
 {
@@ -6660,28 +6660,6 @@
 ],
 "why": {},
 "first_seen": "2026-11-27 13:02"
-},
-{
-"src": "feinaactiva",
-"id": "09202633139",
-"title": "RESPONSABLE DE PLANIFICACIÓ DE PRODUCCIÓ",
-"town": "Lliçà d'Amunt",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/09202633139",
-"published": "2026-12-01",
-"modified": "",
-"company": "Oficina de Treball del SOC",
-"salary": "3570-3571 €/mes",
-"text": "La persona serà responsable de planificar la producció de totes les etapes d'una línia completa, des dels productes intermedis fins el producte final, incloent matèries primes i els materials de condicionament. Elaborarà el Pla Mestre Anual de Producció i prepararà i revisarà els plans de producció a curt i mig termini, garantint el compliment de les dates acordades amb els clients i uns nivells adequats d'existències. Realitzarà el seguiment de l'execució del pla, coordinant la capacitat de fabricació i de control de qualitat, identificant possibles restriccions i establint prioritats i accions correctives quan sigui necessari. Analitzarà les variacions en les previsions de demanda, gestionarà els nivells d'inventari i realitzarà el seguiment del pressupost associat a productes caducats, minves, destruccions i excedents. També mantindrà i millorarà les dades mestres a SAP, actualitzarà els procediments de planificació i elaborarà informes, indicadors i propostes de millora contínua. Liderarà reunions de seguiment amb els equips de Supply Chain i Producció, donarà suport a llançaments i nous projectes i, col·laborarà amb les àrees de Qualitat i Assumptes Regulatoris, Finances, Compres, Logística, Magatzem, Atenció al client i Marketing i I+D.\nExperiència: Experiència 60 mesos. Es requereix un CFGS en una especialitat relacionada amb l'àrea de Supply Chain o Cadena de Subministres, valorant-se una titulació acadèmica addicional de nivell superior. La persona haurà d'aportar una experiència professional mínima de 5 anys en un lloc similar i dominar les eines de Microsoft Office, especialment Excel i Word. Es valorarà coneixements avançats de SAP així com experiència en planificació de la demanda i coneixements o experiència en entorns Lean Manufacturing.. Competències / coneixements: Domini d'espanyol, català i un nivell intermedi d'anglès, tant oral com escrit.\nCapacitat per gestionar simultàniament diferents projectes i prioritats, analitzar informació, resoldre problemes, prendre decisions i elaborar informes i presentacions. Cerquen una persona organitzada, flexible, orientada al detall i a la qualitat, amb habilitat de comunicació, treball en equip i col·laboració amb diferents departaments. També haurà de mostrar iniciativa per identificar i implementar millores en els processos i capacitat d'aprenentatge continu. \nEs requereix disponibilitat per viatjar fins un 5% del temps total.\nRequisits: anglès (parlat Mitjà, escrit Mitjà)\nEstudis: \nContracte labo",
-"flags": [
-"diploma?",
-"english",
-"exp:60"
-],
-"why": {
-"diploma": "es requereix un cfgs en una especialitat relacionada amb l area de supply chain o cadena de subministres valorant se una titulacio academica addicional de nivel"
-},
-"first_seen": "2026-12-01 17:25"
 },
 {
 "src": "feinaactiva",
@@ -16259,6 +16237,22 @@
 },
 {
 "src": "iman",
+"id": "operario-a-de-almacen-1a8d84f6-3c45-4c09-af69-a0b2ed46ed45",
+"title": "Operario/a de almacén",
+"town": "Lliçà d'Amunt",
+"town_note": "",
+"url": "https://empleo.imancorp.es/jobs/operario-a-de-almacen-1a8d84f6-3c45-4c09-af69-a0b2ed46ed45",
+"published": "2026-12-16",
+"modified": "",
+"company": "",
+"salary": "",
+"text": "Volver\n Volver\n Iniciar sesión\n ¡Aplica ahora!\n Lliçà d'Amunt\n 21.000 € - 22.000 €\n Bruto/año\n Compras, logística y almacén\n Almacén\n Logística\n Completa\n Presencial\n Empleado\n Producción\n Operario/a de almacén\n Publicada\n 16 de Diciembre\n Desde IMAN Temporing, empresa especializada en RRHH, queremos acompañarte en tu trayectoria laboral. #Conectamoseltalentoconlasoportunidades\n Desde Iman Temporing Granollers buscamos operario/as de almacén para incorporar en empresa dedicada a la gestión de equipos audiovisuales ubicada en Lliçà d'Amunt.\n Funciones:\n Carga y descarga de material.\n Repaso, revisión y recuento del material que vuelve de los diferentes eventos.\n Clasificación y organización del material en el almacén.\n A medida que la persona seleccionada vaya adquiriendo experiencia y conociendo el funcionamiento, se le irá formando en tareas más específicas relacionadas con el sector.\n ¿Qué ofrece mos?\n Vacantes: 3 posiciones.\n Ubicación: Lliçà d'Amunt.\n Horario: De lunes a viernes, de 8:30 a 13:30 H y de 15:00 a 18:00 H.\n Convenio: Comercio del Metal de Barcelona – Grupo 7.\n Salario: 12,36€ bruto/hora (21.000€-22.000€ bruto al año).\n Incorporación: Inmediata.\n Estabilidad: Son posiciones estables. Inicialmente se empieza con contrato temporal por ETT con intención de que las personas se incorporen a la plantilla de la empresa.\n Requisitos\n Experiencia previa en manipulación de mercancía, logística o preparación de pedidos.\n Capacidad para trabajar en equipo y seguir instrucciones.\n Atención al detalle, responsabilidad y actitud proactiva.\n Disponibilidad inmediata.\n Valorable conocimientos del sector audiovisual (haber cursado ciclos formativos de sonido, iluminación, DJ o similares).\n Requisitos mínimos\n Experiencia previa en manipulación de mercancía, logística o preparación de pedidos.\n Capacidad para trabajar en equipo y seguir instrucciones.\n Atención al detalle, responsabilidad y actitud proactiva.\n Disponibilidad inmediata.\n Valorable conocimientos del sector audiovisual (haber cursado ciclos formativos de sonido, iluminación, DJ o similares).",
+"flags": [],
+"why": {},
+"first_seen": "2026-12-16 22:19"
+},
+{
+"src": "iman",
 "id": "operario-a-de-picking-322c49df-5420-4664-bc7e-5209cd8b2193",
 "title": "Operario/a de Picking",
 "town": "Lliçà d'Amunt",
@@ -18029,6 +18023,22 @@
 "diploma": "ciclo formativo de grado medio o superior en electricidad"
 },
 "first_seen": ""
+},
+{
+"src": "iman",
+"id": "operario-a-sala-de-control-ba95dae5-1889-4f5d-ad6b-a9456b64e7ec",
+"title": "Operario/a sala de control",
+"town": "Montornès del Vallès",
+"town_note": "",
+"url": "https://empleo.imancorp.es/jobs/operario-a-sala-de-control-ba95dae5-1889-4f5d-ad6b-a9456b64e7ec",
+"published": "2026-12-16",
+"modified": "",
+"company": "",
+"salary": "",
+"text": "Volver\n Volver\n Iniciar sesión\n ¡Aplica ahora!\n Montornès del Vallès\n Compras, logística y almacén\n Almacén\n Industria química\n Completa\n Presencial\n Empleado\n Producción\n Operario/a sala de control\n Publicada\n 16 de Diciembre\n Desde IMAN TEMPORING Mollet , empresa especializada en RRHH, buscamos un/a Operario/a de Sala de Control para supervisar y controlar los procesos de producción. Tu papel será fundamental para garantizar el correcto funcionamiento de las máquinas y el cumplimiento de los estándares de calidad y seguridad.\n Responsabilidades:\n Supervisar los procesos de producción desde la sala de control.\n Controlar parámetros de fabricación mediante pantallas y sistemas informáticos.\n Comprobar que las máquinas y los procesos funcionan correctamente.\n Detectar incidencias y avisar al personal responsable.\n Dar soporte a los operarios de producción.\n Registrar datos de producción y controles realizados.\n Colaborar para garantizar que se cumplen los estándares de calidad y seguridad.\n Te ofrecemos:\n Contratación de 3 meses por ETT + Contrato indefinido por empresa\n Buen ambiente de trabajo y posibilidad de desarrollo profesional.\n Disponibilidad horaria completa - mañana / tarde / noche.\n Salario H/B 17.94€.\n Requisitos mínimos\n Requisitos Mínimos:\n Experiencia previa en puesto similar o en producción.\n Conocimientos en uso de sistemas informáticos para el control de procesos.\n Capacidad para trabajar en equipo y bajo presión.\n Atención al detalle y habilidades de resolución de problemas.\n Disponibilidad para trabajar en turnos rotativos.\n Competencias\n Trabajo en equipo\n trabajo bajo presión",
+"flags": [],
+"why": {},
+"first_seen": "2026-12-16 22:19"
 },
 {
 "src": "iman",
@@ -27862,7 +27872,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398228",
 "published": "2026-12-14",
-"modified": "2026-12-14",
+"modified": "2026-12-16",
 "company": "",
 "salary": "",
 "text": "Es precisa incorporar personal per un domicili de Sant Andreu de Llavaneres. La persona seleccionada haurà de tenir cura de la llar (neteja del pati i interiors, vidres i finestres) així com preparar àpats. També haurà de tenir cura d'una persona depenent, donant suport per tal de poder fer movilitzacions, higienes etc. S'ofereix contracte indefinit amb periòde de prova. La jornada serà de dilluns a dissabte de 8.30 a 13.30h. Si t'interessa APUNTA'T i fes-nos arribar el teu cv actualitzat a feina@ajllavaneres.cat Capacitats requerides Es demana tenir experiència prèvia amb neteja i cura de persones. Es demanaran referències. Requisits Obligatoris Nivell acadèmic ESO Experiència en l'ocupació (mesos) 1 Llengua Castellà - Nivell Independent B2 . Català - Nivell Independent B2 Recomanables Vehicle propi Sí Informació d'interès Data d’incorporació 15/01/2027 Contracte Tipus Indefinit: ordinari Durada Indefinit",
@@ -27885,7 +27895,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398262",
 "published": "2026-12-15",
-"modified": "2026-12-15",
+"modified": "2026-12-16",
 "company": "",
 "salary": "",
 "text": "Es precisa incorporar agent comercial per captació d'immobles i noves oportunitats de negoci. Comercialització i venda d'immobles. Gestió i assessorament de clients compradors i venedors. Organització i realització de visites immobiliàries. Negociació i seguiment de les operacions immobiliàries. Contracte en règim mercantil - autònom. Retribució a èxit: 40% sobre la comissió de l¿agència (habitualment, el 3% del preu de venda + IVA). Si t'interessa apunta't i fes-nos arribar el teu cv a feina@ajllavaneres.cat indicant el número d'oferta. Capacitats requerides Orientació al client Requisits Obligatoris Nivell acadèmic ESO Vehicle propi Sí Llengua Català - Nivell Experimentat C1 . Castellà - Nivell Experimentat C1 Informació d'interès Data d’incorporació 11/01/2027 Contracte Tipus Mercantil Durada Indefinit",
