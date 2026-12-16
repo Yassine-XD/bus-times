@@ -1,47 +1,47 @@
 {
-"built": "2026-12-15 23:44 UTC",
+"built": "2026-12-16 01:00 UTC",
 "sources": {
 "xaloc": {
 "ok": true,
 "count": 159,
-"secs": 294,
-"at": "2026-12-15 23:49"
+"secs": 326,
+"at": "2026-12-16 01:06"
 },
 "feinaactiva": {
 "ok": true,
 "count": 650,
-"secs": 4,
-"at": "2026-12-15 23:49"
+"secs": 6,
+"at": "2026-12-16 01:06"
 },
 "eurofirms": {
 "ok": true,
 "count": 72,
 "secs": 1,
-"at": "2026-12-15 23:49"
+"at": "2026-12-16 01:06"
 },
 "randstad": {
 "ok": true,
 "count": 155,
-"secs": 158,
-"at": "2026-12-15 23:52"
+"secs": 155,
+"at": "2026-12-16 01:08"
 },
 "iman": {
 "ok": true,
 "count": 275,
-"secs": 50,
-"at": "2026-12-15 23:53"
+"secs": 51,
+"at": "2026-12-16 01:09"
 },
 "ras": {
 "ok": true,
 "count": 70,
-"secs": 4,
-"at": "2026-12-15 23:53"
+"secs": 2,
+"at": "2026-12-16 01:09"
 },
 "meditempus": {
 "ok": true,
-"count": 34,
-"secs": 1,
-"at": "2026-12-15 23:53"
+"count": 36,
+"secs": 41,
+"at": "2026-12-16 01:10"
 }
 },
 "offers": [
@@ -19282,6 +19282,26 @@
 },
 {
 "src": "meditempus",
+"id": "administrativo-a-de-trafico",
+"title": "ADMINISTRATIVO/A DE TRAFICO",
+"town": "Cabrera de Mar",
+"town_note": "",
+"url": "https://www.meditempus.com/oferta/administrativo-a-de-trafico/",
+"published": "2026-12-14",
+"modified": "",
+"company": "",
+"salary": "",
+"text": "ADMINISTRATIVO/A DE TRAFICO - Meditempus ADMINISTRATIVO/A DE TRAFICO - Meditempus Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto Login Empleado Cliente Home Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto ADMINISTRATIVO/A DE TRAFICO Funciones Estamos buscando un/a Administrativo/a de Trafico para empresa del sector logística situada en Cabrera de Mar. Realizará tareas de : • Planificación ,organización y asignación de rutas • Planificación y asignación de cargas completas, medias y grupajes así como contenedores • Control y seguimiento de los transportes • Gestión de incidencias en tiempo real. • Interlocución con proveedores y choferes. Requisitos · Experiencia en la gestión de trafico con experiencia de al menos 3 años • Planificado / a y organizado / a. • Proactividad y actitud positiva. • Formación en transporte y/o logística. • Vehículo propio • Disponibilidad para trabajar en turno partido de 09 a 13 horas y de 15 a 18 horas Se ofrece Inicial ETT + incorporación a empresa ( trabajo estable) Banda salarial de 21 a 23k Detalles de la oferta Publicación 14/12/2026 Fecha límite 12/02/2027 Población Cabrera de Mar Provincia Barcelona Número de vacantes 1 Inscribirme a esta oferta ¡Síguenos en LinkedIn! SOY EMPRESA BUSC",
+"flags": [
+"car"
+],
+"why": {
+"car": "vehiculo propio"
+},
+"first_seen": "2026-12-16 01:00"
+},
+{
+"src": "meditempus",
 "id": "operario-montaje-cristales-en-taller-hxm",
 "title": "OPERARIO MONTAJE CRISTALES EN TALLER ( HXM)",
 "town": "Cabrera de Mar",
@@ -19687,6 +19707,28 @@
 "flags": [],
 "why": {},
 "first_seen": "2026-12-04 02:00"
+},
+{
+"src": "meditempus",
+"id": "operario-a-de-mantenimiento-sentmenat",
+"title": "OPERARIO/A DE MANTENIMIENTO SENTMENAT",
+"town": "Sabadell",
+"town_note": "",
+"url": "https://www.meditempus.com/oferta/operario-a-de-mantenimiento-sentmenat/",
+"published": "2026-12-15",
+"modified": "",
+"company": "",
+"salary": "",
+"text": "OPERARIO/A DE MANTENIMIENTO SENTMENAT - Meditempus OPERARIO/A DE MANTENIMIENTO SENTMENAT - Meditempus Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto Login Empleado Cliente Home Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto OPERARIO/A DE MANTENIMIENTO SENTMENAT Funciones Desde de Meditempus Sabadell precisamos incorporar un/a operario/a de mantenimiento para empresa situada en Sentmenat Funciones: - Reparación y mantenimiento de las máquinas e instalaciones de la empresa, tanto a nivel mecánico como eléctrico. - Mantenimiento Preventivo y Correctivo. - Introducción de datos sobre averías en la base de datos del departamento de Mantenimiento. - Conducción de carretilla elevadora y brazo articulado para fines del departamento de Mantenimiento. Requisitos - CFGM Mantenimiento o similar. - Ofimática a nivel usuario (Excel, Word, redacción emails..). - Facilidad para aprender sistemas informáticos, uso de programa propio de Mantenimiento. - Conocimientos de electricidad. - Persona polivalente y resolutiva con capacidad para resolver averías. - Cumplir con las normativas de calidad y prevención de riesgos laborales. Se ofrece -Contrato inicial a través de Meditempus + posición estable - Disponibilidad de incorporación inmediata - Horario de Lunes a Viernes de 8:00/8:30 a 17:00/17:30 horas - Salario entre 28.000 - 30.000 euros anuales Detalles de la oferta Publicación 15/12/2026 Fecha límite 29/12/2026 Población SABADELL Provincia Barcelona Número de vacantes 1 Inscribirme a esta oferta ¡Síguenos en LinkedIn! SOY EMPRESA BUSCO EMPL",
+"flags": [
+"forklift",
+"diploma"
+],
+"why": {
+"forklift": "conduccion de carretilla elevadora y brazo articulado para fines del departamento de mantenimiento",
+"diploma": "cfgm mantenimiento o similar"
+},
+"first_seen": "2026-12-16 01:00"
 },
 {
 "src": "meditempus",
