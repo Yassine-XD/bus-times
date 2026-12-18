@@ -1,47 +1,47 @@
 {
-"built": "2026-12-18 09:59 UTC",
+"built": "2026-12-18 11:07 UTC",
 "sources": {
 "xaloc": {
 "ok": true,
 "count": 156,
-"secs": 331,
-"at": "2026-12-18 10:05"
+"secs": 320,
+"at": "2026-12-18 11:13"
 },
 "feinaactiva": {
 "ok": true,
-"count": 648,
-"secs": 4,
-"at": "2026-12-18 10:05"
+"count": 650,
+"secs": 6,
+"at": "2026-12-18 11:13"
 },
 "eurofirms": {
 "ok": true,
 "count": 65,
 "secs": 1,
-"at": "2026-12-18 10:05"
+"at": "2026-12-18 11:13"
 },
 "randstad": {
 "ok": true,
-"count": 151,
-"secs": 187,
-"at": "2026-12-18 10:08"
+"count": 152,
+"secs": 193,
+"at": "2026-12-18 11:16"
 },
 "iman": {
 "ok": true,
-"count": 284,
-"secs": 47,
-"at": "2026-12-18 10:09"
+"count": 285,
+"secs": 57,
+"at": "2026-12-18 11:17"
 },
 "ras": {
 "ok": true,
 "count": 71,
-"secs": 9,
-"at": "2026-12-18 10:09"
+"secs": 2,
+"at": "2026-12-18 11:17"
 },
 "meditempus": {
 "ok": true,
 "count": 36,
 "secs": 1,
-"at": "2026-12-18 10:09"
+"at": "2026-12-18 11:17"
 }
 },
 "offers": [
@@ -2637,24 +2637,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "FA92329042",
-"title": "MONITORS/MONITORES DE MENJADOR (BADALONA)",
-"town": "Badalona",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329042",
-"published": "2026-11-17",
-"modified": "",
-"company": "Com a casa menjadors escolars S.L",
-"salary": "400-500 €/mes",
-"text": "Acompanyament emocional dels infant, gestió dels aliments i assoliment dels hàbits diaris. Dinamització d’activitats i resolució de conflictes.\nExperiència: Experiència 1 anys. Valorable experiència prèvia al lleure i/o àmbit educatiu o social. Competències / coneixements: Valorable monitor/monitora de lleure i/o titulacions relacionades amb Educació o àmbit social.\nRequisits: català (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral indefinit\nJornada parcial (3 hores - jornada diaria)",
-"flags": [
-"exp:1"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
 "id": "FA92329235",
 "title": "ELECTRICISTAS MANTENIMIENTO (BADALONA)(H/M)",
 "town": "Badalona",
@@ -3145,6 +3127,44 @@
 "diploma": "titulacio universitaria en educacio social treball social magisteri pedagogia o altres estudis afins"
 },
 "first_seen": "2026-12-17 10:27"
+},
+{
+"src": "feinaactiva",
+"id": "FA92330978",
+"title": "MONITORS/MONITORES DE MENJADOR (BADALONA)",
+"town": "Badalona",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330978",
+"published": "2026-12-18",
+"modified": "",
+"company": "Com a casa menjadors escolars S.L",
+"salary": "400-500 €/mes",
+"text": "Acompanyament emocional dels infant, gestió dels aliments i assoliment dels hàbits diaris. Dinamització d’activitats i resolució de conflictes.\nExperiència: Experiència 1 anys. Valorable experiència prèvia al lleure i/o àmbit educatiu o social. Competències / coneixements: Valorable monitor/monitora de lleure i/o titulacions relacionades amb Educació o àmbit social.\nRequisits: català (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral indefinit\nJornada parcial (2 hores - jornada diaria)",
+"flags": [
+"exp:1"
+],
+"why": {},
+"first_seen": "2026-12-18 11:07",
+"repost_of": "feinaactiva:FA92328798",
+"repost_first_seen": ""
+},
+{
+"src": "feinaactiva",
+"id": "FA92330983",
+"title": "TALLERISTA PER IMPARTIR TALLER D' \"INICIACIÓ A ROBLOX STUDIO\" A UN CASAL CÍVIC DE BADALONA",
+"town": "Badalona",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330983",
+"published": "2026-12-18",
+"modified": "",
+"company": "Estudi 6 Gestió Socioeducativa",
+"salary": "100-100 €/mes",
+"text": "Les pròpies del lloc de treball\nExperiència: Experiència 3 mesos. Cal tenir experiència.. Competències / coneixements: Bona capacitat de comunicació. \nBon coneixement de la matèria que s'imparteix. \nBona capacitat d'empatia.\nRequisits: \nEstudis: \nContracte laboral indefinit\nJornada parcial tarda (2 hores - jornada setmanal)",
+"flags": [
+"exp:3"
+],
+"why": {},
+"first_seen": "2026-12-18 11:07"
 },
 {
 "src": "feinaactiva",
@@ -6116,6 +6136,24 @@
 },
 {
 "src": "feinaactiva",
+"id": "FA92330970",
+"title": "MONITOR/MONITORA DE MENJADOR (LES FRANQUESES DEL VALLÈS)",
+"town": "Les Franqueses del Vallès",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330970",
+"published": "2026-12-18",
+"modified": "",
+"company": "Empresa de càtering",
+"salary": "400-500 €/mes",
+"text": "Acompanyament emocional dels infant, gestió dels aliments i assoliment dels hàbits diaris. Dinamització d’activitats i resolució de conflictes.\nExperiència: Experiència 1 anys. Valorable experiència prèvia al lleure i/o àmbit educatiu o social. Competències / coneixements: Valorable monitor/monitora de lleure i/o titulacions relacionades amb Educació o àmbit social.\nRequisits: català (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral indefinit\nJornada parcial (2 hores - jornada diaria)",
+"flags": [
+"exp:1"
+],
+"why": {},
+"first_seen": "2026-12-18 11:07"
+},
+{
+"src": "feinaactiva",
 "id": "09202634674",
 "title": "AUXILIARS D'INFERMERIA DE GERIATRIA",
 "town": "Llinars del Vallès",
@@ -8499,6 +8537,28 @@
 },
 {
 "src": "feinaactiva",
+"id": "FA92330968",
+"title": "PROFESSORS/PROFESSORES ANGLÈS",
+"town": "Mataró",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330968",
+"published": "2026-12-18",
+"modified": "",
+"company": "Empresa Sector Educació",
+"salary": "362-362 €/mes",
+"text": "Impartir classes d'anglès a nens entre 6 a 10 anys . Que sigui dinàmica i assertiva\nExperiència: Experiència 2 anys. Experiència en impartir i organitzar classes per a nen entre 6 a 10 anys . Preparar les classes i evaluar als estudiants trimestralment i fer les qualificacions pertinents de cada alumne.. Competències / coneixements: Certificat en anglès , mínim C1\nRequisits: anglès (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral indefinit\nJornada parcial tarda (8 hores - jornada setmanal)",
+"flags": [
+"lang_level",
+"english",
+"exp:2"
+],
+"why": {
+"lang_level": "certificat en angles minim c1"
+},
+"first_seen": "2026-12-18 11:07"
+},
+{
+"src": "feinaactiva",
 "id": "09202632863",
 "title": "PALETA - 32863",
 "town": "Mollet del Vallès",
@@ -9396,24 +9456,6 @@
 ],
 "why": {},
 "first_seen": "2026-12-04 22:09"
-},
-{
-"src": "feinaactiva",
-"id": "FA92325730",
-"title": "OPERARIOS/AS LIMPIEZA - FIN DE OBRA - PALAFOLLS",
-"town": "Palafolls",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325730",
-"published": "2026-09-28",
-"modified": "",
-"company": "MPLUS SERVEIS INTEGRALS DE NETEJA, S.L.",
-"salary": "1500-1600 €/mes",
-"text": "Como Personal de Limpieza - Fin de Obra, formarás parte de un equipo dinámico encargado de dejar en perfectas condiciones tras la finalización de un supermercado. \nTu trabajo será clave para garantizar que los clientes reciban instalaciones impecables, seguras y listas para su uso inmediato. \nUtilizarás herramientas profesionales de limpieza especializadas para eliminar residuos de construcción, polvo, manchas y contaminantes, aplicando protocolos de higiene y desinfección rigurosos. Tu labor no solo mejora la imagen del lugar, sino que también contribuye a la salud y seguridad de quienes lo ocuparán.\nExperiència: Experiència 6 mesos. • Experiencia previa en limpieza (deseable).\n• Conocimiento del uso seguro de productos químicos y equipos de limpieza.\nRequisits: Disponibilitat de vehicle. espanyol (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral temporal (2 mesos)\nJornada completa",
-"flags": [
-"exp:6"
-],
-"why": {},
-"first_seen": ""
 },
 {
 "src": "feinaactiva",
@@ -18543,6 +18585,28 @@
 },
 {
 "src": "iman",
+"id": "camarero-a-de-fin-de-semana-e28d140c-7624-407c-9557-36fbb203852f",
+"title": "Camarero/a de fin de semana",
+"town": "Sabadell",
+"town_note": "",
+"url": "https://empleo.imancorp.es/jobs/camarero-a-de-fin-de-semana-e28d140c-7624-407c-9557-36fbb203852f",
+"published": "2026-12-18",
+"modified": "",
+"company": "",
+"salary": "",
+"text": "Volver\n Volver\n Iniciar sesión\n ¡Aplica ahora!\n Sabadell\n Turismo y restauración\n Restauración\n Hostelería y restaurantes\n Completa\n Presencial\n Empleado\n Atención Al Cliente\n Camarero/a de fin de semana\n Publicada\n 18 de Diciembre\n Desde IMAN Temporing Sabadell, empresa especializada en RRHH, queremos acompañarte en tu trayectoria laboral.\n #Conectamoseltalentoconlasoportunidades\n Buscamos incorporar a un/a camarero/a para un restaurante ubicado en Sabadell. Buscamos una persona dinámica, con buena actitud y ganas de aprender. Valoramos perfiles estudiantes con experiencia que quieran compaginar el trabajo con sus estudios. ¡Si buscas una oportunidad para trabajar los fines de semana, esta puede ser tu oportunidad!\n ¿QUÉ FUNCIONES REALIZARÁS?\n Atención y servicio a los clientes.\n Toma de comandas y servicio de mesas.\n Preparación y organización de la sala.\n Mantenimiento del orden y limpieza del espacio de trabajo.\n Colaboración con el equipo para garantizar un buen servicio.\n Ofrecer un trato cercano, amable y personalizado a los clientes.\n ¿QUÉ OFRECEMOS?\n HORARIO: 20 horas semanales, trabajando viernes, sábado y domingo.\n SALARIO: 996.78€ brutos mensuales x 12 pagas.\n CONTRATACIÓN: Incorporación directa por empresa.\n MANUTENCIÓN: Comida a cargo de la empresa al finalizar el servicio.\n Requisitos mínimos\n Buena actitud, dinamismo y orientación al cliente.\n Disponibilidad para trabajar viernes, sábado y domingo hasta mediodía.\n Persona responsable, amable y con habilidades comunicativas.\n Ganas de aprender y trabajar en equipo.\n No es imprescindible experiencia previa. Se valorarán perfiles junior y estudiantes.\n Somos una empresa comprometida con la igualdad y no discriminamos por género, etnia, orientación sexual, diversidad funcional, edad u otros aspectos protegidos por la legislación. Este proceso de selección se basa en criterios objetivos de profesionalidad, méritos y capacidad.",
+"flags": [
+"kitchen_meat_alcohol"
+],
+"why": {
+"kitchen_meat_alcohol": "camarero a de fin de semana … camarero a de fin de semana … buscamos incorporar a un a camarero a para un restaurante ubicado en sabadell"
+},
+"first_seen": "2026-12-18 11:07",
+"repost_of": "iman:camarero-a-de-fin-de-semana",
+"repost_first_seen": ""
+},
+{
+"src": "iman",
 "id": "camarero-a-de-sala-9357933e-6e29-4288-92f4-524a6b12a21d",
 "title": "Camarero/a de sala",
 "town": "Sabadell",
@@ -20634,24 +20698,6 @@
 },
 {
 "src": "randstad",
-"id": "3032440",
-"title": "Agente Comercial Seguros",
-"town": "Badalona",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/agente-comercial-seguros-3032440/",
-"published": "2026-12-17",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "¿Cómo será tu actividad?\n- Buscarás nuevos clientes.\n- Concertarás y planificarás visitas, gestionando tu propia agenda.\n- Comercializarás una gama de productos de referencia en el mercado de salud dirigida a particulares, autónomos y empresas.\n- Tendrás contactos de clientes potenciales como complemento a tu actividad.\n- Gestionarás tu propia cartera de clientes promoviendo la fidelización y nuevas ventas sobre la misma. Requisitos del puesto: ¿Qué requisitos debes cumplir?\n- Experiencia de al menos un año en puestos comerciales o en telemarketing.\n- Actitud emprendedora, vocación comercial y excelentes habilidades de\ncomunicación y negociación.\n- Proactividad y capacidad para trabajar de manera autónoma.\n- Habituado al uso de herramientas ofimáticas y soluciones digitales para la gestión de clientes (videollamada, CRM, etc.) Formación: Bachillerato\n Conocimientos: Venta de seguros\n Experiencia: 2 años\nTus beneficios: ¿Qué ofrecemos?\n- Total flexibilidad horaria. Serás dueño de tu tiempo.\n- Ingresos estables y crecientes.\n- Comisiones por las ventas que realices y las renovaciones de pólizas intermediadas por ti.\n- Acompañamiento en cada una de las etapas de tu crecimiento como agente.\n- Certificación como Agente de Seguros Exclusivo y un completo programa de formación continua.\n- Contactos de potenciales clientes como complemento a tu actividad.\n- Modernas herramientas digitales para desarrollar tu actividad y tu cartera: un portal online exclusivo, CRM y material promocional.",
-"flags": [
-"exp:2"
-],
-"why": {},
-"first_seen": "2026-12-17 19:16"
-},
-{
-"src": "randstad",
 "id": "3032502",
 "title": "Mozo/a de almacén (Badalona)",
 "town": "Badalona",
@@ -20667,6 +20713,26 @@
 ],
 "why": {},
 "first_seen": "2026-12-18 09:59"
+},
+{
+"src": "randstad",
+"id": "3032523",
+"title": "Agente Comercial Seguros",
+"town": "Badalona",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/agente-comercial-seguros-3032523/",
+"published": "2026-12-18",
+"modified": "",
+"company": "",
+"salary": "",
+"text": "¿Cómo será tu actividad?\n- Buscarás nuevos clientes.\n- Concertarás y planificarás visitas, gestionando tu propia agenda.\n- Comercializarás una gama de productos de referencia en el mercado de salud dirigida a particulares, autónomos y empresas.\n- Tendrás contactos de clientes potenciales como complemento a tu actividad.\n- Gestionarás tu propia cartera de clientes promoviendo la fidelización y nuevas ventas sobre la misma. Requisitos del puesto: ¿Qué requisitos debes cumplir?\n- Experiencia de al menos un año en puestos comerciales o en telemarketing.\n- Actitud emprendedora, vocación comercial y excelentes habilidades de\ncomunicación y negociación.\n- Proactividad y capacidad para trabajar de manera autónoma.\n- Habituado al uso de herramientas ofimáticas y soluciones digitales para la gestión de clientes (videollamada, CRM, etc.) Formación: Bachillerato\n Conocimientos: Venta de seguros\n Experiencia: 2 años\nTus beneficios: ¿Qué ofrecemos?\n- Total flexibilidad horaria. Serás dueño de tu tiempo.\n- Ingresos estables y crecientes.\n- Comisiones por las ventas que realices y las renovaciones de pólizas intermediadas por ti.\n- Acompañamiento en cada una de las etapas de tu crecimiento como agente.\n- Certificación como Agente de Seguros Exclusivo y un completo programa de formación continua.\n- Contactos de potenciales clientes como complemento a tu actividad.\n- Modernas herramientas digitales para desarrollar tu actividad y tu cartera: un portal online exclusivo, CRM y material promocional.",
+"flags": [
+"exp:2"
+],
+"why": {},
+"first_seen": "2026-12-18 11:07",
+"repost_of": "randstad:3032440",
+"repost_first_seen": "2026-12-17 19:16"
 },
 {
 "src": "randstad",
@@ -22916,6 +22982,22 @@
 "flags": [],
 "why": {},
 "first_seen": "2026-12-17 10:27"
+},
+{
+"src": "randstad",
+"id": "3032505",
+"title": "Promotor o promotora perfumería Sabadell Del 22/12/2026 al 05/01/2027",
+"town": "Sabadell",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/promotor-o-promotora-perfumeria-sabadell-del-22-12-2026-al-05-01-2027-3032505/",
+"published": "2026-12-18",
+"modified": "",
+"company": "",
+"salary": "10.65-10.65 EUR/HOUR",
+"text": "Formando parte del equipo de ventas, tus principales funciones serán:\n- Promocionar productos de perfumería, cosmética y maquillaje\n- Asesoramiento personalizado al cliente\n- Demostraciones de producto\n- Control, reposición y gestión de stock Requisitos del puesto: Buscamos una persona entusiasta, comprometida, resolutiva y con pasión por la belleza.\n- Experiencia previa en el sector de la perfumería y cosmética\n- Valorable formación en estética, imagen personal, maquillaje o similares\n- Persona proactiva, con habilidades comunicativas y orientación al cliente\n- Buena presencia y actitud positiva Formación: Educación Secundaria Obligatoria\n Conocimientos: Actitud optimista, Desarrollo personal, Afán de mejora continua\nTus beneficios: Fechas: Del 22/12/2026 al 05/01/2027\nHorarios (Total: 54h):\n¿ Martes 22/12: 11:30 a 14:30 y 16:00 a 21:00 (8h)\n¿ Miércoles 23/12: 11:30 a 14:30 y 16:00 a 21:00 (8h)\n¿ Jueves 24/12: 10:00 a 16:00 (6h)\n¿ Sábado 02/01: 11:30 a 14:30 y 16:00 a 21:00 (8h)\n¿ Domingo 03/01: 11:30 a 14:30 y 16:00 a 21:00 (8h)\n¿ Lunes 04/01: 11:30 a 14:30 y 16:00 a 21:00 (8h)\n¿ Martes 05/01: 11:30 a 14:30 y 16:00 a 21:00 (8h)\nInformación adicional:\nSalario hora normal: 10,65 ¿ brutos/hora",
+"flags": [],
+"why": {},
+"first_seen": "2026-12-18 11:07"
 },
 {
 "src": "randstad",
@@ -25388,7 +25470,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/397070",
 "published": "2026-11-03",
-"modified": "2026-12-17",
+"modified": "2026-12-18",
 "company": "",
 "salary": "",
 "text": "Manteniment, conservació i petites reparacions de les diferents seus i instal·lacions de l'empresa. Manteniment general: petites reparacions, treballs de bricolatge, muntatges i conservació d'instal·lacions. Jardineria: manteniment de jardins i espais exteriors, poda, reg i cura de zones verdes. Fontaneria: petites reparacions d'aixetes, canonades, sistemes de reg i instal·lacions d'aigua. Electricitat: tasques bàsiques i petites intervencions que no requereixin habilitació professional específica. Pintura: treballs de pintura, retocs i condicionament d'espais. Manteniment preventiu. Capacitats requerides Coneixements pràctics de manteniment general, jardineria, fontaneria, electricitat bàsica i pintura. Habilitat en l'ús d'eines manuals i elèctriques. Capacitat d'organització, autonomia i resolució d'incidències. Es valorarà positivament l'experiència prèvia en manteniment d'edificis, instal·lacions, finques o llocs de treball similars. Sou: 21.500E/B/any per 12 pagues. Requisits Obligatoris Permís de conduir B Vehicle propi Sí Experiència en l'ocupació (mesos) 12 Informació d'interès Data d’incorporació 01/12/2026 Horari De dilluns a divendres de 8h a 17h (1h x dinar) Contracte Tipus Indefinit (convertits en) Durada Indefinit Jornada Jornada 1 Indiferent de dilluns a divendres",
@@ -26338,7 +26420,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/397543",
 "published": "2026-11-19",
-"modified": "2026-12-02",
+"modified": "2026-12-18",
 "company": "",
 "salary": "",
 "text": "Acompanyament integral a infants i adolescents, atenent les seves necessitats emocionals, socials i educatives. Participar en la planificació i execució d'activitats educatives, lúdiques i formatives, adaptades a les diferents edats. Gestió i organització de la vida quotidiana (rutines, higiene, alimentació, oci, tasques escolars, etc.). Acompanyaments i trasllats dels/les menors. Si t'interessa 1) APUNTA'T i 2) ENVIA CURRÍCULUM INDICANT NÚMERO D'OFERTA 397543 a bt@ajmataro.cat. Capacitats requerides IMPRESCINDIBLE: títol en Educació Social. Permís de conduir B. 2 anys d'experiència prèvia en centre d'acollida o servei de primera emergència. Horari: torn de tarda, de dilluns a dijous, de 14.45 h a 23.45 h. Sou: entre 26.000 i 27.000 euros/bruts/anuals per 12 pagues, més complement de cap de setmana. Requisits Obligatoris Nivell acadèmic Diplomatura / Enginyeria tècnica Permís de conduir B Experiència en l'ocupació (mesos) 24 Titulació Grau - Ciències socials i jurídiques - Educació Social Molt importants Informàtica Programari d'Ofimàtica - Llengua Castellà . Català Informació d'interès Data d’incorporació 03/12/2026 Horari Tardes, caps de setmana i festiu Contracte Tipus Indefinit: ordinari Durada Indefinit Jornada Jornada 1 Indiferent Jornada 2 Només jornada intensiva",
