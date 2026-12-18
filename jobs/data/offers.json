@@ -1,47 +1,47 @@
 {
-"built": "2026-12-17 19:16 UTC",
+"built": "2026-12-18 06:36 UTC",
 "sources": {
 "xaloc": {
 "ok": true,
 "count": 160,
-"secs": 313,
-"at": "2026-12-17 19:21"
+"secs": 400,
+"at": "2026-12-18 06:43"
 },
 "feinaactiva": {
 "ok": true,
-"count": 653,
-"secs": 4,
-"at": "2026-12-17 19:21"
+"count": 648,
+"secs": 7,
+"at": "2026-12-18 06:43"
 },
 "eurofirms": {
 "ok": true,
 "count": 67,
-"secs": 5,
-"at": "2026-12-17 19:21"
+"secs": 1,
+"at": "2026-12-18 06:43"
 },
 "randstad": {
 "ok": true,
-"count": 162,
-"secs": 185,
-"at": "2026-12-17 19:24"
+"count": 156,
+"secs": 172,
+"at": "2026-12-18 06:46"
 },
 "iman": {
 "ok": true,
 "count": 284,
-"secs": 51,
-"at": "2026-12-17 19:25"
+"secs": 52,
+"at": "2026-12-18 06:47"
 },
 "ras": {
 "ok": true,
 "count": 70,
-"secs": 14,
-"at": "2026-12-17 19:25"
+"secs": 3,
+"at": "2026-12-18 06:47"
 },
 "meditempus": {
 "ok": true,
 "count": 36,
 "secs": 1,
-"at": "2026-12-17 19:25"
+"at": "2026-12-18 06:47"
 }
 },
 "offers": [
@@ -1798,24 +1798,6 @@
 "flags": [],
 "why": {},
 "first_seen": "2026-12-16 12:26"
-},
-{
-"src": "feinaactiva",
-"id": "FA92325085",
-"title": "AUX. ADMINISTRATIU/IVA (DPTE. DOCÈNCIA)",
-"town": "Badalona",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325085",
-"published": "2026-09-18",
-"modified": "",
-"company": "Fundació Institut Guttmann",
-"salary": "",
-"text": "- Atenció als alumnes\n- Gestió del material d'oficina.\n- Col·laborar en la difusió i la informació dels programes de docència.\n- Suport administratiu a la matriculació i avaluacions dels alumnes.\n- Gestió administrativa del professorat: (convocatòries, plannings dels cursos, facturació).\n- Mantenir organitzat l‟arxiu documental de cada alumne.\n- Mantenir organitzat el fitxer de cada curs (programa, apunts, valoracions, exàmens...)\nExperiència: Experiència 2 anys. - Formació o experiència en administració.. Competències / coneixements: - Coneixements bàsics ofimàtica.\n- Habilitats comunicatives.\n- Responsabilitat i dedicació.\nRequisits: català (parlat Superior, escrit Superior), espanyol (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral temporal (6 mesos)\nJornada completa",
-"flags": [
-"exp:2"
-],
-"why": {},
-"first_seen": ""
 },
 {
 "src": "feinaactiva",
@@ -3852,6 +3834,31 @@
 },
 {
 "src": "feinaactiva",
+"id": "FA92330936",
+"title": "OPERADOR/A DE CALDERAS",
+"town": "Canovelles",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330936",
+"published": "2026-12-18",
+"modified": "",
+"company": "FLEXIPLAN SA ETT",
+"salary": "1785-1900 €/mes",
+"text": "¿Qué harás en tu día a día?\n- Control y Vigilancia: Operar calderas de vapor asegurando rangos óptimos de presión y temperatura.\n- Tratamiento de Aguas: Realizar análisis químicos (pH, dureza, conductividad) y gestionar la dosificación de productos.\n- Mantenimiento Preventivo: Inspección de quemadores, válvulas de seguridad y niveles de estanqueidad.\n- Gestión Operativa: Además de la caldera, darás apoyo en la gestión de balas de papel, cocina de colas y depuradora.\n- Registro: Cumplimentar el Libro de Registro de la Instalación según normativa vigente.\nExperiència: Experiència 1 anys. Experiencia: No es necesaria experiencia previa, ¡valoramos tu actitud y formación!.. Competències / coneixements: - Formación Obligatoria: Carné de Operador Industrial de Calderas (según RD 809/2021) y carné de carretillero.\n- Conocimientos: Reglamento de Equipos a Presión (REP) y manejo de sistemas SCADA.\n- Idiomas: Castellano y Catalán.\n- Disponibilidad: Para realizar turnos rotativos y trabajar en altura/entornos industriales.\nRequisits: Permisos de conduir: b. català (parlat Mitjà, escrit Mitjà), espanyol (parlat Mitjà, escrit Mitjà)\nEstudis: títol fp de grau mig - manteniment i serveis a la producció\nContracte laboral temporal (6 mesos)\nJornada completa",
+"flags": [
+"forklift",
+"lang_level",
+"kitchen_meat_alcohol",
+"exp:1"
+],
+"why": {
+"forklift": "carne de operador industrial de calderas segun rd 809 2021 y carne de carretillero",
+"lang_level": "catala parlat mitja escrit mitja espanyol parlat mitja escrit mitja",
+"kitchen_meat_alcohol": "ademas de la caldera daras apoyo en la gestion de balas de papel cocina de colas y depuradora"
+},
+"first_seen": "2026-12-18 06:36"
+},
+{
+"src": "feinaactiva",
 "id": "FA92325290",
 "title": "MUNTADOR/A MECÀNIC/A INDUSTRIAL – TALLER",
 "town": "Cardedeu",
@@ -4512,24 +4519,6 @@
 ],
 "why": {},
 "first_seen": "2026-12-17 19:16"
-},
-{
-"src": "feinaactiva",
-"id": "FA92325103",
-"title": "ELECTRICISTA - LAMPISTA",
-"town": "Granollers",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325103",
-"published": "2026-09-18",
-"modified": "",
-"company": "Empresa Instal·lacions Elèctriques",
-"salary": "",
-"text": "Tasca principal serà d'instal·lacions d’aigua, llum i calefacció – calderes de gas.\nRealitzar instal·lacions, reparacions i manteniment a nivell domèstic i industrial.\nExperiència: Experiència 2 anys. Experiència en el sector.. Competències / coneixements: Es valorarà altres formacions com PRL 60h, Treballs en alçada, Electricitat 20h etc\nRequisits: Permisos de conduir: b. català (parlat Superior, escrit Superior), espanyol (parlat Mitjà, escrit Mitjà)\nEstudis: \nContracte laboral indefinit\nJornada intensiva",
-"flags": [
-"exp:2"
-],
-"why": {},
-"first_seen": ""
 },
 {
 "src": "feinaactiva",
@@ -7294,25 +7283,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "09202627868",
-"title": "COMERCIAL INTERNACIONAL (REF. 27868)",
-"town": "Mataró",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/09202627868",
-"published": "2026-09-18",
-"modified": "",
-"company": "OFICINA DE TREBALL DEL SOC",
-"salary": "2300-2300 €/mes",
-"text": "Tasques: gestionar i ampliar la cartera de clients B2B ja existent, distribuïdors, grans comptes i clients industrials; analitzar mercats, sectors i tendències per detectar potencial de creixement; elaborar propostes comercials; coordinació amb altres departaments, negociació de condicions comercials, participació en fires i esdeveniments, realització de seguiment comercial.\nExperiència: Experiència 3 anys. Comercial internacional\nRequisits: Permisos de conduir: b. alemany (parlat Superior, escrit Superior), anglès (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"english",
-"exp:3"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
 "id": "09202627981",
 "title": "ADMINISTRATIU/IVA COMERCIAL (REF.27981)",
 "town": "Mataró",
@@ -7762,24 +7732,6 @@
 "kitchen_meat_alcohol": "cuiner a ref … aplicacio de mesures d higiene i seguretat alimentaria appcc i manteniment de la neteja de la cuina … experiencia previa en cuina collectiva o servei de menjador escolar valorable"
 },
 "first_seen": "2026-12-16 12:26"
-},
-{
-"src": "feinaactiva",
-"id": "FA92325114",
-"title": "TÈCNIC/A DE RECURSOS HUMANS GENERALISTA (ADMINISTRACIÓ DE PERSONAL)",
-"town": "Mataró",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325114",
-"published": "2026-09-18",
-"modified": "",
-"company": "UNIÓ PATRONAL METAL·LÚRGICA",
-"salary": "",
-"text": "Som un concessionari consolidat en el sector de l'automoció. Actualment, busquem incorporar un/a Tècnic/a de Recursos Humans Generalista per gestionar de manera autònoma i eficient l'administració del personal de l'empresa.\nSi t'apassiona la gestió laboral, ets una persona organitzada i busques estabilitat, volem conèixer-te!\nQuines seran les teves funcions?\n•\tGestió de contractació: Redacció, elaboració i comunicació de contractes laborals i pròrrogues.\n•\tSeguretat Social: Tramitació d'altes, baixes, vacances, variacions de dades i gestió d'incapacitats temporals.\n•\tNòmines: Gestió i control del cicle complet de nòmines mensuals.\n•\tGestió de convenis: Aplicació i seguiment de les normatives laborals vigents.\n•\tAtenció a la plantilla: Resolució de dubtes laborals, de nòmines i suport directe als treballadors de l'empresa.\n•\tAltres gestions: Suport en tasques administratives generals de l'àrea de persones.\n•\tReportar a direcció departament.\nExperiència: Experiència 2 anys. Mínima de 2-3 anys desenvolupant tasques similars com a tècnic/a de nòmines o administració de personal (idealment en gestoria o departament intern de RRHH).. Competències / coneixements: •\tPerfil: Persona resolutiva, metòdica, amb atenció al detall i amb capacitat per treballar de manera autònoma.\n•\tCompetències: Domini de programari de gestió de nòmines i portals públics (Sistema RED, SEPE, SAGE, TGSS).\n•\tConeixements específics: Es valorarà molt positivament aportar experiència treballant amb el Conveni de Comerç del Metall de la província de Barcelona.\nRequisits: \nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"exp:2"
-],
-"why": {},
-"first_seen": ""
 },
 {
 "src": "feinaactiva",
@@ -9369,24 +9321,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "FA92325094",
-"title": "OPERARI/OPERÀRIA DE NETEJA D'OFICINES",
-"town": "Montornès del Vallès",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325094",
-"published": "2026-09-18",
-"modified": "",
-"company": "Empresa Sector Serveis Neteja",
-"salary": "",
-"text": "Neteja d'empreses.\nExperiència: Experiència 1 anys. Mínim 1 any d'experiència en Neteja. Competències / coneixements: Castellà  Parlat entès i escrit\nRequisits: Disponibilitat de vehicle: automòbil, Permisos de conduir: b. espanyol (parlat Baix, escrit Baix)\nEstudis: \nContracte laboral temporal (6 mesos)\nJornada completa",
-"flags": [
-"exp:1"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
 "id": "FA92325785",
 "title": "PERSONAL DE LIMPIEZA CON COCHE PROPIO",
 "town": "Montornès del Vallès",
@@ -10088,6 +10022,27 @@
 },
 {
 "src": "feinaactiva",
+"id": "FA92330934",
+"title": "OPERARIS/ÀRIES PLANTA DE RECICLATGE PARETS DEL VALLÈS (AMB DISCAPACITAT RECONEGUDA)",
+"town": "Parets del Vallès",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330934",
+"published": "2026-12-18",
+"modified": "",
+"company": "Tècniques i Recuperacions del Gironès (TIRGI)",
+"salary": "1300-1500 €/mes",
+"text": "Les funcions a desenvolupar són:\n-\tTriatge manual de cartó/materials\n-\tControl de qualitat dels materials que passen per la cinta\n-       Desenvelar els palets del plàstic, fleje, etc.\n-\tOrdre i neteja de les instal·lacions.\nExperiència: Experiència 1 mesos. Valorable però no imprescindible\nRequisits: Permisos de conduir: b+e. català (parlat Mitjà, escrit Mitjà), espanyol (parlat Mitjà, escrit Mitjà)\nEstudis: \nContracte laboral indefinit\nJornada completa",
+"flags": [
+"lang_level",
+"exp:1"
+],
+"why": {
+"lang_level": "catala parlat mitja escrit mitja espanyol parlat mitja escrit mitja"
+},
+"first_seen": "2026-12-18 06:36"
+},
+{
+"src": "feinaactiva",
 "id": "FA92325626",
 "title": "AUXILIARES AYUDA DOMICILIO - SAD PINEDA DE MAR Y MALGRAT(H/M)",
 "town": "Pineda de Mar",
@@ -10682,42 +10637,6 @@
 "flags": [],
 "why": {},
 "first_seen": "2026-12-17 10:27"
-},
-{
-"src": "feinaactiva",
-"id": "FA92325090",
-"title": "TÉCNICO/A DE VERIFICACIÓN Y METROLOGÍA",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325090",
-"published": "2026-09-18",
-"modified": "",
-"company": "RHEA Human Solutions SL",
-"salary": "2000-2500 €/mes",
-"text": "Funciones principales:\n•\tControl y gestión documental.\n•\tGestión de metrología.\n•\tVerificación y validación de la producción.\n•\tControl y gestión de no conformidades.\n•\tElaboración de informes.\n•\tSeguimiento de los procedimientos de calidad y verificación.\n•\tColaboración con producción y otros departamentos técnicos.\nExperiència: Experiència 3 anys. Experiencia previa en verificación, metrología o control de calidad industrial.. Competències / coneixements: •\tConocimientos de instrumentos y sistemas de medición.\n•\tCapacidad para interpretar documentación técnica.\n•\tPersona organizada, rigurosa y orientada al detalle.\n•\tAutonomía y capacidad para contribuir al desarrollo de la sección.\nRequisits: \nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"exp:3"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92325091",
-"title": "TÉCNICO/A DE OFICINA TÉCNICA – CAD/CAM",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325091",
-"published": "2026-09-18",
-"modified": "",
-"company": "RHEA Human Solutions SL",
-"salary": "2000-2500 €/mes",
-"text": "Funciones principales:\n•\tApoyo en las tareas propias de la oficina técnica.\n•\tTrabajo con herramientas de diseño y fabricación CAD/CAM.\n•\tElaboración y actualización de documentación técnica.\n•\tColaboración con los diferentes departamentos implicados en los proyectos.\n•\tAprendizaje progresivo de los programas y procedimientos internos.\nExperiència: Experiència 1 anys. .. Competències / coneixements: Se valorarán conocimientos en alguno de los siguientes programas:\n•\tSprutCAM\n•\tMastercam\n•\tPowerMill\n•\tFusion 360 CAM\n•\tSolidWorks\n•\tCATIA\n•\tNX\n•\tOtros programas CAD/CAM similares\nRequisits: \nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"exp:1"
-],
-"why": {},
-"first_seen": ""
 },
 {
 "src": "feinaactiva",
@@ -20583,27 +20502,6 @@
 },
 {
 "src": "randstad",
-"id": "3024119",
-"title": "Administrativo Badalona (Guixeres)",
-"town": "Badalona",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/administrativo-badalona-guixeres-3024119/",
-"published": "2026-11-18",
-"modified": "",
-"company": "",
-"salary": "9.85-9.85 EUR/HOUR",
-"text": "Atención telefónica, presencial y por correo electrónico.\nDocumentación de entregas y recogidas.\nGestión de incidencias de reparto y recogida.\nCoordinación con repartidores y conductores.\nEntregar y recoger paquetes a los clientes presenciales.\nControl de compromisos horarios y calidad de servicio.\nComunicación efectiva con repartidores, clientes y otros departamentos. Requisitos del puesto: Formación mínima: ESO.\nCapacidad de manejo de las herramientas informáticas más comunes (Office 365).\nCapacidad de manejo de la aplicación y programa de gestión logística propios.\nJornada completa.\nVehículo propio. Formación: Educación Secundaria Obligatoria\n Idiomas: Castellano\n: C2\n Conocimientos: Microsoft Office\n Experiencia: 1 año\nTus beneficios: Salario según convenio de 9,85¿ brutos / hora.\nOficinas en el polígon industrial les Guixeres (Badalona).\nHorario (8 horas) a negociar entre:\nDe 8 a 12 y de 15 a 19\nDe 9 a 13 y de 15 a 19\nDe 11 a 19\nDe 8 a 16",
-"flags": [
-"car",
-"exp:1"
-],
-"why": {
-"car": "vehiculo propio"
-},
-"first_seen": ""
-},
-{
-"src": "randstad",
 "id": "3025565",
 "title": "Troquelador/a (arte gráficas)",
 "town": "Badalona",
@@ -21127,29 +21025,6 @@
 },
 {
 "src": "randstad",
-"id": "3024231",
-"title": "Auxiliar Administrativo/a de SAT y Obras",
-"town": "Granollers",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/auxiliar-administrativo-a-sat-y-obras-3024231/",
-"published": "2026-11-18",
-"modified": "",
-"company": "",
-"salary": "2000-2000 EUR/MONTH",
-"text": "¿ Atención a clientes, proveedores, técnicos y transportistas\n¿ Gestión de incidencias postventa y recambios\n¿ Control de compras de material y seguimiento de reparaciones\n¿ Gestión documental de obras (planos, carpetas, premarcos y albaranes)\n¿ Elaboración y control de presupuestos básicos Requisitos del puesto: ¿ Experiencia en tareas administrativas polivalentes\n¿ Muy valorable experiencia en sector construcción, obras o servicios técnicos (SAT)\n¿ Organización, soltura con correo/ofimática y capacidad de gestión\n¿ Vehículo propio para llegar al centro de trabajo Formación: Grado\n Idiomas: Catalán\n: C1\n, Castellano\n: B2\n Conocimientos: Administración\n, Atención al cliente\n Experiencia: 3 años\nTus beneficios: ¿ Lunes a jueves: 8:00 a 13:00 y 15:00 a 18:00\n¿ Viernes (intensivo): 7:15 a 15:15\n2000 brutos/ mes x 14 pagas",
-"flags": [
-"car",
-"lang_level",
-"exp:3"
-],
-"why": {
-"car": "vehiculo propio para llegar al centro de trabajo formacion",
-"lang_level": "c1 … b2"
-},
-"first_seen": ""
-},
-{
-"src": "randstad",
 "id": "3025554",
 "title": "Mecánico/a oficial 1a",
 "town": "Granollers",
@@ -21363,29 +21238,6 @@
 ],
 "why": {},
 "first_seen": "2026-12-10 18:51"
-},
-{
-"src": "randstad",
-"id": "3024433",
-"title": "Mozo/a",
-"town": "La Roca del Vallès",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/mozo-a-3024433/",
-"published": "2026-11-18",
-"modified": "",
-"company": "",
-"salary": "9.5-11.11 EUR/HOUR",
-"text": "Manipulación\npicking Requisitos del puesto: Carnet de carretillas\nExperiencia en Picking\nUso de PDA (radiofrecuencia)\nExperiencia en Almacén Formación: FP Grado Medio\n Conocimientos: -pda\n Experiencia: 2 años\nTus beneficios: Contrato mensual y posterior contrato por empresa\n8 a 16h (horario inicial) a partir de octubre de 6 a 14h",
-"flags": [
-"forklift",
-"diploma",
-"exp:2"
-],
-"why": {
-"forklift": "carnet de carretillas",
-"diploma": "fp grado medio"
-},
-"first_seen": ""
 },
 {
 "src": "randstad",
@@ -21793,28 +21645,6 @@
 },
 {
 "src": "randstad",
-"id": "3024169",
-"title": "Operario/a de calidad",
-"town": "Llinars del Vallès",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-a-calidad-3024169/",
-"published": "2026-11-18",
-"modified": "",
-"company": "",
-"salary": "15.48-15.48 EUR/HOUR",
-"text": "1. Inspeccionar, verificar y controlar la calidad del proceso y la seguridad del producto en las diferentes fases de la fabricación y en producto final.\n2. Asesorar al personal de otras áreas respecto a los estándares de calidad.\n3. Mantener registro y archivo de la documentación del análisis de la calidad del proceso de producción y la seguridad del producto que de él resulta.\n4. Respetar y cumplir las normas y medidas de Seguridad y Salud y Gestión Medioambiental aplicables al puesto de verificador de calidad. Requisitos del puesto: -Al menos 2 años de experiencia previa en entornos industriales\n-Disponibilidad de incorporación inmediata\n-Formación técnica o profesional en Producción, Mecánica, Electrónica o áreas relacionadas.\n-Familiaridad con herramientas informáticas básicas (como sistemas de control de producción).\n-Atención al detalle, responsabilidad y compromiso con la seguridad.\n-Disponibilidad para trabajar en turnos rotativos.\n-Nivel básico de inglés (deseable) Formación: FP Básica / PCPI / PGS\n, FP Grado Medio\n Idiomas: Inglés\n: A1\n, Catalán\n: C2\n, Castellano\n: C2\n Conocimientos: Calidad\n Experiencia: 2 años\nTus beneficios: Salario según convenio de 28.000 euros brutos anuales.\nEntre 3 y 4 jornadas laborales por semana, de 12 horas de duración, en turnos de 6:00-18:00 y de 18:00-6:00. Se trabajan dos fines de semana por mes.",
-"flags": [
-"diploma",
-"english",
-"exp:2"
-],
-"why": {
-"diploma": "fp grado medio"
-},
-"first_seen": ""
-},
-{
-"src": "randstad",
 "id": "3031463",
 "title": "Recambista",
 "town": "Llinars del Vallès",
@@ -21833,24 +21663,6 @@
 "diploma": "ciclo formativo grado medio … grado medio en mecanica"
 },
 "first_seen": "2026-12-15 20:21"
-},
-{
-"src": "randstad",
-"id": "3024344",
-"title": "Operario u operaria de prensa",
-"town": "Lliçà de Vall",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-u-operaria-prensa-3024344/",
-"published": "2026-11-18",
-"modified": "",
-"company": "",
-"salary": "14.95-14.95 EUR/HOUR",
-"text": "Cortar el material que viene en bobinas (poliéster + fibra de vidrio), pesarlo según especificaciones gama, ponerlo en la base del molde y pulsar la botonera bimanual para empezar el ciclo de prensado.\nEvacuar la pieza a la mesa de acabado, soplar el molde y limar el material sobrante de la pieza (rebaba), poner insertos en caso necesario y evacuar la pieza al embalaje destinado a tal efecto. Requisitos del puesto: Valorable si estás acostumbrado a trabajar en entornos fabriles.\nImprescindible experiencia previa Formación: Educación Secundaria Obligatoria\n Conocimientos: premsa\n Experiencia: 2 años\nTus beneficios: Salario segun convenio, de 14,95 euros brutos/hora.\nHorario de la posición: turno de mñana, de tarde y de noche (de 6:15 a 14:15, de 14:15 a 22:30, de 22:15 a 6:30 respectivamente). Cada 4 semanas rota el turno.",
-"flags": [
-"exp:2"
-],
-"why": {},
-"first_seen": ""
 },
 {
 "src": "randstad",
@@ -22117,27 +21929,6 @@
 "why": {
 "lang_level": "b2",
 "diploma": "personas con formacion universitaria o formacion profesional … ciclo formativo grado medio … fp grado medio"
-},
-"first_seen": ""
-},
-{
-"src": "randstad",
-"id": "3024201",
-"title": "Bordador o Bordadora",
-"town": "Mataró",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/bordador-o-bordadora-3024201/",
-"published": "2026-11-18",
-"modified": "",
-"company": "",
-"salary": "9.63-9.63 EUR/HOUR",
-"text": "- Tareas propias de operario/a de bordador o bordadora con maquinaria bordadoras industriales multicabezales y sistemas de corte láser Requisitos del puesto: Persona flexible, dinámica y con ganas de trabajar en el sector textil importante en la zona de Maresme. Formación: Sin estudios\n, Ciclo Formativo Grado Medio\n, Ciclo Formativo Grado Superior\n Conocimientos: Máquinas circulares\n Experiencia: 1 año\nTus beneficios: Ofrecen adaptabilidad de la persona en su nuevo puesto de trabajo.\nValorarán tu experiencia\nBuen clima laboral y buenas condiciones",
-"flags": [
-"diploma",
-"exp:1"
-],
-"why": {
-"diploma": "ciclo formativo grado medio … ciclo formativo grado superior"
 },
 "first_seen": ""
 },
