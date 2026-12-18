@@ -1,47 +1,47 @@
 {
-"built": "2026-12-18 06:36 UTC",
+"built": "2026-12-18 09:59 UTC",
 "sources": {
 "xaloc": {
 "ok": true,
-"count": 160,
-"secs": 400,
-"at": "2026-12-18 06:43"
+"count": 156,
+"secs": 331,
+"at": "2026-12-18 10:05"
 },
 "feinaactiva": {
 "ok": true,
 "count": 648,
-"secs": 7,
-"at": "2026-12-18 06:43"
+"secs": 4,
+"at": "2026-12-18 10:05"
 },
 "eurofirms": {
 "ok": true,
-"count": 67,
+"count": 65,
 "secs": 1,
-"at": "2026-12-18 06:43"
+"at": "2026-12-18 10:05"
 },
 "randstad": {
 "ok": true,
-"count": 156,
-"secs": 172,
-"at": "2026-12-18 06:46"
+"count": 151,
+"secs": 187,
+"at": "2026-12-18 10:08"
 },
 "iman": {
 "ok": true,
 "count": 284,
-"secs": 52,
-"at": "2026-12-18 06:47"
+"secs": 47,
+"at": "2026-12-18 10:09"
 },
 "ras": {
 "ok": true,
-"count": 70,
-"secs": 3,
-"at": "2026-12-18 06:47"
+"count": 71,
+"secs": 9,
+"at": "2026-12-18 10:09"
 },
 "meditempus": {
 "ok": true,
 "count": 36,
 "secs": 1,
-"at": "2026-12-18 06:47"
+"at": "2026-12-18 10:09"
 }
 },
 "offers": [
@@ -286,27 +286,6 @@
 },
 {
 "src": "eurofirms",
-"id": "021-022157",
-"title": "Empleo de Dependiente/a, Roca Del Vallès, La",
-"town": "La Roca del Vallès",
-"town_note": "",
-"url": "https://jobs.eurofirms.com/es/es/roca-del-valles--la/dependiente-a-021-022157",
-"published": "",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "Oferta de Empleo de Dependiente/a - 18/11/2026\n Volver a la página principal\n Volver a inicio\n Idioma\n Español\n Català\n Login empresas\n Login candidatos\n Contacta\n Accede\n Login empresas\n Login candidatos\n Contacta\n Área privada\n Perfil\n Configuración\n Cerrar sesión\n ES\n Català\n Volver a ofertas\n Volver\n Dependiente/a\n Roca Del Vallès, La, Barcelona\n Empleo de Dependiente/a, Roca Del Vallès, La\n Fecha de publicación:\n 18/11/2026\n Horario:\n Jornada parcial de 6 horas diarias entre lunes y domingo en turno rotativo de mañana y tarde en horario entre 10:00h y 21:00h con los descansos establecidos por ley.\n Vacantes:\n1\n Salario:\n 12,66€ Bruto/hora\n Población:\n Roca Del Vallès, La\n Iniciar sesión para inscribirte\n Comparte esta oferta\n Descripción de la oferta de empleo de Dependiente/a en Roca Del Vallès, La\n Cadena de tiendas de cosmética ubicada en La Roca Village está buscado Dependiente/a para realizar las siguientes funciones:\n - Atención al cliente.\n- Reposición de la tienda.\n- Gestión de caja.\n- Entre otras tareas propias del puesto de trabajo.\n Función:\n Dependiente/a\n Requisitos:\n - Experiencia mínima 6 meses en posición similar.\n- Buscamos a una persona con buena comunicación y orientación al cliente.\n- Valorable residencia cercana al puesto de trabajo y vehículo propio.\n Formación:\n Idiomas:\n Castellano - Muy Alto\nCatalán - Muy Alto\n Inglés - Medio\n Iniciar sesión para inscribirte\n 76\n inscritos\n Otras ofertas de empleo de Dependiente/a en Barcelona\n Empleo de Dependiente/a en Sant Cugat Del Vallès, Barcelona\n Sant Cugat Del Vallès, Barcelona\n Salario 12,66€ Bruto/hora\n 19/11/2026\n Empleo de Dependiente/a en Sabadell, Barcelona\n Sabadell, Barcelona\n Salario 1.276€ Bruto/mes\n 13/11/2026\n Selección\n Empleo de Dependiente/a pastelería/cafetería en Barcelona, Barcelona\n Barcelona, Barcelona\n Salario A concretar\n 11/11/2026\n Empleo de Dependiente/a en Lliçà D'amunt, Barcelona",
-"flags": [
-"car?",
-"english"
-],
-"why": {
-"car": "valorable residencia cercana al puesto de trabajo y vehiculo propio"
-},
-"first_seen": "2026-11-21"
-},
-{
-"src": "eurofirms",
 "id": "021-022448",
 "title": "Mozo/a Almacén",
 "town": "La Roca del Vallès",
@@ -474,28 +453,6 @@
 "why": {
 "car": "valorable vehiculo propio para desplazarse",
 "lang_level": "catalan y castellano hablado y escrito correctamente"
-},
-"first_seen": "2026-11-21"
-},
-{
-"src": "eurofirms",
-"id": "222-018945",
-"title": "Empleo de Carretillero/a frontal, Llinars Del Vallès",
-"town": "Llinars del Vallès",
-"town_note": "",
-"url": "https://jobs.eurofirms.com/es/es/llinars-del-valles/carretillero-a-frontal-222-018945",
-"published": "",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "Oferta de Empleo de Carretillero/a frontal - 18/11/2026\n Volver a la página principal\n Volver a inicio\n Idioma\n Español\n Català\n Login empresas\n Login candidatos\n Contacta\n Accede\n Login empresas\n Login candidatos\n Contacta\n Área privada\n Perfil\n Configuración\n Cerrar sesión\n ES\n Català\n Volver a ofertas\n Volver\n Carretillero/a frontal\n Llinars Del Vallès, Barcelona\n Empleo de Carretillero/a frontal, Llinars Del Vallès\n Fecha de publicación:\n 18/11/2026\n Horario:\n Jornada completa de 40 horas semanales entre lunes y viernes en turnos rotativos de mañana y tarde en horario entre 06:00h y 22:00h con los descansos establecidos por ley.\n Vacantes:\n2\n Salario:\n de 1.453€ a 1.500€ Bruto/mes\n Población:\n Llinars Del Vallès\n Iniciar sesión para inscribirte\n Comparte esta oferta\n Descripción de la oferta de empleo de Carretillero/a en Llinars Del Vallès\n En Eurofirms Services necesitamos incorporar un/a Carretillero/a frontal para trabajar en empresa dedicada a la fabricación de mecheros situada en Llinars del Vallès. Las tareas que tendrá que realizar son las siguientes:\n - Carga y descarga de mercancía.\n- Ubicación de mercancía.\n- Utilización de carretillas.\n- Entre otras tareas propias del puesto de trabajo.\n Función:\n Carretillero/a\n Requisitos:\n - Experiencia previa de 6 meses con la carretilla frontal.\n- Buscamos a una persona dinámica y polivalente.\n- Valorable residencia próxima al puesto de trabajo.\n Formación:\n - ESO o equivalente finalizada.\n- Carné de carretilla frontal y/o trilateral en vigor.\n Idiomas:\n Castellano hablado y escrito correctamente.\n Iniciar sesión para inscribirte\n 239\n inscritos\n Otras ofertas de empleo de Carretillero/a en Barcelona\n Empleo de Carretillero/a en L'hospitalet De Llobregat, Barcelona\n L'hospitalet De Llobregat, Barcelona\n Salario A concretar\n 19/11/2026\n Empleo de Carretillero/a en Barberà Del Vallès, Barcelona\n Barberà Del Vallès, Barcelona\n Salario 10,5€ Bruto/hora\n 19/11/2026",
-"flags": [
-"forklift",
-"lang_level"
-],
-"why": {
-"forklift": "empleo de carretillero a frontal llinars del valles … oferta de empleo de carretillero a frontal … carretillero a frontal",
-"lang_level": "castellano hablado y escrito correctamente"
 },
 "first_seen": "2026-11-21"
 },
@@ -3191,24 +3148,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "09202628706",
-"title": "AUX. DE TALLER CARAVANES POLIVALENT (REF. 28706)",
-"town": "Cabrera de Mar",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/09202628706",
-"published": "2026-09-29",
-"modified": "",
-"company": "Oficina de Treball del SOC",
-"salary": "1714-1714 €/mes",
-"text": "- Reparació de caravanes, autocaravanes i campers.\n- Muntatge d'accessoris.\n- Repàs, revisió, recepció i entregues d'autocaravanes de lloguer.\n- Altres tasques de suport en el taller.\nExperiència: Experiència 3 mesos. No cal una experiència mínima però si es valora haver treballat o fet pràctiques en tallers de mecànica de vehicles.. Competències / coneixements: - Coneixements relacionats amb l'àmbit de la mecànica.\n- Habilitats manuals.\n- Actitud i disposició a l'aprenentatge.\n- Persona responsable, amb iniciativa i polivalència. \n- Adaptabilitat a diferents tasques.\nRequisits: Disponibilitat de vehicle: moto, automòbil, furgoneta, Permisos de conduir: b. espanyol (parlat Mitjà, escrit Mitjà)\nEstudis: \nContracte laboral temporal (6 mesos)\nJornada completa",
-"flags": [
-"exp:3"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
 "id": "09202628828",
 "title": "ADMINISTRTIU/IVA COMERCIAL - 28828",
 "town": "Cabrera de Mar",
@@ -3628,6 +3567,26 @@
 "why": {},
 "first_seen": "2026-12-04 22:09",
 "repost_of": "feinaactiva:FA92327716",
+"repost_first_seen": ""
+},
+{
+"src": "feinaactiva",
+"id": "FA92330950",
+"title": "GEROCULTORES/AS - TURNO 12H",
+"town": "Canet de Mar",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330950",
+"published": "2026-12-18",
+"modified": "",
+"company": "RESIDÈNCIA GERIÀTRICA",
+"salary": "1460-1460 €/mes",
+"text": "las propias del puesto de trabajo\nExperiència: Experiència 2 mesos. Experiencia de prácticas en residencias. Competències / coneixements: Certificado de profesionalidad de atención sociosanitaria a personas dependientes en instituciones sociales\nRequisits: espanyol (parlat Superior, escrit Superior)\nEstudis: Atención sociosanitaria o auxiliar enfermería\nContracte laboral temporal (12 mesos)\nJornada completa",
+"flags": [
+"exp:2"
+],
+"why": {},
+"first_seen": "2026-12-18 09:59",
+"repost_of": "feinaactiva:FA92327717",
 "repost_first_seen": ""
 },
 {
@@ -6115,24 +6074,6 @@
 "why": {
 "forklift": "manejo de puente grua carretilla … es posible que necesites operar equipos como puentes grua o carretillas elevadoras para mover materiales dentro del area de trabajo … deseable posesion carne de puente grua y carretilla frontal"
 },
-"first_seen": "2026-11-24 14:12"
-},
-{
-"src": "feinaactiva",
-"id": "FA92329544",
-"title": "MONITORS/MONITORES DE MENJADOR (LES FRANQUESES DEL VALLÈS)",
-"town": "Les Franqueses del Vallès",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329544",
-"published": "2026-11-24",
-"modified": "",
-"company": "Empresa de càtering",
-"salary": "400-500 €/mes",
-"text": "Acompanyament emocional dels infant, gestió dels aliments i assoliment dels hàbits diaris. Dinamització d’activitats i resolució de conflictes.\nExperiència: Experiència 1 anys. Valorable experiència prèvia al lleure i/o àmbit educatiu o social. Competències / coneixements: Valorable monitor/monitora de lleure i/o titulacions relacionades amb Educació o àmbit social.\nRequisits: català (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral indefinit\nJornada parcial (3 hores - jornada diaria)",
-"flags": [
-"exp:1"
-],
-"why": {},
 "first_seen": "2026-11-24 14:12"
 },
 {
@@ -8941,29 +8882,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "FA92328260",
-"title": "AGENT D'OCUPACIÓ I DESENVOLUPAMENT LOCAL (AODL IMPULS AL CREIXEMENT EMPRESARIAL",
-"town": "Mollet del Vallès",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328260",
-"published": "2026-11-05",
-"modified": "",
-"company": "EMPRESA MUNICIPAL FORMACIÓ OCUPACIONAL I OCUPACIÓ",
-"salary": "2243-2243 €/mes",
-"text": "-\tPlanificar, coordinar i executar les actuacions incloses en el Pla de Treball.\n-\tDetectar necessitats de les persones emprenedores, empreses i professionals del territori per orientar el disseny de serveis i actuacions.\n-\tDissenyar, organitzar i dinamitzar programes, activitats, tallers, jornades, accions formatives i serveis de suport a l'emprenedoria, l'empresa, la innovació i la digitalització.\n-\tRealitzar diagnosis, assessoraments individualitzats i acompanyaments tècnics a empreses, persones emprenedores i projectes empresarials.\n-\tElaborar plans d'acció, definir itineraris de suport i fer-ne el seguiment.\n-\tCaptar participants, empreses i projectes, gestionant-ne la inscripció i el seguiment.\n-\tGestionar i dinamitzar espais i recursos de suport empresarial, coworking i fabricació digital.\n-\tCoordinar empreses, professionals externs, entitats col·laboradores, centres formatius i altres agents del territori.\n-\tOrganitzar activitats de networking, espais de col·laboració i accions de generació de sinergies entre els diferents agents de l'ecosistema empresarial.\n-\tInformar, orientar i derivar les persones usuàries als diferents serveis, programes, recursos de finançament i accions formatives disponibles.\n-\tPromoure la innovació, la transformació digital, la fabricació digital i la incorporació de noves tecnologies a les empreses i projectes emprenedors.\n-\tFer difusió dels serveis, programes i activitats a través dels diferents canals de comunicació.\n-\tRealitzar el seguiment i l'avaluació de les actuacions mitjançant indicadors, enquestes de satisfacció i altres eines de control.\n-\tElaborar memòries, informes de resultats, documentació tècnica i justificacions vinculades als projectes desenvolupats.\n-\tProposar millores contínues en els serveis i activitats a partir de l'anàlisi dels resultats obtinguts.\nEl conjunt de tasques s’engloben en l’execució de la figura del Tècnic/a AODL d’impuls al creixement empresarial, la innovació i la fabricació digital, en el sí del Programa AOLD 2026.\nExperiència: Experiència 1 mesos. Es valorarà experiència en la creació d'empreses. Competències / coneixements: -\tFormació mínima de titulació universitària (grau de 4 anys i 240 crèdits, i/o llicenciatura), en Administració i Direcció d’empreses, Economia, Ciències Empresarials, Relacions Laborals i Ocupació, Enginyeria en Organització Industrial, Enginyeries de l’àmbit TIC o vinculades a la transformació digital, altres titulacions universitàries relacionades amb el des",
-"flags": [
-"lang_level",
-"diploma",
-"exp:1"
-],
-"why": {
-"lang_level": "tenir coneixement de la llengua catalana en nivell de suficiencia nivell c1 de conformitat amb larticle 11 de la llei 1 1998 de 7 de gener de politica linguisti … aquest sacreditara amb el certificat del nivell de suficiencia nivell c1 de llengua catala de la secretaria de politica linguistica o equivalent",
-"diploma": "formacio minima de titulacio universitaria grau de 4 anys i 240 credits i o llicenciatura en administracio i direccio dempreses economia ciencies empresarials r"
-},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
 "id": "FA92328309",
 "title": "LOGOPEDA",
 "town": "Mollet del Vallès",
@@ -9571,28 +9489,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "09202633695",
-"title": "AUXILIAR ADMINISTRATIU/VA - 33695",
-"town": "Parets del Vallès",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/09202633695",
-"published": "2026-12-01",
-"modified": "",
-"company": "Oficina de Treball del SOC",
-"salary": "1600- €/mes",
-"text": "Gestió administrativa de reclamacions i la importació de medicaments. Suport en la revisió de documentació regulador; actualització i manteniment dels registres i llistats de control.\nExperiència: Experiència 12 mesos. Gestió documental dins la indústria farmacèutica, amb coneixements de SAP i domini del paquet Office. Nivell d'anglès B2.\nRequisits: anglès (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"lang_level",
-"english",
-"exp:12"
-],
-"why": {
-"lang_level": "nivell d angles b2"
-},
-"first_seen": "2026-12-01 08:45"
-},
-{
-"src": "feinaactiva",
 "id": "09202634869",
 "title": "TÈCNIC/A LABORATORI D'INDÚSTRIES ALIMENTÀRIES-34869",
 "town": "Parets del Vallès",
@@ -9626,6 +9522,26 @@
 ],
 "why": {},
 "first_seen": "2026-12-16 12:26"
+},
+{
+"src": "feinaactiva",
+"id": "09202635168",
+"title": "ADMINISTRATIUS/VES COMERCIALS_35168",
+"town": "Parets del Vallès",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/09202635168",
+"published": "2026-12-18",
+"modified": "",
+"company": "Oficina de Treball del SOC",
+"salary": "1286-1286 €/mes",
+"text": "Les tasques principals són: atenció al client, preparació d'ofertes comercials, seguiment de les ofertes enviades, coordinació de l'enviament de comandes i resolució d'incidències.\nExperiència: \nRequisits: català (parlat Mitjà, escrit Mitjà), espanyol (parlat Mitjà, escrit Mitjà)\nEstudis: \nContracte laboral indefinit\nJornada completa",
+"flags": [
+"lang_level"
+],
+"why": {
+"lang_level": "catala parlat mitja escrit mitja espanyol parlat mitja escrit mitja"
+},
+"first_seen": "2026-12-18 09:59"
 },
 {
 "src": "feinaactiva",
@@ -10637,6 +10553,24 @@
 "flags": [],
 "why": {},
 "first_seen": "2026-12-17 10:27"
+},
+{
+"src": "feinaactiva",
+"id": "09202635108",
+"title": "DEPENDENT/A BOTIGA DE MOBLES - 35108",
+"town": "Sabadell",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/09202635108",
+"published": "2026-12-18",
+"modified": "",
+"company": "Oficina de Treball del SOC",
+"salary": "1508-1508 €/mes",
+"text": "1. Assessorament comercial i tècnic:\n -  Recepció i detecció de necessitats. Donar la benvinguda, orientar al client per les diferents zones d' exposició i recollir mides o preferències bàsiques abans de passar-lo a un venedor especialista si el projecte és complex.\n - Informació de catàleg. Explicar materials, acabats, opcions, colors disponibles i terminis de fabricació o entrega.\n - Venda de complements, articles de decoració, il·luminació o tèxtils per acompanyar la compra principal.\n 2. Manteniment de l' exposició:\n- Ajudar a muntar mobles nous de mostra, col·locar coixins, catifes i elements decoratius seguint les pautes d' escaparatisme.\n - Neteja i cura de l'espai. Mantenir els ambients impecables  ( lliures de pols, ditades en vidres o desordre) per garantir una bona imatge.\n - Revisar que cada peça tingui la seva fitxa tècnica, preu visible.\nExperiència: Experiència 12 mesos. DEPENDENTS DE MOBLES I ARTICLES DE DECORACIÓ\nRequisits: \nEstudis: \nContracte laboral indefinit\nJornada completa",
+"flags": [
+"exp:12"
+],
+"why": {},
+"first_seen": "2026-12-18 09:59"
 },
 {
 "src": "feinaactiva",
@@ -13892,6 +13826,27 @@
 ],
 "why": {},
 "first_seen": "2026-12-17 11:34"
+},
+{
+"src": "feinaactiva",
+"id": "FA92330940",
+"title": "PEÓ DE RSU INCORPORACIÓ IMMEDIATA!!!! (TORN DE NIT)(H/D)",
+"town": "Vilassar de Mar",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330940",
+"published": "2026-12-18",
+"modified": "",
+"company": "Empresa de recollida d'escombraries",
+"salary": "1951-1951 €/mes",
+"text": "Realitzarà varis servei de recollida de residus: recollida comercial, recollida de desbordaments i voluminosos en àrees de contenidors i neteja exterior de contenidors. Tot en el municipi de Vilassar de Mar i en torn de nit (de 21:30 a 4:40).\nExperiència: Experiència 1 mesos. Es valorarà experiència prèvia en serveis de recollida d'escombraries (tot i que no és imprescindible).\nRequisits: Permisos de conduir: b. català (parlat Mitjà, escrit Baix), espanyol (parlat Mitjà, escrit Mitjà)\nEstudis: \nContracte laboral temporal (1 mesos)\nJornada completa",
+"flags": [
+"lang_level",
+"exp:1"
+],
+"why": {
+"lang_level": "catala parlat mitja escrit baix espanyol parlat mitja escrit mitja"
+},
+"first_seen": "2026-12-18 09:59"
 },
 {
 "src": "iman",
@@ -20634,22 +20589,6 @@
 },
 {
 "src": "randstad",
-"id": "3030425",
-"title": "Promotor o promotora cajas de experiencias BADALONA Navidad",
-"town": "Badalona",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/promotor-o-promotora-cajas-experiencias-badalona-navidad-3030425/",
-"published": "2026-12-10",
-"modified": "",
-"company": "",
-"salary": "9.36-10 EUR/HOUR",
-"text": "Como promotor/a en el punto de venta, tus responsabilidades principales serán:\n- Promocionar e incentivar la venta del catálogo de cofres de experiencias y cajas regalo de la marca.\n- Brindar un asesoramiento personalizado y ágil, detectando las necesidades del cliente para recomendar la mejor opción de ocio.\n- Captar la atención de los visitantes de forma proactiva, explicando el funcionamiento y ventajas del producto.\n- Garantizar el correcto posicionamiento de la marca, manteniendo el espacio asignado limpio, ordenado y con el stock adecuado.\n- Reportar la información comercial y de ventas a través de las herramientas indicadas por la firma. Requisitos del puesto: - Perfil comercial y orientado al público: Elevadas competencias de atención al cliente de alto nivel, comunicación fluida y empatía.\n- Proactividad y dinamismo: Facilidad para acercarse al cliente e incentivar la venta de forma natural.\n- Se valorará positivamente la experiencia previa en promociones, venta asistida o atención al cliente en grandes superficies.\n- Disponibilidad inmediata para incorporarse al puesto y adaptarse al horario fijado para los fines de semana. Formación: Sin estudios\n Conocimientos: Atención al cliente\nTus beneficios: -Periodo de campaña: del 17 de diciembre al 5 de enero, con contratación temporal vinculada a la campaña comercial navideña.\n-Jornada laboral: jornada completa\n-Salario: entre 9,00 ¿ y 10,00 ¿ brutos/hora.\n-Impulsa tu trayectoria comercial de la mano de un referente indiscutible en su sector.",
-"flags": [],
-"why": {},
-"first_seen": "2026-12-10 20:44"
-},
-{
-"src": "randstad",
 "id": "3030587",
 "title": "Conductor/a VTC jornada completa turno tarde-noche (Barcelona)",
 "town": "Badalona",
@@ -20713,21 +20652,21 @@
 },
 {
 "src": "randstad",
-"id": "3030360",
-"title": "Promotor o promotora cajas de experiencias CABRERA DE MAR Navidad",
-"town": "Cabrera de Mar",
+"id": "3032502",
+"title": "Mozo/a de almacén (Badalona)",
+"town": "Badalona",
 "town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/promotor-o-promotora-cajas-experiencias-cabrera-mar-navidad-3030360/",
-"published": "2026-12-10",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/mozo-a-almacen-badalona-3032502/",
+"published": "2026-12-18",
 "modified": "",
 "company": "",
-"salary": "9.36-10 EUR/HOUR",
-"text": "Como promotor/a en el punto de venta, tus responsabilidades principales serán:\n- Promocionar e incentivar la venta del catálogo de cofres de experiencias y cajas regalo de la marca.\n- Brindar un asesoramiento personalizado y ágil, detectando las necesidades del cliente para recomendar la mejor opción de ocio.\n- Captar la atención de los visitantes de forma proactiva, explicando el funcionamiento y ventajas del producto.\n- Garantizar el correcto posicionamiento de la marca, manteniendo el espacio asignado limpio, ordenado y con el stock adecuado.\n- Reportar la información comercial y de ventas a través de las herramientas indicadas por la firma. Requisitos del puesto: - Perfil comercial y orientado al público: Elevadas competencias de atención al cliente de alto nivel, comunicación fluida y empatía.\n- Proactividad y dinamismo: Facilidad para acercarse al cliente e incentivar la venta de forma natural.\n- Se valorará positivamente la experiencia previa en promociones, venta asistida o atención al cliente en grandes superficies.\n- Disponibilidad inmediata para incorporarse al puesto y adaptarse al horario fijado para los fines de semana. Formación: Sin estudios\n Conocimientos: Atención al cliente\nTus beneficios: -Periodo de campaña: del 15 de diciembre al 5 de enero, con contratación temporal vinculada a la campaña comercial navideña.\n-Jornada laboral: jornada completa o parcial en turnos de mañana o tarde, en función de las necesidades operativas del centro asignado.\n-Salario: entre 9,00 ¿ y 10,00 ¿ brutos/hora.\n-Impulsa tu trayectoria comercial de la mano de un referente indiscutible en su sector.",
-"flags": [],
+"salary": "15.87-15.87 EUR/HOUR",
+"text": "Recepción de mercancías: Descarga, verificación y control de los pedidos recibidos.\nUbicación en estanterías: Colocación y organización del material en sus ubicaciones correspondientes.\nPicking: Preparación de pedidos de forma precisa siguiendo las indicaciones del almacén. Requisitos del puesto: Expereiencia en picking con PDA Formación: Sin estudios\n Idiomas: Castellano\n: C2\n Experiencia: 2 años\nTus beneficios: Incorporación inmediata.\nSalario de 15,87 ¿/hora.\nEntorno de trabajo tranquilo y manejable.\nHorario intensivo los viernes.\nLunes a jueves: de 8:00 a 17:30 h.\nViernes: de 8:00 a 14:00 h.",
+"flags": [
+"exp:2"
+],
 "why": {},
-"first_seen": "2026-12-10 15:24",
-"repost_of": "randstad:3019756",
-"repost_first_seen": ""
+"first_seen": "2026-12-18 09:59"
 },
 {
 "src": "randstad",
@@ -21970,24 +21909,6 @@
 },
 {
 "src": "randstad",
-"id": "3030275",
-"title": "Promotor o promotora cajas de experiencias MATARO Navidad",
-"town": "Mataró",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/promotor-o-promotora-cajas-experiencias-mataro-navidad-3030275/",
-"published": "2026-12-10",
-"modified": "",
-"company": "",
-"salary": "9.36-10 EUR/HOUR",
-"text": "Como promotor/a en el punto de venta, tus responsabilidades principales serán:\n- Promocionar e incentivar la venta del catálogo de cofres de experiencias y cajas regalo de la marca.\n- Brindar un asesoramiento personalizado y ágil, detectando las necesidades del cliente para recomendar la mejor opción de ocio.\n- Captar la atención de los visitantes de forma proactiva, explicando el funcionamiento y ventajas del producto.\n- Garantizar el correcto posicionamiento de la marca, manteniendo el espacio asignado limpio, ordenado y con el stock adecuado.\n- Reportar la información comercial y de ventas a través de las herramientas indicadas por la firma. Requisitos del puesto: - Perfil comercial y orientado al público: Elevadas competencias de atención al cliente de alto nivel, comunicación fluida y empatía.\n- Proactividad y dinamismo: Facilidad para acercarse al cliente e incentivar la venta de forma natural.\n- Se valorará positivamente la experiencia previa en promociones, venta asistida o atención al cliente en grandes superficies.\n- Disponibilidad inmediata para incorporarse al puesto y adaptarse al horario fijado para los fines de semana. Formación: Sin estudios\n Conocimientos: Atención al cliente\nTus beneficios: -Periodo de campaña: del 15 de diciembre al 5 de enero, con contratación temporal vinculada a la campaña comercial navideña.\n-Jornada laboral: jornada completa o parcial en turnos de mañana o tarde, en función de las necesidades operativas del centro asignado.\n-Salario: entre 9,00 ¿ y 10,00 ¿ brutos/hora.\n-Impulsa tu trayectoria comercial de la mano de un referente indiscutible en su sector.",
-"flags": [],
-"why": {},
-"first_seen": "2026-12-10 15:24",
-"repost_of": "randstad:3019700",
-"repost_first_seen": ""
-},
-{
-"src": "randstad",
 "id": "3015920",
 "title": "Agente Comercial - Mollet del Vallès (Barcelona)",
 "town": "Mollet del Vallès",
@@ -22360,22 +22281,6 @@
 "diploma": "grado en cualquier ingenieria estadistica o carreras de datos formacion profesional de grado superior en un ambito tecnico o industrial"
 },
 "first_seen": "2026-12-03 16:50"
-},
-{
-"src": "randstad",
-"id": "3030362",
-"title": "Promotor o promotora cajas de experiencias PARETS Navidad",
-"town": "Parets del Vallès",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/promotor-o-promotora-cajas-experiencias-parets-navidad-3030362/",
-"published": "2026-12-10",
-"modified": "",
-"company": "",
-"salary": "9.36-10 EUR/HOUR",
-"text": "Como promotor/a en el punto de venta, tus responsabilidades principales serán:\n- Promocionar e incentivar la venta del catálogo de cofres de experiencias y cajas regalo de la marca.\n- Brindar un asesoramiento personalizado y ágil, detectando las necesidades del cliente para recomendar la mejor opción de ocio.\n- Captar la atención de los visitantes de forma proactiva, explicando el funcionamiento y ventajas del producto.\n- Garantizar el correcto posicionamiento de la marca, manteniendo el espacio asignado limpio, ordenado y con el stock adecuado.\n- Reportar la información comercial y de ventas a través de las herramientas indicadas por la firma. Requisitos del puesto: - Perfil comercial y orientado al público: Elevadas competencias de atención al cliente de alto nivel, comunicación fluida y empatía.\n- Proactividad y dinamismo: Facilidad para acercarse al cliente e incentivar la venta de forma natural.\n- Se valorará positivamente la experiencia previa en promociones, venta asistida o atención al cliente en grandes superficies.\n- Disponibilidad inmediata para incorporarse al puesto y adaptarse al horario fijado para los fines de semana. Formación: Sin estudios\n Conocimientos: Atención al cliente\nTus beneficios: -Periodo de campaña: del 15 de diciembre al 5 de enero, con contratación temporal vinculada a la campaña comercial navideña.\n-Jornada laboral: jornada completa o parcial en turnos de mañana o tarde, en función de las necesidades operativas del centro asignado.\n-Salario: entre 9,00 ¿ y 10,00 ¿ brutos/hora.\n-Impulsa tu trayectoria comercial de la mano de un referente indiscutible en su sector.",
-"flags": [],
-"why": {},
-"first_seen": "2026-12-10 15:24"
 },
 {
 "src": "randstad",
@@ -22765,24 +22670,6 @@
 },
 {
 "src": "randstad",
-"id": "3026646",
-"title": "Promotor o promotora cajas de experiencias Sabadell Navidad",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/promotor-o-promotora-cajas-experiencias-sabadell-navidad-3026646/",
-"published": "2026-11-26",
-"modified": "",
-"company": "",
-"salary": "9.36-10 EUR/HOUR",
-"text": "Como promotor/a en el punto de venta, tus responsabilidades principales serán:\n- Promocionar e incentivar la venta del catálogo de cofres de experiencias y cajas regalo de la marca.\n- Brindar un asesoramiento personalizado y ágil, detectando las necesidades del cliente para recomendar la mejor opción de ocio.\n- Captar la atención de los visitantes de forma proactiva, explicando el funcionamiento y ventajas del producto.\n- Garantizar el correcto posicionamiento de la marca, manteniendo el espacio asignado limpio, ordenado y con el stock adecuado.\n- Reportar la información comercial y de ventas a través de las herramientas indicadas por la firma. Requisitos del puesto: - Perfil comercial y orientado al público: Elevadas competencias de atención al cliente de alto nivel, comunicación fluida y empatía.\n- Proactividad y dinamismo: Facilidad para acercarse al cliente e incentivar la venta de forma natural.\n- Se valorará positivamente la experiencia previa en promociones, venta asistida o atención al cliente en grandes superficies.\n- Disponibilidad inmediata para incorporarse al puesto y adaptarse al horario fijado para los fines de semana. Formación: Sin estudios\n Conocimientos: Atención al cliente\nTus beneficios: -Periodo de campaña: del 11 de diciembre al 5 de enero, con contratación temporal vinculada a la campaña comercial navideña.\n-Jornada laboral: jornada completa o parcial en turnos de mañana o tarde, en función de las necesidades operativas del centro asignado.\n-Salario: entre 9,00 y 10,00 euros brutos/hora.\n-Impulsa tu trayectoria comercial de la mano de un referente indiscutible en su sector.",
-"flags": [],
-"why": {},
-"first_seen": "2026-11-26 13:04",
-"repost_of": "randstad:3019676",
-"repost_first_seen": ""
-},
-{
-"src": "randstad",
 "id": "3027611",
 "title": "Gerocultor/a jornada completa de tardes",
 "town": "Sabadell",
@@ -23135,22 +23022,6 @@
 "diploma": "valorable formacion de ciclo formativo de grado superior asi como experiencia previa con programa sage"
 },
 "first_seen": "2026-12-15 11:40"
-},
-{
-"src": "randstad",
-"id": "3030274",
-"title": "Promotor o promotora cajas de experiencias SANTA SUSANA Navidad",
-"town": "Santa Susanna",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/promotor-o-promotora-cajas-experiencias-santa-susana-navidad-3030274/",
-"published": "2026-12-10",
-"modified": "",
-"company": "",
-"salary": "9.36-10 EUR/HOUR",
-"text": "Como promotor/a en el punto de venta, tus responsabilidades principales serán:\n- Promocionar e incentivar la venta del catálogo de cofres de experiencias y cajas regalo de la marca.\n- Brindar un asesoramiento personalizado y ágil, detectando las necesidades del cliente para recomendar la mejor opción de ocio.\n- Captar la atención de los visitantes de forma proactiva, explicando el funcionamiento y ventajas del producto.\n- Garantizar el correcto posicionamiento de la marca, manteniendo el espacio asignado limpio, ordenado y con el stock adecuado.\n- Reportar la información comercial y de ventas a través de las herramientas indicadas por la firma. Requisitos del puesto: - Perfil comercial y orientado al público: Elevadas competencias de atención al cliente de alto nivel, comunicación fluida y empatía.\n- Proactividad y dinamismo: Facilidad para acercarse al cliente e incentivar la venta de forma natural.\n- Se valorará positivamente la experiencia previa en promociones, venta asistida o atención al cliente en grandes superficies.\n- Disponibilidad inmediata para incorporarse al puesto y adaptarse al horario fijado para los fines de semana. Formación: Sin estudios\n Conocimientos: Atención al cliente\nTus beneficios: -Periodo de campaña: del 15 de diciembre al 5 de enero, con contratación temporal vinculada a la campaña comercial navideña.\n-Jornada laboral: jornada completa o parcial en turnos de mañana o tarde, en función de las necesidades operativas del centro asignado.\n-Salario: entre 9,00 ¿ y 10,00 ¿ brutos/hora.\n-Impulsa tu trayectoria comercial de la mano de un referente indiscutible en su sector.",
-"flags": [],
-"why": {},
-"first_seen": "2026-12-10 15:24"
 },
 {
 "src": "randstad",
@@ -24225,6 +24096,24 @@
 },
 {
 "src": "ras",
+"id": "8909850",
+"title": "Operario/a de Montaje",
+"town": "Mollet del Vallès",
+"town_note": "",
+"url": "https://empleo.ras-interim.es/jobs/8909850-operario-a-de-montaje",
+"published": "2026-12-18",
+"modified": "",
+"company": "",
+"salary": "11.35 EUR/HOUR",
+"text": "Desde la oficina RAS INTERIM Mollet seleccionamos Operario/a de Montaje, para empresa del sector químico ubicada en Lliçà d'Amunt.\n 👌 TUS RESPONSABILIDADES\n- Montaje industrial.\n- Uso de herramientas manuales.\n- Trabajo bajo indicaciones.\n- Interpretación de planos.\n 👍 ¿QUÉ NECESITAMOS DE TI?\n- Experiencia previa con herramientas manuales.\n- Experiencia previa con interpretación de planos.\n- Incorporación inmediata.\n 🤝 ¿QUÉ PODEMOS APORTARTE?\n- Turno fijo de mañana de 06:00 a 14:00 (con posibilidad de rotar de mañana y tarde).\n- Salario de 12,46 € brutos / hora.",
+"flags": [],
+"why": {},
+"first_seen": "2026-12-18 09:59",
+"repost_of": "ras:8806840",
+"repost_first_seen": "2026-11-27 13:02"
+},
+{
+"src": "ras",
 "id": "8860158",
 "title": "AMASADOR/A",
 "town": "Palafolls",
@@ -24820,17 +24709,17 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398347",
 "published": "2026-12-17",
-"modified": "2026-12-17",
+"modified": "2026-12-18",
 "company": "",
 "salary": "",
-"text": "Captació i assessorament personalitzat de clients, identificar i proposar solucions. Horari de 9h a 14h, resta jornada autogestió horària. Contracte laboral 6 mesos + contracte agència. Inici 01/02/2027. Salari 1.500 euros fixos+variable en funció objectius. Capacitats requerides FPII o grau universitari, mínim 5 anys atenció al client, permís de conduir i vehicle, català i castel``a, informàtica nivell usuari. Residència al Maresme. Requisits Obligatoris Nivell acadèmic FP II Informàtica Programari d'Ofimàtica - Usuari Mitjà Llengua Català . Castellà Informació d'interès Data d’incorporació 01/02/2027 Contracte Tipus Eventuals per circumstàncies de la producció Durada Més de 6 i menys de 12 mesos Prorrogable Sí",
+"text": "Captació i assessorament personalitzat de clients, identificar i proposar solucions. Horari de 9h a 14h, resta jornada autogestió horària. Contracte laboral 6 mesos + contracte agència. Inici 01/02/2027. Salari 1.500 euros fixos+variable en funció objectius. Capacitats requerides FPII o grau universitari, mínim 5 anys atenció al client, permís de conduir i vehicle, català i castellà, informàtica nivell usuari. Residència al Maresme. Requisits Obligatoris Nivell acadèmic FP II Informàtica Programari d'Ofimàtica - Usuari Mitjà Llengua Català . Castellà Informació d'interès Data d’incorporació 01/02/2027 Contracte Tipus Eventuals per circumstàncies de la producció Durada Més de 6 i menys de 12 mesos Prorrogable Sí",
 "flags": [
 "car",
 "diploma"
 ],
 "why": {
-"car": "capacitats requerides fpii o grau universitari minim 5 anys atencio al client permis de conduir i vehicle catala i castel a informatica nivell usuari",
-"diploma": "capacitats requerides fpii o grau universitari minim 5 anys atencio al client permis de conduir i vehicle catala i castel a informatica nivell usuari … requisits obligatoris nivell academic fp ii informatica programari d ofimatica"
+"car": "capacitats requerides fpii o grau universitari minim 5 anys atencio al client permis de conduir i vehicle catala i castella informatica nivell usuari",
+"diploma": "capacitats requerides fpii o grau universitari minim 5 anys atencio al client permis de conduir i vehicle catala i castella informatica nivell usuari … requisits obligatoris nivell academic fp ii informatica programari d ofimatica"
 },
 "first_seen": "2026-12-17 10:27"
 },
@@ -24993,7 +24882,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/397874",
 "published": "2026-11-30",
-"modified": "2026-12-03",
+"modified": "2026-12-18",
 "company": "",
 "salary": "",
 "text": "Tenir cura en les necessitats físiques, afectives i emocionals de la persona usuaria, garantint el seu benestar, seguretat i qualitat de vida, desenvolupant aquestes tasques en els àmbits de la higiene, alimentació(preparació dels àpats, i compra d' aliments),lleure i relació; manteniment i neteja de llar, administració i supervisió de la medicació, acompanyament a visites mèdiques de baixa intensitat(enfermeria), comunicació amb la família. Capacitats requerides Formació: Manipulador/a Aliments, CP Atenció Sociosanitària al domicili,CFGM Atenció a la Dependència,Acreditació de la Generalitat comforme es tenen les competències necessàries. Contracte de Treball del Servei de la LLar, curadora interna de dill. a divendres, Sistema Especial de Empleats de la LLar Data de incorporació 15 de desembre 2026 Tasques desenvolupar Assistir les persones que requereixen cures personals o terapèutiques en tasques com ara la higiene, menjar o vestir-se, mobilitat física i exercici, comunicació i presa oral de medicaments i canvis d'embenats, generalment d'acord amb plans de cures establertes per professionals de la salut. Col·locar i aixecar persones amb dificultats de mobilitat física, i ajudar-los a moure's en cadires de rodes i vehicles de motor Mantenir la higiene a l'entorn dels clients com per exemple el canvi de llençols o la neteja de la roba, els plats i l'habitatge. Planificar, realitzar les compres, preparar o servir menjars que s'adaptin als requisits nutricionals o dietes que s'han prescrit. Informació d'interès Data d’incorporació 15/12/2026 Salari mensual 1€ Horari Dilluns a divendres de 8 a15h i de 20 a 21h. Atenció al públic Sí Esforç físic Sí Contracte Tipus Indefinit: ordinari Durada Indefinit",
@@ -25055,31 +24944,13 @@
 },
 {
 "src": "xaloc",
-"id": "398196",
-"title": "DEPENDENT/A DE FORN PASTISSERIA",
-"town": "Badalona",
-"town_note": "",
-"url": "https://xaloc.diba.cat/ofertes-de-feina/398196",
-"published": "2026-12-11",
-"modified": "2026-12-15",
-"company": "",
-"salary": "",
-"text": "Atenció al client/a. Informació dels productes de forn, pastisseria, confiteria. Comerç al detall. Cobrament automàtic. Capacitats requerides Català parlat. Competències pròpies per a l'atenció al client/a i les vendes. Tasques desenvolupar Fixar els requisits dels clients i assessorar-los sobre la gamma de productes, el seu preu, condicions de lliurament, garanties, ús i manteniment. Explicar als clients els productes i serveis de l'establiment i fer-ne demostracions. Vendre els productes i serveis, cobrar el preu servint-se de diferents mètodes de pagament, preparar les factures i registrar les vendes en caixes registradores. Informació d'interès Data d’incorporació 14/12/2026 Salari mensual 1400€ Horari Dilluns a dissabte de 6:45 a 13.30h Atenció al públic Sí Esforç físic No Contracte Tipus Indefinit: ordinari Durada Indefinit Jornada Jornada 3 Exclusivament matí",
-"flags": [],
-"why": {},
-"first_seen": "2026-12-11 16:25",
-"repost_of": "xaloc:397760",
-"repost_first_seen": "2026-11-25 15:26"
-},
-{
-"src": "xaloc",
 "id": "398326",
 "title": "MOSSO/A DE MAGATZEM",
 "town": "Badalona",
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398326",
 "published": "2026-12-16",
-"modified": "2026-12-17",
+"modified": "2026-12-18",
 "company": "",
 "salary": "",
 "text": "Tall i i preparació de mostres de teixits segons les necessitats de clients i del departament comercial. Elaboració, muntatge i actualització de mostraris tèxtils. Revisió i repàs de peces de teixit, comprovant el seu estat i detectant possibles defectes o incidències. Preparació, embalatge i etiquetatge de comandes i mostres per al seu enviament. Gestió i preparació d'enviaments de paqueteria mitjançant agències de transport. Capacitats requerides Recepció, càrrega i descàrrega de mercaderies. Col·locació, classificació i organització de peces i rotllos de teixit en el magatzem. Control i organització de l'estoc i ubicació de mercaderies. Manteniment de l'ordre i neteja de les zones de treball. Suport en altres tasques generals de magatzem i manipulació de productes tèxtils. Es proporcionarà formació. Informació d'interès Data d’incorporació 21/12/2026 Salari mensual 1300€ Horari Dill a dj de 8 a 14 i de 15 a 17:30h Dv de 8 a 14h Contracte Tipus Indefinit: ordinari Durada Indefinit",
@@ -25448,10 +25319,10 @@
 "town_note": "list town Caldes d'Estrac, location Caldes de Montbui",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398256",
 "published": "2026-12-14",
-"modified": "2026-12-16",
+"modified": "2026-12-18",
 "company": "",
 "salary": "",
-"text": "Auxiliar administratiu/va per cobrir lloc estable, en empresa especialitzada en transport (sector majoristes d'alimentació de Catalunya). Funcions: liquidació diària de rutes, atenció als transportistes, suport administratiu al departament. Jornada completa, en horari partit a concretar amb l'empresa (ha d'incloure treballar de 12 a 18h). Contracte indefinit. Sou mensual brut: 1300 euros (15 pagues). Amb possibilitats d'ampliar responsabilitats més endavant. Capacitats requerides Es valorarà que sigui una persona discreta, amb bona interacció interpersonal, resolutiva i responsable. Nivell alt d'excel. Experiència fent funcions similars. Requisits Obligatoris Experiència en l'ocupació (mesos) 12 Informàtica Programari d'Ofimàtica - Usuari Avançat Llengua Castellà - Nivell Experimentat C1 . Català - Nivell Experimentat C1 Informació d'interès Data d’incorporació 11/01/2027 Contracte Tipus Eventuals per circumstàncies de la producció Durada Indefinit Jornada Jornada 1 Indiferent de dilluns a divendres Jornada 2 Només jornada partida",
+"text": "Auxiliar administratiu/va per cobrir lloc estable, en empresa especialitzada en transport (sector majoristes d'alimentació de Catalunya). Funcions: liquidació diària de rutes, atenció als transportistes, suport administratiu al departament. Jornada completa, en horari de dilluns a divendres, de 10 a 18h preferiblement (a parlar amb l'empresa). Contracte indefinit. Sou mensual brut: 1300 euros (15 pagues). Amb possibilitats d'ampliar responsabilitats més endavant. Capacitats requerides Es valorarà que sigui una persona discreta, amb bona interacció interpersonal, resolutiva i responsable. Nivell alt d'excel. Experiència fent funcions similars. Requisits Obligatoris Experiència en l'ocupació (mesos) 12 Informàtica Programari d'Ofimàtica - Usuari Avançat Llengua Castellà - Nivell Experimentat C1 . Català - Nivell Experimentat C1 Informació d'interès Data d’incorporació 11/01/2027 Contracte Tipus Eventuals per circumstàncies de la producció Durada Indefinit Jornada Jornada 1 Indiferent de dilluns a divendres Jornada 2 Només jornada partida",
 "flags": [
 "lang_level",
 "exp:12"
@@ -25561,7 +25432,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398203",
 "published": "2026-12-11",
-"modified": "2026-12-15",
+"modified": "2026-12-18",
 "company": "",
 "salary": "",
 "text": "Elaborar els menús diaris del migdia i donar suport en la preparació parcial dels sopars (aprox. 30 persones). Servir els àpats i mantenir un tracte proper i respectuós amb les persones residents. Complir i vetllar pel correcte seguiment dels protocols d'higiene i seguretat alimentària. Mantenir ordenada i neta la cuina, així com els utensilis i equipaments. Realitzar el manteniment preventiu de la maquinària i les instal·lacions, i gestionar les incidències perquè tot funcioni correctament Capacitats requerides Formació en Cuina o Restauració (CFGM o Certificat de Professionalitat). Experiència prèvia en restauració; es valorarà experiència en col·lectivitats. Coneixements bàsics en higiene i seguretat alimentària. Es valorarà experiència amb col·lectius en risc d'exclusió o àmbits socials. Persona flexible, dinàmica, organitzada i amb capacitat de prendre decisions. 1.400/E/bruts mensuals x 14 pagues Requisits Obligatoris Permís de conduir B Molt importants Formació de manipulació d'aliments Sí Llengua Castellà - Nivell Independent B2 . Català - Nivell Bàsic A2 Recomanables Vehicle propi Sí Formació professionalitzadora Cuina Informació d'interès Data d’incorporació 18/01/2027 Horari De dilluns a divendres de 8:30h a 16:30h Contracte Tipus Interinitat Durada Entre 1 i 3 mesos Jornada Jornada 1 Indiferent de dilluns a divendres Jornada 2 Només jornada intensiva",
@@ -25587,17 +25458,17 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398353",
 "published": "2026-12-17",
-"modified": "2026-12-17",
+"modified": "2026-12-18",
 "company": "",
 "salary": "",
-"text": "Auxiliar administratiu/iva per contracte de formació en alternança (combinació de treball efectiu i formació oficial acreditada).Distribució jornada (1r any): 65% de treball efectiu i 35% de formació online. Tasques: atenció al client, recepció de correus, trucades, entrada de comandes, creació d'albarans, serveis per magatzem, gestió del transport, control i revisió de facturació, control de representants, altes/modificacions de clients al programa de gestió a3. INTERESSATS/ADES: enviar currículum a cf@cardedeu.cat indicant núm. d'oferta 398353 i apuntar-se a l'oferta a aquesta web. Capacitats requerides Imprescindible ESO o equivalent i tenir entre 16 i 30 anys. No tenir cap titulació oficial relacionada amb l'àmbit d'administració i gestió. Persona amb dots comunicatives per atendre els clients, ordenada, metòdica i resolutiva, amb capacitat d'aprenentatge i capaç de treballar en equip. Salari per 65% jornada: 992 E/B/mes per 12 pagues. Requisits Obligatoris Titulació ESO - - ESO Informàtica Programari d'Ofimàtica - Usuari Mitjà Llengua Català - Nivell Experimentat C1 . Castellà - Nivell Experimentat C1 Molt importants Experiència en l'ocupació (mesos) 3 Recomanables Llengua Anglès - Nivell Independent B2 Informació d'interès Data d’incorporació 01/02/2027 Horari De Dl a dj de 7 a 15h i dv de 7 a 13h Contracte Tipus De formació en alternança (Reforma laboral 2022) Durada Més de 12 mesos Prorrogable Sí Jornada Jornada 1 Indiferent de dilluns a divendres",
+"text": "Auxiliar administratiu/iva per contracte de formació en alternança (combinació de treball efectiu i formació oficial acreditada).Distribució jornada (1r any): 65% de treball efectiu i 35% de formació online. Tasques: atenció al client, recepció de correus, trucades, entrada de comandes, creació d'albarans, serveis per magatzem, gestió del transport, control i revisió de facturació, control de representants, altes/modificacions de clients al programa de gestió a3. INTERESSATS/ADES: enviar currículum a cf@cardedeu.cat indicant núm. d'oferta 398353 i apuntar-se a l'oferta a aquesta web. Capacitats requerides Imprescindible ESO o equivalent i tenir entre 16 i 30 anys. No tenir cap titulació oficial relacionada amb l'àmbit d'administració i gestió. Persona amb dots comunicatives per atendre els clients, ordenada, metòdica i resolutiva, amb capacitat d'aprenentatge i capaç de treballar en equip. Salari per 65% jornada: 992 E/B/mes per 12 pagues. Requisits Obligatoris Titulació ESO - - ESO Informàtica Programari d'Ofimàtica - Usuari Mitjà Llengua Català - Nivell Experimentat C1 . Castellà - Nivell Experimentat C1 Molt importants Experiència en l'ocupació (mesos) 3 Recomanables Llengua Anglès - Nivell Independent B2 Informació d'interès Data d’incorporació 01/02/2027 Horari De Dl a dj de 7 a 15h i dv de 8 a 14h Contracte Tipus De formació en alternança (Reforma laboral 2022) Durada Més de 12 mesos Prorrogable Sí Jornada Jornada 1 Indiferent de dilluns a divendres",
 "flags": [
 "lang_level",
 "english",
 "exp:3"
 ],
 "why": {
-"lang_level": "nivell experimentat c1 … nivell experimentat c1 molt importants experiencia en l ocupacio mesos 3 recomanables llengua angles … nivell independent b2 informacio d interes data dincorporacio 01 02 2027 horari de dl a dj de 7 a 15h i dv de 7 a 13h contracte tipus de formacio en alternanca "
+"lang_level": "nivell experimentat c1 … nivell experimentat c1 molt importants experiencia en l ocupacio mesos 3 recomanables llengua angles … nivell independent b2 informacio d interes data dincorporacio 01 02 2027 horari de dl a dj de 7 a 15h i dv de 8 a 14h contracte tipus de formacio en alternanca "
 },
 "first_seen": "2026-12-17 11:34"
 },
@@ -25609,7 +25480,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398369",
 "published": "2026-12-17",
-"modified": "2026-12-17",
+"modified": "2026-12-18",
 "company": "",
 "salary": "",
 "text": "Neteja d'oficines, despatxos i locals comercials: paviments, superfícies, mobiliari i vidres interiors. Neteja de lavabos i serveis higiènics, amb reposició de consumibles (paper, sabó, bosses). Buidatge de papereres i gestió de residus segons la recollida selectiva. Ús, cura i reposició de la maquinària, l'utillatge i els productes de neteja assignats a cada servei. Capacitats requerides Responsabilitat, puntualitat i compromís amb el servei. Autonomia i capacitat de treball en equip.Discreció, ordre, pulcritud i atenció al detall. Bona condició física per a tasques que impliquen estar dempeus i fer esforços moderats. Bon tracte amb l'equip i els clients. Jornada de dl a dv 5h/dia amb flexibilitat horària per fer de 19:30 a 00:30, 20h a 1h o de 3h a 8h. Salari: 947E/B/mes. Informació d'interès Data d’incorporació 28/12/2026 Horari De dl a dv jornada parcial 5h/dia Contracte Tipus Indefinit: ordinari Durada Indefinit Jornada Jornada 1 Indiferent de dilluns a divendres Jornada 2 Només jornada parcial",
@@ -25712,6 +25583,29 @@
 },
 {
 "src": "xaloc",
+"id": "398344",
+"title": "Tècnic/a d'activitats dirigides i fitness",
+"town": "El Masnou",
+"town_note": "",
+"url": "https://xaloc.diba.cat/ofertes-de-feina/398344",
+"published": "2026-12-17",
+"modified": "2026-12-18",
+"company": "",
+"salary": "",
+"text": "Tècnic/a d'activitats dirigides i fitness. Planificació i impartició d'activitats dirigides terrestres i aquàtiques. Horari: 15h - torn tarda Dies de treball: de dilluns a divendres Sou brut mensual: 715 euros. Pagues extres: Prorratejada. Capacitats requerides Formació: Grau en Ciències en l'Activitat Física i de l'Esport (CAFE), CFGS en Condicionament Físic (TSAF) Ensenyament i Animació Socioesportiva (TSEAS). Inscripció al ROPEC, certificat negatiu de delictes de naturalesa sexual. Experiència en la planificació i impartició d'activitats dirigides terrestres i aquàtiques (spinning, aquagym, funcional, HIIT, pilates, etc.) INCORPORACIÓ IMMEDIATA Requisits Obligatoris Llengua Castellà - Nivell Independent B2 . Català - Nivell Independent B2 Recomanables Llengua Anglès - Nivell Bàsic A2 Informació d'interès Data d’incorporació 17/12/2026 Salari mensual 715€ Contracte Tipus Temps parcial: indefinit Durada Indefinit",
+"flags": [
+"lang_level",
+"diploma",
+"english"
+],
+"why": {
+"lang_level": "nivell independent b2 … nivell independent b2 recomanables llengua angles",
+"diploma": "grau en ciencies en l activitat fisica i de l esport cafe cfgs en condicionament fisic tsaf ensenyament i animacio socioesportiva tseas"
+},
+"first_seen": "2026-12-18 09:59"
+},
+{
+"src": "xaloc",
 "id": "397446",
 "title": "Operari/ària de magatzem",
 "town": "Granollers",
@@ -25764,7 +25658,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/397590",
 "published": "2026-11-20",
-"modified": "2026-12-17",
+"modified": "2026-12-18",
 "company": "",
 "salary": "",
 "text": "Promocionar i vendre tots els productes de jocs responsables de l'ONCE. Comunicar-se i relacionar-se amb el client per la seva tasca comercial. Assessorar i informar sobre qualsevol producte i servei relacionat amb la institució. Ús d'eines tecnològiques de treball: TPV i telèfon mòbil. Capacitats requerides Imprescindible Certificat discapacitat igual o superior al 33% o IPT. Autonomia per desplaçar-se. Habilitats comunicatives i orientació al client. Capacitat d'aprenentatge amb eines tecnològiques. Contracte inicial 1 any prorrogable. Sou mig: 25000 bruts/ any. 6 places a cobrir: 2 Granollers, 1 Canovelles, 1 Cardedeu, 1 Caldes de Montbui, 1 Parets del Vallès Requisits Obligatoris Llengua Castellà - Nivell Independent B2 Certificat de discapacitats Sí Informació d'interès Data d’incorporació 03/01/2027 Salari mensual 1785€ Atenció al públic Sí Contracte Tipus Persones amb discapacitat en CET Durada Més de 6 i menys de 12 mesos Prorrogable Sí",
@@ -25833,7 +25727,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398238",
 "published": "2026-12-14",
-"modified": "2026-12-16",
+"modified": "2026-12-18",
 "company": "",
 "salary": "",
 "text": "Empresa de serveis d'ajuda a domicili cerca Auxiliar: Suport en les activitats bàsiques de la vida diària d'una persona amb grau de dependència lleu, així com realització de tasques de manteniment i neteja de la llar. Suport i supervisió en higiene personal, vestit i mobilitat. Acompanyament i suport en les activitats quotidianes. Preparació i/o suport en l'organització dels àpats. Realització de tasques de neteja i manteniment ordinari de la llar: escombrar, fregar, treure la pols, netejar banys i cuina. Rentar, estendre, plegar i organitzar la roba. Salari brut mensual: 700-800 eur Capacitats requerides Responsabilitat i compromís.Empatia i sensibilitat envers les persones. Capacitat d'escolta i comunicació. Paciència, respecte i tracte proper. Capacitat d'organització i planificació de tasques. Autonomia i iniciativa.Discreció i confidencialitat. Capacitat d'adaptació. Puntualitat i capacitat de treball individual. Actitud proactiva i capacitat per detectar i comunicar incidències. Requisits Obligatoris Nivell acadèmic Graduat escolar / Batxillerat elemental Experiència en l'ocupació (mesos) 12 Llengua Castellà - Nivell Independent B1 Molt importants Certificat de professionalitat Atenció sociosanitària a persones dependents en institucions socials Informació d'interès Data d’incorporació 28/12/2026 Horari Dilluns a divendres de 08h a 12h Contracte Tipus Indefinit: ordinari Durada Indefinit",
@@ -25914,24 +25808,6 @@
 "why": {
 "diploma": "requisits obligatoris formacio professionalitzadora electromecanic a de manteniment informacio d interes data dincorporacio 23 11 2026 horari de 7 a 15h contrac"
 },
-"first_seen": ""
-},
-{
-"src": "xaloc",
-"id": "396589",
-"title": "Mosso/a de magatzem (amb certificat de discapacitat)",
-"town": "Les Franqueses del Vallès",
-"town_note": "",
-"url": "https://xaloc.diba.cat/ofertes-de-feina/396589",
-"published": "2026-10-21",
-"modified": "2026-12-17",
-"company": "",
-"salary": "",
-"text": "Càrrega i descàrrega de producte. Verificació i recepció d'albarans i comandes. Preparació de comandes (picking). Gestió de sortides i realització de inventaris i recomptes d'estoc. Classificació. Capacitats requerides Imprescindible Certificat de discapacitat igual o superior al 33% o ITP. Contracte: 6 meses prorrogable. Sou: 17.094 euros bruts/ any per 12 pagues Requisits Obligatoris Experiència en l'ocupació (mesos) 6 Certificat de discapacitats Sí Informació d'interès Data d’incorporació 29/10/2026 Salari mensual 1425€ Horari de 7:00 a 15h Contracte Tipus Persones amb discapacitat en CET Durada Més de 3 i menys de 6 mesos Prorrogable Sí",
-"flags": [
-"exp:6"
-],
-"why": {},
 "first_seen": ""
 },
 {
@@ -26022,7 +25898,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398313",
 "published": "2026-12-16",
-"modified": "2026-12-16",
+"modified": "2026-12-18",
 "company": "",
 "salary": "",
 "text": "Assessor/a d'assegurances: Captació i fidelització de clients particulars, empreses i autònoms. Assessorament personalitzat en productes i serveis d'assegurances. Comercialització i contractació de pòlisses. Seguiment de clients i gestió de la cartera comercial. Salari 1500 nets + un variable de 750 euros bruts. INTERESSATS/ADES: enviar currículum a borsatreball@lesfranqueses.cat indicant número d'oferta 398313 i apuntar-se a l'oferta a través d'aquesta web. Capacitats requerides Valorable formació en FP, Cicle superior o Grau. Parlar correctament el català i el castellà. Experiència en les tasques esmentades anteriorment. Permís B. Requisits Obligatoris Nivell acadèmic FP I Permís de conduir B Vehicle propi Sí Llengua Català - Nivell Independent B2 . Castellà - Nivell Independent B2 Informació d'interès Data d’incorporació 18/01/2027 Salari mensual 1500€ Horari Presencial de 9 a 14 h. Resta autogestionada. Atenció al públic Sí Contracte Tipus Indefinit: ordinari Durada Indefinit Jornada Jornada 1 Indiferent de dilluns a divendres",
@@ -26037,6 +25913,28 @@
 "diploma": "requisits obligatoris nivell academic fp i permis de conduir b vehicle propi si llengua catala"
 },
 "first_seen": "2026-12-16 12:26"
+},
+{
+"src": "xaloc",
+"id": "398393",
+"title": "TÈCNIC/A DE MANTENIMENT ELECTROMECÀNIC",
+"town": "Les Franqueses del Vallès",
+"town_note": "",
+"url": "https://xaloc.diba.cat/ofertes-de-feina/398393",
+"published": "2026-12-18",
+"modified": "2026-12-18",
+"company": "",
+"salary": "",
+"text": "Fer manteniment preventiu i correctiu de maquinària, equips i instal·lacions Diagnosticar i reparar avaries, minimitzants temps d'aturada. Vetllar pel compliment de normativa de seguretat, salut i mediambient Gestionar i tramitar permisos de treball elèctrics, en calent i a zones ATEX Col·laborar i supervisar el treball d'empreses externes. Control d'inventari i previsió de recanvis i materials Proposar millores dels processos i de la fiabilitat dels equips. Registrar i documentar les intervencions de manteniment Coordinar tasques de manteniment amb departaments de producció i qualitat Capacitats requerides Experiència en electrònica i mecànica, en les dues branques, d'almenys 3 anys. Formaciö: CFGM de Manteniment Electromecànic, Mecànica o Electricitat Horaris rotatius M-T cada setmana durant 8 setmanes: fix de nit durant 4 set.; rotatiu M-T cada setmana, durant 8 set. Cada 3 mesos, 1 mes complet de nit. Salari: entre 40.000 i 45.000 euros bruts anuals. Requisits Obligatoris Nivell acadèmic Cicle formatiu grau mitjà Informació d'interès Data d’incorporació 04/01/2027 Contracte Tipus Indefinit: ordinari Durada Indefinit",
+"flags": [
+"diploma"
+],
+"why": {
+"diploma": "cfgm de manteniment electromecanic mecanica o electricitat horaris rotatius m t cada setmana durant 8 setmanes … requisits obligatoris nivell academic cicle formatiu grau mitja informacio d interes data dincorporacio 04 01 2027 contracte tipus indefinit"
+},
+"first_seen": "2026-12-18 09:59",
+"repost_of": "xaloc:397256",
+"repost_first_seen": ""
 },
 {
 "src": "xaloc",
@@ -26140,28 +26038,6 @@
 },
 {
 "src": "xaloc",
-"id": "396706",
-"title": "Operari/a de producció especialista",
-"town": "Llinars del Vallès",
-"town_note": "",
-"url": "https://xaloc.diba.cat/ofertes-de-feina/396706",
-"published": "2026-10-26",
-"modified": "2026-12-17",
-"company": "",
-"salary": "",
-"text": "Professional polivalent per l'area de producció. Assemblatge de components amb materials amb alumini, acer o fusta. Interpretació de planols tècnics, mesures i especificacions. Suport puntual en tasques de magatzem i logística. Col·laboració amb l'equip de producció per garantir els estàndard de qualitat Els següents cursos o carnets, si no es tenen, serà necessari adquirir-los en un plaç immediat després de la incorporació: Carnet de carretoner, Curs de PRL 20 hores, Curs de treball en alçada, curs plataforma elevadora, carnet de carretiller Possibilitats d'estabilitat. Capacitats requerides Experiència prèvia en treballs de muntatge ( alumini, acer i fusta) Formació o experiència en magatzem. Actitud positiva, proactivitat, responsabilitat, versatilitat. Requisits Obligatoris Permís de conduir B Recomanables Carnets especials Conductor/a de Carretó Elevador Informació d'interès Data d’incorporació 01/12/2026 Horari De 07:00 a 15:00. Mes d'agost de 08:00 a 14:00 Contracte Tipus Indefinit: ordinari Durada Indefinit",
-"flags": [
-"forklift",
-"car"
-],
-"why": {
-"forklift": "carnet de carretoner curs de prl 20 hores curs de treball en alcada curs plataforma elevadora carnet de carretiller possibilitats d estabilitat … requisits obligatoris permis de conduir b recomanables carnets especials conductor a de carreto elevador informacio d interes data dincorporacio 01 12 2026 hora",
-"car": "requisits obligatoris permis de conduir b recomanables carnets especials conductor a de carreto elevador informacio d interes data dincorporacio 01 12 2026 hora"
-},
-"first_seen": ""
-},
-{
-"src": "xaloc",
 "id": "397469",
 "title": "Tècnic/a en logística",
 "town": "Llinars del Vallès",
@@ -26244,7 +26120,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398309",
 "published": "2026-12-16",
-"modified": "2026-12-17",
+"modified": "2026-12-18",
 "company": "",
 "salary": "",
 "text": "Recepcionista. Atenció telefònica i presencial a clients, proveïdors i visites, gestió de trucades i correspondència, coordinació de sales de reunions. Suport en tasques administratives, organització de visites i assistència als departaments comercial, OAC i logística, garantint l'ordre dels espais comuns i una gestió responsable dels recursos i residus. 2 posssibilitats d'horari: de 08:00 a 13:00 de dilluns a divendres ( 25 hores setmanals): 15.157,09 bruts anuals, o de 08:00 a 13:00 i de 14:00 a 17:30 de dilluns a dijous i divendres de 08:00 a 14:00 (40 hores): 24.251,34 bruts anuals Capacitats requerides Formació administrativa. Català i castellà impresincindible. Domini Office/ ERP. Carnet de de conduir Valorable: Anglès o francès , coneixments de SAGE 200 Experiència laboral en lloc de treball similar. Autonomia, capacitat organitzativa i bon tracte amb el client Vehicle propi per arribar al lloc de treball Requisits Obligatoris Nivell acadèmic Cicle formatiu grau mitjà Permís de conduir B Llengua Castellà . Català Recomanables Llengua Anglès Informació d'interès Data d’incorporació 18/01/2027 Contracte Tipus Indefinit: ordinari Durada Indefinit",
@@ -26301,29 +26177,6 @@
 },
 {
 "src": "xaloc",
-"id": "396876",
-"title": "1510_396876 OPERARI/ÀRIA DE PRODUCCIÓ (SECTOR QUÍMIC)",
-"town": "Lliçà de Vall",
-"town_note": "",
-"url": "https://xaloc.diba.cat/ofertes-de-feina/396876",
-"published": "2026-10-28",
-"modified": "2026-12-17",
-"company": "",
-"salary": "",
-"text": "Operari/ària de Producció Pintures i recobriments. Preparació, pesatge i dosificació de matèries primeres segons fórmula i ordre de fabricació.Càrrega i maneig de reactors, mescladors i dispersors per a la fabricació dels components de les pintures.Presa de mostres i suport al laboratori en els controls de qualitat (viscositat, densitat, color, contingut de NCO.)Envasament i etiquetatge del producte acabat. Capacitats requerides Valorable experiència com a operari/ària de producció, preferiblement en el sector químic, de pintures, resines o recobriments. Molt valorable carnet de carretoner/a. Contracte indefinit en horari intensiu de 7 a 15 h. Salari entre 20.000 i 25.000 euros bruts anuals, segons experiència i coneixements aportats. Requisits Obligatoris Nivell acadèmic ESO Vehicle propi Sí Experiència en l'ocupació (mesos) 24 Informàtica Programari d'Ofimàtica - Llengua Castellà . Català Molt importants Carnets especials Conductor/a de Carretó Elevador Informació d'interès Data d’incorporació 09/11/2026 Horari Dill a div de 7 a 15 h- Contracte Tipus Indefinit: ordinari Durada Indefinit Jornada Jornada 1 Indiferent de dilluns a divendres Jornada 2 Només jornada intensiva Jornada 3 Exclusivament matí",
-"flags": [
-"forklift",
-"car",
-"exp:24"
-],
-"why": {
-"forklift": "molt valorable carnet de carretoner a … catala molt importants carnets especials conductor a de carreto elevador informacio d interes data dincorporacio 09 11 2026 horari dill a div de 7 a 15 h",
-"car": "requisits obligatoris nivell academic eso vehicle propi si experiencia en l ocupacio mesos 24 informatica programari d ofimatica"
-},
-"first_seen": "2026-12-11 16:25"
-},
-{
-"src": "xaloc",
 "id": "397027",
 "title": "397027 SERRALLER/A",
 "town": "Lliçà de Vall",
@@ -26369,7 +26222,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398290",
 "published": "2026-12-15",
-"modified": "2026-12-17",
+"modified": "2026-12-18",
 "company": "",
 "salary": "",
 "text": "Resguard i control d'accés al pavelló i al centre cívic, incloent-hi l'obertura i el tancament de les instal·lacions, la custòdia de claus i la preparació i recollida del material esportiu i d'equipament (cistelles, porteries i tanques). Capacitats requerides Es requereix un nivell alt de català, coneixements d'ofimàtica a nivell d'usuari i bona condició física sense restriccions de mobilitat ni de càrrega de pes. Requisits Obligatoris Certificat de discapacitats Sí Molt importants Experiència en l'ocupació (mesos) 12 Llengua Català - Nivell Independent B2 Importants Informàtica Programari d'Ofimàtica - Usuari Mitjà Recomanables Nivell acadèmic Certificat d'estudis primaris Informació d'interès Data d’incorporació 04/01/2027 Salari mensual 972€ Horari De dimarts a diumenge de 16h a 22h Atenció al públic Sí Esforç físic Sí Contracte Tipus Temps parcial: temporal Durada Durada indeterminada per obra o servei Prorrogable No",
@@ -26390,7 +26243,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398292",
 "published": "2026-12-15",
-"modified": "2026-12-17",
+"modified": "2026-12-18",
 "company": "",
 "salary": "",
 "text": "La teva funció principal serà l'atenció al client, tant presencial com telefònica, per entendre què necessiten compradors, llogaters i propietaris, a més d'acompanyar els interessats a fer visites als immobles. També t'ocuparàs de publicar i fer seguiment dels pisos als portals d'internet i de donar suport administratiu amb la documentació i la introducció de dades al nostre sistema intern. Capacitats requerides Persona amb bona presència, educada, empàtica i amb facilitat de paraula a qui li agradi de veritat el tracte directe amb la gent. Carnet de conduir B, cotxe propi i si pot ser, altres idiomes com l'anglès, el francès o l'italià. Si tens disponibilitat per incorporar-te de manera immediata en horari de dilluns a divendres de 9 h a 13 h i de 16 h a 19 h, i dissabtes de 10 h a 13 h. Requisits Obligatoris Permís de conduir B Vehicle propi Sí Llengua Català - Nivell Independent B2 Molt importants Informàtica Programari d'Ofimàtica - Usuari Mitjà . Global: Competències digitals - Usuari Mitjà Importants Llengua Castellà - Nivell Experimentat C1 . Anglès - Nivell Independent B1 Recomanables Nivell acadèmic Batxillerat Informació d'interès Data d’incorporació 16/12/2026 Horari De dilluns a divendres de 9h a 13h i de 16h a 19h Atenció al públic Sí Contracte Tipus Indefinit (convertits en) Durada Indefinit",
@@ -26545,26 +26398,6 @@
 },
 {
 "src": "xaloc",
-"id": "397992",
-"title": "15 VACANTS APRENENTS/ES D'INSTAL·LACIONS ELÈCTRIQUES I FONTANERIA (FPO DUAL SOC)",
-"town": "Mataró",
-"town_note": "",
-"url": "https://xaloc.diba.cat/ofertes-de-feina/397992",
-"published": "2026-12-02",
-"modified": "2026-12-09",
-"company": "",
-"salary": "",
-"text": "FORMACIÓ + CONTRACTE LABORAL EN ALTERNANÇA. Realitzar operacions auxiliars de muntatge d'instal·lacions elèctriques, domòtiques i de telecomunicacions, així com instal·lació i manteniment de canonades, sanitaris i climatització domèstica. Formació de 643 h: CP d'Instal·lacions elèctriques de baixa tensió i domòtiques en edificis (N1) i Grau B d'Instal·lació i manteniment de sanitaris i climatització (N1). Formació introductòria (122 h): gener-febrer 2027. Pendent atorgament. Si t'interessa: 1) APUNTA'T i 2) ENVIA CV INDICANT NÚM. D'OFERTA 397992 a bt@ajmataro.cat Capacitats requerides MPRESCINDIBLE: Joves de 18 a 29 anys en situació d'atur inscrites a l'OTG com a DONO. Motivació per fer formació i treballar en l'àmbit de les instal·lacions. Contracte de formació (Febrer 27 - Febrer 28) de 8 hs/dia durant 12 mesos: Salari 897 bruts (salari equivalent al 65% de la jornada laboral completa, d'acord amb la normativa aplicable al contracte de formació en alternança). Requisits Molt importants Llengua Castellà - Nivell Independent B1 . Català - Nivell Independent B1 Recomanables Nivell acadèmic ESO Informàtica Programari d'Ofimàtica - Usuari Bàsic Informació d'interès Data d’incorporació 07/01/2027 Salari mensual 897€ Horari De dl a dv 8 hs/dia durant 12 mesos Esforç físic Sí Contracte Tipus De formació en alternança (Reforma laboral 2022) Durada Més de 6 i menys de 12 mesos Jornada Jornada 1 Indiferent de dilluns a divendres",
-"flags": [
-"lang_level"
-],
-"why": {
-"lang_level": "nivell independent b1 … nivell independent b1 recomanables nivell academic eso informatica programari d ofimatica"
-},
-"first_seen": "2026-12-03 16:50"
-},
-{
-"src": "xaloc",
 "id": "398003",
 "title": "INSTAL·LADOR/A DE FUSTERIA (PORTES INTERIORS I TERRES LAMINATS)",
 "town": "Mataró",
@@ -26639,7 +26472,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398055",
 "published": "2026-12-04",
-"modified": "2026-12-14",
+"modified": "2026-12-18",
 "company": "",
 "salary": "",
 "text": "Assessorament a clients, captació de clientsi venda de productes. Activitat presencial i telemàtica. Si t'interessa 1. APUNTA'T A L'OFERTA I 2. ENVIA EL TEU CV A innova.ocupacio@pinedademar .org indicant en el correu el nº d'oferta 398055 Capacitats requerides Català i castellà. Coneixements d'informàtica. Carnet de conduir i vehicle propi. Horari: Matins de 09:00-13:00 a l'oficina de Mataró, la resta de la jornada autogestionada. Contracte mercantil. Requisits Obligatoris Permís de conduir B Vehicle propi Sí Molt importants Informàtica Programari d'Ofimàtica - Usuari Avançat Importants Nivell acadèmic FP I Llengua Català - Nivell Experimentat C1 . Castellà - Nivell Experimentat C1 Informació d'interès Data d’incorporació 04/01/2027 Horari Matins de 09:00-13:00 presencial. Contracte Tipus Mercantil Durada Indefinit",
@@ -26753,7 +26586,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398250",
 "published": "2026-12-14",
-"modified": "2026-12-16",
+"modified": "2026-12-18",
 "company": "",
 "salary": "",
 "text": "Servir begudes, servir menjar, emplatar menjar, atendre la barra, atendre les taules de la sala, rentar plats, netejar l'establiment, reposar begudes, canviar barrils, gestionar caixa, obrir i tancar l'establiment, controlar stock. SI T'INTERESSA: 1) Apunta't a l'oferta i 2) Envia CURRICULUM a bt@ajmataro.cat indicant a l'assumpte el número d'oferta: 398250 Capacitats requerides IMPRESCINDIBLE:1 any mínim d'experiència en hostaleria a sala i/o barra Forta orientació a la clientela i a les relacions interpersonals Capacitat de treballar en equip, seguir instruccions i gestionar correctament la pressió. Major de 18 anys. Nivell B2 de català.Jornada parcial. Horari: div. i diss. de 19:30h a 2.30h. Salari brut: 620 euros per 12 pagues. LLoc de treball: Mataró. Requisits Obligatoris Experiència en l'ocupació (mesos) 12 Llengua Català - Nivell Independent B2 . Castellà - Nivell Independent B2 Molt importants Formació de manipulació d'aliments Sí Informació d'interès Data d’incorporació 07/01/2027 Salari mensual 620€ Horari Div. i diss. de 19:30h a 2.30h. Contracte Tipus Indefinit: ordinari Durada Indefinit Jornada Jornada 1 Només cap de setmana / festius Jornada 2 Només jornada parcial",
@@ -26801,7 +26634,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398310",
 "published": "2026-12-16",
-"modified": "2026-12-16",
+"modified": "2026-12-18",
 "company": "",
 "salary": "",
 "text": "Conduir furgoneta o camió petit fent ruta junt amb el/la peó de recollides, per a la recollida de voluminosos (mobles, etc.) porta a porta de Mataró. Carregar i descarregar, muntar i desmuntar. IMPRESCINDIBLE: Ser susceptible de tenir Informe de situació d'exclusió social (emès pels Serveis Socials), inscripció al SOC com aturat/da (DONO) i Vida Laboral. Tenir situació de vulnerabilitat social o cobrar RGC o >45 anys aturat llarga durada... SI T'INTERESSA: 1) Apunta't a l'oferta i 2) Envia CURRICULUM a bt@ajmataro.cat indicant a l'assumpte el número d'oferta: 398310 Capacitats requerides IMPRESCINDIBLE. CARNET B. Experiència conduint furgoneta o camió petit 3.500 kg. Cal fer ESFORÇ FÍSIC.No al·lèrgia a àcars ni a la humitat. No problemes d'esquena. Valorable experiència amb mobles.Sou 1558 eur bruts+ plus transport 2,96 eur/dia.TORNS ROTATIUS Matins: dl-dm 7-14; dc-dv 7:30-14;ds 7-13:30h.Tardes: Dl-dj 13:30-20:30 i dv-ds 13:30-19:30h. Contracte 6 ms renovable 3 anys. Requisits Obligatoris Permís de conduir B Llengua Castellà - Nivell Independent B1 Recomanables Nivell acadèmic Graduat escolar / Batxillerat elemental Experiència en l'ocupació (mesos) 1 Informació d'interès Data d’incorporació 15/01/2027 Salari mensual 1558€ Horari Torn rotatiu setmanal matí/tarda Esforç físic Sí Contracte Tipus Per a la millora de l'ocupabilitat i la inserció laboral (Temporal - Reforma laboral 2022) Durada Més de 6 i menys de 12 mesos Prorrogable Sí Jornada Jornada 1 Indiferent Jornada 2 Només jornada intensiva",
@@ -26824,10 +26657,10 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398325",
 "published": "2026-12-16",
-"modified": "2026-12-16",
+"modified": "2026-12-18",
 "company": "",
 "salary": "",
-"text": "Ajudar en el taller en la fabricació de juntes de compensació tèxtils, es fan a mida amb diferents teixits tècnics. Fer servir cúter, tisores i silicona. Mesurar. Fer paquets per enviar per transport i càrrega i descàrrega quan es necessiti, del material fabricat i la recepció de teixits, tall de materials, entregues i recollides de materials. SI T'INTERESSA: 1) Apunta't a l'oferta i 2) Envia CURRICULUM a bt@ajmataro.cat indicant a l'assumpte el número d'oferta: 398325 Capacitats requerides IMPRESCINDIBLE: Carnet de conduir i castalà i castellà. VALORABLE: CFGM de soldadura i caldereria o similar. Experiència en el sector de confecció tèxtil i/o aïllaments tèrmics. Sou/brut/mensual: 1449,60 euros per 14 pagues. Requisits Obligatoris Permís de conduir B Informàtica Programari d'Ofimàtica - Usuari Bàsic Llengua Castellà - Nivell Independent B2 . Català - Nivell Independent B2 Molt importants Nivell acadèmic ESO Informació d'interès Data d’incorporació 15/01/2027 Salari mensual 1450€ Horari Dilluns a divendres: 7 a 15h Contracte Tipus Eventuals per circumstàncies de la producció Durada Entre 1 i 3 mesos Prorrogable Sí Jornada Jornada 1 Indiferent de dilluns a divendres Jornada 2 Només jornada intensiva",
+"text": "Ajudar en el taller en la fabricació de juntes de compensació tèxtils, es fan a mida amb diferents teixits tècnics. Fer servir cúter, tisores i silicona. Mesurar. Fer paquets per enviar per transport i càrrega i descàrrega quan es necessiti, del material fabricat i la recepció de teixits, tall de materials, entregues i recollides de materials. SI T'INTERESSA: 1) Apunta't a l'oferta i 2) Envia CURRICULUM a bt@ajmataro.cat indicant a l'assumpte el número d'oferta: 398325 Capacitats requerides IMPRESCINDIBLE: Carnet de conduir i castalà i castellà. VALORABLE: CFGM de soldadura i caldereria o similar. Experiència en el sector de confecció tèxtil i/o aïllaments tèrmics. Sou/brut/mensual: 1449,60 euros per 14 pagues. Requisits Obligatoris Permís de conduir B Informàtica Programari d'Ofimàtica - Usuari Bàsic Llengua Castellà - Nivell Independent B1 . Català - Nivell Bàsic A2 Molt importants Nivell acadèmic ESO Informació d'interès Data d’incorporació 15/01/2027 Salari mensual 1450€ Horari Dilluns a divendres: 7 a 15h Contracte Tipus Eventuals per circumstàncies de la producció Durada Entre 1 i 3 mesos Prorrogable Sí Jornada Jornada 1 Indiferent de dilluns a divendres Jornada 2 Només jornada intensiva",
 "flags": [
 "car",
 "lang_level",
@@ -26835,7 +26668,7 @@
 ],
 "why": {
 "car": "carnet de conduir i castala i castella … requisits obligatoris permis de conduir b informatica programari d ofimatica",
-"lang_level": "nivell independent b2 … nivell independent b2 molt importants nivell academic eso informacio d interes data dincorporacio 15 01 2027 salari mensual 1450 horari dilluns a divendres",
+"lang_level": "nivell independent b1",
 "diploma": "cfgm de soldadura i caldereria o similar"
 },
 "first_seen": "2026-12-16 14:48"
@@ -27188,7 +27021,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/397460",
 "published": "2026-11-16",
-"modified": "2026-12-17",
+"modified": "2026-12-18",
 "company": "",
 "salary": "",
 "text": "Preparació de comandes, envasar, etiquetar, rebre i descarregar mercaderies, organitzar i ubicar en magatzem, manipular maquinària de magatzem, carretor elevador, transpalets, etc. Mantenir ordre, neteja i seguretat en el magatzem. Capacitats requerides Ganes de treballar, compromís i actitud proactiva. Motivació per aprendre i capacitat d'organització i adaptabilitat. Requisits Obligatoris Vehicle propi Sí Informàtica Programari d'Ofimàtica - Usuari Bàsic Carnets especials Conductor/a de Carretó Elevador i Conductor/a de transpaleta manual/elèctrica Informació d'interès Data d’incorporació 23/11/2026 Horari de 8 a 17 h Contracte Tipus Indefinit: ordinari Durada Indefinit",
@@ -27312,7 +27145,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398257",
 "published": "2026-12-14",
-"modified": "2026-12-17",
+"modified": "2026-12-18",
 "company": "",
 "salary": "",
 "text": "Arxiu i control de la documentació, introducció de dades, atenció de correus i trucades, seguiment de les comandes i resolució d'incidències. El·laboració, revisió i control de les factures i de la documentació administrativa. Coordinació de recollides i lliuraments, contractació i seguiment dels serveis de transport, gestió d'incidències i control d'albarans i documentació de les expedicions. Capacitats requerides Experiència prèvia en administració, facturació i coordinació de transports. Nivell alt d'anglès i coneixements d'informàtica. Si t'interessa 1. APUNTA'T A L'OFERTA i 2. ENVIA EL TEU CV A innova.ocupacio@pinedademar. org indicant OFERTA nº 398257 Requisits Obligatoris Experiència en l'ocupació (mesos) 12 Molt importants Nivell acadèmic Cicle formatiu grau mitjà Llengua Anglès - Nivell Experimentat C1 Informació d'interès Data d’incorporació 15/01/2027 Horari Dll-dv de 09:00-14 i 16:00-19 Contracte Tipus Fix discontinu Durada Més de 6 i menys de 12 mesos Prorrogable Sí",
@@ -27407,7 +27240,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/397747",
 "published": "2026-11-25",
-"modified": "2026-12-17",
+"modified": "2026-12-18",
 "company": "",
 "salary": "",
 "text": "Busquem incorporar un/a ajudant/a de cuina per al nostre equip a Premià de Mar. Les seves funcions seran donar suport en la preparació i elaboració de plats, manipulació d'aliments, neteja i organització de la cuina, recepció i emmagatzematge de mercaderies i suport general a l'equip. Es requereix una experiència mínima de 12 mesos en un lloc similar, responsabilitat i capacitat de treball en equip. S'ofereix jornada parcial de 24 hores setmanals, en horari de 18.00 h a 24.00 h. Inscripcions: oferta 397747 . Enviar el CV actualitzat a ocupacio@premiademar.cat. Capacitats requerides Es requereix experiència mínima de 12 mesos com a ajudant/a de cuina, coneixements de manipulació d'aliments i higiene alimentària. Es valoren capacitats d'organització, responsabilitat, agilitat, iniciativa, treball en equip, adaptabilitat i capacitat per treballar sota pressió en moments de més activitat. Es busca una persona dinàmica, puntual i amb ganes d'aprendre. Requisits Obligatoris Experiència en l'ocupació (mesos) 12 Informació d'interès Data d’incorporació 01/12/2026 Salari mensual 600€ Horari 18.00 h a 24.00 h Contracte Tipus Indefinit: ordinari Durada Indefinit",
@@ -27419,24 +27252,6 @@
 "kitchen_meat_alcohol": "ajudant a de cuina 24 hores setmanals … busquem incorporar un a ajudant a de cuina per al nostre equip a premia de mar … les seves funcions seran donar suport en la preparacio i elaboracio de plats manipulacio d aliments neteja i organitzacio de la cuina recepcio i emmagatzematge "
 },
 "first_seen": "2026-11-25 13:25"
-},
-{
-"src": "xaloc",
-"id": "397515",
-"title": "GEROCULTORS/ORES PER RESIDÈNCIA DE SABADELL JORNADA PARCIAL",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://xaloc.diba.cat/ofertes-de-feina/397515",
-"published": "2026-11-18",
-"modified": "2026-12-16",
-"company": "",
-"salary": "",
-"text": "Assistir i tenir cura de les persones usuàries en activitats de la vida diària que no poden realitzar per si mateixes i efectuar les acciones necessàries per a la seva atenció personal i del seu entorn: donar suport a l'equip interdisciplinar, col·laborar en la planificació, organització i execució d'activitats preventives, ocupacionals i d'oci, mantenir la higiene personal dels residents, etc. Jornada parcial: Caps de setmana a convenir amb candidat/a. Vacants de torn matí o tarda en cap de setmana i vacants de 12h de treball div, dissabte i dg. Retribució mensual 1221 E x 12p a jornada compl Capacitats requerides CP Atenció a persones dependents en institucions socials o grau mig TCAE Horaris: - De 7 a 19h o de 7:30 a 19:30h divendres, dissabtes i diumenges (amb aquesta jornada es fa gairebé una jornada completa treballant 3 dies per setmana) - De 7 a 19h o de 7:30 a 19:30h dissabtes i diumenges - De 7 a 14h dissabtes i diumenges - De 14 a 21h dissabtes i diumenges Requisits Obligatoris Certificat de professionalitat Atenció sociosanitària a persones dependents en institucions socials Recomanables Experiència en l'ocupació (mesos) 3 Informació d'interès Data d’incorporació 30/11/2026 Contracte Tipus Indefinit: ordinari Durada Indefinit",
-"flags": [
-"exp:3"
-],
-"why": {},
-"first_seen": ""
 },
 {
 "src": "xaloc",
@@ -27492,7 +27307,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398020",
 "published": "2026-12-03",
-"modified": "2026-12-16",
+"modified": "2026-12-18",
 "company": "",
 "salary": "",
 "text": "Personal per incorporar-se a equip de recollida de residus i neteja viària a Sabadell. - Recollida de residus urbans. - Neteja de carrers i espais públics. - Conducció del camió de recollida d'escombreries. Contracte temporal amb possibilitat de continuïtat. Dues opcions de jornada: de dilluns a divendres o de dijous a dilluns. Torn fix de matins (6 a 13 hores) o de tardes (14 a 21 hores). Salari: entre 26000 i 27000 euros anuals bruts. Capacitats requerides Imprescindible Carnet de conduir C i CAP en vigor Experiència mínima d'un any en un lloc similar. Disponibilitat per treballar en algun dels horaris i jornades indicats. Ganes de treballar, responsabilitat i bona actitut. Residència a Sabadell o voltants. Requisits Obligatoris Permís de conduir C Experiència en l'ocupació (mesos) 12 Carnets especials CAP de transport de mercaderies Informació d'interès Data d’incorporació 14/12/2026 Contracte Tipus Eventuals per circumstàncies de la producció Durada Entre 1 i 3 mesos",
@@ -27513,7 +27328,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398049",
 "published": "2026-12-04",
-"modified": "2026-12-16",
+"modified": "2026-12-18",
 "company": "",
 "salary": "",
 "text": "Manteniment i neteja de la zona de rentat. Classificació i neteja de vaixella, coberteria, parament, safates i altres utensilis. Reposició de parament i coberteria Recollida de safates, neteja i desinfecció de taules i retirada de residus del restaurant de la botiga. Contracte per substitució per baixa mèdica. Capacitats requerides Capacitat de treballar de manera independent i com a part d'un equip. - Coneixements de productes de neteja i maquinària. - Experiència prèvia en treballs de neteja. - Certificat de Discapacitat igual o superior al 33 Requisits Obligatoris Certificat de discapacitats Sí Informació d'interès Data d’incorporació 10/12/2026 Contracte Tipus Persones amb discapacitat en CET Durada Durada indeterminada per obra o servei",
@@ -27642,7 +27457,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398228",
 "published": "2026-12-14",
-"modified": "2026-12-17",
+"modified": "2026-12-18",
 "company": "",
 "salary": "",
 "text": "Es precisa incorporar personal per un domicili de Sant Andreu de Llavaneres. La persona seleccionada haurà de tenir cura de la llar (neteja del pati i interiors, vidres i finestres) així com preparar àpats. També haurà de tenir cura d'una persona depenent, donant suport per tal de poder fer movilitzacions, higienes etc. S'ofereix contracte indefinit amb periòde de prova. La jornada serà de dilluns a dissabte de 8.30 a 13.30h. Si t'interessa APUNTA'T i fes-nos arribar el teu cv actualitzat a feina@ajllavaneres.cat Capacitats requerides Es demana tenir experiència prèvia amb neteja i cura de persones. Es demanaran referències. Requisits Obligatoris Nivell acadèmic ESO Experiència en l'ocupació (mesos) 1 Llengua Castellà - Nivell Independent B2 . Català - Nivell Independent B2 Recomanables Vehicle propi Sí Informació d'interès Data d’incorporació 15/01/2027 Contracte Tipus Indefinit: ordinari Durada Indefinit",
@@ -27678,6 +27493,27 @@
 "lang_level": "nivell experimentat c1 … nivell experimentat c1 informacio d interes data dincorporacio 11 01 2027 contracte tipus mercantil durada indefinit"
 },
 "first_seen": "2026-12-15 11:40"
+},
+{
+"src": "xaloc",
+"id": "398379",
+"title": "PERSONAL ADMINISTRATIU COMERCIAL PER IMMOBILIÀRIA",
+"town": "Sant Andreu de Llavaneres",
+"town_note": "",
+"url": "https://xaloc.diba.cat/ofertes-de-feina/398379",
+"published": "2026-12-18",
+"modified": "2026-12-18",
+"company": "",
+"salary": "",
+"text": "Es precisa incorporar personal administratiu comercial per una immobiliària. Tasques de captació d'immobles i oportunitats de negoci, comercialització i venda d'immobles, gestió i assessorament a clients, realització de visites i seguiment de les operacions. S'ofereix contracte laboral a mitja jornada de dimarts a dissabte. Els dimarts i dimecres de 9 a 14h, dijous i divendres de 16 a 19.30 i dissabte de 11 a 14h. El salari brut anual són 11000 euros. Capacitats requerides Agilitat amb les xarxes socials, google drive i gmail. A partir del març es valora incorporació a jornada completa Requisits Obligatoris Nivell acadèmic ESO Llengua Català - Nivell Experimentat C1 . Castellà - Nivell Experimentat C1 Recomanables Llengua Anglès - Nivell Independent B1 Informació d'interès Data d’incorporació 04/01/2027 Contracte Tipus Indefinit: ordinari Durada Indefinit",
+"flags": [
+"lang_level",
+"english"
+],
+"why": {
+"lang_level": "nivell experimentat c1 … nivell experimentat c1 recomanables llengua angles … nivell independent b1 informacio d interes data dincorporacio 04 01 2027 contracte tipus indefinit"
+},
+"first_seen": "2026-12-18 09:59"
 },
 {
 "src": "xaloc",
@@ -27727,12 +27563,12 @@
 {
 "src": "xaloc",
 "id": "397565",
-"title": "Camioner/a",
+"title": "Conductor/a de camió",
 "town": "Sant Celoni",
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/397565",
 "published": "2026-11-19",
-"modified": "2026-12-15",
+"modified": "2026-12-18",
 "company": "",
 "salary": "",
 "text": "Conducció de vehicles de transport de mercaderies per carretera. Repartiments i recollida de mercaderies segons la ruta assignada. Càrrega, descàrrega i verificació de la mercaderia quan sigui necessari. Revisió diària de l'estat del vehicle abans i després del servei. Compliment de la normativa de trànsti, temps de conducció i descans. Comunicació d'incidències al deperartament de trànsit. Cura i manteniment bàsic del vehicle i de la documentació de transport. Capacitats requerides Indispensable carnet conduir C + Certificat d'Aptituds Professional (CAP) + Tarjeta de tacògraf digital en vigor. Coneixement bàsic en documentació de transports i ús d'aplicacions mòbils. Experiència en transport de mercadereis per carretera i repartiment. Es valorarà coneixement de les zones de Catalunya. 29.000 euros bruts Residència propera a St. Celoni o disponibilitat per desplaçar-se Requisits Obligatoris Permís de conduir C Recomanables Nivell acadèmic ESO Informació d'interès Data d’incorporació 01/12/2026 Horari 12h a 20h Contracte Tipus Indefinit: ordinari Durada Indefinit",
@@ -27743,29 +27579,6 @@
 "car": "celoni o disponibilitat per desplacar se requisits obligatoris permis de conduir c recomanables nivell academic eso informacio d interes data dincorporacio 01 1"
 },
 "first_seen": ""
-},
-{
-"src": "xaloc",
-"id": "398274",
-"title": "Tècnic/a orientador/a juvenil",
-"town": "Sant Celoni",
-"town_note": "",
-"url": "https://xaloc.diba.cat/ofertes-de-feina/398274",
-"published": "2026-12-15",
-"modified": "2026-12-17",
-"company": "",
-"salary": "",
-"text": "Assessorament i orientació especialitzada directe a les persones joves de 16 a 29 anys: acollides, itineraris individualitzats, tutories de seguiment, accions grupals, coneixement de l'entorn productiu, etc. Contractació subvencionada pel SOC. Durada de 14 mesos a jornada completa. 35 hores setmanals. Salari de 34.500 euros bruts anuals. Capacitats requerides Titulació universitària oficial de grau o equivalent, preferentment en pedagogia, psicopedagogia, psicologia, educació social o treball social. Acreditar formació complementària relacionada amb els àmbits d'ocupació, d'ensenyament o de joventut. Acreditar experiència laboral mínima d'un any en intervenció directa amb joves. Certificació negativa del Registre central de delinqüents sexuals. Requisits Obligatoris Nivell acadèmic Llicenciatura / Enginyeria / Grau Experiència en l'ocupació (mesos) 12 Llengua Català - Nivell Experimentat C1 - Certificat Experimentat C1 Molt importants Titulació Grau - Ciències socials i jurídiques - Educació Social Informàtica Programari d'Ofimàtica - Usuari Mitjà Recomanables Llengua Castellà - Nivell Experimentat C1 Informació d'interès Data d’incorporació 31/12/2026 Horari De dilluns a divendres 35 hores setmanals. Contracte Tipus Obra o servei Durada Més de 12 mesos",
-"flags": [
-"lang_level",
-"diploma",
-"exp:12"
-],
-"why": {
-"lang_level": "nivell experimentat c1 … certificat experimentat c1 molt importants titulacio grau … nivell experimentat c1 informacio d interes data dincorporacio 31 12 2026 horari de dilluns a divendres 35 hores setmanals",
-"diploma": "capacitats requerides titulacio universitaria oficial de grau o equivalent preferentment en pedagogia psicopedagogia psicologia educacio social o treball social … requisits obligatoris nivell academic llicenciatura enginyeria grau experiencia en l ocupacio mesos 12 llengua catala"
-},
-"first_seen": "2026-12-15 11:40"
 },
 {
 "src": "xaloc",
@@ -27940,7 +27753,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398059",
 "published": "2026-12-04",
-"modified": "2026-12-17",
+"modified": "2026-12-18",
 "company": "",
 "salary": "",
 "text": "Empresa d'instal·lacions elèctriques requereix incorporar 2 operaris electricistes. S'ofereix incorporació immediata, jornada completa i contracte indefinit. Imprescindible formació i/o experiència. Capacitats requerides Persona responsable i amb capacitat de treball en equip. Requisits Recomanables Nivell acadèmic Cicle formatiu grau mitjà Titulació Cicle formatiu grau mitjà - Electricitat i Electrònica - Instal·lacions Elèctriques i Automàtiques Informació d'interès Data d’incorporació 14/12/2026 Contracte Tipus Indefinit: ordinari Durada Indefinit",
