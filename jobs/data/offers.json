@@ -1,47 +1,47 @@
 {
-"built": "2026-12-18 11:07 UTC",
+"built": "2026-12-18 19:14 UTC",
 "sources": {
 "xaloc": {
 "ok": true,
 "count": 156,
-"secs": 320,
-"at": "2026-12-18 11:13"
+"secs": 307,
+"at": "2026-12-18 19:19"
 },
 "feinaactiva": {
 "ok": true,
-"count": 650,
+"count": 649,
 "secs": 6,
-"at": "2026-12-18 11:13"
+"at": "2026-12-18 19:19"
 },
 "eurofirms": {
 "ok": true,
-"count": 65,
-"secs": 1,
-"at": "2026-12-18 11:13"
+"count": 66,
+"secs": 2,
+"at": "2026-12-18 19:19"
 },
 "randstad": {
 "ok": true,
-"count": 152,
-"secs": 193,
-"at": "2026-12-18 11:16"
+"count": 157,
+"secs": 196,
+"at": "2026-12-18 19:22"
 },
 "iman": {
 "ok": true,
-"count": 285,
-"secs": 57,
-"at": "2026-12-18 11:17"
+"count": 283,
+"secs": 45,
+"at": "2026-12-18 19:23"
 },
 "ras": {
 "ok": true,
 "count": 71,
-"secs": 2,
-"at": "2026-12-18 11:17"
+"secs": 5,
+"at": "2026-12-18 19:23"
 },
 "meditempus": {
 "ok": true,
 "count": 36,
 "secs": 1,
-"at": "2026-12-18 11:17"
+"at": "2026-12-18 19:23"
 }
 },
 "offers": [
@@ -534,6 +534,22 @@
 },
 {
 "src": "eurofirms",
+"id": "036-023919",
+"title": "Preparador/a de Pedidos",
+"town": "Lliçà d'Amunt",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/llica-d-amunt/preparador-a-de-pedidos-036-023919",
+"published": "2026-12-18",
+"modified": "",
+"company": "",
+"salary": "10.5 EUR/HOUR",
+"text": "¿Buscas una oportunidad en un entorno dinámico dentro del sector textil?\n Seleccionamos personal como Preparador/a de Pedidos Textil para un importante centro logístico ubicado en Lliçà d'Amunt. Las tareas a realizar serán las siguientes:\n Preparación de pedidos con PDA.\n Clasificación de prendas de ropa.\n Doblado y perchado de ropa.\n Etiquetado y verificación de artículos.\n Ubicación y organización de mercancía.\n Mantenimiento del orden en la zona de trabajo.\n Entre otras tareas propias del puesto de trabajo.",
+"flags": [],
+"why": {},
+"first_seen": "2026-12-18 19:14"
+},
+{
+"src": "eurofirms",
 "id": "097-004877",
 "title": "Mozo/a de Almacén",
 "town": "Lliçà d'Amunt",
@@ -567,6 +583,22 @@
 "car": "necesario vehiculo propio"
 },
 "first_seen": "2026-11-21"
+},
+{
+"src": "eurofirms",
+"id": "501-000032",
+"title": "Manipulador/a",
+"town": "Lliçà d'Amunt",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/llica-d-amunt/manipulador-a-501-000032",
+"published": "2026-11-16",
+"modified": "",
+"company": "",
+"salary": "A convenir EUR/YEAR",
+"text": "Empresa del sector textil busca un/a Manipulador/a para trabajar en una empresa textil de Lliçà d'Amunt y realizar las siguientes tareas:\n Manipulación de prendas textiles.\n Picking con PDA.\n Alarmar y desalarmar.\n Envasar, etiquetar, embolsar y perchar.\n Preparación de cajas.\n Control de calidad.\n Preparación de pedidos.\n Entre otras tareas propias del puesto de trabajo.",
+"flags": [],
+"why": {},
+"first_seen": ""
 },
 {
 "src": "eurofirms",
@@ -714,26 +746,6 @@
 "text": "🧵 ¡Buscamos Operario/a de Rame (Stenter) para el sector textil! para empresa situada en Barcelona.\n ¿Tienes experiencia en tintorería o acabados textiles? ¿Has trabajado con máquinas Rame (Stenter) y buscas una oportunidad estable donde seguir creciendo? ¡Queremos conocerte!\n ¿Qué harás en tu día a día?\n Alimentar el tejido a la máquina Rame.\n Ajustar los parámetros de producción:\n Temperatura\n Velocidad\n Ancho del tejido\n Tensión\n .\n Supervisar el proceso de secado y termofijado.\n Detectar posibles defectos durante la producción.\n Realizar controles de calidad del tejido acabado.\n Cumplimentar órdenes de fabricación.\n Mantener la máquina y el área de trabajo limpias y ordenadas.\n Entre otras tareas propias del puesto de trabajo.",
 "flags": [],
 "why": {},
-"first_seen": "2026-11-24 15:42"
-},
-{
-"src": "eurofirms",
-"id": "062-017309",
-"title": "Cocinero/a",
-"town": "Mataró",
-"town_note": "",
-"url": "https://jobs.eurofirms.com/es/es/mataro/cocinero-a-062-017309",
-"published": "2026-11-24",
-"modified": "",
-"company": "",
-"salary": "12.09 EUR/HOUR",
-"text": "🍽️👨‍🍳 ¡Desde Eurofirms buscamos un/a Cocinero/a para dar soporte en una escuela de Mataró! 🏫✨\n 🔹 ¿Cuáles serán tus funciones? 🍴🥗\n ✅ Elaboración y preparación de los menús diarios del comedor escolar.\n ✅ Preparación, cocinado y presentación de los platos siguiendo las directrices establecidas.\n ✅ Control de temperaturas, conservación y almacenamiento de los alimentos.\n ✅ Organización y planificación de las tareas de cocina.\n ✅ Gestión y control básico del stock de productos y materias primas.\n ✅ Recepción y colocación de mercancías.\n ✅ Limpieza y mantenimiento de utensilios, maquinaria y zonas de trabajo. 🧼✨\n ✅ Cumplimiento de las normas de higiene, seguridad alimentaria y APPCC. 👨‍🍳\n ✅ Entre otras tareas propias del puesto de trabajo.",
-"flags": [
-"kitchen_meat_alcohol"
-],
-"why": {
-"kitchen_meat_alcohol": "cocinero a … desde eurofirms buscamos un a cocinero a para dar soporte en una escuela de mataro … preparacion cocinado y presentacion de los platos siguiendo las directrices establecidas"
-},
 "first_seen": "2026-11-24 15:42"
 },
 {
@@ -1755,6 +1767,24 @@
 "flags": [],
 "why": {},
 "first_seen": "2026-12-16 12:26"
+},
+{
+"src": "feinaactiva",
+"id": "09202635215",
+"title": "2 LLOCS DE TREBALL DE SOLDADOR/A - BADALONA",
+"town": "Badalona",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/09202635215",
+"published": "2026-12-18",
+"modified": "",
+"company": "Oficina de Treball del SOC",
+"salary": "2200- €/mes",
+"text": "Realitzar treballs de soldadura TIG i MIG , tallar i preparar peces de ferro, executar treballs de serralleria metàl·lica\nExperiència: Experiència 6 mesos. Es requereix experiència demostrable en treballs de soldadura, amb coneixements pràctics de soldadura TIG i MIG.\nRequisits: \nEstudis: \nContracte laboral temporal (6 mesos)\nJornada completa",
+"flags": [
+"exp:6"
+],
+"why": {},
+"first_seen": "2026-12-18 19:14"
 },
 {
 "src": "feinaactiva",
@@ -4408,24 +4438,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "09202632754",
-"title": "OFICIAL/A DE PRIMERA EN FEINES DE PALETA",
-"town": "Granollers",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/09202632754",
-"published": "2026-11-23",
-"modified": "",
-"company": "Oficina de Treball del SOC",
-"salary": "2285- €/mes",
-"text": "Execució de treballs de reforma integral, rehabilitació i manteniment d'habitatges, locals comercials i edificis.\nTreballs de paleta, construcció de parets, enguixats, reparacions i acabats.\nCol·locació de paviments, revestiment de ceràmics, rajoles, sòcols i treballs d'anivellament de superfície.\nReformes de cuines, banys, terres i altres espais.\nExperiència: Experiència 2 mesos. Experiència demostrable com a oficial/a de primera en reformes i feines de paleta.\nRequisits: Disponibilitat per viatjar, Permisos de conduir: b\nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"exp:2"
-],
-"why": {},
-"first_seen": "2026-11-23 15:50"
-},
-{
-"src": "feinaactiva",
 "id": "09202633076",
 "title": "RESPONSABLE DE MAGATZEM",
 "town": "Granollers",
@@ -5267,22 +5279,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "FA92329145",
-"title": "TÈCNIC/A SERVEI SAE DE SUPORT EDUCATIU A ESTUDIS POST-OBLIGATORIS",
-"town": "Granollers",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329145",
-"published": "2026-11-18",
-"modified": "",
-"company": "COOPERATIVA DOBLE VIA SCCL",
-"salary": "300-600 €/mes",
-"text": "- Donar suport acadèmic a joves de +16 anys que cursen post obligatòria (batxillerat i cicles).\n- Busquem professores/ors per a classes de repàs d’2 hores a joves de +16 anys de post obligatori (Batxillerat i Cicles) en el marc del Servei d’Acompanyament a l’Estudiant (SAE).\nNecessitem professors de les següents matèries: - Ciències: matemàtiques, física, química, biologia, etc.\nExperiència: Competències / coneixements: Tenir recursos pedagògics per donar suport als joves en les matèries descrites.\nRequisits: \nEstudis: \nContracte laboral temporal (6 mesos)\nJornada parcial (4 hores - jornada setmanal)",
-"flags": [],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
 "id": "FA92329170",
 "title": "JEFE/A DE SALA – MASÍA RESTAURANTE EN GRANOLLERS",
 "town": "Granollers",
@@ -5407,27 +5403,6 @@
 ],
 "why": {},
 "first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92329413",
-"title": "SERVEI SAE DE SUPORT EDUCATIU A ESTUDIS POST-OBLIGATORIS: LLETRES",
-"town": "Granollers",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329413",
-"published": "2026-11-23",
-"modified": "",
-"company": "COOPERATIVA DOBLE VIA SCCL",
-"salary": "250-300 €/mes",
-"text": "- Donar suport acadèmic a joves de +16 anys que cursen post obligatòria (batxillerat i cicles).\n- Busquem professores/ors per a classes de repàs d’2 hores a joves de +16 anys de post obligatori (Batxillerat i Cicles) en el marc del Servei d’Acompanyament a l’Estudiant (SAE).\nNecessitem professors de les següents matèries: Sociolingüístiques: català, anglès, castellà, història, filosofia,...\nExperiència: Competències / coneixements: Tenir recursos pedagògics per donar suport als joves en les matèries descrites.\nRequisits: català (parlat Mitjà, escrit Mitjà), espanyol (parlat Mitjà, escrit Mitjà)\nEstudis: \nContracte laboral temporal (6 mesos)\nJornada parcial (2 hores - jornada setmanal)",
-"flags": [
-"lang_level",
-"english"
-],
-"why": {
-"lang_level": "catala parlat mitja escrit mitja espanyol parlat mitja escrit mitja"
-},
-"first_seen": "2026-11-23 13:34"
 },
 {
 "src": "feinaactiva",
@@ -8598,24 +8573,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "09202633202",
-"title": "ANALISTA DE LABORATORI, AMB CERTIFICAT DE DISCAPACITAT - 33202",
-"town": "Mollet del Vallès",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/09202633202",
-"published": "2026-11-26",
-"modified": "",
-"company": "Oficina de Treball del SOC",
-"salary": "2142-2142 €/mes",
-"text": "Les funcions inclouen l’anàlisi de matèries primeres, productes acabats i mostres en estudi d’estabilitat, la monitorització ambiental de la planta de producció (aire, aigua, superfícies i personal), el mostreig i anàlisi microbiològica de validacions de neteja, el control de fertilitat de medis de cultiu, les estandarditzacions microbianes i la identificació de microorganismes mitjançant VITEK, així com la identificació microscòpica de fongs.\nExperiència: \nRequisits: anglès (parlat Mitjà, escrit Mitjà)\nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"english"
-],
-"why": {},
-"first_seen": "2026-11-26 13:04"
-},
-{
-"src": "feinaactiva",
 "id": "09202633230",
 "title": "ANALISTA DE SISTEMES, AMB CERTIFICAT DE DISCAPACITAT - 33230",
 "town": "Mollet del Vallès",
@@ -8703,6 +8660,24 @@
 ],
 "why": {},
 "first_seen": "2026-12-17 10:27"
+},
+{
+"src": "feinaactiva",
+"id": "09202635193",
+"title": "DOCENT PER A CP ELABORACIÓ DE PRODUCTES FARMACÈUTICS I AFINS - 09/2026/35193",
+"town": "Mollet del Vallès",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/09202635193",
+"published": "2026-12-18",
+"modified": "",
+"company": "Oficina de Treball del SOC",
+"salary": "1120- €/mes",
+"text": "Impartir formació teòrica i pràctica sobre els processos d'elaboració de productes farmacèutics. Explicar les tècniques de fabricació, preparació i condicionament de productes farmacèutics. Formar l'alumnat en les normes de correcta fabricació, higiene i seguretat. Supervisar les pràctiques i l'ús correcte dels equips i materials. Preparar el material didàctic i les activitats formatives. Avaluar els coneixements i les competències adquirides per l'alumnat.\nExperiència: Experiència 12 mesos. Experiència professional al sector químic, en anàlisi i control. Català, nivell superior. Estudis relacionats amb el CP Elaboració de productes farmacèutics i afins (Farmàcia, Enginyeria química, Ciències Químiques o altres titulacions equivalents). Formació en docència imprescindible.\nRequisits: espanyol (parlat Superior, escrit Superior), català (parlat Superior, escrit Superior)\nEstudis: CP Elaboració de productes farmacèutics i afins\nContracte laboral indefinit\nJornada parcial tarda (16 hores - jornada setmanal)",
+"flags": [
+"exp:12"
+],
+"why": {},
+"first_seen": "2026-12-18 19:14"
 },
 {
 "src": "feinaactiva",
@@ -13835,6 +13810,27 @@
 },
 {
 "src": "feinaactiva",
+"id": "FA92331000",
+"title": "PERSONAL SOCIOSANITARI – TARDA – VILASSAR",
+"town": "Vilassar de Dalt",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331000",
+"published": "2026-12-18",
+"modified": "",
+"company": "EULEN.SA",
+"salary": "1650- €/mes",
+"text": "- Supervisió i atenció diurna: Vetllar pel benestar i la seguretat dels usuaris durant tot el torn de tarda.\n- Tasques organitzatives i del centre: Realitzar registres, tasques organitzatives pròpies del servei i alguna tasca domèstica vinculada al funcionament del centre.\n- Foment de l'autonomia i acompanyament: Col·laborar en el manteniment d'hàbits i rutines diàries dels usuaris, promovent la seva autonomia personal i social amb empatia i sensibilitat.\nExperiència: Experiència 6 mesos. Experència mínima de pràctiques realitzant tasques amb persones amb discapacitat intel·lectual. Competències / coneixements: Orientació a persones amb discapacitat intel·lectual\n•\tTitulació: Cicle Formatiu de Grau Superior (CFGS) en Integració Social.\n•\tCompetències: Orientació a persones amb discapacitat intel·lectual, sensibilitat social, empatia, capacitat de treball en equip i habilitats per a la resolució de conflictes en entorns sociosanitaris.\nRequisits: \nEstudis: \nContracte laboral temporal (1 mesos)\nJornada completa",
+"flags": [
+"diploma",
+"exp:6"
+],
+"why": {
+"diploma": "cicle formatiu de grau superior cfgs en integracio social"
+},
+"first_seen": "2026-12-18 19:14"
+},
+{
+"src": "feinaactiva",
 "id": "FA92327524",
 "title": "MONITOR/MONITORA MENJADOR (VILASSAR DE MAR) - SUBSTITUCIONS",
 "town": "Vilassar de Mar",
@@ -18831,26 +18827,6 @@
 },
 {
 "src": "iman",
-"id": "manipulador-a-varios-turnos-43ef7e93-d60b-4cf2-a2b6-36f3636b1b0c",
-"title": "Manipulador/a varios turnos",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://empleo.imancorp.es/jobs/manipulador-a-varios-turnos-43ef7e93-d60b-4cf2-a2b6-36f3636b1b0c",
-"published": "2026-10-21",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "Volver\n Volver\n Iniciar sesión\n ¡Aplica ahora!\n Sabadell\n Compras, logística y almacén\n Almacén\n Fabricación de productos limpieza, cosmética y perfumes\n Completa\n Presencial\n Empleado\n Otros\n Manipulador/a varios turnos\n Publicada\n 21 de Octubre\n Desde IMAN Temporing Sabadell, empresa especializada en RRHH, queremos acompañarte en tu trayectoria laboral.\n #Conectamoseltalentoconlasoportunidades\n Buscamos incorporar a varios/as manipuladores/as para diferentes empresas que fabrican productos cosméticos y sanitarios ubicadas en la zona Sabadell, Polinyà y alrededores.\n MUY VALORABLE experiencia previa en sectores como automoción, metal y/o plástico.\n ¿QUE FUNCIONES REALIZARAS?\n Manipulación, embalaje y etiquetado del producto.\n Realizar las tareas de extrusión, ensamblado e inyección.\n Encajado de piezas.\n Verificación de piezas.\n Mantenimiento del orden y limpieza del puesto de trabajo.\n ¿QUE OFRECEMOS?\n Horario: De Lunes a Viernes en turno fijo de mañana, tarde o noche. Incluso 5to turno!!\nSalario: Desde 9,75 e/hora brutos a 12,46 e/h brutos. (Entre 1,638e/m brutos - 2.050e/m brutos aprox.).\n Contratos mensuales por ETT.\n ¡¡¡POSICIÓN ESTABLE!!!\n Requisitos mínimos\n Vehículo propio.\nPersona proactiva, comprometida y responsable.\nExperiencia mínima de 6 meses en una posición similar.\nPersona con ganas de formar parte de una gran empresa y en busca de posible estabilidad.\n Somos una empresa comprometida con la igualdad y no discriminamos por género, etnia, orientación sexual, diversidad funcional, edad u otros aspectos protegidos por la legislación. Éste proceso de selección se basa en criterios objetivos de profesionalidad, méritos y capacidad.",
-"flags": [
-"car"
-],
-"why": {
-"car": "vehiculo propio"
-},
-"first_seen": ""
-},
-{
-"src": "iman",
 "id": "manipulador-a-varios-turnos-a52f8af0-0f1c-48a4-af3c-973fa3e0e421",
 "title": "Manipulador/a varios turnos",
 "town": "Sabadell",
@@ -18970,28 +18946,6 @@
 "car": "vehiculo propio"
 },
 "first_seen": "2026-12-17 19:16"
-},
-{
-"src": "iman",
-"id": "operario-a-con-carretilla-06a3a019-a603-4653-bb76-5d5db2fff51d",
-"title": "Operario/a con carretilla",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://empleo.imancorp.es/jobs/operario-a-con-carretilla-06a3a019-a603-4653-bb76-5d5db2fff51d",
-"published": "2026-11-18",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "Volver\n Volver\n Iniciar sesión\n ¡Aplica ahora!\n Sabadell\n Calidad, producción e I+D\n Operaciones\n Logística\n Completa\n Presencial\n Empleado\n Producción\n Operario/a con carretilla\n Publicada\n 18 de Noviembre\n Desde IMAN Temporing Sabadell, empresa especializada en RRHH, queremos acompañarte en tu trayectoria laboral.\n#Conectamoseltalentoconlasoportunidades\n Estamos buscando incorporar operarios/as de producción con carretilla en diferentes empresas ubicadas por Sabadell, Polinyà, Barberà, entre otras. Si estás buscando una oferta estable, ¡no dudes en inscribirte!\n ¿QUE FUNCIONES REALIZARAS?\n Preparar materias primas y envases.\n Realizar tareas de producción, montaje, ensamblaje o fabricación.\n Controlar la calidad de los productos y detectar posibles defectos.\n Manejar maquinaria, herramientas o equipos de trabajo siguiendo los procedimientos establecidos.\n Ubicaciones con carretilla.\n ¿QUE OFRECEMOS?\n Horario: De Lunes a Viernes, en horario rotativo de 6h a 14h y de 14h a 22h, o turnos fijos de mañana (6h a 14h), tarde (14h a 22h) o noche (22h a 6h).\n Salario: De 9,95 €/hora brutos a 13,51 €/hora brutos (De 1670 €/mes a 2.260€/mes brutos aprox.).\n Contrato por ETT + Posibilidad de incorporación a empresa.\n ¡¡PUESTOS ESTABLES!!\n Requisitos mínimos\n Experiencia mínima de un año en el mismo sector o similares.\n Persona proactiva y acostumbrada a desempeñar actividades que requieren alta exigencia física.\n Vehículo propio.\n Carnet de carretilla vigente.\n Somos una empresa comprometida con la igualdad y no discriminamos por género, etnia, orientación sexual, diversidad funcional, edad u otros aspectos protegidos por la legislación. Éste proceso de selección se basa en criterios objetivos de profesionalidad, méritos y capacidad.",
-"flags": [
-"forklift",
-"car"
-],
-"why": {
-"forklift": "operario a con carretilla … operario a con carretilla … estamos buscando incorporar operarios as de produccion con carretilla en diferentes empresas ubicadas por sabadell polinya barbera entre otras",
-"car": "vehiculo propio"
-},
-"first_seen": ""
 },
 {
 "src": "iman",
@@ -20653,28 +20607,6 @@
 },
 {
 "src": "randstad",
-"id": "3030587",
-"title": "Conductor/a VTC jornada completa turno tarde-noche (Barcelona)",
-"town": "Badalona",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/conductor-a-vtc-jornada-completa-turno-tarde-noche-barcelona-3030587/",
-"published": "2026-12-12",
-"modified": "",
-"company": "",
-"salary": "1400-1800 EUR/MONTH",
-"text": "Te encargarás de recoger clientes con puntualidad asegurando que lleguen correctamente a su destino. Requisitos del puesto: - Carnet de conducir tipo b con 8 o más puntos.\n- 2 años de antigüedad en el carnet de conducir.\n- Se valorará conocimientos en navegador Waze, así como de la ciudad de Barcelona. Formación: Sin estudios\n Conocimientos: Permiso de conducir clase B\nTus beneficios: - Contrato indefinido (directamente con la empresa).\n- Sueldo fijo: 1.424,50¿ brutos / mes + incentivos mensuales por facturación, bonos semanales y propinas.\n- En jornada completa: dos días libres a la semana (Lunes a Jueves) y cada 5 semanas (Domingo y Lunes)\n- Sistema de descansos especiales cada 6 meses y 12 meses.\n- Vehículos de empresa, Todos los coches son CERO o ECO, y cuentan con coches tanto manuales como automáticos.\n - Tarjeta gasolina, seguro para tramitación de multas y teléfono móvil.\n- Formación a cargo de la empresa.\n- Promoción interna y desarrollo dentro de la compañía.\n- Puntos concertados de limpieza de vehículo.\n- Vehículo de empresa, tarjeta gasolina, seguro para tramitación de multas y teléfono móvil.\n- Promoción interna y desarrollo dentro de la compañía.\n- Sesiones de fisioterapia: a domicilio por 8¿ (la compañía pagará el 80% de la sesión)",
-"flags": [
-"car"
-],
-"why": {
-"car": "carnet de conducir tipo b con 8 o mas puntos … 2 anos de antiguedad en el carnet de conducir … permiso de conducir clase b"
-},
-"first_seen": "2026-12-12 07:13",
-"repost_of": "randstad:3029376",
-"repost_first_seen": "2026-12-04 22:09"
-},
-{
-"src": "randstad",
 "id": "3032279",
 "title": "Gerocultor/a",
 "town": "Badalona",
@@ -20733,6 +20665,28 @@
 "first_seen": "2026-12-18 11:07",
 "repost_of": "randstad:3032440",
 "repost_first_seen": "2026-12-17 19:16"
+},
+{
+"src": "randstad",
+"id": "3032544",
+"title": "Conductor/a VTC jornada completa turno tarde-noche (Barcelona)",
+"town": "Badalona",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/conductor-a-vtc-jornada-completa-turno-tarde-noche-barcelona-3032544/",
+"published": "2026-12-18",
+"modified": "",
+"company": "",
+"salary": "1400-1800 EUR/MONTH",
+"text": "Te encargarás de recoger clientes con puntualidad asegurando que lleguen correctamente a su destino. Requisitos del puesto: - Carnet de conducir tipo b con 8 o más puntos.\n- 2 años de antigüedad en el carnet de conducir.\n- Se valorará conocimientos en navegador Waze, así como de la ciudad de Barcelona. Formación: Sin estudios\n Conocimientos: Permiso de conducir clase B\nTus beneficios: Se acoge al Convenio Colectivo IAAVB2014 y de empresa: Vector Ronda Teleport, SL\n- Contrato indefinido (directamente con la empresa).\n- Sueldo fijo: 1.424,50¿ brutos / mes + incentivos mensuales por facturación, bonos semanales y propinas.\n- En jornada completa: dos días libres a la semana (Lunes a Jueves) y cada 5 semanas (Domingo y Lunes)\n- Sistema de descansos especiales cada 6 meses y 12 meses.\n- Vehículos de empresa, Todos los coches son CERO o ECO, y cuentan con coches tanto manuales como automáticos.\n - Tarjeta gasolina, seguro para tramitación de multas y teléfono móvil.\n- Formación a cargo de la empresa.\n- Promoción interna y desarrollo dentro de la compañía.\n- Puntos concertados de limpieza de vehículo.\n- Vehículo de empresa, tarjeta gasolina, seguro para tramitación de multas y teléfono móvil.\n- Promoción interna y desarrollo dentro de la compañía.\n- Sesiones de fisioterapia: a domicilio por 8¿ (la compañía pagará el 80% de la sesión)",
+"flags": [
+"car"
+],
+"why": {
+"car": "carnet de conducir tipo b con 8 o mas puntos … 2 anos de antiguedad en el carnet de conducir … permiso de conducir clase b"
+},
+"first_seen": "2026-12-18 19:14",
+"repost_of": "randstad:3030587",
+"repost_first_seen": "2026-12-12 07:13"
 },
 {
 "src": "randstad",
@@ -20923,6 +20877,90 @@
 "car": "no es indispensable disponer de vehiculo propio gracias a la conexion mediante transporte lanzadera desde montgat"
 },
 "first_seen": "2026-12-15 11:40"
+},
+{
+"src": "randstad",
+"id": "3032551",
+"title": "Operario de acondicionado o envasado secundario para planta farmacéutica",
+"town": "El Masnou",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-acondicionado-o-envasado-secundario-planta-farmaceutica-3032551/",
+"published": "2026-12-18",
+"modified": "",
+"company": "",
+"salary": "26000-26000 EUR/YEAR",
+"text": "Como operario/a de acondicionado, llevarás a cabo los procesos de acondicionado secundario y/o primario, según experiencia, en las líneas de envasado. Requisitos del puesto: Para poder trabajar como operario/a de acondicionado, se requiere un nivel de estudios mínimos de CFGS en Productos Farmacéuticos, Química o FPII similar.\nEn su defecto, FPI o CFGM con más de 3 años de experiencia laboral en la misma posición \nDisponibilidad para trabajar los tres turnos.\nDisponibilidad para incorporarse a trabajar de forma inmediata.\nBuena actitud, capacidad de trabajar de forma autónoma y en equipo. Formación: FP Grado Medio\n: Química\n Conocimientos: acondicionado, envasado y/o producción\n Experiencia: 1 año\nTus beneficios: 1 vacante para Contrato temporal de sustitución por una baja médica.\n2 vacantes de contratación de 3 meses\nHorarios intensivos - turnos rotativos de mañana/tarde de Lunes a Viernes (de 06.00 a 14.00h) cambiando cada 15 días o cada mes o turno fijo de noche (la disponibilidad solicitada es para trabajar en los tres horarios)\nEl turno de noche comprende de Domingo a Jueves (de 22.00h a 06.00h)\nParking en la misma planta y muy buen ambiente de trabajo.\nCantina",
+"flags": [
+"diploma",
+"exp:1"
+],
+"why": {
+"diploma": "para poder trabajar como operario a de acondicionado se requiere un nivel de estudios minimos de cfgs en productos farmaceuticos quimica o fpii similar … en su defecto fpi o cfgm con mas de 3 anos de experiencia laboral en la misma posicion … fp grado medio"
+},
+"first_seen": "2026-12-18 19:14"
+},
+{
+"src": "randstad",
+"id": "3032638",
+"title": "Operario/a de fabricación área de líquidos para Siegfried el Masnou",
+"town": "El Masnou",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-a-fabricacion-area-liquidos-siegfried-masnou-3032638/",
+"published": "2026-12-18",
+"modified": "",
+"company": "",
+"salary": "25000-30000 EUR/YEAR",
+"text": "Serás responsable de las operaciones de fabricación en salas blancas de líquidos.\nFunciones y responsabilidades:\n- Durante los procesos y fases de fabricación, manejar los equipos a su cargo, controlando su funcionamiento y utilizándolos debidamente en base a lo requerido por el producto a fabricar\n- Verificar a su recepción las materias primas entregadas para cada lote.\n- Cumplir las normas de limpieza, higiene y GMP's.\n- Cumplimentar la documentación técnica entregada para cada proceso, ajustándose siempre a las GMP's Requisitos del puesto: Formación básica: Ciclo formativo de grado medio o superior, se valorarán muy positivamente ciclos relacionados con industria farmacéutica o similar. \nFormación adicional: formación en normas de correcta fabricación (GMP's), Normas de correcta Documentación (GMP's) y procedimientos de trabajo (PNTs). Conocimientos básicos de Office.\nEn su defecto, amplia experiencia como operario/a en industria farmacéutica \nExperiencia: imprescindible experiencia en industria farmacéutica dentro del área de fabricación.\nDisponibilidad para trabajar cualquiera de los 3 turnos.\nPrecisamos disponibilidad para incorporación inmediata. Formación: Ciclo Formativo Grado Superior\n: Química\n Experiencia: 1 año\nTus beneficios: Te incorporaras en una gran empresa farmacéutica de reconocido prestigio, ubicada en un entorno natural privilegiado, con muy buen ambiente de trabajo.\nContrato temporal motivado por una sustitución de una baja médica de una duración mínima prevista aproximada de 2 meses.\nSi el perfil incorporado encaja bien, se revisarían opciones de darle continuidad con nuevas contrataciones.\nHorario:\nse precisa disponibilidad (imprescindible) para trabajar los 3 turnos, mañana - tarde y noche.\nturnos rotativos de Lunes a Viernes, mañana/tarde, cambiando cada 15 días(de 6.30 a 14.30h o de 14.30h a 22.30h) de Lunes a Viernes durante los primeros días.\nsi se pasa a turno de noche, sería de Domingo a Jueves de 22.30 a 6.30h.\nSalario inicial de 21'500¿ brutos anuales con posterior incremento según convenio, pluses de turnicidad/nocturnidad a parte.\nBeneficios:\nComedor de empresa subvencionado, siendo el coste aproximado de unos 2¿ el menú\nServicio de bocadillos muy económicos.\nParking en la planta.\nServicio gratuito de autobús lanzadera, que sale desde estación de Renfe de Montgat Nord hasta las instalaciones de la empresa (y a la inversa) coordinado con los turnos de trabajo.\nRopa de trabajo facilitada por la empresa con lavandería inclu",
+"flags": [
+"diploma",
+"exp:1"
+],
+"why": {
+"diploma": "ciclo formativo de grado medio o superior se valoraran muy positivamente ciclos relacionados con industria farmaceutica o similar … ciclo formativo grado superior"
+},
+"first_seen": "2026-12-18 19:14"
+},
+{
+"src": "randstad",
+"id": "3032639",
+"title": "Operario/a de fabricación CON ESTUDIOS DE QUIMICA O SIMILAR para importante PLANTA FARMACEUTICA",
+"town": "El Masnou",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-a-fabricacion-con-estudios-quimica-o-similar-importante-planta-farmaceutica-3032639/",
+"published": "2026-12-18",
+"modified": "",
+"company": "",
+"salary": "25000-26000 EUR/YEAR",
+"text": "Serás responsable de las operaciones de fabricación en salas blancas de pomadas o líquidos.\nFunciones y responsabilidades:\n- Durante los procesos y fases de fabricación, manejar los equipos a su cargo, controlando su funcionamiento y utilizándolos debidamente en base a lo requerido por el producto a fabricar\n- Verificar a su recepción las materias primas entregadas para cada lote.\n- Cumplir las normas de limpieza, higiene y GMP's.\n- Cumplimentar la documentación técnica entregada para cada proceso, ajustándose siempre a las GMP's Requisitos del puesto: Formación básica: Ciclo formativo de grado medio o superior, se valorarán muy positivamente ciclos relacionados con industria farmacéutica o similar. \nFormación adicional: formación en normas de correcta fabricación (GMP's), Normas de correcta Documetnación (GMP's) y procedimientos de trabajo (PNTs). Conocimientos básicos de Office.\nEn su defecto, amplia experiencia como operario en industria farmacéutica \nExperiencia: imprescindible experiencia en industria farmacéutica dentro del área de fabricación.\nDisponibilidad para trabajar cualquiera de los 3 turnos.\nPrecisamos disponibilidad para incorporación inmediata. Formación: Ciclo Formativo Grado Superior\n: Química\n Experiencia: 1 año\nTus beneficios: Te incorporaras en una gran empresa farmacéutica de reconocido prestigio, ubicada en un entorno natural privilegiado, con muy buen ambiente de trabajo.\nHorario:\nturnos rotativos de Lunes a Viernes, mañana/tarde, cambiando cada 15 días(de 6.30 a 14.30h o de 14.30h a 22.30h) de Lunes a Viernes durante los primeros días.\n ---> posteriormente la persona posiblemente pasaría a turno fijo de noche, que sería de Domingo a Jueves de 22.30 a 6.30h.\nContrato temporal de 6 meses directamente con Siegfried.\nFecha de inicio prevista: inmediata\nSalario aproximado 1800¿ brutos mensuales + plus turnicidad (o plus nocturnidad en caso de ir de noche)\nBeneficios:\nComedor de empresa subvencionado, siendo el coste aproximado de unos 2¿ el menú\nSeguro médico privado gratuito.\nAyuda estudios / ayuda guardería\nServicio de bocadillos muy económicos.\nParking en la planta.\nServicio gratuito de autobús lanzadera, que sale desde estación de Renfe de Montgat Nord hasta las instalaciones de la empresa (y a la inversa) coordinado con los turnos de trabajo.\nRopa de trabajo facilitada por la empresa con lavandería incluida.",
+"flags": [
+"diploma",
+"exp:1"
+],
+"why": {
+"diploma": "ciclo formativo de grado medio o superior se valoraran muy positivamente ciclos relacionados con industria farmaceutica o similar … ciclo formativo grado superior"
+},
+"first_seen": "2026-12-18 19:14"
+},
+{
+"src": "randstad",
+"id": "3032640",
+"title": "Operario de acondicionado o envasado secundario para importante planta farmacéutica",
+"town": "El Masnou",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-acondicionado-o-envasado-secundario-importante-planta-farmaceutica-3032640/",
+"published": "2026-12-18",
+"modified": "",
+"company": "",
+"salary": "26000-30000 EUR/YEAR",
+"text": "Como operario/a de acondicionado, llevarás a cabo los procesos de acondicionado secundario y/o primario, según experiencia, en las líneas de envasado. Requisitos del puesto: Para poder trabajar como operario/a de acondicionado, se requiere un nivel de estudios mínimos de CFGS en Productos Farmacéuticos, Química o FPII similar.\nEn su defecto, FPI o CFGM con más de 3 años de experiencia laboral en la misma posición \nDisponibilidad para trabajar los tres turnos.\nDisponibilidad para incorporarse a trabajar de forma inmediata.\nBuena actitud, capacidad de trabajar de forma autónoma y en equipo. Formación: FP Grado Medio\n: Química\n Conocimientos: acondicionado, envasado y/o producción\n Experiencia: 1 año\nTus beneficios: Horarios intensivos - turnos rotativos de mañana/tarde de Lunes a Viernes (de 06.00 a 14.00h) cambiando cada 15 días o cada mes o turno fijo de noche (la disponibilidad solicitada es para trabajar en los tres horarios)\nEl turno de noche comprende de Domingo a Jueves (de 22.00h a 06.00h)\nParking en la misma planta y muy buen ambiente de trabajo.\nCantina",
+"flags": [
+"diploma",
+"exp:1"
+],
+"why": {
+"diploma": "para poder trabajar como operario a de acondicionado se requiere un nivel de estudios minimos de cfgs en productos farmaceuticos quimica o fpii similar … en su defecto fpi o cfgm con mas de 3 anos de experiencia laboral en la misma posicion … fp grado medio"
+},
+"first_seen": "2026-12-18 19:14"
 },
 {
 "src": "randstad",
@@ -22886,28 +22924,6 @@
 },
 {
 "src": "randstad",
-"id": "3030494",
-"title": "Conductor/a VTC jornada completa turno tarde-noche (Barcelona)",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/conductor-a-vtc-jornada-completa-turno-tarde-noche-barcelona-3030494/",
-"published": "2026-12-12",
-"modified": "",
-"company": "",
-"salary": "1400-1800 EUR/MONTH",
-"text": "Te encargarás de recoger clientes con puntualidad asegurando que lleguen correctamente a su destino. Requisitos del puesto: - Carnet de conducir tipo b con 8 o más puntos.\n- 2 años de antigüedad en el carnet de conducir.\n- Se valorará conocimientos en navegador Waze, así como de la ciudad de Barcelona. Formación: Sin estudios\n Conocimientos: Permiso de conducir clase B\nTus beneficios: - Contrato indefinido (directamente con la empresa).\n- Sueldo fijo: 1.424,50 euros brutos / mes + incentivos mensuales por facturación, bonos semanales y propinas.\n- En jornada completa: dos días libres a la semana (Lunes a Jueves) y cada 5 semanas (Domingo y Lunes)\n- Sistema de descansos especiales cada 6 meses y 12 meses.\n- Vehículos de empresa, Todos los coches son CERO o ECO, y cuentan con coches tanto manuales como automáticos.\n - Tarjeta gasolina, seguro para tramitación de multas y teléfono móvil.\n- Formación a cargo de la empresa.\n- Promoción interna y desarrollo dentro de la compañía.\n- Puntos concertados de limpieza de vehículo.\n- Vehículo de empresa, tarjeta gasolina, seguro para tramitación de multas y teléfono móvil.\n- Promoción interna y desarrollo dentro de la compañía.\n- Sesiones de fisioterapia: a domicilio por 8¿ (la compañía pagará el 80% de la sesión)",
-"flags": [
-"car"
-],
-"why": {
-"car": "carnet de conducir tipo b con 8 o mas puntos … 2 anos de antiguedad en el carnet de conducir … permiso de conducir clase b"
-},
-"first_seen": "2026-12-12 07:13",
-"repost_of": "randstad:3029287",
-"repost_first_seen": "2026-12-04 22:09"
-},
-{
-"src": "randstad",
 "id": "3031337",
 "title": "Manipulador/a picking mañana y tarde",
 "town": "Sabadell",
@@ -22923,29 +22939,6 @@
 ],
 "why": {},
 "first_seen": "2026-12-15 11:40"
-},
-{
-"src": "randstad",
-"id": "3031486",
-"title": "Repartidor Recambios en Furgoneta- SABADELL",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/repartidor-recambios-furgoneta-sabadell-3031486/",
-"published": "2026-12-15",
-"modified": "",
-"company": "",
-"salary": "9.85-9.85 EUR/HOUR",
-"text": "Como pieza clave de la logística diaria, te encargarás de que el material llegue en optimas condiciones. Tus funciones principales serán:\n-Ruta y distribución: Gestionar el transporte y garantizar la entrega puntual de los repuestos a la red de clientes y talleres.\n-Cargar la mercancía de forma organizada antes de salir y realizar la descarga segura en cada punto de entrega.\n-Atención al cliente: Ofrecer una atención excelente y profesional al cliente.\n-Cuidado de tu herramienta de trabajo: Mantener el vehículo de reparto asignado limpio, revisado y en perfectas condiciones. Requisitos del puesto: - Se requiere experiencia previa como de repartidor.\n- Es necesario el carnet B en vigor.\n- Se requiere muy buena orientación para trasladar paquetería.\n- Vehículo a cargo de la empresa.\n-INCORPORACIÓN INMEDIATA Formación: Educación primaria\n Conocimientos: almacen y reparto\n Experiencia: 1 año\nTus beneficios: - Se ofrece un contrato temporal (servicio del 18/12 al 31/12)\n- Salario 9,85 euros brutos/hora\n- Jornada completa de lunes a viernes\n- Horario 9h a 13h y de 15h a 19h\n- Ubicación: SABADELL\n- Vehículo a cargo de la empresa\n- Incorporación inmediata, contrato para cubrir las vacaciones del personal del 18/12 al 31/12",
-"flags": [
-"car",
-"exp:1"
-],
-"why": {
-"car": "es necesario el carnet b en vigor"
-},
-"first_seen": "2026-12-15 20:21",
-"repost_of": "randstad:3026313",
-"repost_first_seen": "2026-11-30 10:03"
 },
 {
 "src": "randstad",
@@ -22998,6 +22991,72 @@
 "flags": [],
 "why": {},
 "first_seen": "2026-12-18 11:07"
+},
+{
+"src": "randstad",
+"id": "3032570",
+"title": "Mozo",
+"town": "Sabadell",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/mozo-3032570/",
+"published": "2026-12-18",
+"modified": "",
+"company": "",
+"salary": "10.2-10.2 EUR/HOUR",
+"text": "- Carga y descarga de mercancía, botes, bidones y palets de pintura.\n- Preparación de pedidos (picking), agrupamiento y verificación de referencias según albarán.\n- Embalaje, flejado, retractilado y etiquetado de pedidos para su posterior expedición.\n- Ubicación de stock y reposición de material en las estanterías del almacén.\n- Mantenimiento del orden, limpieza y cumplimiento de las normas de seguridad laboral. Requisitos del puesto: - Experiencia previa mínima de 1 año como mozo/a de almacén, preparador/a de pedidos o en tareas logísticas similares.\n- Capacidad física para la manipulación manual de cargas (botes y bidones de pintura).\n- Disponibilidad para trabajar con contratos semanales y para incorporación inmediata.\n- Residencia en Sabadell o poblaciones cercanas (valorable vehículo propio).\n- Persona ágil, organizada, responsable y comprometida con la seguridad. Formación: Educación Secundaria Obligatoria\n Conocimientos: Industria\nTus beneficios: - Salario: 10,20 euros/hora brutos.\n- Jornada: Completa de lunes a viernes.\n- Contratación: Contratos temporales semanales a través de ETT con posibilidades de renovación según volumen de trabajo.\n- Ubicación: Sabadell.",
+"flags": [
+"car?"
+],
+"why": {
+"car": "residencia en sabadell o poblaciones cercanas valorable vehiculo propio"
+},
+"first_seen": "2026-12-18 19:14",
+"repost_of": "randstad:3028402",
+"repost_first_seen": "2026-12-02 22:45"
+},
+{
+"src": "randstad",
+"id": "3032573",
+"title": "Carretillero",
+"town": "Sabadell",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/carretillero-3032573/",
+"published": "2026-12-18",
+"modified": "",
+"company": "",
+"salary": "10.2-10.2 EUR/HOUR",
+"text": "- Carga y descarga de camiones mediante carretilla elevadora (palets de botes, bidones y productos de pintura).\n- Ubicación, extracción y reposición de mercancía paletizada en las estanterías del almacén.\n- Preparación de pedidos (picking), agrupamiento y verificación de referencias según albarán.\n- Embalaje, flejado, retractilado y etiquetado de pedidos para su posterior expedición.\n- Mantenimiento del orden, limpieza y cumplimiento estricto de las normas de seguridad vial y laboral. Requisitos del puesto: - Carnet de carretillero/a en vigor y experiencia previa demostrable en el manejo de carretilla elevadora.\n- Experiencia previa mínima de 1 año en almacén, logística o preparación de pedidos.\n- Disponibilidad para trabajar con contratos semanales y para incorporación inmediata.\n- Residencia en Sabadell o poblaciones cercanas (valorable vehículo propio).\n- Persona ágil, organizada, responsable y comprometida con la seguridad. Formación: Educación Secundaria Obligatoria\n Conocimientos: Carretillero\n, Industria\nTus beneficios: - Salario: 10,20 ¿/hora brutos.\n- Jornada: Completa de lunes a viernes.\n- Contratación: Contratos temporales semanales a través de ETT con posibilidades de renovación según volumen de trabajo.\n- Ubicación: Sabadell.",
+"flags": [
+"forklift",
+"car?"
+],
+"why": {
+"forklift": "carretillero … carga y descarga de camiones mediante carretilla elevadora palets de botes bidones y productos de pintura … carnet de carretillero a en vigor y experiencia previa demostrable en el manejo de carretilla elevadora",
+"car": "residencia en sabadell o poblaciones cercanas valorable vehiculo propio"
+},
+"first_seen": "2026-12-18 19:14"
+},
+{
+"src": "randstad",
+"id": "3032634",
+"title": "Conductor/a VTC jornada completa turno tarde-noche (Barcelona)",
+"town": "Sabadell",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/conductor-a-vtc-jornada-completa-turno-tarde-noche-barcelona-3032634/",
+"published": "2026-12-18",
+"modified": "",
+"company": "",
+"salary": "1400-1800 EUR/MONTH",
+"text": "Te encargarás de recoger clientes con puntualidad asegurando que lleguen correctamente a su destino. Requisitos del puesto: - Carnet de conducir tipo b con 8 o más puntos.\n- 2 años de antigüedad en el carnet de conducir.\n- Se valorará conocimientos en navegador Waze, así como de la ciudad de Barcelona. Formación: Sin estudios\n Conocimientos: Permiso de conducir clase B\nTus beneficios: Se acoge al Convenio Colectivo IAAVB2014 y de empresa: Vector Ronda Teleport, SL\n- Contrato indefinido (directamente con la empresa).\n- Sueldo fijo: 1.424,50 euros brutos / mes + incentivos mensuales por facturación, bonos semanales y propinas.\n- En jornada completa: dos días libres a la semana (Lunes a Jueves) y cada 5 semanas (Domingo y Lunes)\n- Sistema de descansos especiales cada 6 meses y 12 meses.\n- Vehículos de empresa, Todos los coches son CERO o ECO, y cuentan con coches tanto manuales como automáticos.\n - Tarjeta gasolina, seguro para tramitación de multas y teléfono móvil.\n- Formación a cargo de la empresa.\n- Promoción interna y desarrollo dentro de la compañía.\n- Puntos concertados de limpieza de vehículo.\n- Vehículo de empresa, tarjeta gasolina, seguro para tramitación de multas y teléfono móvil.\n- Promoción interna y desarrollo dentro de la compañía.\n- Sesiones de fisioterapia: a domicilio por 8¿ (la compañía pagará el 80% de la sesión)",
+"flags": [
+"car"
+],
+"why": {
+"car": "carnet de conducir tipo b con 8 o mas puntos … 2 anos de antiguedad en el carnet de conducir … permiso de conducir clase b"
+},
+"first_seen": "2026-12-18 19:14",
+"repost_of": "randstad:3030494",
+"repost_first_seen": "2026-12-12 07:13"
 },
 {
 "src": "randstad",
@@ -25042,6 +25101,22 @@
 },
 {
 "src": "xaloc",
+"id": "398422",
+"title": "Auxiliar d'informàtica (PROGRAMA INTEGRAL PLUS)",
+"town": "Badalona",
+"town_note": "",
+"url": "https://xaloc.diba.cat/ofertes-de-feina/398422",
+"published": "2026-12-18",
+"modified": "2026-12-18",
+"company": "",
+"salary": "",
+"text": "Instal·lació de cablejat, instalació de CCTV i soport informàtic. Capacitats requerides Coneixements d'informàtica i xarxes, capacitat per instal·lar i canalitzar cablejat de xarxa i telecomunicacions, coneixements bàsics d'instal·lació i configuració de CCTV, capacitat per donar suport tècnic i resoldre incidències informàtiques bàsiques, habilitat per utilitzar eines manuals i equips tècnics, etc. Informació d'interès Data d’incorporació 19/01/2027 Horari De 8 a 14 i de 15 a 17h Contracte Tipus Indefinit: ordinari Durada Indefinit",
+"flags": [],
+"why": {},
+"first_seen": "2026-12-18 19:14"
+},
+{
+"src": "xaloc",
 "id": "397310",
 "title": "Ajudant de manteniment piscines",
 "town": "Cabrera de Mar",
@@ -25194,29 +25269,6 @@
 "car": "usuari avancat recomanables permis de conduir b formacio professionalitzadora organitzacio i gestio de magatzems llengua angles",
 "lang_level": "nivell experimentat c1 … nivell experimentat c1 molt importants informatica programari d ofimatica … nivell independent b2 informacio d interes data dincorporacio 23 11 2026 contracte tipus indefinit",
 "diploma": "usuari avancat recomanables permis de conduir b formacio professionalitzadora organitzacio i gestio de magatzems llengua angles"
-},
-"first_seen": ""
-},
-{
-"src": "xaloc",
-"id": "396993",
-"title": "Cuiner/a (per escola bressol)",
-"town": "Caldes d'Estrac",
-"town_note": "list town Caldes d'Estrac, location Caldes de Montbui",
-"url": "https://xaloc.diba.cat/ofertes-de-feina/396993",
-"published": "2026-10-30",
-"modified": "2026-12-01",
-"company": "",
-"salary": "",
-"text": "Cuiner/a per escola bressol, cobrint suplència. Funcions: elaboració de plats, preparació de carros, neteja de cuina i espais de dinar. 30 hores setmanals. Horari: de dilluns a divendres de 8 a 14h. Sou anual brut: 16.076 euros. Capacitats requerides Es requereix experiència en restauració o cuina de col·lectivitats. Requisits Obligatoris Experiència en l'ocupació (mesos) 12 Molt importants Llengua Català - Nivell Experimentat C1 Informació d'interès Data d’incorporació 01/12/2026 Contracte Tipus Eventuals per circumstàncies de la producció Durada Durada indeterminada per obra o servei Jornada Jornada 1 Indiferent de dilluns a divendres Jornada 2 Només jornada intensiva Jornada 3 Exclusivament matí",
-"flags": [
-"lang_level",
-"kitchen_meat_alcohol",
-"exp:12"
-],
-"why": {
-"lang_level": "nivell experimentat c1 informacio d interes data dincorporacio 01 12 2026 contracte tipus eventuals per circumstancies de la produccio durada durada indetermina",
-"kitchen_meat_alcohol": "cuiner a per escola bressol … cuiner a per escola bressol cobrint suplencia … elaboracio de plats preparacio de carros neteja de cuina i espais de dinar"
 },
 "first_seen": ""
 },
@@ -25395,6 +25447,22 @@
 },
 {
 "src": "xaloc",
+"id": "398136",
+"title": "Netejador/a reforç Nadal (10 hores setmanals, matins)",
+"town": "Caldes d'Estrac",
+"town_note": "list town Caldes d'Estrac, location Caldes de Montbui",
+"url": "https://xaloc.diba.cat/ofertes-de-feina/398136",
+"published": "2026-12-09",
+"modified": "2026-12-18",
+"company": "",
+"salary": "",
+"text": "Es requereix netejador/a per fer reforç les setmanes de Nadal fent neteja de les instal·lacions d'un balneari (sector hoteler), treballant del 21 de desembre al 10 de gener. Es treballarà dos dies a la setmana (a decidir, sempre que no siguin consecutius), en horari de 5:30 a 10:30 del matí. Treballarà amb personal fixe del balneari. Capacitats requerides Experiència en neteja i disponibilitat per treballar aquells dies. Informació d'interès Data d’incorporació 21/12/2026 Contracte Tipus Eventuals per circumstàncies de la producció Durada Menys d'un mes",
+"flags": [],
+"why": {},
+"first_seen": "2026-12-09 12:47"
+},
+{
+"src": "xaloc",
 "id": "398256",
 "title": "Auxiliar administratiu/va",
 "town": "Caldes d'Estrac",
@@ -25413,6 +25481,68 @@
 "lang_level": "nivell experimentat c1 … nivell experimentat c1 informacio d interes data dincorporacio 11 01 2027 contracte tipus eventuals per circumstancies de la produccio durada indefinit jornada "
 },
 "first_seen": "2026-12-16 14:48"
+},
+{
+"src": "xaloc",
+"id": "398296",
+"title": "Cambrer/a",
+"town": "Caldes d'Estrac",
+"town_note": "list town Caldes d'Estrac, location Caldes de Montbui",
+"url": "https://xaloc.diba.cat/ofertes-de-feina/398296",
+"published": "2026-12-15",
+"modified": "2026-12-18",
+"company": "",
+"salary": "",
+"text": "Cambrer/a restaurant per servei d'esmorzars. Funcions: servei d'aliments i begudes, preparació dels elements necessaris pel servei d'esmorzars, recollida i neteja de les instal·lacions, preparació de plats calents i freds (fregir bacon, cocció d'ous, etc). S'ofereix jornada completa, treballant de dimecres a diumenge de 6 a 13h. Incorporació estable, contracte indefinit. Sou brut anual: 24.725 euros. Capacitats requerides Experiència de dos anys fent funcions similars. Català i castellà alt, anglès nivell mig. Competències valorades per l'empresa: orientació al client, manipulació d'aliments, autonomia en la feina. Requisits Obligatoris Experiència en l'ocupació (mesos) 6 Llengua Català - Nivell Experimentat C1 Informació d'interès Data d’incorporació 01/02/2027 Contracte Tipus Indefinit: ordinari Durada Indefinit Jornada Jornada 1 Indiferent",
+"flags": [
+"lang_level",
+"kitchen_meat_alcohol",
+"english",
+"exp:6"
+],
+"why": {
+"lang_level": "catala i castella alt angles nivell mig … nivell experimentat c1 informacio d interes data dincorporacio 01 02 2027 contracte tipus indefinit",
+"kitchen_meat_alcohol": "cambrer a … cambrer a restaurant per servei d esmorzars"
+},
+"first_seen": "2026-12-18 19:14"
+},
+{
+"src": "xaloc",
+"id": "398306",
+"title": "Auxiliar administratiu/va de tràfic",
+"town": "Caldes d'Estrac",
+"town_note": "list town Caldes d'Estrac, location Caldes de Montbui",
+"url": "https://xaloc.diba.cat/ofertes-de-feina/398306",
+"published": "2026-12-16",
+"modified": "2026-12-18",
+"company": "",
+"salary": "",
+"text": "Donar suport al Dpt de Tràfic. Funcions: Introducció, registre i actualització de viatges i serveis de transport, gestió, revisió i arxiu de documentació, recopilació i control d'albarans, justificants i doc. de transport, contacte i comunicació habitual amb els conductors, seguiment administratiu dels serveis i actualització dels seus estats, gestió d'incidències detectades, manteniment i actualització de BBDD i registres interns, entre altres. Jornada completa, contracte indefinit. Horari de dll a dv de 8 a 17h. Salari anual brut: 26.462,68 euros (14 pagues) Capacitats requerides CFGM o superior en gestió administrativa o similar. Excel i outlook alts. Ús d'eines informàtiques i sistemes de gestió. Es valorarà experiència fent funcions similars. Es valorarà coneixements de doc. de transport i gestió de viatges. Informació d'interès Data d’incorporació 11/01/2027 Contracte Tipus Indefinit: ordinari Durada Indefinit",
+"flags": [
+"diploma"
+],
+"why": {
+"diploma": "26 462 68 euros 14 pagues capacitats requerides cfgm o superior en gestio administrativa o similar"
+},
+"first_seen": "2026-12-18 19:14"
+},
+{
+"src": "xaloc",
+"id": "398424",
+"title": "CUSTOMER ACCOUNT & OPERATIONS SPECIALIST",
+"town": "Caldes d'Estrac",
+"town_note": "list town Caldes d'Estrac, location Caldes de Montbui",
+"url": "https://xaloc.diba.cat/ofertes-de-feina/398424",
+"published": "2026-12-18",
+"modified": "2026-12-18",
+"company": "",
+"salary": "",
+"text": "Gestió d'operacions i serveis als clients, garantint una atenció al client eficient.Funcions: gestió i seguiment de comptes de clients, gestió i seguiment de l'atenció i comunicació al client, coordinació interna, gestió d'incidències i reclamacions, gestió comercial, desenvolupament i consolidació de les relacions comercials, gestió administrativa i documental associada a cada client, satisfacció del client i millora continua. S'ofereix incorporació estable, contracte indefinit, jornada completa, treballant de dll a dv de 8 a 17h. 30 dies de vacances.Sou anual brut: 29.000 euros (negociables) Capacitats requerides Formació de GM o GS en Administració, Comerç internacional, Gestió comercial, Transport i Logística o similar. Anglès alt. Experiència imprescindible en atenció al client, Customer Service, gestió de comptes o similar. Competències valorades per l'empresa: Orient. al client i vocació de servei, comunicació i negociació, capacitat d'organització i planificació, autonomia i iniciativa, coordinació. Informació d'interès Data d’incorporació 11/01/2027 Contracte Tipus Indefinit: ordinari Durada Indefinit",
+"flags": [
+"english"
+],
+"why": {},
+"first_seen": "2026-12-18 19:14"
 },
 {
 "src": "xaloc",
@@ -25464,34 +25594,13 @@
 },
 {
 "src": "xaloc",
-"id": "397070",
-"title": "Operari/a de jardineria i manteniment",
-"town": "Cardedeu",
-"town_note": "",
-"url": "https://xaloc.diba.cat/ofertes-de-feina/397070",
-"published": "2026-11-03",
-"modified": "2026-12-18",
-"company": "",
-"salary": "",
-"text": "Manteniment, conservació i petites reparacions de les diferents seus i instal·lacions de l'empresa. Manteniment general: petites reparacions, treballs de bricolatge, muntatges i conservació d'instal·lacions. Jardineria: manteniment de jardins i espais exteriors, poda, reg i cura de zones verdes. Fontaneria: petites reparacions d'aixetes, canonades, sistemes de reg i instal·lacions d'aigua. Electricitat: tasques bàsiques i petites intervencions que no requereixin habilitació professional específica. Pintura: treballs de pintura, retocs i condicionament d'espais. Manteniment preventiu. Capacitats requerides Coneixements pràctics de manteniment general, jardineria, fontaneria, electricitat bàsica i pintura. Habilitat en l'ús d'eines manuals i elèctriques. Capacitat d'organització, autonomia i resolució d'incidències. Es valorarà positivament l'experiència prèvia en manteniment d'edificis, instal·lacions, finques o llocs de treball similars. Sou: 21.500E/B/any per 12 pagues. Requisits Obligatoris Permís de conduir B Vehicle propi Sí Experiència en l'ocupació (mesos) 12 Informació d'interès Data d’incorporació 01/12/2026 Horari De dilluns a divendres de 8h a 17h (1h x dinar) Contracte Tipus Indefinit (convertits en) Durada Indefinit Jornada Jornada 1 Indiferent de dilluns a divendres",
-"flags": [
-"car",
-"exp:12"
-],
-"why": {
-"car": "requisits obligatoris permis de conduir b vehicle propi si experiencia en l ocupacio mesos 12 informacio d interes data dincorporacio 01 12 2026 horari de dillu"
-},
-"first_seen": ""
-},
-{
-"src": "xaloc",
 "id": "398141",
 "title": "PEO DE JARDINERIA AMB CARNET B",
 "town": "Cardedeu",
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398141",
 "published": "2026-12-09",
-"modified": "2026-12-17",
+"modified": "2026-12-18",
 "company": "",
 "salary": "",
 "text": "Manteniment de jardins, neteja de parcel·les, col·locació de bruc, poda d'arbres i plantes i altres feines relacionades amb el món de la jardineria. LES PERSONES INTERESSADES HAN DE: 1.- APUNTAR-SE A LA XALOC 2.- ENVIAR EL CURRÍCULUM ACTUALITZAT A girofc@cardedeu.cat INDICANT EL NÚM. D'OFERTA: 398141 Capacitats requerides Imprescindible carnet tipus B i coneixements bàsics en jardineria. Persona puntual, amb motivació per la feina ben feta i amb ganes de créixer professionalment. Jornada de dilluns a divendres de 8h a 13h i 14h a 17h. Salari: 1300E/nets per 12 pagues. Requisits Obligatoris Permís de conduir B Experiència en l'ocupació (mesos) 6 Recomanables Vehicle propi Sí Titulació Cicle formatiu grau mitjà - Activitats agràries - Jardineria Informació d'interès Data d’incorporació 15/12/2026 Salari mensual 1300€ Horari Jornada dilluns a divendres de 8h a 13h i 14h a 17 Atenció al públic Sí Esforç físic Sí Contracte Tipus Eventuals per circumstàncies de la producció Durada Entre 1 i 3 mesos Jornada Jornada 1 Indiferent de dilluns a divendres",
@@ -25870,6 +25979,31 @@
 },
 "first_seen": "2026-11-27 08:44",
 "repost_of": "xaloc:395662",
+"repost_first_seen": ""
+},
+{
+"src": "xaloc",
+"id": "398426",
+"title": "Integrador/a Social",
+"town": "La Roca del Vallès",
+"town_note": "",
+"url": "https://xaloc.diba.cat/ofertes-de-feina/398426",
+"published": "2026-12-18",
+"modified": "2026-12-18",
+"company": "",
+"salary": "",
+"text": "Dinamització espai de gent gran. Acompanyament socioeducatiu de les persones usuàries, desenvolupament d'activitats, seguiment dels plans d'intervenció, coordinació amb l'equip tècnic i elaboració dels registres corresponents. Capacitats requerides Competències: habilitats socials, capacitat comunicativa, treball en equip, iniciativa, responsabilitat i empatia. Contracte: indefinit Salari: 19.921,25 ¿ (14 pagues) Horari: dilluns: 10 a 14.30 i 16 a 20, dimarts, dimecres i dijous: 10 a 13 i 16 a 20, Divendres: 10 a 14.15 i 16 a 20. Dissabte (1 dissabte de cada 3): 10 a 13 Requisits Obligatoris Nivell acadèmic Cicle formatiu grau superior Experiència en l'ocupació (mesos) 5 Titulació Cicle formatiu grau superior - Serveis socioculturals i a la comunitat - Integració social Molt importants Informàtica Programari d'Ofimàtica - Usuari Mitjà Importants Vehicle propi Sí Informació d'interès Data d’incorporació 04/01/2027 Contracte Tipus Indefinit: ordinari Durada Indefinit",
+"flags": [
+"car",
+"diploma",
+"exp:5"
+],
+"why": {
+"car": "usuari mitja importants vehicle propi si informacio d interes data dincorporacio 04 01 2027 contracte tipus indefinit",
+"diploma": "10 a 13 requisits obligatoris nivell academic cicle formatiu grau superior experiencia en l ocupacio mesos 5 titulacio cicle formatiu grau superior"
+},
+"first_seen": "2026-12-18 19:14",
+"repost_of": "xaloc:397357",
 "repost_first_seen": ""
 },
 {
@@ -26277,27 +26411,6 @@
 },
 {
 "src": "xaloc",
-"id": "398005",
-"title": "PERSONAL DE NETEJA",
-"town": "Malgrat de Mar",
-"town_note": "",
-"url": "https://xaloc.diba.cat/ofertes-de-feina/398005",
-"published": "2026-12-03",
-"modified": "2026-12-16",
-"company": "",
-"salary": "",
-"text": "Neteja de les instalacions de la llar residència, tenir cura de la roba de la llar i servir els àpats i netejar també la cuina. Capacitats requerides S'ha de tenir bona disposició, amabilitat, discreció i una bona capacitat per treballar en equip. Requisits Obligatoris Experiència en l'ocupació (mesos) 12 Formació de manipulació d'aliments Sí Llengua Castellà Molt importants Llengua Català Recomanables Nivell acadèmic Certificat d'estudis primaris Informació d'interès Data d’incorporació 16/12/2026 Salari mensual 1384€ Horari De dilluns a divendres Atenció al públic Sí Esforç físic Sí Contracte Tipus Eventuals per circumstàncies de la producció Durada Menys d'un mes Prorrogable No",
-"flags": [
-"kitchen_meat_alcohol",
-"exp:12"
-],
-"why": {
-"kitchen_meat_alcohol": "neteja de les instalacions de la llar residencia tenir cura de la roba de la llar i servir els apats i netejar tambe la cuina"
-},
-"first_seen": "2026-12-03 08:45"
-},
-{
-"src": "xaloc",
 "id": "398290",
 "title": "AUXILIAR DE SERVEIS",
 "town": "Malgrat de Mar",
@@ -26339,29 +26452,6 @@
 "lang_level": "nivell independent b2 molt importants informatica programari d ofimatica … nivell experimentat c1 … nivell independent b1 recomanables nivell academic batxillerat informacio d interes data dincorporacio 16 12 2026 horari de dilluns a divendres de 9h a 13h i de"
 },
 "first_seen": "2026-12-15 20:21"
-},
-{
-"src": "xaloc",
-"id": "396726",
-"title": "ADMINISTRATIU/IVA AMB AUTOCAD (JORNADA PARCIAL MATINS)",
-"town": "Mataró",
-"town_note": "",
-"url": "https://xaloc.diba.cat/ofertes-de-feina/396726",
-"published": "2026-10-26",
-"modified": "2026-12-02",
-"company": "",
-"salary": "",
-"text": "Preparació d'arxius per a plotters de tall, seguiment de comandes, atenció a clients, gestió documental: Fer pressupostos, albarans, comandes a empreses proveïdores, càlcul de pressupostos, atenció al telèfon. Disseny de plànols amb AutoCAD. SI T'INTERESSA: 1) Apunta't a l'oferta i 2) Envia CURRICULUM a bt@ajmataro.cat indicant a l'assumpte el número d'oferta: 396726 Capacitats requerides IMPRESCINDIBLE Resident Mataró o rodalies. Coneixements d'AutoCAD. Jornada 4.5 hs/dia. Salari 912 euros/bruts mensuals per 12 pagues. Requisits Obligatoris Informàtica Programari de disseny - Usuari Bàsic Llengua Català - Nivell Independent B1 . Castellà - Nivell Independent B1 Recomanables Nivell acadèmic Cicle formatiu grau mitjà Experiència en l'ocupació (mesos) 6 Informació d'interès Data d’incorporació 03/11/2026 Salari mensual 912€ Horari De 9 h a 13.30 h Contracte Tipus Indefinit: ordinari Durada Indefinit",
-"flags": [
-"lang_level",
-"diploma",
-"exp:6"
-],
-"why": {
-"lang_level": "nivell independent b1 … nivell independent b1 recomanables nivell academic cicle formatiu grau mitja experiencia en l ocupacio mesos 6 informacio d interes data dincorporacio 03 11 202",
-"diploma": "nivell independent b1 recomanables nivell academic cicle formatiu grau mitja experiencia en l ocupacio mesos 6 informacio d interes data dincorporacio 03 11 202"
-},
-"first_seen": ""
 },
 {
 "src": "xaloc",
@@ -26532,7 +26622,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398021",
 "published": "2026-12-03",
-"modified": "2026-12-17",
+"modified": "2026-12-18",
 "company": "",
 "salary": "",
 "text": "Realitzar el transport de passatgers/es per carretera de manera segura, eficient i responsable; comprovar l'estat tècnic del vehicle i els seus equips; manteniment preventiu de l'autobús; detectar incidències o avaries bàsiques; atendre i informar els passatgers/es, així com actuar en cas d'incidència o accident; analitzar queixes i reclamacions; mostrar orientació al client, habilitats comunicatives i domini de la conducció; demostrar compromís, responsabilitat i passió per la feina. Si t'interessa: 1) APUNTA'T i 2) ENVIA CV INDICANT NÚM. D'OFERTA 398021 a bt@ajmataro.cat Capacitats requerides IMPRESCINDIBLE Disposar del carnet D i targeta del CAP en vigor - Mínim 10 punts del permís de conduir. Jornada 16 hores, torns rotatius, de matí o tarda, caps de setmana i jornada intensiva. Sou/brut/mensual: 1000e per 15 pagues + bossa de vacances. Disponibilitat d'incorporació immediata. Requisits Obligatoris Permís de conduir B i D1 Molt importants Llengua Català - Nivell Independent B2 . Castellà - Nivell Independent B2 Informació d'interès Data d’incorporació 28/12/2026 Horari Dissabtes i diumenges, mati o tarda, rotatius Contracte Tipus Indefinit: ordinari Durada Indefinit Jornada Jornada 1 Només cap de setmana / festius Jornada 2 Només jornada intensiva",
@@ -26647,7 +26737,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398249",
 "published": "2026-12-14",
-"modified": "2026-12-16",
+"modified": "2026-12-18",
 "company": "",
 "salary": "",
 "text": "Confecció de nòmines. Interpretació i aplicació del conveni. Altes, baixes a SS. Gestió i presentació d'Assegurances Socials (SILTRA). Ús programes A3NOM o AINNUVA. Elaborar contractes, pròrrogues i modificacions. Quitança i indemnitzacions. Fitxers FIE, tramitar baixes mèdiques, IT, accidents de treball... Càlcul IRPF. Tramitacions en CASIA. SI T'INTERESSA: 1) Apunta't a l'oferta i 2) Envia CURRICULUM a bt@ajmataro.cat indicant a l'assumpte el número d'oferta: 398249 Capacitats requerides IMPRESCINDIBLE: Haver treballat en lloc similar.Nivell alt d'Excel, gestió de BBDD, etc. Català parlat i escrit correctament. Capacitat d'organització i comunicació. Persona resolutiva, autònoma i proactiva. VALORABLE Grau Relacions Laborals. Salari 32000-36000 eur bruts anuals segons vàlua. Requisits Obligatoris Experiència en l'ocupació (mesos) 24 Llengua Català - Nivell Independent B2 . Castellà - Nivell Independent B2 Recomanables Titulació Grau - Ciències socials i jurídiques - Relacions Laborals Informació d'interès Data d’incorporació 15/01/2027 Horari Dl a Dj 9 a 17 h i Dv de 8 a 16 h Contracte Tipus Indefinit: ordinari Durada Indefinit Jornada Jornada 1 Indiferent de dilluns a divendres Jornada 2 Només jornada partida",
@@ -26707,29 +26797,6 @@
 "first_seen": "2026-12-16 12:26",
 "repost_of": "xaloc:398055",
 "repost_first_seen": "2026-12-09 12:47"
-},
-{
-"src": "xaloc",
-"id": "398310",
-"title": "XOFER/A PER RECOLLIDA DE VOLUMINOSOS",
-"town": "Mataró",
-"town_note": "",
-"url": "https://xaloc.diba.cat/ofertes-de-feina/398310",
-"published": "2026-12-16",
-"modified": "2026-12-18",
-"company": "",
-"salary": "",
-"text": "Conduir furgoneta o camió petit fent ruta junt amb el/la peó de recollides, per a la recollida de voluminosos (mobles, etc.) porta a porta de Mataró. Carregar i descarregar, muntar i desmuntar. IMPRESCINDIBLE: Ser susceptible de tenir Informe de situació d'exclusió social (emès pels Serveis Socials), inscripció al SOC com aturat/da (DONO) i Vida Laboral. Tenir situació de vulnerabilitat social o cobrar RGC o >45 anys aturat llarga durada... SI T'INTERESSA: 1) Apunta't a l'oferta i 2) Envia CURRICULUM a bt@ajmataro.cat indicant a l'assumpte el número d'oferta: 398310 Capacitats requerides IMPRESCINDIBLE. CARNET B. Experiència conduint furgoneta o camió petit 3.500 kg. Cal fer ESFORÇ FÍSIC.No al·lèrgia a àcars ni a la humitat. No problemes d'esquena. Valorable experiència amb mobles.Sou 1558 eur bruts+ plus transport 2,96 eur/dia.TORNS ROTATIUS Matins: dl-dm 7-14; dc-dv 7:30-14;ds 7-13:30h.Tardes: Dl-dj 13:30-20:30 i dv-ds 13:30-19:30h. Contracte 6 ms renovable 3 anys. Requisits Obligatoris Permís de conduir B Llengua Castellà - Nivell Independent B1 Recomanables Nivell acadèmic Graduat escolar / Batxillerat elemental Experiència en l'ocupació (mesos) 1 Informació d'interès Data d’incorporació 15/01/2027 Salari mensual 1558€ Horari Torn rotatiu setmanal matí/tarda Esforç físic Sí Contracte Tipus Per a la millora de l'ocupabilitat i la inserció laboral (Temporal - Reforma laboral 2022) Durada Més de 6 i menys de 12 mesos Prorrogable Sí Jornada Jornada 1 Indiferent Jornada 2 Només jornada intensiva",
-"flags": [
-"car",
-"lang_level",
-"exp:1"
-],
-"why": {
-"car": "carnet b … requisits obligatoris permis de conduir b llengua castella",
-"lang_level": "nivell independent b1 recomanables nivell academic graduat escolar batxillerat elemental experiencia en l ocupacio mesos 1 informacio d interes data dincorporac"
-},
-"first_seen": "2026-12-16 12:26"
 },
 {
 "src": "xaloc",
@@ -27562,7 +27629,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398262",
 "published": "2026-12-15",
-"modified": "2026-12-17",
+"modified": "2026-12-18",
 "company": "",
 "salary": "",
 "text": "Es precisa incorporar agent comercial per captació d'immobles i noves oportunitats de negoci. Comercialització i venda d'immobles. Gestió i assessorament de clients compradors i venedors. Organització i realització de visites immobiliàries. Negociació i seguiment de les operacions immobiliàries. Contracte en règim mercantil - autònom. Retribució a èxit: 40% sobre la comissió de l¿agència (habitualment, el 3% del preu de venda + IVA). Si t'interessa apunta't i fes-nos arribar el teu cv a feina@ajllavaneres.cat indicant el número d'oferta. Capacitats requerides Orientació al client Requisits Obligatoris Nivell acadèmic ESO Vehicle propi Sí Llengua Català - Nivell Experimentat C1 . Castellà - Nivell Experimentat C1 Informació d'interès Data d’incorporació 11/01/2027 Contracte Tipus Mercantil Durada Indefinit",
@@ -27688,12 +27755,12 @@
 {
 "src": "xaloc",
 "id": "398335",
-"title": "Encarregat centre d'autorrentat de vehicles",
+"title": "Encarregat/da centre d'autorrentat de vehicles",
 "town": "Sant Celoni",
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398335",
 "published": "2026-12-17",
-"modified": "2026-12-17",
+"modified": "2026-12-18",
 "company": "",
 "salary": "",
 "text": "Neteja i manteniment del centre. Atenció al client i neteja de l'interior dels vehicles. Capacitats requerides Persona amb compromís, proactivitat, humildat, i amb capacitat d'atenció al client. Categoria Auxiliar A. Salari: 1.910 burts per 12+3 pagues prorratejades. Dilluns a divendres de 9:00 a 13:00 i 16:00 a 18:00. Dissabtes de 9:00-13:00. Requisits Obligatoris Llengua Castellà . Català Recomanables Vehicle propi Sí Informació d'interès Data d’incorporació 22/01/2027 Atenció al públic Sí Contracte Tipus Indefinit: ordinari Durada Indefinit",
@@ -27775,7 +27842,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398284",
 "published": "2026-12-15",
-"modified": "2026-12-16",
+"modified": "2026-12-18",
 "company": "",
 "salary": "",
 "text": "Gestions administrativa per gestoria Capacitats requerides Si estàs interessat/da t'has d'apuntar a l'oferta i enviar el teu cv a ocupacio@tordera.cat Requisits Obligatoris Titulació Cicle formatiu grau mitjà - Administració - Gestió administrativa Llengua Català . Castellà Molt importants Nivell acadèmic Cicle formatiu grau mitjà Informació d'interès Data d’incorporació 02/01/2027 Horari mitja jornada matins Contracte Tipus Temps parcial: indefinit Durada Indefinit Jornada Jornada 1 Indiferent de dilluns a divendres Jornada 2 Només jornada parcial Jornada 3 Exclusivament matí",
@@ -27855,7 +27922,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398276",
 "published": "2026-12-15",
-"modified": "2026-12-17",
+"modified": "2026-12-18",
 "company": "",
 "salary": "",
 "text": "Empresa dedicada a la distribució de productes d'alimentació requereix incorporar un/a repartidor/a per tasques de càrrega i descàrrega, organització i realització de la ruta diària, lliurament de comandes,comprovació de la mercaderia, cobrament i gestió d'incidències. Imprescindibe carnet de conduir B en vigor i experiència prèvia. S'ofereix contracte indefinit, horari de 8.00 a 16.00h. Capacitats requerides Persona responsable, puntual i organitzada, capacitat per realitzar tasques de càrrega i descàrrega, capacitat d'organització i bon tracte amb el client. Requisits Obligatoris Permís de conduir B Informació d'interès Data d’incorporació 28/12/2026 Contracte Tipus Indefinit: ordinari Durada Indefinit",
@@ -27875,34 +27942,13 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398355",
 "published": "2026-12-17",
-"modified": "2026-12-17",
+"modified": "2026-12-18",
 "company": "",
 "salary": "",
-"text": "Es requereix incorporar un/a auxiliar de gerontologia per a centre de dia. Imprescindible formació en atenció sociosanitària i experiència en feines similars. S'ofereix incorporació immediata, horari de dilluns a divendres de 09.00 a 15.00h. Capacitats requerides Treball en equip. Informació d'interès Data d’incorporació 28/12/2026 Horari Dilluns a divendres de 9.00 a 17.00h Contracte Tipus Altres Durada Indefinit Prorrogable Sí",
+"text": "Es requereix incorporar un/a auxiliar de gerontologia per a centre de dia. Imprescindible formació en atenció sociosanitària i experiència en feines similars. S'ofereix incorporació immediata, horari de dilluns a divendres de 09.00 a 15.00h. Capacitats requerides Treball en equip. Informació d'interès Data d’incorporació 28/12/2026 Horari Dilluns a divendres de 9.00 a 15.00 Contracte Tipus Altres Durada Durada indeterminada per obra o servei Prorrogable Sí",
 "flags": [],
 "why": {},
 "first_seen": "2026-12-17 11:34"
-},
-{
-"src": "xaloc",
-"id": "398025",
-"title": "MOSSO DE MAGATZEM. SUBSTITUCIO IT (2 MESOS)",
-"town": "Vilassar de Mar",
-"town_note": "",
-"url": "https://xaloc.diba.cat/ofertes-de-feina/398025",
-"published": "2026-12-03",
-"modified": "2026-12-07",
-"company": "",
-"salary": "",
-"text": "Ajudant de mosso de magatzem. Persona polivalent per donar suport i al magatzem. Càrrega i descàrrega. Preparació de comandes. Ajuda en el laboratori en petits i fàcils muntatges Jornada completa: Horari de 7:00 a 15:00 de dilluns a divendres. 22.693 Euros brutos anuales para jornada de 8 horas 17.020 Euros brutos anuales para jornada de 6 horas Capacitats requerides Requisits Obligatoris Nivell acadèmic ESO Experiència en l'ocupació (mesos) 6 Informàtica Programari d'Ofimàtica - Usuari Mitjà Llengua Català - Nivell Independent B2 . Castellà - Nivell Experimentat C1 Informació d'interès Data d’incorporació 14/12/2026 Horari 9:00 A 15:00 Esforç físic Sí Contracte Tipus Obra o servei Durada Entre 1 i 3 mesos",
-"flags": [
-"lang_level",
-"exp:6"
-],
-"why": {
-"lang_level": "nivell independent b2 … nivell experimentat c1 informacio d interes data dincorporacio 14 12 2026 horari 9 00 a 15 00 esforc fisic si contracte tipus obra o servei durada entre 1 i 3 m"
-},
-"first_seen": "2026-12-03 16:50"
 },
 {
 "src": "xaloc",
@@ -27912,7 +27958,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398366",
 "published": "2026-12-17",
-"modified": "2026-12-17",
+"modified": "2026-12-18",
 "company": "",
 "salary": "",
 "text": "Informació, atenció i identificació a l´usuari. Introducció de dades informàticament. Revisió dels residus, indicació i orientació en la selecció i disposició dels residus als usuaris. Triatge del material i residus. Classificació de residus especials. Solucionar incidències diàries. Neteja de les instal·lacions. De dim a dig matí i tarda(dilluns festa). Contracte de 6 mesos prorrogables fins 3 anys. Lloc feina: Vilassar Mar, Cabrera i Cabrils Si T'INTERESSA 1) APUNTA'T a l'oferta 2) ENVIA EL CV indicant número d'oferta \"398366\" a sempre@argentona.cat Capacitats requerides IMPRESCINDIBLE: Persona derivada i amb INFORME SERVEIS SOCIALS. Físicament forta. Bon domini de l'idioma. Coneixements informàtics. Habilitats socials i orientació al tracte amb el client, capacitat de comunicació, d'aprenentatge, d'adaptació als canvis i disponibilitat horària. Orientada a treballar en equip. Salari: 18552 e. bruts/any x 15 pagues Requisits Obligatoris Llengua Castellà - Nivell Independent B1 Importants Llengua Català - Nivell Bàsic A1 Recomanables Nivell acadèmic Graduat escolar / Batxillerat elemental Informació d'interès Data d’incorporació 04/01/2027 Horari de 10 a 13:30 i de 17 a 20h Atenció al públic Sí Esforç físic Sí Contracte Tipus Per a la millora de l'ocupabilitat i la inserció laboral (Temporal - Reforma laboral 2022) Durada Més de 3 i menys de 6 mesos Prorrogable Sí",
