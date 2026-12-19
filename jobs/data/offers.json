@@ -1,47 +1,47 @@
 {
-"built": "2026-12-18 19:14 UTC",
+"built": "2026-12-19 06:13 UTC",
 "sources": {
 "xaloc": {
 "ok": true,
-"count": 156,
-"secs": 307,
-"at": "2026-12-18 19:19"
+"count": 152,
+"secs": 348,
+"at": "2026-12-19 06:19"
 },
 "feinaactiva": {
 "ok": true,
 "count": 649,
-"secs": 6,
-"at": "2026-12-18 19:19"
+"secs": 7,
+"at": "2026-12-19 06:19"
 },
 "eurofirms": {
 "ok": true,
-"count": 66,
-"secs": 2,
-"at": "2026-12-18 19:19"
+"count": 65,
+"secs": 3,
+"at": "2026-12-19 06:19"
 },
 "randstad": {
 "ok": true,
-"count": 157,
-"secs": 196,
-"at": "2026-12-18 19:22"
+"count": 151,
+"secs": 176,
+"at": "2026-12-19 06:22"
 },
 "iman": {
 "ok": true,
 "count": 283,
-"secs": 45,
-"at": "2026-12-18 19:23"
+"secs": 52,
+"at": "2026-12-19 06:23"
 },
 "ras": {
 "ok": true,
 "count": 71,
-"secs": 5,
-"at": "2026-12-18 19:23"
+"secs": 4,
+"at": "2026-12-19 06:23"
 },
 "meditempus": {
 "ok": true,
-"count": 36,
-"secs": 1,
-"at": "2026-12-18 19:23"
+"count": 33,
+"secs": 7,
+"at": "2026-12-19 06:23"
 }
 },
 "offers": [
@@ -134,6 +134,22 @@
 },
 {
 "src": "eurofirms",
+"id": "062-017380",
+"title": "Auxiliar administrativo/a",
+"town": "Cabrera de Mar",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/cabrera-de-mar/auxiliar-administrativo-a-062-017380",
+"published": "2026-12-18",
+"modified": "",
+"company": "",
+"salary": "17000-18000 EUR/YEAR",
+"text": "📢 ¡BUSCAMOS ADMINISTRATIVO/A DE ALMACÉN! 📦💻\n Desde Eurofirms estamos buscando incorporar un/a Administrativo/a de Almacén - Logística para una empresa situada en Cabrera de Mar.\n 🔹 ¿CUÁLES SERÁN TUS FUNCIONES?\n 📋 Preparación y gestión administrativa de pedidos.\n 📄 Elaboración y emisión de albaranes.\n 📦 Gestión de salidas de mercancía y expedición de bultos.\n 🚚 Control y seguimiento de envíos.\n 📊 Realización y actualización de inventarios.\n 🗂️ Registro de movimientos de almacén y gestión documental.\n 📦💻Entre otras tareas propias del puesto de trabajo.",
+"flags": [],
+"why": {},
+"first_seen": "2026-12-19 06:13"
+},
+{
+"src": "eurofirms",
 "id": "011-012048",
 "title": "Jefe/a | Responsable de tienda",
 "town": "Calella",
@@ -219,22 +235,6 @@
 "first_seen": "2026-11-23 15:50",
 "repost_of": "eurofirms:021-021913",
 "repost_first_seen": "2026-11-23 13:34"
-},
-{
-"src": "eurofirms",
-"id": "021-022227",
-"title": "Inspector/a de gas | Contrato por empresa",
-"town": "Granollers",
-"town_note": "",
-"url": "https://jobs.eurofirms.com/es/es/granollers/inspector-a-de-gas---contrato-por-empresa-021-022227",
-"published": "2026-12-03",
-"modified": "",
-"company": "",
-"salary": "28000-30000 EUR/YEAR",
-"text": "En Eurofirms necesitamos incorporar de forma estable (contrato directamente por empresa) un/a Técnico/a de Revisiones de Gas para trabajar en empresa del sector instalaciones ubicada en Granollers. Las tareas que tendrá que realizar son las siguientes:\n Revisión y comprobación de instalaciones de gas natural, propano y butano.\n Verificación de la estanqueidad de tuberías y conexiones mediante equipos de detección de fugas.\n Comprobación del correcto funcionamiento de contadores, reguladores y llaves de paso.\n Inspección de calderas, calentadores y aparatos de consumo de gas.\n Medición de niveles de combustión, tiro y emisiones de los equipos.\n Detección y diagnóstico de anomalías en instalaciones domésticas e industriales.\n Elaboración de informes técnicos y certificados de inspección.\n Entre otras tareas propias del puesto de trabajo.",
-"flags": [],
-"why": {},
-"first_seen": "2026-11-25 15:26"
 },
 {
 "src": "eurofirms",
@@ -797,24 +797,6 @@
 "first_seen": "2026-11-25 23:16",
 "repost_of": "eurofirms:062-017308",
 "repost_first_seen": "2026-11-24 15:42"
-},
-{
-"src": "eurofirms",
-"id": "062-017322",
-"title": "Mecánico/a de maquinaria (Contrato por empresa)",
-"town": "Mataró",
-"town_note": "",
-"url": "https://jobs.eurofirms.com/es/es/mataro/mecanico-a-de-maquinaria--contrato-por-empresa--062-017322",
-"published": "2026-11-26",
-"modified": "",
-"company": "",
-"salary": "37.0-38.0 EUR/YEAR",
-"text": "Buscamos un/a Mecánico/a para incorporar de forma estable (contrato indefinido) en empresa del sector automoción situada en Barcelona. Las tareas que tendrá que realizar son las siguientes:\n Diagnosticar averías mecánicas de la maquinaria de construcción y obra pública.\n Realizar reparaciones mecánicas y trabajos de mantenimiento preventivo y correctivo.\n Desmontar, reparar, sustituir y ajustar los diferentes componentes de los equipos.\n Revisar la maquinaria antes de su entrega para asegurar el correcto funcionamiento y la seguridad.\n Detectar posibles incidencias y proponer las reparaciones necesarias.\n Colaborar con el/la Jefe/a de Taller en la planificación de los trabajos y las prioridades diarias.\n Mantener el taller ordenado y cumplir los procedimientos internos de trabajo.\n Trabajar de manera coordinada con el resto del equipo para garantizar un servicio ágil y de calidad a los/as clientes/as.\n Entre otras funciones propias del puesto de trabajo.",
-"flags": [],
-"why": {},
-"first_seen": "2026-11-26 14:58",
-"repost_of": "eurofirms:062-017240",
-"repost_first_seen": ""
 },
 {
 "src": "eurofirms",
@@ -19254,28 +19236,6 @@
 },
 {
 "src": "meditempus",
-"id": "operarios-de-montaje-de-compenentes-electronicos-h-m-x",
-"title": "OPERARIOS DE MONTAJE DE COMPENENTES ELECTRONICOS (H/M/X)",
-"town": "Argentona",
-"town_note": "",
-"url": "https://www.meditempus.com/oferta/operarios-de-montaje-de-compenentes-electronicos-h-m-x/",
-"published": "2026-11-20",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "OPERARIOS DE MONTAJE DE COMPENENTES ELECTRONICOS (H/M/X) - Meditempus OPERARIOS DE MONTAJE DE COMPENENTES ELECTRONICOS (H/M/X) - Meditempus Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto Login Empleado Cliente Home Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto OPERARIOS DE MONTAJE DE COMPENENTES ELECTRONICOS (H/M/X) Funciones Estamos seleccionando para empresa situada en Argentona operarios/as de montaje con componentes electrónicos. Las tareas a realizar son: - Montaje de componentes electrónicos pequeños SMD - Soldadura cableado con lápiz de estaño Requisitos Buscamos personas con experiencia en este tipo de montajes y soldadura o Grado Medio en Electrónica. Persona acostumbrada a trabajar con componentes pequeños y atención al detalle Catalán y castellano Vehículo propio Trabajo de l-v en turno de 08:00 a 16:00 Disponibilidad Inmediata Se ofrece inicial ETT + incorporación a empresa ( trabajo estable) Banda salarial 1900/1950 B/M. Detalles de la oferta Publicación 20/11/2026 Fecha límite 19/12/2026 Población Argentona Provincia Barcelona Número de vacantes 2 Inscribirme a esta oferta ¡Síguenos en LinkedIn! SOY EMPRESA BUSCO EMP",
-"flags": [
-"car",
-"diploma"
-],
-"why": {
-"car": "persona acostumbrada a trabajar con componentes pequenos y atencion al detalle catalan y castellano vehiculo propio trabajo de l v en turno de 08 00 a 16 00 dis",
-"diploma": "soldadura cableado con lapiz de estano requisitos buscamos personas con experiencia en este tipo de montajes y soldadura o grado medio en electronica"
-},
-"first_seen": ""
-},
-{
-"src": "meditempus",
 "id": "soldador-a-lapiz-de-estano-placas-electronicas-2",
 "title": "SOLDADOR/A LAPIZ DE ESTAÑO PLACAS ELECTRÓNICAS",
 "town": "Argentona",
@@ -19558,26 +19518,6 @@
 },
 {
 "src": "meditempus",
-"id": "administrativ-produccion",
-"title": "ADMINISTRATIV@ PRODUCCIÓN",
-"town": "Parets del Vallès",
-"town_note": "",
-"url": "https://www.meditempus.com/oferta/administrativ-produccion/",
-"published": "2026-10-19",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "ADMINISTRATIV@ PRODUCCIÓN - Meditempus ADMINISTRATIV@ PRODUCCIÓN - Meditempus Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto Login Empleado Cliente Home Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto ADMINISTRATIV@ PRODUCCIÓN Funciones Gestión administrativa de fabricación Gestión de etiquetado Control administrativo de sobrantes Control documental y trazabilidad Fiabilidad de los sistemas de información Soporte a planificación Coordinación operativa Requisitos Ciclo de Grado medio o superior de administración, logística o similar Mínimo 4 años de experiencia administrativa en entornos industriales Ofimática y sobre todo dominio de excel Valorable SAP Se ofrece Contrato 6 meses de ETT más cto por empresa Horario 08h a 17h con una hora para comer Salario segun convenio Detalles de la oferta Publicación 19/10/2026 Fecha límite 18/12/2026 Población PARETS Provincia Barcelona Número de vacantes 1 Inscribirme a esta oferta ¡Síguenos en LinkedIn! SOY EMPRESA BUSCO EMPLEO",
-"flags": [
-"diploma?"
-],
-"why": {
-"diploma": "meditempus soy empresa busco empleo franquiciados sobre nosotros contacto login empleado cliente home soy empresa busco empleo franquiciados sobre nosotros cont"
-},
-"first_seen": ""
-},
-{
-"src": "meditempus",
 "id": "albanil",
 "title": "Albañil",
 "town": "Parets del Vallès",
@@ -19804,28 +19744,6 @@
 },
 {
 "src": "meditempus",
-"id": "operario-montador-maquinaria-hxm",
-"title": "OPERARIO MONTADOR MAQUINARIA ( HXM)",
-"town": "Vilassar de Dalt",
-"town_note": "",
-"url": "https://www.meditempus.com/oferta/operario-montador-maquinaria-hxm/",
-"published": "2026-10-19",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "OPERARIO MONTADOR MAQUINARIA ( HXM) - Meditempus OPERARIO MONTADOR MAQUINARIA ( HXM) - Meditempus Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto Login Empleado Cliente Home Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto OPERARIO MONTADOR MAQUINARIA ( HXM) Funciones Estamos seleccionando para empresa situada en Vilassar de Dalt dedicada a la fabricación de maquinaria dos operarios montadores (hxm). Realizaran tareas de montaje de maquinaria del sector cárnico, ensamblaje de piezas, ajustes en maquinaria. Utilización de herramientas de taller Requisitos Formación en Grado Medio FP fabricación mecánica y/o experiencia como montador (hmx) de la menos 3 años. -Imprescindible tener experiencia en montaje y herramientas de taller ( cortadora, amoladora, taladro, atornilladora etc) -Vehículo propio -Incorporación inmediata - Horario partido de l-j de 7:30 a 13 horas y de 14 a 17 horas . Viernes de 07:30 a 14 horas Se ofrece Inicial ETT + incorporación a empresa Salario 2.300€ B/M aprox. Detalles de la oferta Publicación 19/10/2026 Fecha límite 18/12/2026 Población Vilassar de Dalt Provincia Barcelona Número de vacantes 2 Inscribirme a esta oferta ¡Síguenos en LinkedIn! SOY EMPRESA BU",
-"flags": [
-"car",
-"diploma"
-],
-"why": {
-"car": "imprescindible tener experiencia en montaje y herramientas de taller cortadora amoladora taladro atornilladora etc vehiculo propio incorporacion inmediata",
-"diploma": "utilizacion de herramientas de taller requisitos formacion en grado medio fp fabricacion mecanica y o experiencia como montador hmx de la menos 3 anos"
-},
-"first_seen": ""
-},
-{
-"src": "meditempus",
 "id": "operario-montaje-de-metal-hmx",
 "title": "OPERARIO MONTAJE DE METAL (HMX)",
 "town": "Vilassar de Dalt",
@@ -19974,27 +19892,6 @@
 },
 {
 "src": "randstad",
-"id": "3024647",
-"title": "Personal para limpieza de cocina incorporación inmediata",
-"town": "Alella",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/personal-limpieza-cocina-incorporacion-inmediata-3024647/",
-"published": "2026-11-19",
-"modified": "",
-"company": "",
-"salary": "11.41-11.41 EUR/HOUR",
-"text": "Colocar y mover materia prima, limpieza cocina.\nCinta de emplatado\nLimpieza: basculante, freidora, armario caliente, fuegos, cuchillos, lavavajillas, campana\nTren de limpieza\nPreparación de platos Requisitos del puesto: Residencia cerca de Alella Formación: Sin estudios\n Conocimientos: Personal de limpieza\n, Limpieza de equipos\n Experiencia: 1 año\nTus beneficios: Incorporación inmediata - Disponibilidad completa\n11,41 euros brutos hora\nTemporal",
-"flags": [
-"kitchen_meat_alcohol",
-"exp:1"
-],
-"why": {
-"kitchen_meat_alcohol": "personal para limpieza de cocina incorporacion inmediata … colocar y mover materia prima limpieza cocina"
-},
-"first_seen": ""
-},
-{
-"src": "randstad",
 "id": "3028007",
 "title": "Personal para limpieza de cocina incorporación inmediata",
 "town": "Alella",
@@ -20062,27 +19959,6 @@
 "first_seen": "2026-12-04 22:09",
 "repost_of": "randstad:3019733",
 "repost_first_seen": ""
-},
-{
-"src": "randstad",
-"id": "3024748",
-"title": "Operario u operaria sector textil",
-"town": "Argentona",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-u-operaria-sector-textil-3024748/",
-"published": "2026-11-19",
-"modified": "",
-"company": "",
-"salary": "10.04-10.04 EUR/HOUR",
-"text": "Máquinas corte - soldado - straps. Control de calidad del producto acabado\nMáquinas de Revisado y tapeado. Preparar materias primas necesarias, conducir el proceso de revisado y tapeado y preparar el material fabricado para su envío.\nMáquinas de adhesivado Hotmelt. Preparar materias primas necesarias, dar soporte en la conducción del proceso de adhesivado y enrollado y preparar el material fabricado para su envío.\nConducir máquina de aprestar, interpretar especificaciones e instrucciones de proceso, interpretar planes y tareas de fabricación. Requisitos del puesto: - experiencia previa en manipulación textil\n- Carnet de conducir y vehículo propio\n- Se trabaja con gafas de protección ocular toda la jornada Formación: Educación Secundaria Obligatoria\n Conocimientos: operario industiral\n Experiencia: 1 año\nTus beneficios: Contrato inicial hasta el 29/01/2027, con continuidad por trabajo temporal y posibilidad de incorporación por empresa.\nIncorporación el lunes que viene\nHorario rotativo semanal de mañanas (6-14h) y tardes (14-22h)\n- Salario 10,04 euros brutos hora",
-"flags": [
-"car",
-"exp:1"
-],
-"why": {
-"car": "carnet de conducir y vehiculo propio"
-},
-"first_seen": ""
 },
 {
 "src": "randstad",
@@ -22214,50 +22090,6 @@
 },
 {
 "src": "randstad",
-"id": "3024548",
-"title": "Practicas remuneradas en Administración / Soporte de producción- SANDOZ",
-"town": "Palafolls",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/practicas-remuneradas-administracion-soporte-produccion-sandoz-3024548/",
-"published": "2026-11-19",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "Formando parte del equipo y actuando como enlace clave de soporte para el departamento de Administración / Soporte de producción tus responsabilidades principales serán:\n-Realización de pedidos\n-Realización de ordenes de compra.\n- Coordinar y controlar el stock de muestras, materiales promocionales y pedidos.\n- Realizar el seguimiento administrativo de estudios científicos del área.\n- Organizar la logística de congresos y eventos: gestión de inscripciones, reservas de alojamiento, relación con proveedores y tramitación de facturas.\n- Elaborar el reporting comercial mensual a través de Salesforce y gestionar/supervisar el control de gastos de la red mediante Capito. Requisitos del puesto: - Formación académica: estudiante de último curso de ADE, DADE o Grado Superior de Administración y Finanzas.\n- Competencias personales: Persona ágil, organizada, resolutiva y con excelentes habilidades de comunicación para interactuar y coordinar a distintos interlocutores y áreas simultáneamente.\n- Herramientas: Buen dominio de herramientas ofimáticas, especialmente Microsoft Excel. Se valorarán conocimientos en SAP.\n- Disponibilidad: Posibilidad de realizar convenio de prácticas e incorporación inmediata. Formación: Grado\n Idiomas: Inglés\n: B1\n Conocimientos: Microsoft Excel\nTus beneficios: - Modalidad presencial (Polígono Mas Puigverd, s/n (Sector 19-20 / Calle Gorg Molí d'en Puigverd, 37-41), 08389 Palafolls, Barcelona)\n- Ayuda económica al estudio.969,36 euros brutos al mes pro la jornada completa, si se realizan menos horas, se prorratea.\n- Jornada completa (preferiblemente 8 horas diarias) adaptada a convenio de prácticas y flexible si no se pudiera realizar la jornada completa.\n- Entorno de aprendizaje continuo y memorización dentro de un equipo multidisciplinar y sector en constante crecimiento.",
-"flags": [
-"lang_level",
-"diploma",
-"english"
-],
-"why": {
-"lang_level": "b1",
-"diploma": "estudiante de ultimo curso de ade dade o grado superior de administracion y finanzas"
-},
-"first_seen": ""
-},
-{
-"src": "randstad",
-"id": "3024633",
-"title": "Practicas remuneradas departamento de Finanzas- SANDOZ",
-"town": "Palafolls",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/practicas-remuneradas-departamento-finanzas-sandoz-3024633/",
-"published": "2026-11-19",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "Formando parte del equipo y actuando como enlace clave de soporte para el departamento de finanzas tus responsabilidades principales serán:\n- Tareas de soporte integral al departamento de Finanzas.\n -Reportings financieros mensuales, la revisión de la contabilidad y los costes, los cierres mensuales y la preparación de presupuestos.\n- Contacto con otros departamentos internos y externos.\nTendrás oportunidad de crecimiento y aprendizaje, al estar en contacto con empresas del grupo de otros países, como Praga o India. Requisitos del puesto: - Formación académica: Grado en ADE, DADE, Economía, Finanzas o titulaciones afines.\n- Competencias personales: Persona ágil, organizada, resolutiva y con excelentes habilidades de comunicación para interactuar y coordinar a distintos interlocutores y áreas simultáneamente.\n- Herramientas: Buen dominio de Excel y facilidad para trabajar con datos. Conocimientos básicos de contabilidad y costes.\n-Inglés: Nivel avanzado, tanto escrito como hablado.\n- Disponibilidad: Posibilidad de realizar convenio de prácticas e incorporación inmediata. Formación: Grado\n Idiomas: Inglés\n: B2\n Conocimientos: Microsoft Excel\nTus beneficios: - Modalidad Hibrida. una vez tenga autonomía sí podrá teletrabajar algunos días (política empresa 3-2 días semanales en función del puesto y tareas).\n- Ubicación centro de trabajo: Polígono Mas Puigverd, s/n (Sector 19-20 / Calle Gorg Molí d'en Puigverd, 37-41), 08389 Palafolls, Barcelona.\n- Jornada completa (preferiblemente 8 horas diarias) adaptada a convenio de prácticas y flexible si no fuera posible realizar la jornada completa.\n- Ayuda al estudio: 969,36 euros brutos al mes por la jornada completa, si se hacen menos horas, habría que prorratearlo.\n- Entorno de aprendizaje continuo y memorización dentro de un equipo multidisciplinar y sector en constante crecimiento.",
-"flags": [
-"lang_level",
-"english"
-],
-"why": {
-"lang_level": "b2"
-},
-"first_seen": ""
-},
-{
-"src": "randstad",
 "id": "2995716",
 "title": "Jefe De Obra Industrial",
 "town": "Parets del Vallès",
@@ -22664,47 +22496,6 @@
 "why": {
 "diploma": "licenciado en medicina con la especialidad de psiquiatria via mir o titulo debidamente homologado en espana … licenciado … licenciado"
 },
-"first_seen": ""
-},
-{
-"src": "randstad",
-"id": "3024659",
-"title": "Carretillero Retráctil",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/carretillero-retractil-3024659/",
-"published": "2026-11-19",
-"modified": "",
-"company": "",
-"salary": "10.27-10.27 EUR/HOUR",
-"text": "- Manejo ágil y seguro de la carretilla retráctil para la ubicación y extracción de mercancía paletizada en altura.\n- Carga y descarga de camiones y preparación de mercancía para expedición.\n- Abastecimiento de zonas de picking y control de ubicaciones mediante terminal de radiofrecuencia / pistola PDA.\n- Verificación de albaranes, recepción de materiales y control de stock.\n- Mantenimiento del orden, limpieza y cumplimiento estricto de las normas de seguridad en el almacén. Requisitos del puesto: - Carnet de carretillero/a en vigor (imprescindible).\n- Experiencia previa demostrable mínima de 1 a 2 años manejando carretilla retráctil en almacenes de gran altura y pasillos estrechos.\n- Valorable experiencia en el uso de radiofrecuencia / PDA y gestión de ubicaciones.\n- Disponibilidad para trabajar de lunes a viernes en horario de 09:00 a 18:00 h.\n- Residencia en Sabadell o poblaciones cercanas (valorable vehículo propio). Formación: Educación Secundaria Obligatoria\n Conocimientos: Carretillero\n Experiencia: 1 año\nTus beneficios: - Salario: 10,27 ¿/hora brutos.\n- Horario: Jornada completa de lunes a viernes, de 09:00 a 18:00 h (fines de semana libres).\n- Contratación: Contratos temporales a través de ETT con renovaciones mensuales y posibilidad real de incorporación directa a plantilla de empresa a los 3-4 meses.\n- Ubicación: Sabadell.",
-"flags": [
-"forklift",
-"car?",
-"exp:1"
-],
-"why": {
-"forklift": "carretillero retractil … manejo agil y seguro de la carretilla retractil para la ubicacion y extraccion de mercancia paletizada en altura … carnet de carretillero a en vigor imprescindible",
-"car": "residencia en sabadell o poblaciones cercanas valorable vehiculo propio"
-},
-"first_seen": ""
-},
-{
-"src": "randstad",
-"id": "3024661",
-"title": "Dependiente/a - Barista (Tienda de Café y Cafetería)",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/dependiente-a-barista-tienda-cafe-y-cafeteria-3024661/",
-"published": "2026-11-19",
-"modified": "",
-"company": "",
-"salary": "10.26-10.26 EUR/HOUR",
-"text": "- Preparación y servicio de cafés e infusiones utilizando maquinaria profesional de cafetería.\n- Atención directa, asesoramiento y venta de café y productos complementarios al público en tienda.\n- Gestión de cobros en caja y reposición de producto en estanterías y vitrinas.\n- Mantenimiento de la limpieza, higiene y orden tanto de la barra como de la cafetera y la zona de venta. Requisitos del puesto: - Experiencia previa demostrable trabajando con máquinas de café profesionales en bares, cafeterías o restaurantes (imprescindible autonomía desde el primer día).\n- Excelente trato al cliente, simpatía, agilidad y buena presencia.\n- Disponibilidad para incorporación inmediata y para realizar horario partido de lunes a sábado.\n- Residencia en Sabadell o alrededores con fácil acceso al centro. Formación: Educación Secundaria Obligatoria\n Conocimientos: Sector de la hostelería\n Experiencia: 1 año\nTus beneficios: - Salario: 10,26 euros/hora brutos.\n- Horario: Jornada partida de mañana y tarde (4 horas por la mañana y 3 horas por la tarde).\n- Días de trabajo: De lunes a sábado con una tarde libre a la semana y domingos siempre cerrados.\n- Incorporación urgente en pleno centro de Sabadell.",
-"flags": [
-"exp:1"
-],
-"why": {},
 "first_seen": ""
 },
 {
@@ -26008,26 +25799,6 @@
 },
 {
 "src": "xaloc",
-"id": "396489",
-"title": "Electromecànica industrial sector de la biomassa (Calderes)",
-"town": "Les Franqueses del Vallès",
-"town_note": "",
-"url": "https://xaloc.diba.cat/ofertes-de-feina/396489",
-"published": "2026-10-19",
-"modified": "2026-12-04",
-"company": "",
-"salary": "",
-"text": "Busquen un electromecànic industrial per incorporar-se a una empresa del sector de la biomassa. Haurà de realitzar el manteniment de les calderes biomassa: diagnosticar, localitzar i resoldre averies mecàniques, elèctriques, neumàtiques o electròniques. Sou: Entre 26.000 i 29.000 euros anuals bruts x 14 pagues. INTERESSATS/ADES: enviar currículum a borsatreball@lesfranqueses.cat indicant número d'oferta 396489 i apuntar-se a l'oferta a través d'aquesta web. Capacitats requerides Formació en electromecànica, mecatrònica industrial, manteniment d'equips, electricitat, mecànica... Requisits Obligatoris Formació professionalitzadora Electromecànic/a de manteniment Informació d'interès Data d’incorporació 23/11/2026 Horari De 7 a 15h Contracte Tipus Indefinit: ordinari Durada Indefinit Jornada Jornada 1 Indiferent de dilluns a divendres Jornada 2 Només jornada intensiva Jornada 3 Exclusivament matí",
-"flags": [
-"diploma"
-],
-"why": {
-"diploma": "requisits obligatoris formacio professionalitzadora electromecanic a de manteniment informacio d interes data dincorporacio 23 11 2026 horari de 7 a 15h contrac"
-},
-"first_seen": ""
-},
-{
-"src": "xaloc",
 "id": "396771",
 "title": "Infermer/a per una residència",
 "town": "Les Franqueses del Vallès",
@@ -26151,26 +25922,6 @@
 "first_seen": "2026-12-18 09:59",
 "repost_of": "xaloc:397256",
 "repost_first_seen": ""
-},
-{
-"src": "xaloc",
-"id": "396477",
-"title": "Auxiliar administratiu/va mitja jornada matins",
-"town": "Llinars del Vallès",
-"town_note": "",
-"url": "https://xaloc.diba.cat/ofertes-de-feina/396477",
-"published": "2026-10-19",
-"modified": "2026-11-26",
-"company": "",
-"salary": "",
-"text": "Auxiliar administratiu/va. Realitzar factures, albarans. Tasques generals de logística. Contracte a mitja jornada matins 20 hores setmanals. Horari flexible entre les 09:00 i les 14:00 Empresa en expansió. Possibilitats d'augmentar la jornada. Capacitats requerides Imprescindible experiència en lloc similar. Vehicle propi per arribar al lloc de treball. facturaplus i ofimàtica nivell alt Requisits Obligatoris Informàtica Programari d'Ofimàtica - Usuari Avançat Llengua Castellà . Català Informació d'interès Data d’incorporació 07/01/2027 Contracte Tipus Temps parcial: indefinit Durada Indefinit",
-"flags": [
-"car"
-],
-"why": {
-"car": "vehicle propi per arribar al lloc de treball"
-},
-"first_seen": ""
 },
 {
 "src": "xaloc",
@@ -26951,31 +26702,6 @@
 },
 {
 "src": "xaloc",
-"id": "397058",
-"title": "Ajudant de cuina",
-"town": "Montgat",
-"town_note": "",
-"url": "https://xaloc.diba.cat/ofertes-de-feina/397058",
-"published": "2026-11-03",
-"modified": "2026-12-03",
-"company": "",
-"salary": "",
-"text": "Donar suport al cuiner principal en la preparació i elaboració dels plats. Sou: segons conveni Capacitats requerides Iniciativa i autonomia · Treball en equip · És molt important que les persones candidates disposin de formació en cuina, preferentment d'un cicle formatiu de grau mitjà o superior relacionat amb aquest àmbit. Tasques desenvolupar Netejar les cuines, zones de preparació d'aliments i zones de serveis. Ajudar els cuiners i xefs a preparar els aliments rentant, pelant, picant, tallant, mesurant i mesclant els ingredients. Muntar plats per servir-los. Desembalar, comprovar, traslladar, pesar i guardar els subministraments en frigorífics, armaris de rebost i altres zones d'emmagatzematge. Rentar els plats i els estris de cuina i posar-los a part . Requisits Obligatoris Experiència en l'ocupació (mesos) 12 Llengua Castellà - Nivell Independent B2 Molt importants Llengua Català - Nivell Independent B1 Informació d'interès Data d’incorporació 15/11/2026 Horari De dijous a diumenge Contracte Tipus Temps parcial: indefinit Durada Indefinit Prorrogable Sí",
-"flags": [
-"lang_level",
-"diploma",
-"kitchen_meat_alcohol",
-"exp:12"
-],
-"why": {
-"lang_level": "nivell independent b2 molt importants llengua catala … nivell independent b1 informacio d interes data dincorporacio 15 11 2026 horari de dijous a diumenge contracte tipus temps parcial",
-"diploma": "es molt important que les persones candidates disposin de formacio en cuina preferentment d un cicle formatiu de grau mitja o superior relacionat amb aquest amb",
-"kitchen_meat_alcohol": "ajudant de cuina … donar suport al cuiner principal en la preparacio i elaboracio dels plats … es molt important que les persones candidates disposin de formacio en cuina preferentment d un cicle formatiu de grau mitja o superior relacionat amb aquest amb"
-},
-"first_seen": ""
-},
-{
-"src": "xaloc",
 "id": "396998",
 "title": "Comercial sènior immobiliari",
 "town": "Montmeló",
@@ -27447,27 +27173,6 @@
 "diploma": "capacitats requerides cicle formatiu de grau mig de manteniment electromecanic o cicle superior de mecatronica industrial o similar … requisits obligatoris nivell academic cicle formatiu grau mitja experiencia en l ocupacio mesos 12 llengua castella … nivell independent b2 molt importants titulacio cicle formatiu grau mitja"
 },
 "first_seen": "2026-11-24 14:12"
-},
-{
-"src": "xaloc",
-"id": "398020",
-"title": "PERSONAL PER RECOLLIDA D'ESCOMBRERIES I NETEJA VIÀRIA AMB CARNET C I CAP",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://xaloc.diba.cat/ofertes-de-feina/398020",
-"published": "2026-12-03",
-"modified": "2026-12-18",
-"company": "",
-"salary": "",
-"text": "Personal per incorporar-se a equip de recollida de residus i neteja viària a Sabadell. - Recollida de residus urbans. - Neteja de carrers i espais públics. - Conducció del camió de recollida d'escombreries. Contracte temporal amb possibilitat de continuïtat. Dues opcions de jornada: de dilluns a divendres o de dijous a dilluns. Torn fix de matins (6 a 13 hores) o de tardes (14 a 21 hores). Salari: entre 26000 i 27000 euros anuals bruts. Capacitats requerides Imprescindible Carnet de conduir C i CAP en vigor Experiència mínima d'un any en un lloc similar. Disponibilitat per treballar en algun dels horaris i jornades indicats. Ganes de treballar, responsabilitat i bona actitut. Residència a Sabadell o voltants. Requisits Obligatoris Permís de conduir C Experiència en l'ocupació (mesos) 12 Carnets especials CAP de transport de mercaderies Informació d'interès Data d’incorporació 14/12/2026 Contracte Tipus Eventuals per circumstàncies de la producció Durada Entre 1 i 3 mesos",
-"flags": [
-"car",
-"exp:12"
-],
-"why": {
-"car": "capacitats requerides imprescindible carnet de conduir c i cap en vigor experiencia minima d un any en un lloc similar … requisits obligatoris permis de conduir c experiencia en l ocupacio mesos 12 carnets especials cap de transport de mercaderies informacio d interes data dincorp"
-},
-"first_seen": "2026-12-03 16:50"
 },
 {
 "src": "xaloc",
