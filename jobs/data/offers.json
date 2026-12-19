@@ -1,47 +1,47 @@
 {
-"built": "2026-12-19 06:13 UTC",
+"built": "2026-12-19 09:36 UTC",
 "sources": {
 "xaloc": {
 "ok": true,
-"count": 152,
-"secs": 348,
-"at": "2026-12-19 06:19"
+"count": 151,
+"secs": 322,
+"at": "2026-12-19 09:41"
 },
 "feinaactiva": {
 "ok": true,
 "count": 649,
-"secs": 7,
-"at": "2026-12-19 06:19"
+"secs": 10,
+"at": "2026-12-19 09:41"
 },
 "eurofirms": {
 "ok": true,
-"count": 65,
-"secs": 3,
-"at": "2026-12-19 06:19"
+"count": 64,
+"secs": 1,
+"at": "2026-12-19 09:41"
 },
 "randstad": {
 "ok": true,
 "count": 151,
-"secs": 176,
-"at": "2026-12-19 06:22"
+"secs": 186,
+"at": "2026-12-19 09:44"
 },
 "iman": {
 "ok": true,
 "count": 283,
-"secs": 52,
-"at": "2026-12-19 06:23"
+"secs": 49,
+"at": "2026-12-19 09:45"
 },
 "ras": {
 "ok": true,
 "count": 71,
-"secs": 4,
-"at": "2026-12-19 06:23"
+"secs": 2,
+"at": "2026-12-19 09:45"
 },
 "meditempus": {
 "ok": true,
 "count": 33,
-"secs": 7,
-"at": "2026-12-19 06:23"
+"secs": 1,
+"at": "2026-12-19 09:45"
 }
 },
 "offers": [
@@ -1027,26 +1027,6 @@
 "why": {
 "lang_level": "castellano hablado y escrito correctamente",
 "kitchen_meat_alcohol": "desde eurofirms estamos en busqueda de un a comercial para una importante empresa dedicada a la fabricacion de muebles de cocina para la zona de parets del vall"
-},
-"first_seen": "2026-11-21"
-},
-{
-"src": "eurofirms",
-"id": "042-015119",
-"title": "Empleo de Verificador/a de calidad, Sabadell",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://jobs.eurofirms.com/es/es/sabadell/verificador-a-de-calidad-042-015119",
-"published": "",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "Oferta de Empleo de Verificador/a de calidad - 19/11/2026\n Volver a la página principal\n Volver a inicio\n Idioma\n Español\n Català\n Login empresas\n Login candidatos\n Contacta\n Accede\n Login empresas\n Login candidatos\n Contacta\n Área privada\n Perfil\n Configuración\n Cerrar sesión\n ES\n Català\n Volver a ofertas\n Volver\n Verificador/a de calidad\n Sabadell, Barcelona\n Empleo de Verificador/a de calidad, Sabadell\n Fecha de publicación:\n 19/11/2026\n Horario:\n Jornada completa de 40 horas semanales entre lunes y viernes en turno mañana en horario entre 07:00h y 15:00h con los descansos establecidos por ley.\n Vacantes:\n1\n Salario:\n A concretar\n Población:\n Sabadell\n Iniciar sesión para inscribirte\n Comparte esta oferta\n Descripción de la oferta de empleo de Verificador/a de calidad en Sabadell\n Empresa del sector situada en Sabadell necesita incorporar un/a Verificador/a de piezas. La persona seleccionada realizará las siguientes funciones:\n - Desembolsar las piezas que entran a la sala de contraste (donde comprueban que la plata y el oro cumplan con las normativas de pureza) y embolsar las piezas que salen de esa sala.\n- Entre otras tareas propias del puesto de trabajo.\n Función:\n Verificador/a de calidad\n Requisitos:\n - Experiencia mínima de 1 año.\n- Buscamos a una persona con predisposición y atención al detalle.\n- Valorable residencia cercana al puesto de trabajo.\n Formación:\n Idiomas:\n Castellano hablado y escrito correctamente.\nCastellano - Muy Alto\nCatalán - Muy Alto\n Iniciar sesión para inscribirte\n 411\n inscritos\n Otras ofertas de empleo de Verificador/a de calidad en Barcelona\n Empleo de Verificador/a de calidad en Vallbona D'anoia, Barcelona\n Vallbona D'anoia, Barcelona\n Salario A concretar\n 11/11/2026\n Empleo de Verificador/a de calidad en Artés, Barcelona\n Artés, Barcelona\n Salario A concretar\n 03/11/2026\n Empleo de Verificador/a de calidad en Abrera, Barcelona\n Abrera, Barcelona\n Salario 9,54€",
-"flags": [
-"lang_level"
-],
-"why": {
-"lang_level": "castellano hablado y escrito correctamente"
 },
 "first_seen": "2026-11-21"
 },
@@ -27173,22 +27153,6 @@
 "diploma": "capacitats requerides cicle formatiu de grau mig de manteniment electromecanic o cicle superior de mecatronica industrial o similar … requisits obligatoris nivell academic cicle formatiu grau mitja experiencia en l ocupacio mesos 12 llengua castella … nivell independent b2 molt importants titulacio cicle formatiu grau mitja"
 },
 "first_seen": "2026-11-24 14:12"
-},
-{
-"src": "xaloc",
-"id": "398049",
-"title": "PERSONAL DE NETEJA/RENTAPLATS. CAL CERTIFICAT DISCAPACITAT. SABADELL",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://xaloc.diba.cat/ofertes-de-feina/398049",
-"published": "2026-12-04",
-"modified": "2026-12-18",
-"company": "",
-"salary": "",
-"text": "Manteniment i neteja de la zona de rentat. Classificació i neteja de vaixella, coberteria, parament, safates i altres utensilis. Reposició de parament i coberteria Recollida de safates, neteja i desinfecció de taules i retirada de residus del restaurant de la botiga. Contracte per substitució per baixa mèdica. Capacitats requerides Capacitat de treballar de manera independent i com a part d'un equip. - Coneixements de productes de neteja i maquinària. - Experiència prèvia en treballs de neteja. - Certificat de Discapacitat igual o superior al 33 Requisits Obligatoris Certificat de discapacitats Sí Informació d'interès Data d’incorporació 10/12/2026 Contracte Tipus Persones amb discapacitat en CET Durada Durada indeterminada per obra o servei",
-"flags": [],
-"why": {},
-"first_seen": "2026-12-04 08:44"
 },
 {
 "src": "xaloc",
