@@ -1,47 +1,47 @@
 {
-"built": "2026-12-20 06:21 UTC",
+"built": "2026-12-20 09:42 UTC",
 "sources": {
 "xaloc": {
 "ok": true,
 "count": 151,
-"secs": 307,
-"at": "2026-12-20 06:26"
+"secs": 359,
+"at": "2026-12-20 09:48"
 },
 "feinaactiva": {
 "ok": true,
 "count": 649,
-"secs": 4,
-"at": "2026-12-20 06:26"
+"secs": 6,
+"at": "2026-12-20 09:48"
 },
 "eurofirms": {
 "ok": true,
-"count": 64,
+"count": 61,
 "secs": 1,
-"at": "2026-12-20 06:26"
+"at": "2026-12-20 09:48"
 },
 "randstad": {
 "ok": true,
 "count": 147,
-"secs": 158,
-"at": "2026-12-20 06:29"
+"secs": 174,
+"at": "2026-12-20 09:51"
 },
 "iman": {
 "ok": true,
 "count": 283,
-"secs": 45,
-"at": "2026-12-20 06:30"
+"secs": 54,
+"at": "2026-12-20 09:52"
 },
 "ras": {
 "ok": true,
 "count": 71,
-"secs": 2,
-"at": "2026-12-20 06:30"
+"secs": 0,
+"at": "2026-12-20 09:52"
 },
 "meditempus": {
 "ok": true,
 "count": 33,
 "secs": 1,
-"at": "2026-12-20 06:30"
+"at": "2026-12-20 09:52"
 }
 },
 "offers": [
@@ -566,26 +566,6 @@
 },
 {
 "src": "eurofirms",
-"id": "097-004913",
-"title": "Empleo de Promotor/a, Lliçà D'amunt",
-"town": "Lliçà d'Amunt",
-"town_note": "",
-"url": "https://jobs.eurofirms.com/es/es/llica-d-amunt/promotor-a-097-004913",
-"published": "",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "Oferta de Empleo de Promotor/a (con certificado de discapacidad) - 20/11/2026\n Volver a la página principal\n Volver a inicio\n Idioma\n Español\n Català\n Login empresas\n Login candidatos\n Contacta\n Accede\n Login empresas\n Login candidatos\n Contacta\n Área privada\n Perfil\n Configuración\n Cerrar sesión\n ES\n Català\n Volver a ofertas\n Volver\n Certificado de discapacidad\n Promotor/a\n(con certificado de discapacidad)\n Lliçà D'amunt, Barcelona\n Empleo de Promotor/a, Lliçà D'amunt\n Fecha de publicación:\n 20/11/2026\n Horario:\n Jornada parcial de 11 horas semanales entre viernes y sábado en turno partido en horario entre 10:30h y 19:00h con los descansos establecidos por ley.\n Vacantes:\n3\n Salario:\n 9,47€ Bruto/hora\n Población:\n Lliçà D'amunt\n Iniciar sesión para inscribirte\n Comparte esta oferta\n Descripción de la oferta de empleo de Promotor/a en Lliçà D'amunt\n Empresa del sector de la alimentación en barcelona está buscando Promotores/as para realizar las siguientes funciones:\n - Dar a conocer y promocionar el producto entre los/as clientes/as en el punto de venta.\n- Realizar degustaciones y demostraciones del producto para incentivar su prueba.\n-\nPreparar las diferentes variedades disponibles siguiendo los procedimientos establecidos.\n-\nAsesorar a los/as clientes/as sobre las características, beneficios y usos del producto.\n- Resolver dudas y ofrecer una atención personalizada.\n- Impulsar la venta del producto mediante una experiencia de compra positiva.\n-\nMantener el espacio de promoción ordenado y correctamente abastecido.\n- Entre otras tareas propias del puesto de trabajo.\n Función:\n Promotor/a\n Requisitos:\n- Oferta dirigida exclusivamente a personas con certificado de discapacidad en grado igual o superior al 33%.\n - Experiencia no requerida.\n- Buscamos a una persona con buena comunicación.\n- Necesario vehículo propio.\n- Valorable residencia cercana al puesto de trabajo.\n Formación:\n Idiomas:\n - Castellano - Alto.\n- Catalán - Alto.\n Iniciar sesión para inscribirte\n 5\n inscritos",
-"flags": [
-"car"
-],
-"why": {
-"car": "necesario vehiculo propio"
-},
-"first_seen": "2026-11-21"
-},
-{
-"src": "eurofirms",
 "id": "501-000032",
 "title": "Manipulador/a",
 "town": "Lliçà d'Amunt",
@@ -644,22 +624,6 @@
 "company": "",
 "salary": "35000-60000 EUR/YEAR",
 "text": "Seleccionamos un/a director/a comercial para incorporar de manera estable en una empresa del sector inmobiliario a Mataró. La persona seleccionada realizará las siguientes funciones:\n Prospección de mercado.\n Captación de activos inmobiliarios.\n Posicionamiento de la marca.\n Coordinación con dirección general y marketing por el diseño y desarrollo de la estrategia de negocio.\n Gestión de ordenes de ventas.\n Supervisión y coordinación del equipo de agentes.\n Dar un servicio óptimo de atención a propietarios e inversores.\n Entre otras tareas propias del puesto de trabajo.",
-"flags": [],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "eurofirms",
-"id": "062-017291",
-"title": "Instalador/a de aires acondicionados",
-"town": "Mataró",
-"town_note": "",
-"url": "https://jobs.eurofirms.com/es/es/mataro/instalador-a-de-aires-acondicionados-062-017291",
-"published": "2026-11-20",
-"modified": "",
-"company": "",
-"salary": "30.0-35.0 EUR/YEAR",
-"text": "Buscamos un/a Instalador/a de aires acondicionados para incorporar de forma estable (contrato indefinido) en empresa del sector automoción situada en barcelona. Las tareas que tendrá que realizar son las siguientes:\n Instalación, montaje y puesta en marcha de equipos de aire acondicionado y sistemas de climatización.\n Instalación de conductos, splits, multisplits, máquinas de expansión directa y sistemas VRV/VRF.\n Realización de trabajos de mantenimiento preventivo y correctivo de instalaciones de climatización.\n Interpretación de planos y esquemas de instalación.\n Conexión y comprobación de cuadros eléctricos asociados a las instalaciones.\n Detección y resolución de averías eléctricas y mecánicas básicas.\n Ejecución de cerramientos y remates necesarios para finalizar correctamente las instalaciones.\n Entre otras funciones propias del puesto de trabajo.\n Coordinación con otros oficios presentes en obra.\n Cumplimiento de las normas de seguridad y prevención de riesgos laborales.",
 "flags": [],
 "why": {},
 "first_seen": ""
@@ -1007,28 +971,6 @@
 "flags": [],
 "why": {},
 "first_seen": "2026-12-14 19:57"
-},
-{
-"src": "eurofirms",
-"id": "036-023694",
-"title": "Empleo de Comercial, Parets Del Vallès",
-"town": "Parets del Vallès",
-"town_note": "",
-"url": "https://jobs.eurofirms.com/es/es/parets-del-valles/comercial-036-023694",
-"published": "",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "Oferta de Empleo de Comercial - 20/11/2026\n Volver a la página principal\n Volver a inicio\n Idioma\n Español\n Català\n Login empresas\n Login candidatos\n Contacta\n Accede\n Login empresas\n Login candidatos\n Contacta\n Área privada\n Perfil\n Configuración\n Cerrar sesión\n ES\n Català\n Volver a ofertas\n Volver\n Selección\n Comercial\n Parets Del Vallès, Barcelona\n Empleo de Comercial, Parets Del Vallès\n Fecha de publicación:\n 20/11/2026\n Horario:\n - Jornada completa de 40 horas semanales entre lunes y sábado en turno partido con los descansos establecidos por ley.\n Vacantes:\n1\n Salario:\n A concretar\n Población:\n Parets Del Vallès\n Iniciar sesión para inscribirte\n Comparte esta oferta\n Descripción de la oferta de empleo de Comercial en Parets Del Vallès\n Desde eurofirms estamos en búsqueda de un/a Comercial para una importante empresa dedicada a la Fabricación de muebles de cocina para la zona de Parets del vallès. La funciones que realizara serán las siguientes:\n - Gestión de Ventas: Trabajar por el cumplimiento del presupuesto y proactividad en acciones para conseguir los objetivos.\n- Gestión de presupuestos y facturas.\n- Desarrollo de Proyectos.\n- Atención personalizada al cliente.\n- Asesoramiento.\n- Realizar diseños.\n- Medición.\n- Posterior seguimiento del proceso de colocación y montaje de los muebles.\n- Resolución de incidencias que puedan surgir.\n- Imagen y mantenimiento de la tienda.\n- Trabajar la selección de producto.\n- Gestión de cobro.\n- Entre otras tareas propias del puesto de trabajo.\n Función:\n Comercial\n Requisitos:\n - Experiencia mínima de 2 años en puestos similares.\n- Buscamos a una persona proactiva.\n- Valorable residencia cercana al puesto de trabajo.\n Formación:\n Idiomas:\n - Castellano hablado y escrito correctamente.\n Iniciar sesión para inscribirte\n 19\n inscritos\n Otras ofertas de empleo de Comercial en Barcelona\n Selección\n Empleo de Comercial en Granollers, Barcelona\n Granollers, Barcelona\n Salario A concretar\n 16/11/2026",
-"flags": [
-"lang_level",
-"kitchen_meat_alcohol"
-],
-"why": {
-"lang_level": "castellano hablado y escrito correctamente",
-"kitchen_meat_alcohol": "desde eurofirms estamos en busqueda de un a comercial para una importante empresa dedicada a la fabricacion de muebles de cocina para la zona de parets del vall"
-},
-"first_seen": "2026-11-21"
 },
 {
 "src": "eurofirms",
