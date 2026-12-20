@@ -1,47 +1,47 @@
 {
-"built": "2026-12-19 18:46 UTC",
+"built": "2026-12-20 06:21 UTC",
 "sources": {
 "xaloc": {
 "ok": true,
 "count": 151,
-"secs": 336,
-"at": "2026-12-19 18:51"
+"secs": 307,
+"at": "2026-12-20 06:26"
 },
 "feinaactiva": {
 "ok": true,
 "count": 649,
-"secs": 5,
-"at": "2026-12-19 18:51"
+"secs": 4,
+"at": "2026-12-20 06:26"
 },
 "eurofirms": {
 "ok": true,
 "count": 64,
 "secs": 1,
-"at": "2026-12-19 18:51"
+"at": "2026-12-20 06:26"
 },
 "randstad": {
 "ok": true,
-"count": 151,
-"secs": 176,
-"at": "2026-12-19 18:54"
+"count": 147,
+"secs": 158,
+"at": "2026-12-20 06:29"
 },
 "iman": {
 "ok": true,
 "count": 283,
-"secs": 49,
-"at": "2026-12-19 18:55"
+"secs": 45,
+"at": "2026-12-20 06:30"
 },
 "ras": {
 "ok": true,
 "count": 71,
-"secs": 1,
-"at": "2026-12-19 18:55"
+"secs": 2,
+"at": "2026-12-20 06:30"
 },
 "meditempus": {
 "ok": true,
 "count": 33,
 "secs": 1,
-"at": "2026-12-19 18:55"
+"at": "2026-12-20 06:30"
 }
 },
 "offers": [
@@ -15264,7 +15264,7 @@
 "town": "Granollers",
 "town_note": "",
 "url": "https://empleo.imancorp.es/jobs/vigilante-de-seguridad-indefinido-051ba747-2018-43ef-ba96-50324db8527c",
-"published": "2025-12-22",
+"published": "2026-12-22",
 "modified": "",
 "company": "",
 "salary": "",
@@ -16965,7 +16965,7 @@
 "town": "Mataró",
 "town_note": "",
 "url": "https://empleo.imancorp.es/jobs/vigilantes-en-mataro",
-"published": "2025-12-22",
+"published": "2026-12-22",
 "modified": "",
 "company": "",
 "salary": "",
@@ -21565,72 +21565,6 @@
 },
 {
 "src": "randstad",
-"id": "3025159",
-"title": "mozo picking en Lliçà de Vall 5 a 13h ( vehiculo propio)",
-"town": "Lliçà de Vall",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/mozo-picking-llica-vall-5-a-13h-vehiculo-propio-3025159/",
-"published": "2026-11-20",
-"modified": "",
-"company": "",
-"salary": "11.5-11.5 EUR/HOUR",
-"text": "¿ Recepción y descarga. Descarga camiones en los muelles, revisa los albaranes y verifica el estado físico de la mercancía recibida.\n¿ Clasificación y ubicación. Organiza los productos por referencias, lotes o fechas de caducidad y los coloca en sus estanterías o racks correspondientes.\n¿ Control de stock e inventarios. Realiza conteos periódicos, repone los huecos vacíos desde la zona de reserva y registra movimientos con lectores de radiofrecuencia o sistemas SGA.\n¿ Packing y expedición. Embala, paletiza, etiqueta los pedidos terminados y carga los vehículos de transporte para su distribución.\n¿ Mantenimiento básico. Mantiene el orden y la limpieza de las zonas de trabajo y maneja maquinaria ligera como transpaletas o carretillas Requisitos del puesto: -VEHICULO PROPIO\nEXPERIENCIA PREVIA\nBUENA ACTITUD Formación: Sin estudios\n Conocimientos: Mozo de almacén\n, Preparación de pedidos (picking)\n Experiencia: 1 año\nTus beneficios: horario MAÑANA 5 a 13h\nSalario: 12, 36 euros\nCONTRATO TEMPORAL ESTABLE.",
-"flags": [
-"forklift",
-"car",
-"exp:1"
-],
-"why": {
-"forklift": "mantiene el orden y la limpieza de las zonas de trabajo y maneja maquinaria ligera como transpaletas o carretillas requisitos del puesto",
-"car": "mozo picking en llica de vall 5 a 13h vehiculo propio … vehiculo propio"
-},
-"first_seen": ""
-},
-{
-"src": "randstad",
-"id": "3025161",
-"title": "carretillero y picking en lliçà de vall turnos fijos",
-"town": "Lliçà de Vall",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/carretillero-y-picking-llica-vall-turnos-fijos-3025161/",
-"published": "2026-11-20",
-"modified": "",
-"company": "",
-"salary": "11.5-11.5 EUR/HOUR",
-"text": "¿ Carga y descarga: Subir y bajar palés o bultos de camiones, contenedores y zonas de recepción o expedición.\n¿ Ubicación y apilado: Colocar la mercancía en estanterías y bloquear cargas a distintas alturas siguiendo criterios de orden y rotación de stock.\n¿ Traslado interno y reposición: Mover materiales entre áreas de producción, almacenaje y picking, reponiendo huecos cuando es necesario.\n¿ Revisión previa y seguridad: Comprobar frenos, ruedas, batería o combustible y sistema hidráulico antes de operar, respetando normas de seguridad y equipos de protección.\n¿ Control de inventario: Verificar albaranes, registrar movimientos y participar en recuentos o inventarios. Requisitos del puesto: -VEHICULO PROPIO\n-CARNET CARRETILLA EN VIGOR\nEXPERIENCIA PREVIA\nBUENA ACTITUD Formación: Sin estudios\n Conocimientos: Mozo de almacén\n, Preparación de pedidos (picking)\n Experiencia: 1 año\nTus beneficios: HORARIOS FIJOS\n-MAÑANA 6 A 14\nTARDE: 14 A 22\nSALARIO: 12.66\nCONTRATO TEMPORAL ESTABLE.",
-"flags": [
-"forklift",
-"car",
-"exp:1"
-],
-"why": {
-"forklift": "carretillero y picking en llica de vall turnos fijos … carnet carretilla en vigor",
-"car": "vehiculo propio"
-},
-"first_seen": ""
-},
-{
-"src": "randstad",
-"id": "3025163",
-"title": "Retractilero Y Preparacion Pedidos",
-"town": "Lliçà de Vall",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/retractilero-y-preparacion-pedidos-3025163/",
-"published": "2026-11-20",
-"modified": "",
-"company": "",
-"salary": "12.66-12.66 EUR/HOUR",
-"text": "¿ Ubicación en altura: Colocar palés completos en las estanterías altas del almacén tras su recepción.\n¿ Reposición de mercancía: Bajar palés de las zonas altas hacia las ubicaciones bajas (zona de picking) cuando el stock se agota.\n¿ Carga y descarga: Mover mercancía pesada en los muelles o zonas de pre-carga.\n¿ Control de inventario: Verificar referencias, lotes y fechas de caducidad mediante pistolas de radiofrecuencia (PDA) al mover los palés.\n¿ Mantenimiento básico: Revisar el estado de la carretilla (batería, horquillas, ruedas) y mantener el orden en los pasillos. Requisitos del puesto: CARNET EN VIGOR\nEXPERIENCIA RETRACTIL MINIMA 2 AÑOS CONSECUTIVOS Formación: Educación primaria\n Conocimientos: Carnet\n, Toro retráctil\n, pciking\nTus beneficios: HORARIO FORMACION 7 A 14\nHORARIO FIJO DE 14 A 22",
-"flags": [
-"forklift"
-],
-"why": {
-"forklift": "revisar el estado de la carretilla bateria horquillas ruedas y mantener el orden en los pasillos … experiencia retractil minima 2 anos consecutivos formacion … toro retractil"
-},
-"first_seen": ""
-},
-{
-"src": "randstad",
 "id": "3029080",
 "title": "Administrativo/A De Tráfico En Lliçà De Vall",
 "town": "Lliçà de Vall",
@@ -22243,27 +22177,6 @@
 "diploma": "ciclo formativo grado medio"
 },
 "first_seen": "2026-12-17 19:16"
-},
-{
-"src": "randstad",
-"id": "3024947",
-"title": "Recambista - La Pineda",
-"town": "Pineda de Mar",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/recambista-pineda-3024947/",
-"published": "2026-11-20",
-"modified": "",
-"company": "",
-"salary": "13.48-13.48 EUR/HOUR",
-"text": "Atención y asesoramiento técnico presencial y telefónico a clientes y talleres sobre piezas y recambios.\nIdentificación de referencias mediante catálogos electrónicos y sistemas informáticos internos.\nGestión de pedidos, presupuestos, albaranes y seguimiento de entregas.\nOfrecer una atención cercana, educada y profesional a cada cliente en el punto de entrega. Requisitos del puesto: Excelentes habilidades de comunicación oral y escrita, junto con agilidad en mecanografía.\nManejo fluido de herramientas informáticas (paquete Office), correo electrónico y navegación web.\nActitud positiva, empatía, educación y clara orientación al cliente.\nSe valorará positivamente (aunque no es indispensable): contar con Formación Profesional de Grado Medio en Mecánica, Automoción o similar. Si no dispones de esta titulación pero destacas por tus habilidades comunicativas y digitales, ¡queremos conocerte! Formación: FP Grado Medio\n Conocimientos: herramientras informaticas\n Experiencia: 1 año\nTus beneficios: Incorporación a un entorno de trabajo profesional, colaborativo y en constante crecimiento.\nFormación inicial y continua a cargo de la empresa para facilitar tu adaptación.\nJornada completa con horario partido\nTipo de contrato: temporal\nSalario: 13,48",
-"flags": [
-"diploma",
-"exp:1"
-],
-"why": {
-"diploma": "contar con formacion profesional de grado medio en mecanica automocion o similar … fp grado medio"
-},
-"first_seen": ""
 },
 {
 "src": "randstad",
