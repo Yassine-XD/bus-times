@@ -1,47 +1,47 @@
 {
-"built": "2026-12-21 12:50 UTC",
+"built": "2026-12-21 22:12 UTC",
 "sources": {
 "xaloc": {
 "ok": true,
-"count": 147,
-"secs": 352,
-"at": "2026-12-21 12:56"
+"count": 149,
+"secs": 317,
+"at": "2026-12-21 22:18"
 },
 "feinaactiva": {
 "ok": true,
-"count": 637,
+"count": 636,
 "secs": 6,
-"at": "2026-12-21 12:56"
+"at": "2026-12-21 22:18"
 },
 "eurofirms": {
 "ok": true,
-"count": 62,
-"secs": 2,
-"at": "2026-12-21 12:56"
+"count": 63,
+"secs": 1,
+"at": "2026-12-21 22:18"
 },
 "randstad": {
 "ok": true,
-"count": 147,
-"secs": 173,
-"at": "2026-12-21 12:59"
+"count": 148,
+"secs": 166,
+"at": "2026-12-21 22:21"
 },
 "iman": {
 "ok": true,
-"count": 284,
-"secs": 60,
-"at": "2026-12-21 13:00"
+"count": 286,
+"secs": 52,
+"at": "2026-12-21 22:21"
 },
 "ras": {
 "ok": true,
-"count": 72,
-"secs": 11,
-"at": "2026-12-21 13:00"
+"count": 73,
+"secs": 13,
+"at": "2026-12-21 22:22"
 },
 "meditempus": {
 "ok": true,
 "count": 32,
 "secs": 1,
-"at": "2026-12-21 13:00"
+"at": "2026-12-21 22:22"
 }
 },
 "offers": [
@@ -624,6 +624,22 @@
 "company": "",
 "salary": "35000-60000 EUR/YEAR",
 "text": "Seleccionamos un/a director/a comercial para incorporar de manera estable en una empresa del sector inmobiliario a Mataró. La persona seleccionada realizará las siguientes funciones:\n Prospección de mercado.\n Captación de activos inmobiliarios.\n Posicionamiento de la marca.\n Coordinación con dirección general y marketing por el diseño y desarrollo de la estrategia de negocio.\n Gestión de ordenes de ventas.\n Supervisión y coordinación del equipo de agentes.\n Dar un servicio óptimo de atención a propietarios e inversores.\n Entre otras tareas propias del puesto de trabajo.",
+"flags": [],
+"why": {},
+"first_seen": ""
+},
+{
+"src": "eurofirms",
+"id": "062-017291",
+"title": "Instalador/a de aires acondicionados",
+"town": "Mataró",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/mataro/instalador-a-de-aires-acondicionados-062-017291",
+"published": "2026-11-20",
+"modified": "",
+"company": "",
+"salary": "30.0-35.0 EUR/YEAR",
+"text": "Buscamos un/a Instalador/a de aires acondicionados para incorporar de forma estable (contrato indefinido) en empresa del sector automoción situada en barcelona. Las tareas que tendrá que realizar son las siguientes:\n Instalación, montaje y puesta en marcha de equipos de aire acondicionado y sistemas de climatización.\n Instalación de conductos, splits, multisplits, máquinas de expansión directa y sistemas VRV/VRF.\n Realización de trabajos de mantenimiento preventivo y correctivo de instalaciones de climatización.\n Interpretación de planos y esquemas de instalación.\n Conexión y comprobación de cuadros eléctricos asociados a las instalaciones.\n Detección y resolución de averías eléctricas y mecánicas básicas.\n Ejecución de cerramientos y remates necesarios para finalizar correctamente las instalaciones.\n Entre otras funciones propias del puesto de trabajo.\n Coordinación con otros oficios presentes en obra.\n Cumplimiento de las normas de seguridad y prevención de riesgos laborales.",
 "flags": [],
 "why": {},
 "first_seen": ""
@@ -11899,24 +11915,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "FA92330074",
-"title": "RESPONSABLE LABORAL - GESTIÓ NÓMINES (H/D)",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330074",
-"published": "2026-12-02",
-"modified": "",
-"company": "CENTRE METAL.LÚRGIC",
-"salary": "2500-2600 €/mes",
-"text": "Supervisió i gestió de nòmines, contractes i Seguretat Social.\nGestió d'incapacitats temporals (IT), altes, baixes i altres tràmits laborals.\nPreparació i presentació dels models fiscals 111, 190, 115 i 180.\nAssessorament laboral i normatiu a empreses, amb el suport d'un advocat especialitzat.\nCoordinació, organització i supervisió d'un equip de dues persones.\nSeguiment de les obligacions laborals i fiscals de les empreses clients.\nExperiència: Experiència 2 anys. Experiència demostrable en un lloc similar, preferiblement en assessoria laboral o gestoria d'empreses.. Competències / coneixements: Busquem una persona amb experiència en assessoria laboral, autonomia, capacitat de lideratge i vocació de servei al client.\nExperiència consolidada en assessoria laboral.\nConeixements sòlids de legislació laboral, nòmines i Seguretat Social.\nCapacitat d'organització, autonomia i lideratge.\nOrientació al client i habilitats comunicatives.\nRequisits: \nEstudis: RElacions laborals\nContracte laboral indefinit\nJornada completa",
-"flags": [
-"exp:2"
-],
-"why": {},
-"first_seen": "2026-12-02 12:38"
-},
-{
-"src": "feinaactiva",
 "id": "FA92330077",
 "title": "PLANCHISTA DE VEHICULOS (H/D)",
 "town": "Sabadell",
@@ -14029,6 +14027,22 @@
 "flags": [],
 "why": {},
 "first_seen": ""
+},
+{
+"src": "iman",
+"id": "administrativo-a-de-almacen-e2117611-e136-4203-82f6-73dae1369632",
+"title": "GESTOR/A DE PEDIDOS",
+"town": "Cabrera de Mar",
+"town_note": "",
+"url": "https://empleo.imancorp.es/jobs/administrativo-a-de-almacen-e2117611-e136-4203-82f6-73dae1369632",
+"published": "2026-12-21",
+"modified": "",
+"company": "",
+"salary": "",
+"text": "Volver\n Volver\n Iniciar sesión\n ¡Aplica ahora!\n Cabrera de Mar\n Otros\n Sin especificar\n Otras actividades\n Completa\n Presencial\n Empleado\n Otros\n GESTOR/A DE PEDIDOS\n Publicada\n 21 de Diciembre\n Desde IMAN Temporing, empresa especializada en RRHH, queremos acompañarte en tu trayectoria laboral.\n #Conectamoseltalentoconlasoportunidades\n Desde la delegación de IMAN Temporing Mataró, estamos seleccionando a un/a Administrativo/a de Almacén , para dar soporte a la gestión administrativa y al control de las operaciones diarias del almacén, garantizando el correcto funcionamiento de los procesos logísticos para una empresa muy consolidada, en crecimiento continuo, ubicada en Cabrera de Mar\n ¿Qué funciones realizarás?\n Preparación y gestión administrativa de pedidos.\n Elaboración y emisión de albaranes.\n Gestión y control de salidas de mercancía y expedición de paquetería.\n Seguimiento y control de envíos.\n Realización, actualización y control de inventarios.\n Registro y control de movimientos de almacén.\n Gestión y archivo de documentación relacionada con la actividad logística.\n ¿Qué ofrecemos?\n Contrato por ETT con posibilidad de continuidad y de optar a una plaza estable en la empresa.\n Horario: De lunes a viernes, de 7:00 a 15:00 h.\n Jornada: Intensiva de mañana.\n Incorporacion para finales de Diciembre.\n Requisitos mínimos\n Requisitos mínimos:\n Experiencia previa en puestos de administración de almacén o logística.\n Manejo de Excel a nivel usuario.\n Conocimientos en gestión de pedidos, albaranes y expediciones.\n Persona organizada, resolutiva y con capacidad de trabajo en equipo.\n Atención al detalle y buenas habilidades de gestión.\n Somos una empresa comprometida con la igualdad y no discriminamos por género, etnia, orientación sexual, diversidad funcional, edad u otros aspectos protegidos por la legislación. Este proceso de selección se basa en criterios objetivos de profesionalidad, méritos y capacidad. Gestionar y supervisar los almacenes de acondicionado en base los estándares de calidad\n Competencias\n Trabajo en equipo\n Proactividad e iniciativa\n trabajo bajo presión",
+"flags": [],
+"why": {},
+"first_seen": "2026-12-21 22:12"
 },
 {
 "src": "iman",
@@ -16612,6 +16626,26 @@
 "diploma": "formacion de cfgm en mecanica o similar"
 },
 "first_seen": ""
+},
+{
+"src": "iman",
+"id": "operario-a-de-lavado-material-catering",
+"title": "Operario/a de lavado (Material Catering)",
+"town": "Mataró",
+"town_note": "",
+"url": "https://empleo.imancorp.es/jobs/operario-a-de-lavado-material-catering",
+"published": "2026-12-21",
+"modified": "",
+"company": "",
+"salary": "",
+"text": "Volver\n Volver\n Iniciar sesión\n ¡Aplica ahora!\n Mataró\n 10 € - 11 €\n Bruto/hora\n Otros\n Producción\n Otras actividades\n Completa\n Presencial\n Empleado\n Otros\n Operario/a de lavado (Material Catering)\n Publicada\n 21 de Diciembre\n Desde IMAN Temporing, empresa especializada en RRHH, queremos acompañarte en tu trayectoria laboral.\n #Conectamoseltalentoconlasoportunidades\n Desde la delegación de IMAN Temporing Mataró, estamos seleccionando a un Operario/a de lavado (Material Catering) para una empresa ubicada en Mataró.\n ¿Qué funciones realizarás?\n Garantizar la correcta limpieza, higienización y preparación de la vajilla y material de servicio utilizado en eventos.\n Recepción de vajilla y material utilizado en eventos y clasificarlos en su sitio correcto. Así como, Detección y comunicación de material roto o deteriorado.\n Carga y descarga de camiones o furgonetas y ubicación del material en las zonas correspondientes del almacén mediante transpaleta.\n Preparación del material para próximos eventos. (manipulación de cajas o bandejas de vajilla).\n Secado, revisión y control de limpieza del material.\n ¿Qué ofrecemos?\n Contrato por ETT\n Horario: Turnos rotativos de mañana (6:00 a 14:00) y tarde (14:00 a 22:00), de lunes a domingo, con los descansos establecidos por ley y según cuadrante.\n Salario: 10,7 € brutos/hora\n Buen ambiente de trabajo en una empresa con visión sostenible y ética\n Requisitos mínimos\n Requisitos mínimos:\n Responsabilidad y atención al detalle en la limpieza del material.\n Valorable experiencia en el sector de hostelería, limpieza, almacén o en entornos industriales.\n Vehículo propio\n Disponibilidad:\n IMPRESCINDIBLE: Disponibilidad en realizar turnos rotativos y en trabajar fines de semana alternos.\n Incorporación después de las festividades.\n Somos una empresa comprometida con la igualdad y no discriminamos por género, etnia, orientación sexual, diversidad funcional, edad u otros aspectos protegidos por la legislación. Este proceso de selección se basa en criterios objetivos de profesionalidad, méritos y capacidad. Gestionar y supervisar los almacenes de acondicionado en base los estándares de calidad",
+"flags": [
+"car"
+],
+"why": {
+"car": "vehiculo propio"
+},
+"first_seen": "2026-12-21 22:12"
 },
 {
 "src": "iman",
@@ -20294,6 +20328,28 @@
 "flags": [],
 "why": {},
 "first_seen": "2026-12-11 16:25"
+},
+{
+"src": "randstad",
+"id": "3032921",
+"title": "Promotor o promotora de alimentación CABRERA DE MAR",
+"town": "Cabrera de Mar",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/promotor-o-promotora-alimentacion-cabrera-mar-3032921/",
+"published": "2026-12-21",
+"modified": "",
+"company": "",
+"salary": "9.35-9.35 EUR/HOUR",
+"text": "Formando parte del equipo de ventas, tus principales funciones serán:\n-Promocionar y dar a conocer nuestros productos de alimentación (ejemplo: turrones, embutidos, quesos, dulces navideños, etc.) en puntos de venta (supermercados, grandes superficies, tiendas especializadas).\nOfrecer degustaciones de producto, explicando sus características y valor diferencial.\n-Informar y asesorar a los clientes para maximizar las ventas.\n-Mantener el espacio de promoción limpio y ordenado, asegurando una imagen atractiva.\n-Reportar la actividad y resultados al equipo de coordinación. Requisitos del puesto: -Muy valorable experiencia en promociones del sector de la alimentación.\n-Excelentes habilidades comunicativas y orientación al cliente.\n-Persona proactiva, dinámica y con una actitud muy comercial.\n-Se valorará positivamente tener carnet de manipulador de alimentos y/o vehículo propio (si es necesario para el traslado entre puntos de venta).\n-Disponibilidad para trabajar en horarios comerciales. Formación: Educación Secundaria Obligatoria\n Conocimientos: Actitud optimista, Desarrollo personal, Afán de mejora continua\nTus beneficios: - Periodo de contratación: Campaña de Navidad para los días 22, 23, 29 y 30 de diciembre de 2026 mediante contrato temporal.\n- Horarios:\nMartes 22 y martes 29 de diciembre: de 17:00 h a 21:00 h (4 horas/día).\nMiércoles 23 y miércoles 30 de diciembre: de 11:00 h a 15:00 h y de 17:00 h a 21:00 h (8 horas/día).\n- Salario: 9,35 ¿ brutos/hora.",
+"flags": [
+"car?"
+],
+"why": {
+"car": "se valorara positivamente tener carnet de manipulador de alimentos y o vehiculo propio si es necesario para el traslado entre puntos de venta"
+},
+"first_seen": "2026-12-21 22:12",
+"repost_of": "randstad:3030101",
+"repost_first_seen": "2026-12-10 15:24"
 },
 {
 "src": "randstad",
@@ -24106,6 +24162,26 @@
 },
 {
 "src": "ras",
+"id": "8925753",
+"title": "OPERARIO/A DE MONTAJE ELÉCTRICO",
+"town": "Sabadell",
+"town_note": "",
+"url": "https://empleo.ras-interim.es/jobs/8925753-operario-a-de-montaje-electrico",
+"published": "2026-12-21",
+"modified": "",
+"company": "",
+"salary": "13.48 EUR/HOUR",
+"text": "Desde la oficina RAS Sabadell seleccionamos OPERARIO/A DE PRODUCCIÓN para empresa del sector médico-estético ubicada en Sabadell .\n 👌 TUS RESPONSABILIDADES\n- Montaje y ensamblaje de equipos y componentes médico-estéticos.\n- Interpretación de planos, esquemas eléctricos y documentación técnica.\n- Realización de reparaciones y ajustes de equipos.\n- Verificación del correcto funcionamiento de los equipos y componentes.\n- Control de calidad del producto durante el proceso de fabricación.\n- Detección y resolución de posibles incidencias o defectos.\n- Manipulación de herramientas manuales y eléctricas.\n 👍 ¿QUÉ NECESITAMOS DE TI?\n- Formación profesional en Electricidad, Electrónica o similar.\n- Experiencia previa en montaje, ensamblaje, reparación o producción industrial.\n- Conocimientos de esquemas eléctricos y componentes electrónicos.\n- Habilidad en el manejo de herramientas manuales y eléctricas.\n- Capacidad para realizar controles de calidad y seguir procedimientos técnicos.\n- Persona responsable, metódica, resolutiva y con atención al detalle.\n- Capacidad para trabajar en equipo.\n- Disponibilidad para incorporación inmediata.\n 🤝 ¿QUÉ PODEMOS APORTARTE?\n- Salario de 13,48 € brutos/hora.\n- Contrato inicial de 3 meses a través de RAS, con posibilidad de incorporación a empresa.\n- Jornada completa de lunes a viernes, de 8:30 a 17:30 h .\n- Incorporación a una empresa del sector médico-estético.\n- Oportunidad de desarrollar funciones técnicas y de producción en el montaje y reparación de equipos.",
+"flags": [
+"diploma"
+],
+"why": {
+"diploma": "formacion profesional en electricidad electronica o similar"
+},
+"first_seen": "2026-12-21 22:12"
+},
+{
+"src": "ras",
 "id": "8883275",
 "title": "CARRETILLERO/A",
 "town": "Sant Celoni",
@@ -24909,15 +24985,18 @@
 "town_note": "list town Caldes d'Estrac, location Caldes de Montbui",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398306",
 "published": "2026-12-16",
-"modified": "2026-12-18",
+"modified": "2026-12-21",
 "company": "",
 "salary": "",
-"text": "Donar suport al Dpt de Tràfic. Funcions: Introducció, registre i actualització de viatges i serveis de transport, gestió, revisió i arxiu de documentació, recopilació i control d'albarans, justificants i doc. de transport, contacte i comunicació habitual amb els conductors, seguiment administratiu dels serveis i actualització dels seus estats, gestió d'incidències detectades, manteniment i actualització de BBDD i registres interns, entre altres. Jornada completa, contracte indefinit. Horari de dll a dv de 8 a 17h. Salari anual brut: 26.462,68 euros (14 pagues) Capacitats requerides CFGM o superior en gestió administrativa o similar. Excel i outlook alts. Ús d'eines informàtiques i sistemes de gestió. Es valorarà experiència fent funcions similars. Es valorarà coneixements de doc. de transport i gestió de viatges. Informació d'interès Data d’incorporació 11/01/2027 Contracte Tipus Indefinit: ordinari Durada Indefinit",
+"text": "Donar suport al Dpt de Tràfic. Funcions: Introducció, registre i actualització de viatges i serveis de transport, gestió, revisió i arxiu de documentació, recopilació i control d'albarans, justificants i doc. de transport, contacte i comunicació habitual amb els conductors, seguiment administratiu dels serveis i actualització dels seus estats, gestió d'incidències detectades, manteniment i actualització de BBDD i registres interns, entre altres. Jornada completa, contracte indefinit. Horari de dll a dv de 8 a 17h. Salari anual brut: 26.462,68 euros (14 pagues) Capacitats requerides CFGM o superior en gestió administrativa o similar. Excel i outlook alts. Ús d'eines informàtiques i sistemes de gestió. Es valorarà experiència fent funcions similars. Es valorarà coneixements de doc. de transport i gestió de viatges. Requisits Obligatoris Informàtica Programari d'Ofimàtica - Usuari Avançat Llengua Castellà - Nivell Experimentat C1 . Català - Nivell Experimentat C1 Molt importants Experiència en l'ocupació (mesos) 24 Titulació Cicle formatiu grau mitjà - Administració - Gestió administrativa Informació d'interès Data d’incorporació 11/01/2027 Contracte Tipus Indefinit: ordinari Durada Indefinit Jornada Jornada 2 Només jornada partida",
 "flags": [
-"diploma"
+"lang_level",
+"diploma",
+"exp:24"
 ],
 "why": {
-"diploma": "26 462 68 euros 14 pagues capacitats requerides cfgm o superior en gestio administrativa o similar"
+"lang_level": "nivell experimentat c1 … nivell experimentat c1 molt importants experiencia en l ocupacio mesos 24 titulacio cicle formatiu grau mitja",
+"diploma": "26 462 68 euros 14 pagues capacitats requerides cfgm o superior en gestio administrativa o similar … nivell experimentat c1 molt importants experiencia en l ocupacio mesos 24 titulacio cicle formatiu grau mitja"
 },
 "first_seen": "2026-12-18 19:14"
 },
@@ -25312,6 +25391,29 @@
 },
 {
 "src": "xaloc",
+"id": "398445",
+"title": "Auxiliar administratiu/va documental",
+"town": "Granollers",
+"town_note": "",
+"url": "https://xaloc.diba.cat/ofertes-de-feina/398445",
+"published": "2026-12-21",
+"modified": "2026-12-21",
+"company": "",
+"salary": "",
+"text": "Empresa de gestió, recollida, transport, classificació i transferència de residus cerca Auxiliar Administratiu/va documental. Gestió, revisió, control i arxiu de documentació administrativa i mediambiental. Introducció, actualització i seguiment de documentació a diferents plataformes. Càrrega, validació i seguiment de documents a plataformes de clients, proveïdors i organismes oficials. Control de venciments, renovacions i documentació pendent. Contacte i coordinació amb clients, proveïdors i diferents departaments. SBA: 24.000 - 26.000 euros Capacitats requerides Organització i planificació. Rigor i atenció al detall. Autonomia i iniciativa. Capacitat de resolució d'incidències. Orientació a resultats. Adaptabilitat i aprenentatge. Comunicació efectiva. Treball en equip. Proactivitat. Discreció i confidencialitat. Valorable formació en Gestió de residus industrials Requisits Obligatoris Experiència en l'ocupació (mesos) 24 Informàtica Programari d'Ofimàtica - Usuari Mitjà Llengua Català - Nivell Independent B2 . Castellà - Nivell Independent B2 Molt importants Titulació Cicle formatiu grau mitjà - Administració - Gestió administrativa Informació d'interès Data d’incorporació 11/01/2027 Horari De dilluns a divendres de 8 a 17h (1h per dinar) Contracte Tipus Indefinit: ordinari Durada Indefinit",
+"flags": [
+"lang_level",
+"diploma",
+"exp:24"
+],
+"why": {
+"lang_level": "nivell independent b2 … nivell independent b2 molt importants titulacio cicle formatiu grau mitja",
+"diploma": "nivell independent b2 molt importants titulacio cicle formatiu grau mitja"
+},
+"first_seen": "2026-12-21 22:12"
+},
+{
+"src": "xaloc",
 "id": "397588",
 "title": "Auxiliar de jardineria",
 "town": "La Roca del Vallès",
@@ -25440,6 +25542,26 @@
 "kitchen_meat_alcohol": "ajudant de cuina rentaplats i postres … capacitats requerides experiencia previa a una cuina"
 },
 "first_seen": ""
+},
+{
+"src": "xaloc",
+"id": "397936",
+"title": "Educador/a social",
+"town": "Les Franqueses del Vallès",
+"town_note": "",
+"url": "https://xaloc.diba.cat/ofertes-de-feina/397936",
+"published": "2026-12-01",
+"modified": "2026-12-21",
+"company": "",
+"salary": "",
+"text": "Dissenyar i dinamitzar activitats lúdiques amb els residents d'una residència de gent gran. INTERESSATS/ADES: enviar currículum a borsatreball@lesfranqueses.cat indicant número d'oferta 397936 i apuntar-se a l'oferta a través d'aquesta web. Capacitats requerides Grau en educació social Requisits Obligatoris Nivell acadèmic Llicenciatura / Enginyeria / Grau Titulació Diplomatura / Enginyeria Tècnica - Ciències socials i jurídiques - Educació Social Informació d'interès Data d’incorporació 18/01/2027 Salari mensual 189€ Horari Dilluns, dimarts i dijous de 10 a 12h Contracte Tipus Indefinit: ordinari Durada Indefinit",
+"flags": [
+"diploma"
+],
+"why": {
+"diploma": "capacitats requerides grau en educacio social requisits obligatoris nivell academic llicenciatura enginyeria grau titulacio diplomatura enginyeria tecnica"
+},
+"first_seen": "2026-12-01 17:25"
 },
 {
 "src": "xaloc",
@@ -26355,7 +26477,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398371",
 "published": "2026-12-17",
-"modified": "2026-12-17",
+"modified": "2026-12-21",
 "company": "",
 "salary": "",
 "text": "Assegurar el control econòmic i de gestió de l'Àrea d'Infraestructures: analitzar i fer el seguiment del pressupost, verificar la correcta execució dels serveis contractats i garantir la tramitació administrativa rigorosa de tot el cicle de compres i de facturació de l'Àrea. Salari: 2250 euros bruts per 14 pagues Horari: De Dll a Dj 08/09 a 17/18 i Dv 08/14 Capacitats requerides Pensament analític: capacitat de convertir les dades en conclusions i propostes. Rigor: precisió en les xifres, en la documentació i en els terminis. Autonomia i iniciativa: detectar les incidències i les desviacions sense esperar que algú les assenyali. Comunicació: relacionar-se amb perfils tècnics, proveïdors i altres àrees de l´empresa Organització i tolerància a la pressió. Requisits Obligatoris Llengua Castellà - Nivell Experimentat C1 . Català - Nivell Experimentat C1 . Anglès - Nivell Independent B2 Informació d'interès Data d’incorporació 04/01/2027 Horari Horari: De Dll a Dj 08/09 a 17/18 i Dv 08/14 Contracte Tipus Indefinit (convertits en) Durada Indefinit",
@@ -26646,10 +26768,10 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/397489",
 "published": "2026-11-17",
-"modified": "2026-12-17",
+"modified": "2026-12-21",
 "company": "",
 "salary": "",
-"text": "Manteniment de parc aquàtic en temes paleteria. Si t'interessa APUNTA'T i ENVIA el teu CV a prmd.pdb.orientacio@premiadedalt.cat Capacitats requerides Experiència, compromís amb la feina. Enviat Abdul Hakim Jouma (Siria) No Xaloc Enviat Felicito Diaz Diaz (No Xaloc) Informació d'interès Data d’incorporació 01/12/2026 Horari a l'hivern de 8 a 16h de dl a dv, a l'estiu varia Contracte Tipus Indefinit: ordinari Durada Indefinit",
+"text": "Manteniment de parc aquàtic en temes paleteria. Si t'interessa APUNTA'T i ENVIA el teu CV a prmd.pdb.orientacio@premiadedalt.cat Capacitats requerides Experiència, compromís amb la feina. Informació d'interès Data d’incorporació 01/12/2026 Horari a l'hivern de 8 a 16h de dl a dv, a l'estiu varia Contracte Tipus Indefinit: ordinari Durada Indefinit",
 "flags": [],
 "why": {},
 "first_seen": ""
