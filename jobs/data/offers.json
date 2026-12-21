@@ -1,47 +1,47 @@
 {
-"built": "2026-12-21 11:07 UTC",
+"built": "2026-12-21 12:50 UTC",
 "sources": {
 "xaloc": {
 "ok": true,
-"count": 149,
-"secs": 408,
-"at": "2026-12-21 11:14"
+"count": 147,
+"secs": 352,
+"at": "2026-12-21 12:56"
 },
 "feinaactiva": {
 "ok": true,
-"count": 638,
+"count": 637,
 "secs": 6,
-"at": "2026-12-21 11:14"
+"at": "2026-12-21 12:56"
 },
 "eurofirms": {
 "ok": true,
 "count": 62,
-"secs": 3,
-"at": "2026-12-21 11:14"
+"secs": 2,
+"at": "2026-12-21 12:56"
 },
 "randstad": {
 "ok": true,
 "count": 147,
-"secs": 187,
-"at": "2026-12-21 11:17"
+"secs": 173,
+"at": "2026-12-21 12:59"
 },
 "iman": {
 "ok": true,
 "count": 284,
-"secs": 58,
-"at": "2026-12-21 11:18"
+"secs": 60,
+"at": "2026-12-21 13:00"
 },
 "ras": {
 "ok": true,
-"count": 71,
-"secs": 7,
-"at": "2026-12-21 11:18"
+"count": 72,
+"secs": 11,
+"at": "2026-12-21 13:00"
 },
 "meditempus": {
 "ok": true,
 "count": 32,
 "secs": 1,
-"at": "2026-12-21 11:18"
+"at": "2026-12-21 13:00"
 }
 },
 "offers": [
@@ -3118,6 +3118,24 @@
 },
 {
 "src": "feinaactiva",
+"id": "FA92331076",
+"title": "ADMINISTRATIU/IVA TÈCNIC/A EN INSTAL·LACIONS",
+"town": "Badalona",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331076",
+"published": "2026-12-21",
+"modified": "",
+"company": "Aemifesa",
+"salary": "1400- €/mes",
+"text": "Realització de pressupostos tècnics i coordinació.\nExperiència: Experiència 1 anys. Experiència necessària en instal·lacions.\nRequisits: espanyol (parlat Superior, escrit Superior), català (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral indefinit\nJornada completa",
+"flags": [
+"exp:1"
+],
+"why": {},
+"first_seen": "2026-12-21 12:50"
+},
+{
+"src": "feinaactiva",
 "id": "09202628828",
 "title": "ADMINISTRTIU/IVA COMERCIAL - 28828",
 "town": "Cabrera de Mar",
@@ -5607,24 +5625,6 @@
 "forklift": "operar la maquina de tall controlar la qualitat del producte tallat manipular carregar i descarregar materials amb carreto elevador preparacio de comandes embal … cal carnet de carreto elevador capacitat de treball en equip i experiencia previa en entorns de fabrica o produccio industrial"
 },
 "first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "09202632887",
-"title": "TÈCNIC/A COMERCIAL",
-"town": "La Roca del Vallès",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/09202632887",
-"published": "2026-11-24",
-"modified": "",
-"company": "Oficina de Treball del SOC",
-"salary": "2857-2857 €/mes",
-"text": "Prospecció del mercat sectorial per identificar noves oportunitats de negoci. \nEstudi i anàlisi de la competència per identificar accions i novetats. \nGestió comercial i d'assesorament tècnic a nous clients per elaborar propostes competitives. \nSeguiment i  manteniment adequat de la cartera de clients per optimitzar la seva rendibilitat.\nElaborar i fer el seguiment de pressupostos per a la seva monitorització.\nContribuir a la definició d'estratègies de creixement i inversió de l'empresa.\nCoordinar l'activitat comercial internacional d'agents locals per a optimitzar-ne els resultats.\nCol·laborar amb Servei tècnic i Qualitat en la identificació de causa de no conformitat.\nRealitzar informes peròdics de vendes i de validació de subministrament (homologacions i formalitats).\nExperiència: Competències / coneixements: Formació universitària.\nConeixement molt valorable: injecció de plàstics, qualitat.\nIdiomes imprescindibles: Català, Castellà, Anglès.\nIdioma valorable: Francès.\nExcel avançat.\nOrientació a negoci.\nProactiu.\nRequisits: Disponibilitat per viatjar. espanyol (parlat Superior, escrit Superior), anglès (parlat Superior, escrit Superior), català (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"english"
-],
-"why": {},
-"first_seen": "2026-11-24 08:38"
 },
 {
 "src": "feinaactiva",
@@ -8427,29 +8427,6 @@
 ],
 "why": {},
 "first_seen": "2026-12-18 19:14"
-},
-{
-"src": "feinaactiva",
-"id": "FA92325570",
-"title": "TÈCNICS/ES PROGRAMA DE PROJECTES INNOVADORS I EXPERIMENTALS",
-"town": "Mollet del Vallès",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325570",
-"published": "2026-09-25",
-"modified": "",
-"company": "EMPRESA MUNICIPAL FORMACIÓ OCUPACIONAL I OCUPACIÓ",
-"salary": "1959-1959 €/mes",
-"text": "Funcions del/la tècnic/a de suport a l’ocupació \n- Identificar les necessitats de les empreses tenint en compte les activitats previstes en les diferents fases del projecte. \n- Detectar els potencials beneficiaris i diagnosticar les seves necessitats formatives i ocupacionals concretes. \n- Dissenyar i implementar un itinerari d’atenció innovador per a la millora de la capacitació professional de persones en situació de risc d’exclusió social. \n- Selecció de les persones participants, elaboració dels materials formatius, i implementació de les actuacions previstes en l’itinerari segons els requisits previstos. \n- Cooperar amb les empreses i amb altres organismes i serveis amb l’objectiu d’afavorir l’accés de les persones al treball. \n- Contactar amb entitats i empreses del territori per tal d’aconseguir els suports necessaris per a la posada en marxa i execució de les accions i programes. \n- Identificar els punts claus d’encaix entre empresa i persones per tal de definir com es pot millorar aquesta interacció: identificació d’entorns laborals, gestió d’ofertes, procés de selecció, accions d’acompanyament, informació sobre la contractació. \n- Elaboració de materials de comunicació i difusió de l’itinerari.\n- Posar en marxa activitats preparatòries de contacte directe amb empreses: speed dating o jornada d’entrevistes ràpides amb empreses i participació de les empreses en els tallers formatius de l’itinerari. \n- Creació de la comissió de cocreació i validació de la implementació del projecte (CCV) en la que participaran principalment empreses per compartir coneixements i experiències al llarg de tot el projecte. Així com el suport en l’organització de les reunions de la comissió. \n- Preparació i implementació de la realització d’una sessió de transferència amb l’equip tècnic. \nFuncions del/la tècnic/a de suport al teixit productiu \n- Captar empreses participants, identificar les seves necessitats de digitalització, i elaborar diagnosis i plans d'acció personalitzats.\n- Acompanyar les empreses en la implantació de solucions digitals, la millora de processos i l'adopció de tecnologies que incrementin la seva competitivitat.\n- Facilitar el desenvolupament, testeig i validació de nous productes, serveis o processos innovadors, mitjançant els recursos del Mollet Lab i els serveis de validació d'EMFO.\n- Detectar necessitats de contractació, gestionar i difondre ofertes laborals, realitzar accions d'intermediació laboral i afavorir l'encaix entre empreses i professi",
-"flags": [
-"lang_level",
-"diploma",
-"exp:1"
-],
-"why": {
-"lang_level": "tenir coneixement de la llengua catalana en nivell de suficiencia nivell c1 de conformitat amb larticle 11 de la llei 1 1998 de 7 de gener de politica linguisti … aquest sacreditara amb el certificat del nivell de suficiencia nivell c1 de llengua catala de la secretaria de politica linguistica o equivalent",
-"diploma": "formacio minima de titulacio universitaria grau de 4 anys i 240 credits i o llicenciatura … llicenciatura o enginyeria … psicologia llicenciatura o enginyeria"
-},
-"first_seen": ""
 },
 {
 "src": "feinaactiva",
@@ -13682,6 +13659,26 @@
 },
 {
 "src": "iman",
+"id": "mecanico-a-de-automovil-21d379e0-24c9-4b95-8d8a-cbec82fb6814",
+"title": "Mecánico/a de Automóvil",
+"town": "Badalona",
+"town_note": "",
+"url": "https://empleo.imancorp.es/jobs/mecanico-a-de-automovil-21d379e0-24c9-4b95-8d8a-cbec82fb6814",
+"published": "2026-12-21",
+"modified": "",
+"company": "",
+"salary": "",
+"text": "Volver\n Volver\n Iniciar sesión\n ¡Aplica ahora!\n Badalona\n 28.000 € - 32.000 €\n Bruto/año\n Ingenieros y técnicos\n Industrial\n Automoción\n Completa\n Presencial\n Empleado\n Mecánica\n Mecánico/a de Automóvil\n Publicada\n 21 de Diciembre\n Mecánico/a de Automóvil – Badalona (Barcelona)\n Empresa consolidada del sector automoción en Mataró busca incorporar un/a Mecánico/a de Automóvil con experiencia, motivación y orientación a resultados. Se ofrece estabilidad, buen ambiente de trabajo y un sistema retributivo atractivo que reconoce la productividad.\n Si eres un profesional resolutivo, con experiencia en mecánica avanzada y diagnosis, y quieres que tu rendimiento tenga recompensa directa, esta es tu oportunidad.\n ¿Cuáles serán tus funciones?\n Diagnóstico avanzado de averías utilizando equipos específicos y sistemas de diagnosis.\n Interpretación y gestión de códigos DTCs.\n Reparación y sustitución de motores completos.\n Reparación y sustitución de cajas de cambio manuales y automáticas.\n Detección y resolución eficaz de fallos mecánicos y electrónicos.\n Cumplimiento de los procesos y estándares de calidad establecidos por la marca.\n Garantizar intervenciones técnicas precisas y orientadas a la satisfacción del cliente.\n ¿Qué ofrecemos?\n Contratación directa por empresa\n Salario entre 28 .000€ y 32.000€ brutos anuales según experiencia.\n Bonus adicional por productividad y horas facturadas.\n Horario habitual: De 8:30 a 13:00h y de 15:00 a 18:30h\n Posibilidad de jornada intensiva de 8:00 a 16:30 (30 minutos para comer) si se alcanza el 100% de productividad.\n Reconocimiento al rendimiento y buen ambiente de trabajo.\n Contrato estable en empresa consolidada.\n Requisitos mínimos\n Grado Medio o FP en Automoción.\n Experiencia mínima de 5 años en puesto similar.\n Conocimientos sólidos en sistemas de diagnosis y electrónica del automóvil.\n Perfil autónomo, resolutivo y orientado a la productividad.\n Disponibilidad para movilidad puntual en la zona de Barcelona (solo en casos excepcionales).\n Competencias\n Mantenimiento\n Orientación a resultados\n Toma de decisiones\n Planificación y organización\n Orientación al cliente\n Atención al cliente\n Proactividad e iniciativa\n rapidez",
+"flags": [
+"diploma"
+],
+"why": {
+"diploma": "grado medio o fp en automocion"
+},
+"first_seen": "2026-12-21 12:50"
+},
+{
+"src": "iman",
 "id": "mecanico-de-1",
 "title": "MECÁNICO/A DE COCHES OFICIAL 1ª",
 "town": "Badalona",
@@ -13717,28 +13714,6 @@
 "flags": [],
 "why": {},
 "first_seen": "2026-11-26 14:58"
-},
-{
-"src": "iman",
-"id": "planchista-de-automovil-badalona-oficial-de-1-d68d58aa-070f-4b24-9f6a-82d37700b842",
-"title": "Planchista de Automóvil BADALONA oficial de 1ª",
-"town": "Badalona",
-"town_note": "",
-"url": "https://empleo.imancorp.es/jobs/planchista-de-automovil-badalona-oficial-de-1-d68d58aa-070f-4b24-9f6a-82d37700b842",
-"published": "2026-09-28",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "Volver\n Volver\n Iniciar sesión\n ¡Aplica ahora!\n Badalona\n 28.887 € - 28.887 €\n Bruto/año\n Ingenieros y técnicos\n Industrial\n Automoción\n Completa\n Presencial\n Empleado\n Mecánica\n Planchista de Automóvil BADALONA oficial de 1ª\n Publicada\n 28 de Septiembre\n Planchista de Automóvil – Badalona\n Empresa consolidada del sector automoción en Badalona busca incorporar un/a Pintor/a de Automóvi l con experiencia, compromiso y orientación a la calidad. Se ofrece estabilidad, buen ambiente de trabajo y un sistema retributivo atractivo vinculado a la productividad.\n Si eres un profesional detallista, acostumbrado a trabajar con altos estándares de acabado y quieres que tu rendimiento tenga recompensa directa, esta es tu oportunidad.\n ¿Cuáles serán tus funciones?\n Preparación integral del vehículo antes del pintado: lijado, enmasillado, aparejado y enmascarado.\n Reparación y preparación de superficies para garantizar un acabado perfecto.\n Igualación y mezcla de colores mediante sistemas de formulación.\n Aplicación de pintura (base, bicapa y barniz) en cabina.\n Pulido, abrillantado y acabados finales de alta calidad.\n Control de calidad del trabajo realizado.\n Cumplimiento de los procesos y estándares establecidos por la marca.\n Coordinación con el equipo de carrocería y mecánica para optimizar tiempos y resultados.\n Mantenimiento básico del puesto de trabajo y herramientas.\n ¿Qué ofrecemos?\n Contratación directa por empresa\n Salario 28.887€ brutos anuales\n Bonus adicional por productividad y horas facturadas.\n Horario habitual: de 8:30 a 13:00h y de 15:00 a 18:30h\n Posibilidad de jornada intensiva de 8:00 a 16:30 (30 minutos para comer) si se alcanza el 100% de productividad.\n Buen ambiente de trabajo y reconocimiento al rendimiento.\n Contrato estable en empresa consolidada.\n Requisitos mínimos\n Grado Medio o FP en Automoción.\n Experiencia mínima de 5 años en puesto similar.\n Perfil autónomo, resolutivo y orientado a la productividad.\n Disponibilidad para movilidad puntual en la zona de Barcelona (solo en casos excepcionales).\n IMPRESCINDIBLE Carnet de conducir B\n Vehículo propio para desplazarte al centro de trabajo\n Competencias\n Mantenimiento\n Orientación a resultados\n Toma de decisiones\n Planificación y organización\n Orientación al cliente",
-"flags": [
-"car",
-"diploma"
-],
-"why": {
-"car": "imprescindible carnet de conducir b … vehiculo propio para desplazarte al centro de trabajo",
-"diploma": "grado medio o fp en automocion"
-},
-"first_seen": ""
 },
 {
 "src": "iman",
@@ -13926,6 +13901,22 @@
 "flags": [],
 "why": {},
 "first_seen": "2026-11-30 10:03"
+},
+{
+"src": "iman",
+"id": "vigilante-de-seguridad-turnos-rotativos-plus-600-badalona",
+"title": "Vigilante de seguridad - Turnos rotativos - Plus 600€ | Badalona",
+"town": "Badalona",
+"town_note": "",
+"url": "https://empleo.imancorp.es/jobs/vigilante-de-seguridad-turnos-rotativos-plus-600-badalona",
+"published": "2026-12-21",
+"modified": "",
+"company": "",
+"salary": "",
+"text": "Volver\n Volver\n Iniciar sesión\n ¡Aplica ahora!\n Badalona\n Profesiones, artes y oficios\n Seguridad y vigilancia\n Servicios de seguridad\n Intensiva - Indiferente\n Presencial\n Empleado\n Seguridad\n Vigilante de seguridad - Turnos rotativos - Plus 600€ | Badalona\n Publicada\n 21 de Diciembre\n En IMAN Seguridad somos especialistas en ofrecer soluciones integrales de seguridad y protección de instalaciones, bienes y personas. Nuestra experiencia y compromiso nos permiten garantizar un servicio profesional y de calidad, aportando tranquilidad y confianza a nuestros clientes. Actualmente, buscamos incorporar vigilantes de seguridad para un servicio de vigilancia en un centro de datos en Badalona .\n ¿Cuáles serán tus funciones?\n Control de accesos y rondas de seguridad por instalaciones\n Gestión y seguimiento de sistemas CCTV\n Monitorización y gestión de alarmas\n Coordinación con equipos de mantenimiento, operaciones y personal técnico\n Cumplimiento de procedimientos y protocolos internos\n ¿Qué ofrecemos?\n Contrato indefinido\n Turnos rotativos de 7h a 19h y de 19h a 7h\n Salario según convenio + plus nocturnidad y fin de semana + plus de 600€ repartidos cuatrimestralmente\n Entorno que favorece el desarrollo profesional y la especialización\n ¿Qué requisitos necesitas?\n Profesionalidad y responsabilidad\n Atención al detalle\n Capacidad de trabajo en equipo\n En Grupo IMAN estamos comprometidos con la igualdad de género, por lo que este proceso se llevará a cabo respetando el principio de no discriminación e igualdad de oportunidades, y se basará en los méritos y las capacidades de los candidatos/as.\n Requisitos mínimos\n Profesionalidad y responsabilidad\n Atención al detalle\n Capacidad de trabajo en equipo",
+"flags": [],
+"why": {},
+"first_seen": "2026-12-21 12:50"
 },
 {
 "src": "iman",
@@ -16517,22 +16508,6 @@
 },
 {
 "src": "iman",
-"id": "comercial-3ee42610-fc8d-477d-bfa1-5218789c66bf",
-"title": "Comercial",
-"town": "Mataró",
-"town_note": "",
-"url": "https://empleo.imancorp.es/jobs/comercial-3ee42610-fc8d-477d-bfa1-5218789c66bf",
-"published": "2026-10-15",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "Volver\n Volver\n Iniciar sesión\n ¡Aplica ahora!\n Mataró\n 28.000 € - 30.000 €\n Bruto/año\n Comercial y ventas\n Comercial\n Automoción\n Completa\n Presencial\n Empleado\n Ventas\n Comercial\n Publicada\n 15 de Octubre\n ¡Buscamos Comercial, si vienes venta de automoción, genial! si no, también contamos contigo !\n Zona: MARESME\n Contrato indefinido | Incorporación inmediata\n ¿Te apasionan las ventas? ¿y además el mundo del motor es tu entorno natural?\n Si eres un/a profesional con ambición, orientación a resultados y ganas de crecer… ¡queremos conocerte!\n Vacante para un concesionario referente en el sector, con más de 50 años de trayectoria, sólida reputación y enfoque innovador en la venta presencial y digital. Apuestan por el talento, la estabilidad y el crecimiento profesional real.\n Tu misión\n Serás responsable de la venta de vehículos de ocasión, gestionando tanto clientes presenciales como digitales y contribuyendo activamente al crecimiento del negocio.\n ¿Qué harás en tu día a día?\n Atención excelente y personalizada a clientes físicos y leads digitales.\n Asesoramiento integral durante todo el proceso de venta.\n Cumplimiento y superación de objetivos comerciales.\n Gestión y seguimiento de oportunidades a través de CRM.\n Garantizar que la exposición cumple con los estándares de marca y dispone de toda la gama de turismos.\n Fidelización y creación de cartera propia de clientes.\n Condiciones:\n Jornada de lunes a viernes.\n Sábados alternos (con un día libre entre semana ).\n Ubicación flexible según tu residencia: MARESME .\n ¿Qué te ofrecemos?\n Contrato indefinido .\n Salario base competitivo. Desde 28k a 30k + comisiones .\n Potente plan de comisiones sin techo.\n Posibilidad real de alcanzar hasta 60.000€ anuales .\n Estabilidad en empresa consolidada y con visión de futuro.\n Excelente ambiente de trabajo y apoyo continuo de Dirección Comercial.\n Valoramos el talento y negociamos en función de la experiencia.\n Requisitos mínimos\n Experiencia demostrable de comercial (mínimo 3-5 años).\n Perfil claramente comercial, orientado a resultados y a la satisfacción del cliente.\n Se valorará experiencia en automoción.\n Valorable experiencia con CRM ( Walcu u otras herramientas digitales).\n Carnet",
-"flags": [],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "iman",
 "id": "comercial-it-b2b",
 "title": "Comercial IT B2B",
 "town": "Mataró",
@@ -16595,6 +16570,26 @@
 "diploma": "formacion de cfgm en mecanica o similar"
 },
 "first_seen": ""
+},
+{
+"src": "iman",
+"id": "mecanico-a-de-automovil-6f64425a-4a04-4353-9c1a-b1f82f7256a2",
+"title": "Mecánico/a de Automóvil",
+"town": "Mataró",
+"town_note": "",
+"url": "https://empleo.imancorp.es/jobs/mecanico-a-de-automovil-6f64425a-4a04-4353-9c1a-b1f82f7256a2",
+"published": "2026-12-21",
+"modified": "",
+"company": "",
+"salary": "",
+"text": "Volver\n Volver\n Iniciar sesión\n ¡Aplica ahora!\n Mataró\n 28.000 € - 32.000 €\n Bruto/año\n Ingenieros y técnicos\n Industrial\n Automoción\n Completa\n Presencial\n Empleado\n Mecánica\n Mecánico/a de Automóvil\n Publicada\n 21 de Diciembre\n Mecánico/a de Automóvil – Mataró(Barcelona)\n Empresa consolidada del sector automoción en Mataró busca incorporar un/a Mecánico/a de Automóvil con experiencia, motivación y orientación a resultados. Se ofrece estabilidad, buen ambiente de trabajo y un sistema retributivo atractivo que reconoce la productividad.\n Si eres un profesional resolutivo, con experiencia en mecánica avanzada y diagnosis, y quieres que tu rendimiento tenga recompensa directa, esta es tu oportunidad.\n ¿Cuáles serán tus funciones?\n Diagnóstico avanzado de averías utilizando equipos específicos y sistemas de diagnosis.\n Interpretación y gestión de códigos DTCs.\n Reparación y sustitución de motores completos.\n Reparación y sustitución de cajas de cambio manuales y automáticas.\n Detección y resolución eficaz de fallos mecánicos y electrónicos.\n Cumplimiento de los procesos y estándares de calidad establecidos por la marca.\n Garantizar intervenciones técnicas precisas y orientadas a la satisfacción del cliente.\n ¿Qué ofrecemos?\n Contratación directa por empresa\n Salario entre 28 .000€ y 32.000€ brutos anuales según experiencia.\n Bonus adicional por productividad y horas facturadas.\n Horario habitual: De 8:30 a 13:00h y de 15:00 a 18:30h\n Posibilidad de jornada intensiva de 8:00 a 16:30 (30 minutos para comer) si se alcanza el 100% de productividad.\n Reconocimiento al rendimiento y buen ambiente de trabajo.\n Contrato estable en empresa consolidada.\n Requisitos mínimos\n Grado Medio o FP en Automoción.\n Experiencia mínima de 5 años en puesto similar.\n Conocimientos sólidos en sistemas de diagnosis y electrónica del automóvil.\n Perfil autónomo, resolutivo y orientado a la productividad.\n Disponibilidad para movilidad puntual en la zona de Barcelona (solo en casos excepcionales).\n Competencias\n Mantenimiento\n Orientación a resultados\n Toma de decisiones\n Planificación y organización\n Orientación al cliente\n Atención al cliente\n Proactividad e iniciativa\n rapidez",
+"flags": [
+"diploma"
+],
+"why": {
+"diploma": "grado medio o fp en automocion"
+},
+"first_seen": "2026-12-21 12:50"
 },
 {
 "src": "iman",
@@ -18628,26 +18623,6 @@
 ],
 "why": {
 "forklift": "uso de carretilla elevadora para el transporte interno del material … carnet de carretilla y conocimientos basicos de mantenimiento de maquinaria"
-},
-"first_seen": ""
-},
-{
-"src": "iman",
-"id": "mecanico-a-de-automovil-4f742be9-adc1-4b1c-8346-f8ddece1b7dd",
-"title": "Mecánico/a de Automóvil",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://empleo.imancorp.es/jobs/mecanico-a-de-automovil-4f742be9-adc1-4b1c-8346-f8ddece1b7dd",
-"published": "2026-09-28",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "Volver\n Volver\n Iniciar sesión\n ¡Aplica ahora!\n Sabadell\n 28.887 € - 28.887 €\n Bruto/año\n Ingenieros y técnicos\n Industrial\n Automoción\n Completa\n Presencial\n Empleado\n Mecánica\n Mecánico/a de Automóvil\n Publicada\n 28 de Septiembre\n Mecánico/a de Automóvil – Sabadell (Barcelona)\n Empresa consolidada del sector automoción en Sabadell busca incorporar un/a Mecánico/a de Automóvil con experiencia, motivación y orientación a resultados. Se ofrece estabilidad, buen ambiente de trabajo y un sistema retributivo atractivo que reconoce la productividad.\n Si eres un profesional resolutivo, con experiencia en mecánica avanzada y diagnosis, y quieres que tu rendimiento tenga recompensa directa, esta es tu oportunidad.\n ¿Cuáles serán tus funciones?\n Diagnóstico avanzado de averías utilizando equipos específicos y sistemas de diagnosis.\n Interpretación y gestión de códigos DTCs.\n Reparación y sustitución de motores completos.\n Reparación y sustitución de cajas de cambio manuales y automáticas.\n Detección y resolución eficaz de fallos mecánicos y electrónicos.\n Cumplimiento de los procesos y estándares de calidad establecidos por la marca.\n Garantizar intervenciones técnicas precisas y orientadas a la satisfacción del cliente.\n ¿Qué ofrecemos?\n Contratación directa por empresa\n Salario 28.887€ brutos anuales\n Bonus adicional por productividad y horas facturadas.\n Horario habitual: De 8:30 a 13:00h y de 15:00 a 18:30h\n Posibilidad de jornada intensiva de 8:00 a 16:30 (30 minutos para comer) si se alcanza el 100% de productividad.\n Reconocimiento al rendimiento y buen ambiente de trabajo.\n Contrato estable en empresa consolidada.\n Requisitos mínimos\n Grado Medio o FP en Automoción.\n Experiencia mínima de 5 años en puesto similar.\n Conocimientos sólidos en sistemas de diagnosis y electrónica del automóvil.\n Perfil autónomo, resolutivo y orientado a la productividad.\n Disponibilidad para movilidad puntual en la zona de Barcelona (solo en casos excepcionales).\n Competencias\n Mantenimiento\n Orientación a resultados\n Toma de decisiones\n Planificación y organización\n Orientación al cliente\n Atención al cliente\n Proactividad e iniciativa\n rapidez",
-"flags": [
-"diploma"
-],
-"why": {
-"diploma": "grado medio o fp en automocion"
 },
 "first_seen": ""
 },
@@ -22989,6 +22964,22 @@
 },
 {
 "src": "ras",
+"id": "8919406",
+"title": "SOLDADOR/A",
+"town": "Granollers",
+"town_note": "location field '', town found in text",
+"url": "https://empleo.ras-interim.es/jobs/8919406-soldador-a",
+"published": "2026-12-21",
+"modified": "",
+"company": "",
+"salary": "",
+"text": "Desde la oficina RAS GRANOLLERS seleccionamos SOLDADOR/A para empresa del sector SIDEROMETALÚRGICO , ubicada en SABADELL .\n 👌 TUS RESPONSABILIDADES\n Realizar trabajos de soldadura TIG y MIG en piezas y componentes metálicos.\n Llevar a cabo el montaje y ensamblaje de maletas.\n Interpretar planos y seguir las especificaciones técnicas de fabricación.\n Verificar la calidad de las soldaduras y los acabados de las piezas.\n Mantener el orden y la limpieza del puesto de trabajo.\n 👍 ¿QUÉ NECESITAMOS DE TI?\n Experiencia previa realizando trabajos de soldadura TIG y MIG.\n Conocimientos en soldadura de piezas metálicas y trabajos de montaje.\n Persona responsable, cuidadosa con los acabados y con atención al detalle.\n Disponibilidad para realizar formación inicial en turno de mañana y posteriormente trabajar en turno fijo de tarde.\n 🤝 ¿QUÉ PODEMOS APORTARTE?\n Horario: Formación inicial en turno de mañana, de lunes a viernes. Posteriormente, incorporación a turno fijo de tarde 14.20-22.40h.\n Estabilidad: Contratación inicial de 3 meses a través de RAS INTERIM con posibilidad real de incorporación a empresa.\n Proyecto estable: Posibilidad de desarrollar tu trayectoria profesional dentro de una empresa consolidada del sector siderometalúrgico.",
+"flags": [],
+"why": {},
+"first_seen": "2026-12-21 12:50"
+},
+{
+"src": "ras",
 "id": "7306793",
 "title": "OPERARIO/A ELECTRÓNICA",
 "town": "Mataró",
@@ -24809,27 +24800,6 @@
 },
 {
 "src": "xaloc",
-"id": "397584",
-"title": "Netejador/a per cuina en obrador",
-"town": "Caldes d'Estrac",
-"town_note": "list town Caldes d'Estrac, location Caldes de Montbui",
-"url": "https://xaloc.diba.cat/ofertes-de-feina/397584",
-"published": "2026-11-19",
-"modified": "2026-12-21",
-"company": "",
-"salary": "",
-"text": "Es requereix una persona per neteja de la cuina, i dels estris necessaris en obrador en es preparen plats cuinats. Disponibilitat immediata. Farà de reforç fins finalitzar la campanya de Nadal. Amb possibilitats de continuïtat. Treballarà mitja jornada, en horari de matins, però les setmanes fortes del Nadal es farà jornada completa treballant matí i tarda. Capacitats requerides Es valorarà que tingui experiència en cuina. Imprescindible disponibilitat per treballar matins i tardes durant les setmanes fortes del Nadal. Competències valorades: ritme àgil de feina, bona interacció interpersonal, capacitat per moure i netejar els estris propis d'un obrador. Requisits Obligatoris Experiència en l'ocupació (mesos) 6 Informació d'interès Data d’incorporació 30/11/2026 Contracte Tipus Eventuals per circumstàncies de la producció Durada Entre 1 i 3 mesos",
-"flags": [
-"kitchen_meat_alcohol",
-"exp:6"
-],
-"why": {
-"kitchen_meat_alcohol": "netejador a per cuina en obrador … es requereix una persona per neteja de la cuina i dels estris necessaris en obrador en es preparen plats cuinats … capacitats requerides es valorara que tingui experiencia en cuina"
-},
-"first_seen": ""
-},
-{
-"src": "xaloc",
 "id": "397770",
 "title": "Dependent/a de carnisseria i xarcuteria",
 "town": "Caldes d'Estrac",
@@ -24845,27 +24815,6 @@
 ],
 "why": {
 "kitchen_meat_alcohol": "dependent a de carnisseria i xarcuteria … es requereix dependent a de carnisseria i xarcuteria … treballar tambe la seccio de xarcuteria"
-},
-"first_seen": "2026-11-30 14:20"
-},
-{
-"src": "xaloc",
-"id": "397799",
-"title": "Caixer/a i aprenent/a (carnisseria i xarcuteria)",
-"town": "Caldes d'Estrac",
-"town_note": "list town Caldes d'Estrac, location Caldes de Montbui",
-"url": "https://xaloc.diba.cat/ofertes-de-feina/397799",
-"published": "2026-11-26",
-"modified": "2026-12-13",
-"company": "",
-"salary": "",
-"text": "Caixer/a, per treballar en comerç de carnisseria i xarcuteria, fent atenció al client i aprenent l'ofici. Funcions: Atenció i cobrament als clients- Obertura i tancament de caixa - Reposició i col·locació de productes - Suport en les diferents seccions de la botiga - Aprenentatge de les tasques i funcionament de la botiga - Manteniment de l'ordre i la bona imatge de l'establiment. S'ofereix contracte indefinit, treballant de dilluns a dissabte en horari partit a concretar amb l'empresa (amb un dia de descans entre setmana i dos dissabtes al mes no es treballa el dissabte a la tarda). Capacitats requerides Es valorarà interès per conèixer l'ofici i experiència en atenció al client. Competències desitjades: orientació al client, atenció al detall, perfils polivalents. Requisits Obligatoris Experiència en l'ocupació (mesos) 12 Informació d'interès Data d’incorporació 14/12/2026 Atenció al públic Sí Contracte Tipus Indefinit: ordinari Durada Indefinit",
-"flags": [
-"kitchen_meat_alcohol",
-"exp:12"
-],
-"why": {
-"kitchen_meat_alcohol": "caixer a i aprenent a carnisseria i xarcuteria … caixer a per treballar en comerc de carnisseria i xarcuteria fent atencio al client i aprenent l ofici"
 },
 "first_seen": "2026-11-30 14:20"
 },
@@ -24980,14 +24929,20 @@
 "town_note": "list town Caldes d'Estrac, location Caldes de Montbui",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398424",
 "published": "2026-12-18",
-"modified": "2026-12-18",
+"modified": "2026-12-21",
 "company": "",
 "salary": "",
-"text": "Gestió d'operacions i serveis als clients, garantint una atenció al client eficient.Funcions: gestió i seguiment de comptes de clients, gestió i seguiment de l'atenció i comunicació al client, coordinació interna, gestió d'incidències i reclamacions, gestió comercial, desenvolupament i consolidació de les relacions comercials, gestió administrativa i documental associada a cada client, satisfacció del client i millora continua. S'ofereix incorporació estable, contracte indefinit, jornada completa, treballant de dll a dv de 8 a 17h. 30 dies de vacances.Sou anual brut: 29.000 euros (negociables) Capacitats requerides Formació de GM o GS en Administració, Comerç internacional, Gestió comercial, Transport i Logística o similar. Anglès alt. Experiència imprescindible en atenció al client, Customer Service, gestió de comptes o similar. Competències valorades per l'empresa: Orient. al client i vocació de servei, comunicació i negociació, capacitat d'organització i planificació, autonomia i iniciativa, coordinació. Informació d'interès Data d’incorporació 11/01/2027 Contracte Tipus Indefinit: ordinari Durada Indefinit",
+"text": "Gestió d'operacions i serveis als clients, garantint una atenció al client eficient.Funcions: gestió i seguiment de comptes de clients, gestió i seguiment de l'atenció i comunicació al client, coordinació interna, gestió d'incidències i reclamacions, gestió comercial, desenvolupament i consolidació de les relacions comercials, gestió administrativa i documental associada a cada client, satisfacció del client i millora continua. S'ofereix incorporació estable, contracte indefinit, jornada completa, treballant de dll a dv de 8 a 17h. 30 dies de vacances.Sou anual brut: 29.000 euros (negociables) Capacitats requerides Formació de GM o GS en Administració, Comerç internacional, Gestió comercial, Transport i Logística o similar. Anglès alt. Experiència imprescindible en atenció al client, Customer Service, gestió de comptes o similar. Competències valorades per l'empresa: Orient. al client i vocació de servei, comunicació i negociació, capacitat d'organització i planificació, autonomia i iniciativa, coordinació. Requisits Obligatoris Experiència en l'ocupació (mesos) 24 Informàtica Programari d'Ofimàtica - Usuari Avançat Llengua Castellà - Nivell Experimentat C1 . Català - Nivell Experimentat C1 Molt importants Branca C.Formatiu Grau Superior Administració i Gestió Importants Titulació Cicle formatiu grau superior - Comerç i Màrqueting - Comerç internacional Informació d'interès Data d’incorporació 11/01/2027 Contracte Tipus Indefinit: ordinari Durada Indefinit Jornada Jornada 1 Indiferent de dilluns a divendres Jornada 2 Només jornada partida",
 "flags": [
-"english"
+"lang_level",
+"diploma",
+"english",
+"exp:24"
 ],
-"why": {},
+"why": {
+"lang_level": "nivell experimentat c1 … nivell experimentat c1 molt importants branca c formatiu grau superior administracio i gestio importants titulacio cicle formatiu grau superior",
+"diploma": "nivell experimentat c1 molt importants branca c formatiu grau superior administracio i gestio importants titulacio cicle formatiu grau superior"
+},
 "first_seen": "2026-12-18 19:14"
 },
 {
@@ -25494,7 +25449,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/397998",
 "published": "2026-12-02",
-"modified": "2026-12-16",
+"modified": "2026-12-21",
 "company": "",
 "salary": "",
 "text": "Conducció del camió de recollida de residus. Disponibilitat per fer rotatius de matí, tarda i nit. Salari de 30.300 euros bruts + variables. INTERESSATS/ADES: enviar currículum a borsatreball@lesfranqueses.cat indicant número d'oferta 397998 i apuntar-se a l'oferta a través d'aquesta web. Capacitats requerides Carnet C + CAP. Disponibilitat per treballar en torn de matí, tarda i nit. Parlar correctament el castellà i molt valorable el català. Requisits Obligatoris Permís de conduir C Llengua Castellà - Nivell Independent B1 Carnets especials CAP de transport de mercaderies Informació d'interès Data d’incorporació 21/12/2026 Contracte Tipus Eventuals per circumstàncies de la producció Durada Durada indeterminada per obra o servei Prorrogable Sí",
@@ -26073,7 +26028,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398211",
 "published": "2026-12-11",
-"modified": "2026-12-17",
+"modified": "2026-12-21",
 "company": "",
 "salary": "",
 "text": "Assistencials, activitats relacionades amb les persones, higiene corporal, ajuda psicomotriu, control de medicació i alimentació; atenció al domicili, tasques d'ordre i manteniment de la llar; compra i preparació d'aliments; comunicació i relacions externes i amb la família; acompanyament a petites gestions; activitats educatives dirigides a treballar i potenciar la reintegració social. SI T'INTERESSA: 1) Apunta't a l'oferta i 2) Envia CV a bt@ajmataro.cat indicant a l'assumpte el número d'oferta: 398211 Capacitats requerides IMPRESCINDIBLE: títol de TCAI, d'auxiliar d'infermeria o de tècnic/a en atenció sociosanitària. Pràctiques o experiència laboral prèvia en l'àmbit sociosanitari. VALORABLE: Dominar l'ús de grues de mobilització de persones usuàries. Tenir coneixements en l'ús del telèfon mòbil i de les seves aplicacions. CONTRACTE de 35h i 36h setmanals. SOU: 1380 euros bruts mensuals (per 37h/set) per 14 pagues. Requisits Obligatoris Experiència en l'ocupació (mesos) 1 Certificat de professionalitat Atenció sociosanitària a persones al domicili Llengua Castellà - Nivell Independent B2 Molt importants Permís de conduir B Vehicle propi Sí Titulació Cicle formatiu grau mitjà - Serveis socioculturals i a la comunitat - Atenció sociosanitària Formació professionalitzadora Atenció sociosanitària a persones dependents en institucions socials Recomanables Llengua Català - Nivell Independent B2 Informació d'interès Data d’incorporació 04/01/2027 Salari mensual 1380€ Horari Dl a dv en diferents horaris de mati i tarda Contracte Tipus Eventuals per circumstàncies de la producció Durada Més de 6 i menys de 12 mesos Jornada Jornada 1 Indiferent de dilluns a divendres Jornada 2 Només jornada parcial",
@@ -26442,7 +26397,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/397089",
 "published": "2026-11-04",
-"modified": "2026-12-01",
+"modified": "2026-12-21",
 "company": "",
 "salary": "",
 "text": "Treballs de muntatge de revestiments refractaris i aïllants en forns i calderes industrials. Jornada de 7 a 15 h. o de 8 a 17 h. segons projecte. Capacitats requerides Es valorarà si te coneixements de soldadura MIG-electrode. Permís de conduir tipus B necessari per treballar. Requisits Obligatoris Permís de conduir B Vehicle propi Sí Molt importants Nivell acadèmic ESO Experiència en l'ocupació (mesos) 12 Llengua Català - Nivell Independent B2 . Castellà - Nivell Independent B2 Informació d'interès Data d’incorporació 01/11/2026 Horari de 7 a 15 h. o de 8 a 17 h. Contracte Tipus Indefinit (convertits en) Durada Indefinit Prorrogable Sí",
@@ -26506,7 +26461,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/397299",
 "published": "2026-11-10",
-"modified": "2026-12-10",
+"modified": "2026-12-21",
 "company": "",
 "salary": "",
 "text": "Neteja de fàbriques i comunitats de Montornès. Jornada de 20 hores setmanals matí a partir de les 7 h. L'empresa ofereix un contracte temporal de substitució fins a finals de desembre. Capacitats requerides Saber llegir i escriure castellà i català. Experiència en neteja de fàbriques i comunitats. Vehicle propi, si és de fora del municipi cotxe, si és de Montornès els vehicle pot ser patinet, bicicleta,.... Requisits Obligatoris Experiència en l'ocupació (mesos) 6 Llengua Castellà . Català Informació d'interès Data d’incorporació 12/11/2026 Horari 20 h/setmanals. Inici a les 7 h. Contracte Tipus Temporals bonificats Durada Entre 1 i 3 mesos",
@@ -26549,7 +26504,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398175",
 "published": "2026-12-10",
-"modified": "2026-12-17",
+"modified": "2026-12-21",
 "company": "",
 "salary": "",
 "text": "Neteja de comunitats del municipi. Horari de matins a partir de les 7 h. Capacitats requerides Experiència en neteja de com a mínim 12 mesos Requisits Obligatoris Experiència en l'ocupació (mesos) 12 Llengua Castellà Molt importants Llengua Català Informació d'interès Data d’incorporació 04/01/2026 Horari a partir de les 7 del matí Contracte Tipus Temporals bonificats Durada Entre 1 i 3 mesos Prorrogable Sí",
@@ -26707,7 +26662,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/396860",
 "published": "2026-10-28",
-"modified": "2026-12-17",
+"modified": "2026-12-21",
 "company": "",
 "salary": "",
 "text": "Realitzar treballs de pintura i coordinar, supervisar i controlar la producció. Organitzar i distribuir les tasques entre els treballadors, fer el seguiment dels treballs assignats, controlar els terminis d'execució i garantir la qualitat dels acabats. Vetllar pel compliment de les normes de seguretat i salut laboral, optimitzar els recursos disponibles i resoldre les incidències que puguin sorgir durant l'execució dels treballs. Experiència prèvia:més de 5 anys d'experiència. Inscripcions: oferta 396860. Enviar CV actualitzat a ocupacio@premiademar.cat. Capacitats requerides Capacitat de lideratge i gestió d'equips, organització i planificació del treball, coordinació de personal, control de la producció, responsabilitat, iniciativa, resolució d'incidències, capacitat de treball en equip i coneixements pràctics de pintura i acabats. Requisits Obligatoris Nivell acadèmic ESO Experiència en l'ocupació (mesos) 60 Informació d'interès Data d’incorporació 28/10/2026 Salari mensual 2000€ Horari Dilluns a divendres de 8.00 a 17.30 h Contracte Tipus Indefinit: ordinari Durada Indefinit",
