@@ -1,47 +1,47 @@
 {
-"built": "2026-12-21 22:12 UTC",
+"built": "2026-12-22 07:34 UTC",
 "sources": {
 "xaloc": {
 "ok": true,
-"count": 149,
-"secs": 317,
-"at": "2026-12-21 22:18"
+"count": 147,
+"secs": 346,
+"at": "2026-12-22 07:40"
 },
 "feinaactiva": {
 "ok": true,
-"count": 636,
-"secs": 6,
-"at": "2026-12-21 22:18"
+"count": 631,
+"secs": 4,
+"at": "2026-12-22 07:40"
 },
 "eurofirms": {
 "ok": true,
 "count": 63,
-"secs": 1,
-"at": "2026-12-21 22:18"
+"secs": 2,
+"at": "2026-12-22 07:40"
 },
 "randstad": {
 "ok": true,
-"count": 148,
-"secs": 166,
-"at": "2026-12-21 22:21"
+"count": 147,
+"secs": 255,
+"at": "2026-12-22 07:44"
 },
 "iman": {
 "ok": true,
 "count": 286,
-"secs": 52,
-"at": "2026-12-21 22:21"
+"secs": 53,
+"at": "2026-12-22 07:45"
 },
 "ras": {
 "ok": true,
 "count": 73,
-"secs": 13,
-"at": "2026-12-21 22:22"
+"secs": 2,
+"at": "2026-12-22 07:45"
 },
 "meditempus": {
 "ok": true,
-"count": 32,
-"secs": 1,
-"at": "2026-12-21 22:22"
+"count": 31,
+"secs": 3,
+"at": "2026-12-22 07:45"
 }
 },
 "offers": [
@@ -3152,6 +3152,24 @@
 },
 {
 "src": "feinaactiva",
+"id": "FA92331102",
+"title": "CONTABLE (H/M)",
+"town": "Badalona",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331102",
+"published": "2026-12-22",
+"modified": "",
+"company": "ASESORIA",
+"salary": "1600-1800 €/mes",
+"text": "Tareas propias del puesto de contable. Introducción de facturas de compras y ventas en la contabilidad, realización de contabilidad financiera, asientos de cierre de trimestre y cierre anual.\nExperiència: Experiència 1 anys. Experiencia en el puesto de contable realizando las tareas descritas. Competències / coneixements: Experiencia mínima 1 año. Se valorará experiencia previa en tareas administrativas y contables, preferiblemente en asesorías, gestorías o departamentos de contabilidad de empresas. Conocimientos de registro de facturas y gestión documental. Se valorará el manejo de programas de contabilidad, especialmente A3ECO. No obstante, se tendrán en cuenta candidaturas sin experiencia previa que dispongan de formación en administración y finanzas, conocimientos contables y motivación para aprender y desarrollarse profesionalmente\nRequisits: \nEstudis: \nContracte laboral indefinit\nJornada completa",
+"flags": [
+"exp:1"
+],
+"why": {},
+"first_seen": "2026-12-22 07:34"
+},
+{
+"src": "feinaactiva",
 "id": "09202628828",
 "title": "ADMINISTRTIU/IVA COMERCIAL - 28828",
 "town": "Cabrera de Mar",
@@ -3325,27 +3343,6 @@
 "first_seen": "2026-12-14 15:40",
 "repost_of": "feinaactiva:FA92326651",
 "repost_first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92325359",
-"title": "ADMINISTRATIU/IVA",
-"town": "Calella",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325359",
-"published": "2026-09-22",
-"modified": "",
-"company": "N.J.J.Construcció, Rehabilitació i Pintura, S.L.",
-"salary": "",
-"text": "Elaboració i seguiment de factures i pressupostos, atenció al client per telèfon i correu electrònic, gestió, classificació i arxivament de documents, control i seguiment dels pagaments i cobraments, registre i actualització de la informació administrativa, gestió de programes de facturació i eines del paquet Office, coordinació amb clients, proveïdors i la resta de l’equip, suport administratiu general a l’oficina.\nExperiència: Experiència 3 anys. .. Competències / coneixements: Es requereix una formació de grau superior en Administració.\nLa persona candidata haurà de tenir un nivell natiu de català i domini del castellà. Es valoraran positivament els coneixements de comptabilitat, coneixements d’eines ofimàtiques, programes de facturació i paquet Office de nivell mitjà.\nRequisits: català (parlat Superior, escrit Superior), espanyol (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"diploma",
-"exp:3"
-],
-"why": {
-"diploma": "es requereix una formacio de grau superior en administracio"
-},
-"first_seen": ""
 },
 {
 "src": "feinaactiva",
@@ -3787,27 +3784,6 @@
 "kitchen_meat_alcohol": "ademas de la caldera daras apoyo en la gestion de balas de papel cocina de colas y depuradora"
 },
 "first_seen": "2026-12-18 06:36"
-},
-{
-"src": "feinaactiva",
-"id": "FA92325290",
-"title": "MUNTADOR/A MECÀNIC/A INDUSTRIAL – TALLER",
-"town": "Cardedeu",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325290",
-"published": "2026-09-22",
-"modified": "",
-"company": "Empresa del sector industrial",
-"salary": "",
-"text": "Muntatge mecànic de màquines, estructures i conjunts industrials.\nMuntatge i ajust de cintes transportadores i altres sistemes industrials.\nTall, perforació i ajust de peces i perfils.\nInterpretació de plànols per realitzar els muntatges.\nUtilització d'eines i equips habituals de taller.\nAjust i posada a punt dels equips.\nDetecció i resolució de problemes durant el muntatge.\nPuntualment, suport en muntatges o posades en servei a casa dels clients.\nExperiència: Experiència 2 anys. Experiència en entorn industrial o de taller.\nExperiència en muntatge mecànic.\nExperiència amb cintes transportadores o maquinària industrial.\nExperiència en mecanitzat bàsic.\nExperiència en posada en servei d'equips.. Competències / coneixements: Coneixements d'electricitat industrial.\nConeixements de pneumàtica o automatització.\nEs valoraran coneixements d'electricitat industrial, pneumàtica, automatització, motors i sensors, però no és necessari dominar totes aquestes àrees.\nConeixements en interpretació de plànols.\nConeixement d'eines de taller i fer ajustos bàsics.\nPersona pràctica, responsable i resolutiva i que tingui ganes d'aprendre i de treballar en projectes diferents.\nRequisits: Disponibilitat de vehicle, Disponibilitat per viatjar, Permisos de conduir: b. català (parlat Superior, escrit Mitjà), espanyol (parlat Superior, escrit Mitjà)\nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"lang_level",
-"exp:2"
-],
-"why": {
-"lang_level": "catala parlat superior escrit mitja espanyol parlat superior escrit mitja"
-},
-"first_seen": ""
 },
 {
 "src": "feinaactiva",
@@ -6339,29 +6315,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "FA92325367",
-"title": "AUXILIAR ADMINISTRATIU/IVA A CENTRES EDUCATIUS AL VALLÈS ORIENTAL (SUBSTITUCIÓ DE CURTA DURADA)",
-"town": "Lliçà d'Amunt",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325367",
-"published": "2026-09-22",
-"modified": "",
-"company": "GENERALITAT DE CATALUNYA",
-"salary": "1653-1653 €/mes",
-"text": "Les funcions d’aquest lloc són les pròpies del cos auxiliar administratiu/iva de la Generalitat, en concret dins l’àmbit dels centres educatius, com: -La gestió administrativa dels processos de preinscripció i matriculació d’alumnes. -La gestió administrativa dels documents acadèmics: llibres d’escolaritat, historials acadèmics, títols, beques i ajuts, certificats, diligències, etc. -La gestió administrativa i la tramitació dels assumptes del centre. - Arxiu i classificació de la documentació del centre; Despatx de la correspondència (recepció, registre, classificació, tramesa, compulsa, franqueig, etc.);Transcripció de documents i elaboració i transcripció de llistes i relacions; Gestió informàtica de dades (domini de l’aplicació informàtica que correspongui en cada cas).; Atenció telefònica i personal sobre els assumptes propis de la secretaria administrativa del centre; Recepció i comunicació d’avisos, encàrrecs interns i incidències del personal (baixes, permisos, etc.); Realització de comandes de material, comprovació d’albarans, etc., d’acord amb l’encàrrec rebut per la direcció o la secretaria del centre; Manteniment de l’inventari; Control de documents comptables simples; Exposició i distribució de la documentació d’interès general que estigui al seu abast (disposicions, comunicats, etc.).\nExperiència: Experiència 2 mesos. En llocs similars. Competències / coneixements: Titulació de graduat escolar, ESO, de formació professional de primer grau o equivalent i, coneixements de nivell de suficiència de llengua catalana (C1).\nRequisits: Disponibilitat de vehicle. català (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral temporal (1 mesos)\nJornada completa",
-"flags": [
-"lang_level",
-"diploma",
-"exp:2"
-],
-"why": {
-"lang_level": "titulacio de graduat escolar eso de formacio professional de primer grau o equivalent i coneixements de nivell de suficiencia de llengua catalana c1",
-"diploma": "titulacio de graduat escolar eso de formacio professional de primer grau o equivalent i coneixements de nivell de suficiencia de llengua catalana c1"
-},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
 "id": "FA92325549",
 "title": "CHÓFER TRAILER C+E",
 "town": "Lliçà d'Amunt",
@@ -7043,6 +6996,42 @@
 },
 {
 "src": "feinaactiva",
+"id": "FA92331111",
+"title": "PSICÓLOGO/A INFANTO-JUVENIL",
+"town": "Malgrat de Mar",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331111",
+"published": "2026-12-22",
+"modified": "",
+"company": "Activa't CENTRE PSICOPEDAGÒGIC",
+"salary": "1200-1500 €/mes",
+"text": "Funciones:\n- Realizar sesiones de atención psicológica a niños y adolescentes y sus familias.\n- Evaluar las necesidades psicológicas de cada persona y establecer objetivos de intervención.\n- Realizar intervención y seguimiento terapéutico.\n- Elaborar, cuando sea necesario, informes o documentos relacionados con la intervención.\n- Mantener actualizada la documentación y los registros de los pacientes.\n- Coordinarse con profesionales externos.\n- Participar en el trabajo coordinado con otros profesionales del centro cuando el caso lo requiera.\nExperiència: Experiència 2 anys. Experiencia en psicoterapia individual con población infantil y adolescentes y con sus familias. Experiencia en coordinaciones con profesionales externos.. Competències / coneixements: - Grado/Licenciatura en Psicología.\n- Máster en Psicología General Sanitaria o habilitación sanitaria correspondiente.\n- Experiencia en intervención psicológica con población infantil y adolescentes.\n- Se valorará formación específica en TEA.\n- Capacidad de trabajo autónomo, organización y responsabilidad.\n- Buenas habilidades de comunicación y trato con el paciente.\n- Es imprescindible estar dado de alta de autónomos y residir en la zona o alrededores.\nRequisits: espanyol (parlat Superior, escrit Superior), català (parlat Superior, escrit Superior)\nEstudis: Grado en Psicología, Máster en Psicologia General Sanitaria\nContracte mercantil (només ofertes)\nJornada parcial tarda (5 hores - jornada diaria)",
+"flags": [
+"exp:2"
+],
+"why": {},
+"first_seen": "2026-12-22 07:34"
+},
+{
+"src": "feinaactiva",
+"id": "09202635329",
+"title": "PALETA OFICIAL DE PRIMERA OBRA CIVIL VIA PÚBLICA 09/2026/35329",
+"town": "Martorelles",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/09202635329",
+"published": "2026-12-22",
+"modified": "",
+"company": "Oficina de Treball del SOC",
+"salary": "2125-2125 €/mes",
+"text": "- Execució de rases per al pas de canalitzacions d'alimentació elèctrica\n- Execució de basaments de formigó per instal·lar punts de recàrrega i armaris elèctrics prefabricats.\n- Reposició dels paviments i les voreres afectades pels treballs.\n- Organització i execució dels treballs amb el suport d'una persona ajudant.\n- Execució dels treballs d'obra civil associats a les instal·lacions elèctriques a la via pública.\n- Suport a altres equips segons les necessitats del servei.\nExperiència: Experiència 24 mesos. - Experiència de 2 anys en treballs d'obra civil a la via pública, execució de rases per a canalitzacions elèctriques, basaments de formigó i reposició de paviments i voreres.. Competències / coneixements: - Formació en PRL en el sector de la construcció.\n- Capacitat per organitzar i executar els treballs d'obra civil amb el suport d'una persona ajudant.\n- Capacitat per mantenir un ritme de treball alt (persona dinàmica).\n- Capacitat per coordinar feines amb una persona ajudant.\n- Es valorarà especialment l'experiència en canalitzacions elèctriques.\n- Es valorarà disposar d'experiència i acreditació per manejar retroexcavadores i mini excavadores; no és un requisit imprescindible, però sí molt valorable.\nRequisits: Permisos de conduir: b\nEstudis: \nContracte laboral indefinit\nJornada completa",
+"flags": [
+"exp:24"
+],
+"why": {},
+"first_seen": "2026-12-22 07:34"
+},
+{
+"src": "feinaactiva",
 "id": "FA92329005",
 "title": "CONDUCTORES/AS CAMIÓN HORMIGONERA",
 "town": "Martorelles",
@@ -7490,30 +7479,6 @@
 ],
 "why": {},
 "first_seen": "2026-12-21 11:07"
-},
-{
-"src": "feinaactiva",
-"id": "FA92325275",
-"title": "TÈCNIC/A DE DESENVOLUPAMENT DE NEGOCI, LICITACIONS I SUBVENCIONS",
-"town": "Mataró",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325275",
-"published": "2026-09-22",
-"modified": "",
-"company": "Cooperativa de Mataró",
-"salary": "2500-2600 €/mes",
-"text": "• Detectar i seleccionar oportunitats de negoci, licitacions i subvencions, valorant-ne l’encaix, els requisits i la viabilitat econòmica.\n• Preparar i presentar propostes comercials, memòries tècniques, pressupostos i documentació administrativa, amb el suport de l’equip.\n• Contactar amb clients i entitats, concertar reunions, fer seguiment de les propostes i participar en la negociació i el tancament d’encàrrecs.\n• Coordinar terminis, documentació i seguiment tècnic i econòmic dels projectes, incloses les justificacions amb l’equip i la gestoria.\n• Representar la cooperativa en reunions, presentacions i activitats professionals, amb mobilitat puntual per l’àrea de Barcelona i disponibilitat per a algun viatge.\nExperiència: Experiència 1 anys. Mínim 1 any d’experiència en propostes, captació de projectes, licitacions, subvencions o desenvolupament de negoci. Participació directa en la preparació i presentació de licitacions o sol·licituds de subvenció.\nImprescindible:\n• Català i castellà professionals, amb redacció autònoma de memòries i propostes.\n• Anglès C1 o competència equivalent.\n• Capacitat per interpretar bases i plecs, elaborar pressupostos i presentar documentació dins de termini.\n• Iniciativa, organització, rigor numèric i orientació a resultats.\n• Domini d’ofimàtica, fulls de càlcul i tramitació electrònica.\n• Disponibilitat presencial a Mataró i per a desplaçaments puntuals.\nEs valorarà experiència en captació de clients, negociació, CRM, justificació de subvencions i obtenció de contractes o finançament; coneixement de l’economia social, la tecnologia o la formació, i ús responsable d’IA.. Competències / coneixements: Titulació universitària o formació superior relacionada amb Economia, ADE, Gestió Pública, Ciències Polítiques, Dret, Sociologia, Relacions Internacionals, Comunicació, Màrqueting, Humanitats o àmbits similars. S'acceptaran altres itineraris si la candidatura demostra les competències mitjançant experiència, projectes o proves pràctiques.\n•\tConeixement de plataformes de contractació pública i tramitació electrònica.\n•\tPressupostos, comptabilitat de projectes, elegibilitat de despeses i control econòmic.\n•\tDesenvolupament comercial, CRM, preparació de propostes o seguiment de clients.\n•\tConeixements operatius de comunicació digital, SEO, xarxes, Meta Ads, Google Ads o analítica.\n•\tConeixement de l'economia social, el sector públic, la innovació, la IA o els projectes europeus.\n•\tConeixement professional de l'ecosistema empresari",
-"flags": [
-"lang_level",
-"diploma",
-"english",
-"exp:1"
-],
-"why": {
-"lang_level": "angles c1 o competencia equivalent",
-"diploma": "titulacio universitaria o formacio superior relacionada amb economia ade gestio publica ciencies politiques dret sociologia relacions internacionals comunicacio"
-},
-"first_seen": ""
 },
 {
 "src": "feinaactiva",
@@ -8804,6 +8769,22 @@
 "flags": [],
 "why": {},
 "first_seen": "2026-12-15 20:21"
+},
+{
+"src": "feinaactiva",
+"id": "FA92331104",
+"title": "MONITOR/A DE MENJADOR ESCOLAR",
+"town": "Mollet del Vallès",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331104",
+"published": "2026-12-22",
+"modified": "",
+"company": "Escola",
+"salary": "1200-1400 €/mes",
+"text": "Acompanyar alumnat a l'hora de menjador i pati, educar en hàbits higiènics i alimentaris, dinamitzar el grup a través de jocs i activitats, i vetllar pel grup d'infants assignat.\nAltrament, ensenyaria mecanografia a l'alumnat.\nExperiència: Competències / coneixements: Títol monitor/monitora o equivalent\nCarnet manipulació d'aliments\nValorable mecanografia\nRequisits: català (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral indefinit\nJornada parcial (25 hores - jornada setmanal)",
+"flags": [],
+"why": {},
+"first_seen": "2026-12-22 07:34"
 },
 {
 "src": "feinaactiva",
@@ -10355,106 +10336,6 @@
 ],
 "why": {},
 "first_seen": "2026-12-18 09:59"
-},
-{
-"src": "feinaactiva",
-"id": "FA92325252",
-"title": "PEONES/AS PARA LA PLANTA DE RECLAJE DE SABADELL",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325252",
-"published": "2026-09-22",
-"modified": "",
-"company": "EVEREST GLOBAL, S.A.",
-"salary": "1800-2200 €/mes",
-"text": "La persona seleccionada se incorporará a una planta de reciclaje de residuos, participando en las tareas operativas necesarias para el correcto funcionamiento de las instalaciones.\nSu trabajo estará orientado a la clasificación, manipulación y gestión de residuos, así como al mantenimiento del orden y la limpieza de las áreas de trabajo, siguiendo los procedimientos internos, las normas de seguridad y las buenas prácticas ambientales.\nExperiència: Experiència 0 mesos. Experiencia como operario en plantas de reciclaje o bien como peón de la construcción.\nRequisits: \nEstudis: \nContracte laboral temporal (6 mesos)\nJornada completa",
-"flags": [],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92325253",
-"title": "TÉCNICOS/AS DE MANTENIMIENTO INDUSTRIAL",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325253",
-"published": "2026-09-22",
-"modified": "",
-"company": "EVEREST GLOBAL, S.A.",
-"salary": "2500-3000 €/mes",
-"text": "Garantizar la disponibilidad operativa de las instalaciones y equipos industriales, minimizando paradas por avería.\nEjecutar el mantenimiento preventivo de maquinaria e instalaciones según los planes establecidos.\nRealizar mantenimiento correctivo, diagnosticando y solucionando averías de forma rápida y eficaz.\nIdentificar y anticipar posibles fallos técnicos, proponiendo mejoras para evitar incidencias recurrentes.\nCoordinar y comunicar las intervenciones de mantenimiento con el responsable de planta y el equipo operativo.\nRegistrar y documentar las intervenciones realizadas, averías y acciones correctivas.\nVelar por el cumplimiento de las normas de seguridad, PRL y medio ambiente durante las tareas de mantenimiento.\nSupervisar el correcto funcionamiento de los equipos tras reparaciones o ajustes.\nColaborar en la planificación y ejecución de paradas técnicas programadas.\nExperiència: Experiència 1 anys. Experiencia en plantas de reciclaje o entornos industriales similares.\nConocimientos de automatización industrial, PLC o variadores de frecuencia.\nExperiencia en mejora de fiabilidad de equipos y reducción de paradas.\nCapacidad de análisis y orientación a la mejora continua.. Competències / coneixements: Formación técnica en mantenimiento industrial, electromecánica, mecánica, electricidad o similar (FP o equivalente).\nExperiencia previa en mantenimiento industrial en plantas productivas.\nConocimientos en mantenimiento preventivo y correctivo.\nCapacidad para diagnosticar y resolver averías de forma autónoma.\nConocimientos básicos de electricidad, mecánica, hidráulica y neumática.\nRequisits: català (parlat Mitjà, escrit Mitjà), espanyol (parlat Superior, escrit Superior), anglès (parlat Mitjà, escrit Mitjà)\nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"lang_level",
-"english",
-"exp:1"
-],
-"why": {
-"lang_level": "catala parlat mitja escrit mitja espanyol parlat superior escrit superior angles parlat mitja escrit mitja"
-},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92325254",
-"title": "TÉCNICO/A DE PREVENCIÓN DE RIESGOS LABORALES",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325254",
-"published": "2026-09-22",
-"modified": "",
-"company": "EVEREST GLOBAL, S.A.",
-"salary": "2500-3000 €/mes",
-"text": "Coordinar y supervisar el Servicio de Prevención Ajeno (SPA), actuando como interlocutor/a principal.\nGarantizar el cumplimiento de la normativa de PRL en todos los centros de trabajo.\nCoordinar la evaluación de riesgos y el seguimiento de las medidas preventivas.\nPlanificar y realizar el seguimiento de la actividad preventiva anual.\nSupervisar la formación e información en PRL de las personas trabajadoras.\nCoordinar la vigilancia de la salud con el SPA, garantizando la confidencialidad y el cumplimiento legal.\nInvestigar accidentes e incidentes, proponiendo y supervisando acciones correctivas.\nElaborar, revisar y mantener actualizada la documentación preventiva.\nDar soporte y asesoramiento en materia de PRL a los distintos departamentos.\nColaborar en auditorías internas y externas de PRL e ISO 45001, cuando aplique.\nPromover la mejora continua de las condiciones de seguridad y salud en el trabajo.\nExperiència: Experiència 1 anys. Experiencia previa en gestión integral de la PRL, preferiblemente en entornos industriales.\nExperiencia en coordinación y supervisión de un Servicio de Prevención Ajeno.\nConocimientos y experiencia en ISO 45001 y auditorías de PRL.\nExperiencia en investigación de accidentes y gestión de acciones correctivas.. Competències / coneixements: Titulación universitaria y formación como Técnico/a Superior en Prevención de Riesgos Laborales, con al menos una especialidad.\nConocimiento sólido de la normativa vigente en PRL.\nCapacidad de planificación, coordinación y seguimiento de la actividad preventiva.\nRequisits: Permisos de conduir: b. català (parlat Superior, escrit Superior), espanyol (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"diploma",
-"exp:1"
-],
-"why": {
-"diploma": "titulacion universitaria y formacion como tecnico a superior en prevencion de riesgos laborales con al menos una especialidad"
-},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92325255",
-"title": "TÉCNICO/A DE MEDIO AMBIENTE",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325255",
-"published": "2026-09-22",
-"modified": "",
-"company": "EVEREST GLOBAL, S.A.",
-"salary": "2500-3000 €/mes",
-"text": "Dar soporte técnico y documental al responsable de medio ambiente.\nGestionar y mantener actualizada la documentación ambiental (registros, autorizaciones, informes y comunicaciones con la administración).\nApoyar en la trazabilidad de los residuos, asegurando la correcta gestión documental.\nColaborar en el mantenimiento y seguimiento de los sistemas de gestión ISO, especialmente ISO 14001, y en coordinación con ISO 9001 e ISO 45001.\nPreparar y mantener la documentación necesaria para auditorías internas y externas.\nDar soporte ambiental a los distintos departamentos (plantas, operaciones, comercial y administración).\nColaborar en la gestión de incidencias ambientales y en la implantación de acciones correctivas.\nMantener actualizada la normativa ambiental aplicable y comunicar cambios relevantes al responsable del área.\nExperiència: Experiència 1 anys. Experiencia previa en gestión de residuos o sector medioambiental.\nParticipación en auditorías internas o externas.\nConocimientos de ISO 9001 e ISO 45001.\nExperiencia en trato con administraciones públicas o entidades de control.. Competències / coneixements: Formación universitaria en Ciencias Ambientales, Ingeniería Ambiental, Química o similar.\nConocimientos en gestión de residuos y normativa ambiental.\nConocimientos básicos de sistemas de gestión ISO.\nCapacidad de gestión documental y seguimiento de registros ambientales.\nBuen manejo de herramientas ofimáticas (Word, Excel, correo electrónico).\nCapacidad de organización, atención al detalle y seguimiento de procedimientos.\nCapacidad de trabajo en equipo y coordinación con distintos departamentos.\nBuenas habilidades de comunicación escrita y oral.\nRequisits: Permisos de conduir: b. català (parlat Superior, escrit Superior), espanyol (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"exp:1"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92325343",
-"title": "AUXILIAR ADMINISTRATIU/IVA A CENTRES EDUCATIUS DEL VALLÈS OCCIDENTAL (SUBSTITUCIONS)",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325343",
-"published": "2026-09-22",
-"modified": "",
-"company": "GENERALITAT DE CATALUNYA",
-"salary": "1871-1871 €/mes",
-"text": "Les funcions d’aquest lloc són les pròpies del cos auxiliar administratiu/iva de la Generalitat, en concret dins l’àmbit dels centres educatius, com:\n-La gestió administrativa dels processos de preinscripció i matriculació d’alumnes.\n-La gestió administrativa dels documents acadèmics: llibres d’escolaritat, historials acadèmics, títols, beques i ajuts, certificats, diligències, etc. \n-La gestió administrativa i la tramitació dels assumptes del centre.\n- Arxiu i classificació de la documentació del centre.\n- Despatx de la correspondència (recepció, registre, classificació, tramesa, compulsa, franqueig, etc.).\n- Transcripció de documents i elaboració i transcripció de llistes i relacions.\n- Gestió informàtica de dades (domini de l’aplicació informàtica que correspongui en cada cas).\n- Atenció telefònica i personal sobre els assumptes propis de la secretaria administrativa del centre; Recepció i comunicació d’avisos, encàrrecs interns i incidències del personal (baixes, permisos, etc.). \n- Realització de comandes de material, comprovació d’albarans, etc., d’acord amb l’encàrrec rebut per la direcció o la secretaria del centre.\n- Manteniment de l’inventari; Control de documents comptables simples.\n- Exposició i distribució de la documentació d’interès general que estigui al seu abast (disposicions, comunicats, etc.)\nExperiència: Experiència 2 mesos. En lloc similar.. Competències / coneixements: Titulació de graduat escolar, ESO, de formació professional de primer grau o equivalent i, coneixements de nivell de suficiència de llengua catalana (C1).\nRequisits: català (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral temporal (1 mesos)\nJornada completa",
-"flags": [
-"lang_level",
-"diploma",
-"exp:2"
-],
-"why": {
-"lang_level": "titulacio de graduat escolar eso de formacio professional de primer grau o equivalent i coneixements de nivell de suficiencia de llengua catalana c1",
-"diploma": "titulacio de graduat escolar eso de formacio professional de primer grau o equivalent i coneixements de nivell de suficiencia de llengua catalana c1"
-},
-"first_seen": ""
 },
 {
 "src": "feinaactiva",
@@ -12962,24 +12843,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "FA92325265",
-"title": "MONITORS/ES DE MENJADOR (TIANA)",
-"town": "Tiana",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325265",
-"published": "2026-09-22",
-"modified": "",
-"company": "Com a casa menjadors escolars S.L",
-"salary": "",
-"text": "Acompanyament emocional dels infant, gestió dels aliments i assoliment dels hàbits diaris. Dinamització d’activitats i resolució de conflictes.\nExperiència: Experiència 1 anys. Valorable experiencia previa al lleure i/o ambit educatiu o social. Competències / coneixements: Valorable monitor/a de lleure i/o titulacions relacionades amb educació o àmbit social.\nRequisits: català (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral indiferent\nJornada parcial (3 hores - jornada diaria)",
-"flags": [
-"exp:1"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
 "id": "FA92327153",
 "title": "COORDINADOR/A DE MENJADOR (PER COBRIR BAIXA IT)",
 "town": "Tiana",
@@ -13523,6 +13386,24 @@
 "diploma": "cicle formatiu de grau superior cfgs en integracio social"
 },
 "first_seen": "2026-12-18 19:14"
+},
+{
+"src": "feinaactiva",
+"id": "FA92331115",
+"title": "PROFESSOR/A D'EQUITACIÓ",
+"town": "Vilassar de Dalt",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331115",
+"published": "2026-12-22",
+"modified": "",
+"company": "Hípica Cal Senyor",
+"salary": "550-700 €/mes",
+"text": "Donar classes d'equitació d'iniciació i perfeccionament, tant a nens com a adults, els caps de setmanes i entre setmana matins\nExperiència: Experiència 1 anys. haver donat classes d'equitació\nRequisits: Disponibilitat de vehicle: automòbil, Permisos de conduir: b\nEstudis: tecnico en hipica\nContracte laboral indefinit\nJornada parcial matí (15 hores - jornada mensual)",
+"flags": [
+"exp:1"
+],
+"why": {},
+"first_seen": "2026-12-22 07:34"
 },
 {
 "src": "feinaactiva",
@@ -19131,28 +19012,6 @@
 },
 {
 "src": "meditempus",
-"id": "operarios-produccion-turnos-americanos-hmx-la-roca-del-valles",
-"title": "OPERARIOS PRODUCCIÓN TURNOS AMERICANOS (HMX) LA ROCA DEL VALLES",
-"town": "La Roca del Vallès",
-"town_note": "",
-"url": "https://www.meditempus.com/oferta/operarios-produccion-turnos-americanos-hmx-la-roca-del-valles/",
-"published": "2026-11-23",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "OPERARIOS PRODUCCIÓN TURNOS AMERICANOS (HMX) LA ROCA DEL VALLES - Meditempus OPERARIOS PRODUCCIÓN TURNOS AMERICANOS (HMX) LA ROCA DEL VALLES - Meditempus Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto Login Empleado Cliente Home Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto OPERARIOS PRODUCCIÓN TURNOS AMERICANOS (HMX) LA ROCA DEL VALLES Funciones Buscamos para empresa del sector plástico situada en La Roca del Valles operarios/as de producción para trabajar en 5ª turno ( turno americano) turno rotativo de Noche, tarde y mañana. (7/7-5/2-7/7) Experiencia como operarios de al menos 1 año Carné de carretillero en vigor y manejo de carretilla frontal Alimentación de materia en maquinas, de molinos, trituradoras, mezcladoras control de salida de producto, Requisitos Experiencia de al menos 1 año como operarios IMPRESCINDIBLE Carne de carretillero en vigor Disponibilidad para trabajar a turnos mañana-tarde-noche Vehículo propio Incorporación inmediata tras entrevista Se ofrece Inicial ETT + incorporación a empresa Salario B/M 1700 € Aprox ( cuando se trabaja en turno de noche y turnos americanos se añade al salario los pluses correspondientes ) Detalles de la oferta Publicación 23/11/2026 Fecha límite 22/12/2026 Población La Roca del Valles Provincia Barcelona Número de vacantes 6 Inscribirme a esta oferta ¡Síguenos en LinkedIn! SOY EMPRESA",
-"flags": [
-"forklift",
-"car"
-],
-"why": {
-"forklift": "7 7 5 2 7 7 experiencia como operarios de al menos 1 ano carne de carretillero en vigor y manejo de carretilla frontal alimentacion de materia en maquinas de mo",
-"car": "7 7 5 2 7 7 experiencia como operarios de al menos 1 ano carne de carretillero en vigor y manejo de carretilla frontal alimentacion de materia en maquinas de mo"
-},
-"first_seen": "2026-11-27 08:44"
-},
-{
-"src": "meditempus",
 "id": "operario-a-montaje-sector-metal-turnos-manana-y-tarde-2",
 "title": "Operario/a montaje sector metal - turnos mañana y tarde",
 "town": "Les Franqueses del Vallès",
@@ -21555,22 +21414,6 @@
 "diploma": "personas con formacion universitaria o formacion profesional … ciclo formativo grado medio … fp grado medio"
 },
 "first_seen": ""
-},
-{
-"src": "randstad",
-"id": "3029855",
-"title": "Pintor Pintora mantenimiento industrial incorporación inmediata",
-"town": "Mataró",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/pintor-pintora-mantenimiento-industrial-incorporacion-inmediata-3029855/",
-"published": "2026-12-09",
-"modified": "",
-"company": "",
-"salary": "10-10 EUR/HOUR",
-"text": "Pintura técnica profunda del interior de tuberías y ductos industriales.\nManejo de herramientas, maquinaria y productos específicos de mantenimiento industrial.\nMantenimiento del orden en la zona de trabajo y cumplimiento estricto de las normas de prevención de riesgos laborales. Requisitos del puesto: Experiencia previa demostrable en pintura industrial\nDestreza manual y capacidad para realizar trabajos físicos propios del sector industrial.\nDisponibilidad de incorporación inmediata y compromiso para un contrato de 1 mes de duración. Formación: Sin estudios\n Conocimientos: Limpieza de área de trabajo\nTus beneficios: Horario: Jornada continua e intensiva de mañana, de 6:00 a 14:00\nSalario: Según convenio aplicable al puesto y sector.\nUbicación: Mataró",
-"flags": [],
-"why": {},
-"first_seen": "2026-12-09 12:47"
 },
 {
 "src": "randstad",
@@ -24634,7 +24477,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/397310",
 "published": "2026-11-10",
-"modified": "2026-12-21",
+"modified": "2026-12-22",
 "company": "",
 "salary": "",
 "text": "Es busca noia o noi auxiliar de neteja de piscines. Desplaçaments a casa del client, anàlisi d'aigua, neteja de fons, recollir fulles, raspallar línia d'aigua, rentat de filtres, etc. Molt important l'atenció al client: puntualitat educació bona presència Formació a càrrec de l'empresa. Es valoraran coneixements previs de les tasques Es valoraran coneixements tècnics en reparacions, manteniments d'instal·lacions.Valorable control de paràmetres de l'aigua i ajusts químics. Formació a càrrec de l'empresa. Sou segons vàlua candidat Capacitats requerides Zona de treball el Maresme, Barcelonès, Vallès Oriental. Persona autònoma, integra, responsable i complidora. Valorable formació/experiència en manteniment de piscines i o jardins. Requisits Obligatoris Nivell acadèmic ESO Vehicle propi Sí Llengua Castellà - Nivell Independent B1 Importants Informàtica Programari d'Ofimàtica - Usuari Mitjà Recomanables Llengua Català - Nivell Independent B1 Informació d'interès Data d’incorporació 23/11/2026 Salari mensual 17400€ Horari Dilluns a divendres de 9h a 17h Contracte Tipus Indefinit: ordinari Durada Indefinit",
@@ -25329,7 +25172,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/397590",
 "published": "2026-11-20",
-"modified": "2026-12-18",
+"modified": "2026-12-22",
 "company": "",
 "salary": "",
 "text": "Promocionar i vendre tots els productes de jocs responsables de l'ONCE. Comunicar-se i relacionar-se amb el client per la seva tasca comercial. Assessorar i informar sobre qualsevol producte i servei relacionat amb la institució. Ús d'eines tecnològiques de treball: TPV i telèfon mòbil. Capacitats requerides Imprescindible Certificat discapacitat igual o superior al 33% o IPT. Autonomia per desplaçar-se. Habilitats comunicatives i orientació al client. Capacitat d'aprenentatge amb eines tecnològiques. Contracte inicial 1 any prorrogable. Sou mig: 25000 bruts/ any. 6 places a cobrir: 2 Granollers, 1 Canovelles, 1 Cardedeu, 1 Caldes de Montbui, 1 Parets del Vallès Requisits Obligatoris Llengua Castellà - Nivell Independent B2 Certificat de discapacitats Sí Informació d'interès Data d’incorporació 03/01/2027 Salari mensual 1785€ Atenció al públic Sí Contracte Tipus Persones amb discapacitat en CET Durada Més de 6 i menys de 12 mesos Prorrogable Sí",
@@ -25363,31 +25206,6 @@
 "kitchen_meat_alcohol": "escombrar fregar treure la pols netejar banys i cuina"
 },
 "first_seen": "2026-12-14 15:40"
-},
-{
-"src": "xaloc",
-"id": "398428",
-"title": "Auxiliar Administratiu/va",
-"town": "Granollers",
-"town_note": "",
-"url": "https://xaloc.diba.cat/ofertes-de-feina/398428",
-"published": "2026-12-21",
-"modified": "2026-12-21",
-"company": "",
-"salary": "",
-"text": "Empresa que gestiona envasos industrials cerca Auxiliar Administratiu/va per donar suport als departaments de comptabilitat i al comercial. Introducció de documentació als diferents programes informàtics. Horari de treball: de dilluns a divendres de 8 a 13 hores i de 14:30 a 17: 30 h. Salari brut mensual: Primers 6 mesos 1.769,46 euros. A partir del 7é mes, es cobrarà 2.062,32 euros (14 pagues) Capacitats requerides Coneixements dels programes A3ERP i Office 365 Requisits Obligatoris Experiència en l'ocupació (mesos) 12 Informàtica Programari d'Ofimàtica - Usuari Mitjà Llengua Català - Nivell Independent B2 . Castellà - Nivell Independent B2 Molt importants Titulació Cicle formatiu grau superior - Administració i Gestió - Administració i Finances Informació d'interès Data d’incorporació 11/01/2027 Contracte Tipus Indefinit: ordinari Durada Indefinit",
-"flags": [
-"lang_level",
-"diploma",
-"exp:12"
-],
-"why": {
-"lang_level": "nivell independent b2 … nivell independent b2 molt importants titulacio cicle formatiu grau superior",
-"diploma": "nivell independent b2 molt importants titulacio cicle formatiu grau superior"
-},
-"first_seen": "2026-12-21 11:07",
-"repost_of": "xaloc:397926",
-"repost_first_seen": "2026-12-03 16:50"
 },
 {
 "src": "xaloc",
@@ -25630,26 +25448,6 @@
 "first_seen": "2026-12-18 09:59",
 "repost_of": "xaloc:397256",
 "repost_first_seen": ""
-},
-{
-"src": "xaloc",
-"id": "396634",
-"title": "Administratiu/va mitja jornada.",
-"town": "Llinars del Vallès",
-"town_note": "",
-"url": "https://xaloc.diba.cat/ofertes-de-feina/396634",
-"published": "2026-10-22",
-"modified": "2026-11-10",
-"company": "",
-"salary": "",
-"text": "Administratiu/va per empresa del sector de la construcció. Utilitzacio de programes CRM, comptabilitat i altres. Millora dels sistemes d'organització de l'empresa. Mitja jornada de 4 hores diàries, horari a convenir ( pot ser matins o tardes) Capacitats requerides Imprescindible experiència en lloc similar. Persona amb iniciativa que pugui aportar ordre i mètode al lloc de treball. Discrecció, honestedat, responsabiliat. Requisits Obligatoris Informàtica Programari d'Ofimàtica - Usuari Avançat Molt importants Nivell acadèmic Cicle formatiu grau superior Titulació Cicle formatiu grau superior - Administració i Gestió - Administració i Finances Informació d'interès Data d’incorporació 01/11/2026 Contracte Tipus Temps parcial: indefinit Durada Indefinit",
-"flags": [
-"diploma"
-],
-"why": {
-"diploma": "usuari avancat molt importants nivell academic cicle formatiu grau superior titulacio cicle formatiu grau superior"
-},
-"first_seen": ""
 },
 {
 "src": "xaloc",
@@ -26890,7 +26688,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398131",
 "published": "2026-12-09",
-"modified": "2026-12-11",
+"modified": "2026-12-22",
 "company": "",
 "salary": "",
 "text": "Suport higiene personal i cura diària, ajuda movilitzacions, supervisió alimentació-medicació. Preparació àpats i suport llar, acompanyament metges i gestions. Suport emocional i social. Autonomia personal i manteniment hàbits. Vacants a diverses poblacions: SENTMENAT, POLINYÀ, PALAU-SOLITÀ P., VACARISSES, MONTMELÓ I POBLACIONS PROPERES. Capacitats requerides Experiència 1 mes. Movilització i higiene personal. IMPRESCINCDIBLE TITULACIÓ HABILITANT PER ATENCIÓ DOMICILIÀRIA SOU: 1252 euros bruts per 14 paques Jornada complerta de 37h/setmana. Vacants de jornada parcial, sou proporcional a hores contractades. VEHICLE IMPRESCINDIBLE. Organització per zona de treball, asignació zona concreta per facilitar desplaçaments i optimitzar jornada. Requisits Molt importants Titulació Cicle formatiu grau mitjà - Serveis socioculturals i a la comunitat - Atenció a Persones en Situació de Dependència Informació d'interès Data d’incorporació 14/12/2026 Salari mensual 1252€ Atenció al públic Sí Esforç físic Sí Contracte Tipus Altres Durada Durada indeterminada per obra o servei Jornada Jornada 1 Indiferent",
@@ -27134,7 +26932,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398335",
 "published": "2026-12-17",
-"modified": "2026-12-18",
+"modified": "2026-12-22",
 "company": "",
 "salary": "",
 "text": "Neteja i manteniment del centre. Atenció al client i neteja de l'interior dels vehicles. Capacitats requerides Persona amb compromís, proactivitat, humildat, i amb capacitat d'atenció al client. Categoria Auxiliar A. Salari: 1.910 burts per 12+3 pagues prorratejades. Dilluns a divendres de 9:00 a 13:00 i 16:00 a 18:00. Dissabtes de 9:00-13:00. Requisits Obligatoris Llengua Castellà . Català Recomanables Vehicle propi Sí Informació d'interès Data d’incorporació 22/01/2027 Atenció al públic Sí Contracte Tipus Indefinit: ordinari Durada Indefinit",
