@@ -1,47 +1,47 @@
 {
-"built": "2026-12-22 12:33 UTC",
+"built": "2026-12-22 20:31 UTC",
 "sources": {
 "xaloc": {
 "ok": true,
-"count": 147,
-"secs": 305,
-"at": "2026-12-22 12:38"
+"count": 151,
+"secs": 333,
+"at": "2026-12-22 20:36"
 },
 "feinaactiva": {
 "ok": true,
 "count": 634,
-"secs": 6,
-"at": "2026-12-22 12:38"
+"secs": 5,
+"at": "2026-12-22 20:36"
 },
 "eurofirms": {
 "ok": true,
-"count": 63,
-"secs": 1,
-"at": "2026-12-22 12:38"
+"count": 65,
+"secs": 4,
+"at": "2026-12-22 20:36"
 },
 "randstad": {
 "ok": true,
-"count": 147,
-"secs": 180,
-"at": "2026-12-22 12:41"
+"count": 150,
+"secs": 184,
+"at": "2026-12-22 20:40"
 },
 "iman": {
 "ok": true,
 "count": 286,
-"secs": 50,
-"at": "2026-12-22 12:42"
+"secs": 52,
+"at": "2026-12-22 20:40"
 },
 "ras": {
 "ok": true,
-"count": 73,
-"secs": 4,
-"at": "2026-12-22 12:42"
+"count": 74,
+"secs": 5,
+"at": "2026-12-22 20:40"
 },
 "meditempus": {
 "ok": true,
 "count": 31,
 "secs": 1,
-"at": "2026-12-22 12:42"
+"at": "2026-12-22 20:41"
 }
 },
 "offers": [
@@ -267,6 +267,22 @@
 "flags": [],
 "why": {},
 "first_seen": "2026-12-02 12:38"
+},
+{
+"src": "eurofirms",
+"id": "021-022510",
+"title": "Manipulador/a",
+"town": "Granollers",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/granollers/manipulador-a-021-022510",
+"published": "2026-12-22",
+"modified": "",
+"company": "",
+"salary": "12.46 EUR/HOUR",
+"text": "Desde eurofirms buscamos incorporar a preparadoras/es de pedidos para una empresa ubicada en Granollers\n Preparación de pedidos.\n Gestión de pedidos, empaquetar y etiquetar.\n Verificación del producto final.\n Encajado de productos.\n Entre otras funciones propias del puesto de trabajo.",
+"flags": [],
+"why": {},
+"first_seen": "2026-12-22 20:31"
 },
 {
 "src": "eurofirms",
@@ -815,6 +831,28 @@
 "flags": [],
 "why": {},
 "first_seen": "2026-12-21 11:07"
+},
+{
+"src": "eurofirms",
+"id": "062-017383",
+"title": "Ayudante de Camarero/a",
+"town": "Mataró",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/mataro/ayudante-de-camarero-a-062-017383",
+"published": "2026-12-22",
+"modified": "",
+"company": "",
+"salary": "11.12-13.9 EUR/HOUR",
+"text": "🍽️ CAMARERO/A DE RESTAURANTE | MATARÓ\n Desde Eurofirms Mataró estamos buscando un/a CAMARERO/A para incorporarse a un restaurante ubicado en Mataró.\n Atención y servicio a los clientes.\n Toma de comandas y servicio de comidas y bebidas.\n Preparación y organización de las mesas.\n Mantenimiento del orden y limpieza de la zona de trabajo.\n Apoyo en las tareas generales del restaurante.",
+"flags": [
+"kitchen_meat_alcohol"
+],
+"why": {
+"kitchen_meat_alcohol": "ayudante de camarero a … camarero a de restaurante mataro … desde eurofirms mataro estamos buscando un a camarero a para incorporarse a un restaurante ubicado en mataro"
+},
+"first_seen": "2026-12-22 20:31",
+"repost_of": "eurofirms:062-017359",
+"repost_first_seen": "2026-12-07 16:50"
 },
 {
 "src": "eurofirms",
@@ -5643,6 +5681,24 @@
 },
 {
 "src": "feinaactiva",
+"id": "FA92331149",
+"title": "ELECTRICISTA(H/D)",
+"town": "Granollers",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331149",
+"published": "2026-12-22",
+"modified": "",
+"company": "Empresa Instal·lacions Elèctriques",
+"salary": "2500- €/mes",
+"text": "- Instal·lació i manteniment de sistemes elèctrics de baixa tensió.\n- Muntatge de quadres elèctrics i canalitzacions.\n- Connexió de cablejat i equips elèctrics.\n- Diagnòstic i resolució d´averies.\n- Interpretació d´esquemes elèctrics.\nExperiència: Experiència 2 anys. Experiència en el sector.. Competències / coneixements: Imprescindible formació 20h electricitat.\nEs valorarà formació PRL 60h, Treballs en alçada, PEMP’s, etc\nRequisits: Disponibilitat de vehicle, Permisos de conduir: b. català (parlat Superior, escrit Superior), espanyol (parlat Mitjà, escrit Mitjà)\nEstudis: \nContracte laboral indefinit\nJornada intensiva",
+"flags": [
+"exp:2"
+],
+"why": {},
+"first_seen": "2026-12-22 20:31"
+},
+{
+"src": "feinaactiva",
 "id": "09202632100",
 "title": "TÈCNIC/A EN INTEGRACIÓ SOCIAL",
 "town": "La Roca del Vallès",
@@ -9710,27 +9766,6 @@
 "first_seen": "2026-12-02 08:44",
 "repost_of": "feinaactiva:FA92329726",
 "repost_first_seen": "2026-11-26 13:04"
-},
-{
-"src": "feinaactiva",
-"id": "FA92330574",
-"title": "CONDUCTOR/A DE CAMIÓ C / C+E – RUTA CATALUNYA (TARDA/NIT) -190",
-"town": "Parets del Vallès",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330574",
-"published": "2026-12-11",
-"modified": "",
-"company": "GROWING UP HR SL",
-"salary": "2700-2900 €/mes",
-"text": "Realitzar rutes de transport de mercaderies de cartró des de Parets del Vallès i/o Sant Esteve Sesrovires fins a Girona.\nConduir camions amb permís C o C+E, segons el vehicle assignat.\nGarantir el transport segur de la mercaderia i el compliment dels terminis establerts.\nDonar suport en les operacions de càrrega i descàrrega quan sigui necessari.\nRevisar l'estat general del vehicle i fer-ne el manteniment bàsic preventiu.\nComunicar possibles incidències mecàniques o operatives durant el servei.\nGestionar la documentació de transport i els albarans corresponents.\nComplir la normativa de circulació, els temps de conducció i descans i l'ús correcte del tacògraf.\nCoordinar-se amb l'equip de trànsit i logística per garantir el bon desenvolupament de les rutes.\nExperiència: Experiència 2 anys. Permís de conduir C o C+E en vigor.\nTargeta de tacògraf digital en vigor.\nCAP de mercaderies en vigor.\nExperiència en conducció professional de camions i transport de mercaderies.\nDisponibilitat per treballar en horari de tarda i nit.\nDisponibilitat per pernoctar al camió quan sigui necessari, en funció dels temps de conducció i descans establerts per la normativa.\nRequisits: Disponibilitat de vehicle, Disponibilitat per viatjar, Permisos de conduir: c+e, b\nEstudis: \nContracte laboral temporal (3 mesos)\nJornada completa",
-"flags": [
-"car",
-"exp:2"
-],
-"why": {
-"car": "permis de conduir c o c e en vigor"
-},
-"first_seen": "2026-12-11 16:25"
 },
 {
 "src": "feinaactiva",
@@ -15542,22 +15577,6 @@
 },
 {
 "src": "iman",
-"id": "planificador-a-con-sap",
-"title": "Planificador/a con SAP",
-"town": "Llinars del Vallès",
-"town_note": "",
-"url": "https://empleo.imancorp.es/jobs/planificador-a-con-sap",
-"published": "2026-11-03",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "Volver\n Volver\n Iniciar sesión\n ¡Aplica ahora!\n Llinars del Vallès\n Administración de empresas\n Administración\n Actividades administrativas y auxiliares de oficina\n Completa\n Presencial\n Empleado\n Producción\n Planificador/a con SAP\n Publicada\n 3 de Noviembre\n Buscamos un/a Planificador/a de Producción con experiencia en SAP para formar parte de una empresa ubicada en Llinars del Valles. Esta persona será esencial en la planificación y seguimiento de las órdenes de producción, asegurando el cumplimiento de los plazos y la coordinación con los proveedores.\n Responsabilidades:\n Planificar las órdenes de producción de manera eficiente.\n Confirmar los plazos de entrega y asegurar que se cumplan.\n Gestionar posibles órdenes a proveedores y coordinar con ellos.\n Monitorear el progreso de la producción y realizar ajustes necesarios.\n Colaborar con otros departamentos para optimizar los procesos.\n Ofrecemos un contrato de aproximadamente 3 meses, con un horario partido de 8:00 a 16:30h .\n Requisitos mínimos\n Somos una empresa comprometida con la igualdad y no discriminamos por género, etnia, orientación sexual, diversidad funcional, edad u otros aspectos protegidos por la legislación. Este proceso de selección se basa en criterios objetivos de profesionalidad, méritos y capacidad.\n Requisitos Mínimos:\n Experiencia previa en planificación de producción.\n Conocimiento avanzado de SAP.\n Capacidad para trabajar de forma autónoma y en equipo.\n Habilidades comunicativas y de negociación.\n Orientación a resultados y habilidades organizativas.\n Si cumples con estos requisitos y estás listo/a para un nuevo reto profesional, ¡te queremos conocer!\n Competencias\n SAP",
-"flags": [],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "iman",
 "id": "administrativa-o-logistica-llica-d-amunt",
 "title": "Administrativa/o Logística - Lliça d'Amunt",
 "town": "Lliçà d'Amunt",
@@ -15974,6 +15993,28 @@
 ],
 "why": {},
 "first_seen": ""
+},
+{
+"src": "iman",
+"id": "manipulador-a-02296bf4-da5a-4a55-898b-57def1ea67f4",
+"title": "Manipulador/a",
+"town": "Lliçà de Vall",
+"town_note": "",
+"url": "https://empleo.imancorp.es/jobs/manipulador-a-02296bf4-da5a-4a55-898b-57def1ea67f4",
+"published": "2026-12-22",
+"modified": "",
+"company": "",
+"salary": "",
+"text": "Volver\n Volver\n Iniciar sesión\n ¡Aplica ahora!\n Lliçà de Vall\n 18.000 € - 18.000 €\n Bruto/año\n Compras, logística y almacén\n Almacén\n Logística\n Completa\n Presencial\n Empleado\n Logística\n Manipulador/a\n Publicada\n 22 de Diciembre\n Buscamos tres manipulador/as para una empresa ubicada en Lliça de Vall.\n La incorporación es inmediata, 24 de diciembre y con contrato inicial de un mes prorrogable.\n Las personas seleccionada se encargará de diversas tareas relacionadas con la manipulación, retractilado, control de salida de producto en línea de producción.\n En este puesto, serás responsable de:\n Manipular productos de papel en línea de producción.\n Seguir procedimientos de calidad y seguridad en el trabajo.\n Colaborar con el equipo para alcanzar los objetivos de producción\n Mantener el área de trabajo limpio y ordenado.\n Ofrecemos horarios rotativos de mañana y de tarde con cambio cada dos semanas.\n Requisitos mínimos\n Los requisitos mínimos son:\n Experiencia previa en manipulación de productos o en un entorno de producción.\n Capacidad para trabajar en equipo y bajo presión.\n Disponibilidad para horarios rotativos de mañana y tarde\n Valoraremos la atención al detalle y el compromiso con la seguridad.\n Disponer de vehículo para llegar al centro de trabajo.",
+"flags": [
+"car"
+],
+"why": {
+"car": "disponer de vehiculo para llegar al centro de trabajo"
+},
+"first_seen": "2026-12-22 20:31",
+"repost_of": "iman:manipulador-a-af7da8b8-b404-40ec-b2b1-d7c037380e45",
+"repost_first_seen": ""
 },
 {
 "src": "iman",
@@ -19950,6 +19991,96 @@
 },
 {
 "src": "randstad",
+"id": "3033292",
+"title": "Operario u operaria sector textil",
+"town": "Argentona",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-u-operaria-sector-textil-3033292/",
+"published": "2026-12-22",
+"modified": "",
+"company": "",
+"salary": "10.04-10.04 EUR/HOUR",
+"text": "Máquinas de Revisado y tapeado. Preparar materias primas necesarias, conducir el proceso de revisado y tapeado y preparar el material fabricado para su envío.\nMáquinas de Troquelar plano. Preparar materias primas necesarias, montar troquel correspondiente, conducir el proceso de precos y preparar el material fabricado para su envío. Requisitos del puesto: - experiencia previa en manipulación textil\n- Carnet de conducir y vehículo propio\n- Se trabaja con gafas de protección ocular toda la jornada Formación: Educación Secundaria Obligatoria\n Conocimientos: operario industiral\n Experiencia: 1 año\nTus beneficios: Contrato inicial hasta de febrero 2027, con continuidad por trabajo temporal y posibilidad de incorporación por empresa.\nIncorporación el lunes día 4 de enero\nHorario rotativo semanal de mañanas (6-14h) y tardes (14-22h)\n- Salario 10,04 euros brutos hora",
+"flags": [
+"car",
+"exp:1"
+],
+"why": {
+"car": "carnet de conducir y vehiculo propio"
+},
+"first_seen": "2026-12-22 20:31",
+"repost_of": "randstad:3031167",
+"repost_first_seen": "2026-12-14 19:57"
+},
+{
+"src": "randstad",
+"id": "3033293",
+"title": "Personal para fábrica turno diurno",
+"town": "Argentona",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/personal-fabrica-turno-diurno-3033293/",
+"published": "2026-12-22",
+"modified": "",
+"company": "",
+"salary": "10.04-10.04 EUR/HOUR",
+"text": "Máquinas corte - soldado - straps. Control de calidad del producto acabado\nMáquinas de Revisado y tapeado. Preparar materias primas necesarias, conducir el proceso de revisado y tapeado y preparar el material fabricado para su envío.\nMáquinas de adhesivado Hotmelt. Preparar materias primas necesarias, dar soporte en la conducción del proceso de adhesivado y enrollado y preparar el material fabricado para su envío.\nConducir máquina de aprestar, interpretar especificaciones e instrucciones de proceso, interpretar planes y tareas de fabricación. Requisitos del puesto: - experiencia previa en manipulación textil\n- Carnet de conducir y vehículo propio\n- Se trabaja con gafas de protección ocular toda la jornada Formación: Educación Secundaria Obligatoria\n Conocimientos: operario industiral\n Experiencia: 1 año\nTus beneficios: Contrato inicial hasta de febrero 2027, con continuidad por trabajo temporal y posibilidad de incorporación por empresa.\nIncorporación el lunes día 4 de enero\nHorario rotativo semanal de mañanas (6-14h) y tardes (14-22h)\n- Salario 10,04 euros brutos hora",
+"flags": [
+"car",
+"exp:1"
+],
+"why": {
+"car": "carnet de conducir y vehiculo propio"
+},
+"first_seen": "2026-12-22 20:31",
+"repost_of": "randstad:3031096",
+"repost_first_seen": "2026-12-14 19:57"
+},
+{
+"src": "randstad",
+"id": "3033295",
+"title": "Operario u operaria sector textil 4 to turno",
+"town": "Argentona",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-u-operaria-sector-textil-4-to-turno-3033295/",
+"published": "2026-12-22",
+"modified": "",
+"company": "",
+"salary": "12.07-12.07 EUR/HOUR",
+"text": "Unir rollos de loop y descolapsar hook y loop. Y cargar y descragar las maquinas de tintura Requisitos del puesto: - experiencia previa en manipulación textil\n- Carnet de conducir y vehículo propio\n- Se trabaja con gafas de protección ocular toda la jornada Formación: Educación Secundaria Obligatoria\n Conocimientos: operario industiral\n Experiencia: 1 año\nTus beneficios: Contrato inicial hasta el 19/02/2027, con continuidad por trabajo temporal y posibilidad de incorporación por empresa.\nIncorporación el lunes día 4 de enero\nHorario fijo de noche 22.00-6.00h inicialmente hasta abril, luego pase al 4to turno (fines de semana, festivos, vacaciones -agosto y diciembre-, y un dia entre semana)\n- Salario 12,07 euros b /h (incluido plus nocturnidad)",
+"flags": [
+"car",
+"exp:1"
+],
+"why": {
+"car": "carnet de conducir y vehiculo propio"
+},
+"first_seen": "2026-12-22 20:31"
+},
+{
+"src": "randstad",
+"id": "3033397",
+"title": "Urdidor o urdidora textil",
+"town": "Argentona",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/urdidor-o-urdidora-textil-3033397/",
+"published": "2026-12-22",
+"modified": "",
+"company": "",
+"salary": "10.04-10.04 EUR/HOUR",
+"text": "urdir plegadores y cargar filetas del urdidor\ntrabajo al detalle\ntrabajo fino Requisitos del puesto: - experiencia previa en manipulación textil\n- Carnet de conducir y vehículo propio\n- Se trabaja con gafas de protección ocular y tapones auditivos toda la jornada Formación: Educación Secundaria Obligatoria\n Conocimientos: operario industiral\n Experiencia: 1 año\nTus beneficios: Contrato inicial hasta el 05/02/2027, con continuidad por trabajo temporal y posibilidad de incorporación por empresa.\nIncorporación el lunes día 4 de enero\nHorario rotativo semanal de mañanas (6-14h) y tardes (14-22h)\n- Salario 10,04 euros brutos hora",
+"flags": [
+"car",
+"exp:1"
+],
+"why": {
+"car": "carnet de conducir y vehiculo propio"
+},
+"first_seen": "2026-12-22 20:31",
+"repost_of": "randstad:3029867",
+"repost_first_seen": "2026-12-09 12:47"
+},
+{
+"src": "randstad",
 "id": "3008280",
 "title": "Jefe De Obra",
 "town": "Badalona",
@@ -22308,22 +22439,6 @@
 },
 {
 "src": "randstad",
-"id": "3032505",
-"title": "Promotor o promotora perfumería Sabadell Del 22/12/2026 al 05/01/2027",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/promotor-o-promotora-perfumeria-sabadell-del-22-12-2026-al-05-01-2027-3032505/",
-"published": "2026-12-18",
-"modified": "",
-"company": "",
-"salary": "10.65-10.65 EUR/HOUR",
-"text": "Formando parte del equipo de ventas, tus principales funciones serán:\n- Promocionar productos de perfumería, cosmética y maquillaje\n- Asesoramiento personalizado al cliente\n- Demostraciones de producto\n- Control, reposición y gestión de stock Requisitos del puesto: Buscamos una persona entusiasta, comprometida, resolutiva y con pasión por la belleza.\n- Experiencia previa en el sector de la perfumería y cosmética\n- Valorable formación en estética, imagen personal, maquillaje o similares\n- Persona proactiva, con habilidades comunicativas y orientación al cliente\n- Buena presencia y actitud positiva Formación: Educación Secundaria Obligatoria\n Conocimientos: Actitud optimista, Desarrollo personal, Afán de mejora continua\nTus beneficios: Fechas: Del 22/12/2026 al 05/01/2027\nHorarios (Total: 54h):\n¿ Martes 22/12: 11:30 a 14:30 y 16:00 a 21:00 (8h)\n¿ Miércoles 23/12: 11:30 a 14:30 y 16:00 a 21:00 (8h)\n¿ Jueves 24/12: 10:00 a 16:00 (6h)\n¿ Sábado 02/01: 11:30 a 14:30 y 16:00 a 21:00 (8h)\n¿ Domingo 03/01: 11:30 a 14:30 y 16:00 a 21:00 (8h)\n¿ Lunes 04/01: 11:30 a 14:30 y 16:00 a 21:00 (8h)\n¿ Martes 05/01: 11:30 a 14:30 y 16:00 a 21:00 (8h)\nInformación adicional:\nSalario hora normal: 10,65 ¿ brutos/hora",
-"flags": [],
-"why": {},
-"first_seen": "2026-12-18 11:07"
-},
-{
-"src": "randstad",
 "id": "3032570",
 "title": "Mozo",
 "town": "Sabadell",
@@ -23166,6 +23281,22 @@
 "forklift": "carretillero a … desde la oficina ras interim mataro seleccionamos mozo a carretillero para empresa lider en su sector ubicada en mataro … carga y descarga de mercancia utilizando carretilla elevadora frontal retractil o multimodal segun necesidad"
 },
 "first_seen": "2026-12-02 22:45"
+},
+{
+"src": "ras",
+"id": "8936909",
+"title": "ADMINISTRATIVO/A LOGISTICA",
+"town": "Mataró",
+"town_note": "",
+"url": "https://empleo.ras-interim.es/jobs/8936909-administrativo-a-logistica",
+"published": "2026-12-22",
+"modified": "",
+"company": "",
+"salary": "",
+"text": "Desde la oficina RAS INTERIM MATARÓ seleccionamos personal administrativo para el área de logística de una empresa ubicada en MATARÓ.\n 👌 TUS RESPONSABILIDADES\n Gestión y seguimiento de pedidos, albaranes y documentación logística.\n Registro y actualización de datos en el sistema de gestión.\n Coordinación con almacén, proveedores y empresas de transporte.\n Seguimiento de entregas y gestión de posibles incidencias.\n Apoyo en otras tareas administrativas del área logística.\n 👍 ¿QUÉ NECESITAMOS DE TI?\n Experiencia previa en tareas administrativas, preferiblemente en el área de logística.\n Conocimientos de herramientas ofimáticas y facilidad para trabajar con sistemas de gestión.\n Persona organizada, responsable y con atención al detalle.\n Capacidad de comunicación y coordinación con diferentes equipos.\n 🤝 ¿QUÉ PODEMOS APORTARTE?\n Jornada completa.\n Horario de lunes a viernes, de 7:00 a 15:00 h.\n Centro de trabajo ubicado en Mataró.",
+"flags": [],
+"why": {},
+"first_seen": "2026-12-22 20:31"
 },
 {
 "src": "ras",
@@ -24511,7 +24642,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398422",
 "published": "2026-12-18",
-"modified": "2026-12-21",
+"modified": "2026-12-22",
 "company": "",
 "salary": "",
 "text": "Instal·lació de cablejat, instalació de CCTV i soport informàtic. Capacitats requerides Coneixements d'informàtica i xarxes, capacitat per instal·lar i canalitzar cablejat de xarxa i telecomunicacions, coneixements bàsics d'instal·lació i configuració de CCTV, capacitat per donar suport tècnic i resoldre incidències informàtiques bàsiques, habilitat per utilitzar eines manuals i equips tècnics, etc. Informació d'interès Data d’incorporació 19/01/2027 Horari De 8 a 14 i de 15 a 17h Contracte Tipus Indefinit: ordinari Durada Indefinit",
@@ -24901,7 +25032,7 @@
 "town_note": "list town Caldes d'Estrac, location Caldes de Montbui",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398424",
 "published": "2026-12-18",
-"modified": "2026-12-21",
+"modified": "2026-12-22",
 "company": "",
 "salary": "",
 "text": "Gestió d'operacions i serveis als clients, garantint una atenció al client eficient.Funcions: gestió i seguiment de comptes de clients, gestió i seguiment de l'atenció i comunicació al client, coordinació interna, gestió d'incidències i reclamacions, gestió comercial, desenvolupament i consolidació de les relacions comercials, gestió administrativa i documental associada a cada client, satisfacció del client i millora continua. S'ofereix incorporació estable, contracte indefinit, jornada completa, treballant de dll a dv de 8 a 17h. 30 dies de vacances.Sou anual brut: 29.000 euros (negociables) Capacitats requerides Formació de GM o GS en Administració, Comerç internacional, Gestió comercial, Transport i Logística o similar. Anglès alt. Experiència imprescindible en atenció al client, Customer Service, gestió de comptes o similar. Competències valorades per l'empresa: Orient. al client i vocació de servei, comunicació i negociació, capacitat d'organització i planificació, autonomia i iniciativa, coordinació. Requisits Obligatoris Experiència en l'ocupació (mesos) 24 Informàtica Programari d'Ofimàtica - Usuari Avançat Llengua Castellà - Nivell Experimentat C1 . Català - Nivell Experimentat C1 Molt importants Branca C.Formatiu Grau Superior Administració i Gestió Importants Titulació Cicle formatiu grau superior - Comerç i Màrqueting - Comerç internacional Informació d'interès Data d’incorporació 11/01/2027 Contracte Tipus Indefinit: ordinari Durada Indefinit Jornada Jornada 1 Indiferent de dilluns a divendres Jornada 2 Només jornada partida",
@@ -25187,6 +25318,52 @@
 "lang_level": "nivell independent b2 certificat de discapacitats si informacio d interes data dincorporacio 03 01 2027 salari mensual 1785 atencio al public si contracte tipus"
 },
 "first_seen": ""
+},
+{
+"src": "xaloc",
+"id": "398456",
+"title": "Psicòleg/a - Preparador d'oposicions",
+"town": "Granollers",
+"town_note": "",
+"url": "https://xaloc.diba.cat/ofertes-de-feina/398456",
+"published": "2026-12-22",
+"modified": "2026-12-22",
+"company": "",
+"salary": "",
+"text": "Centre formatiu cerca Psicòleg/a per acompanyar i donar suport al alumnat durant el procés de preparació d'oposicions. Corregir test dels diferents temaris, explicació d'exercicis psicotècnics, preparació de les entrevistes personals dels alumnes. Atenció telefònica i respondre les consultes realitzades pels alumnes. Ajudar en les inscripcions a les diferents oposicions, consultar els resultats de les diferents convocatòries on s'hagin presentat els alumnes. Horari: dilluns a divendres de 9:30h a 13:30h i de 16:00h a 20:00h Capacitats requerides Treball en equip, habilitats comunicatives, Autonomia i iniciativa, Adaptabilitat i flexibilitat. Coneixements d'Outlook, Word, Wordpress, Excel, Zoom, Windows. salari brut anual: 22.000 euros Requisits Obligatoris Titulació Grau - Ciències de la Salut - Psicologia Informàtica Programari d'Ofimàtica - Usuari Mitjà Llengua Català - Nivell Experimentat C1 . Castellà - Nivell Experimentat C1 Molt importants Llengua Anglès - Nivell Independent B2 Informació d'interès Data d’incorporació 11/01/2027 Contracte Tipus Indefinit: ordinari Durada Indefinit",
+"flags": [
+"lang_level",
+"english"
+],
+"why": {
+"lang_level": "nivell experimentat c1 … nivell experimentat c1 molt importants llengua angles … nivell independent b2 informacio d interes data dincorporacio 11 01 2027 contracte tipus indefinit"
+},
+"first_seen": "2026-12-22 20:31",
+"repost_of": "xaloc:396567",
+"repost_first_seen": "2026-12-01 17:25"
+},
+{
+"src": "xaloc",
+"id": "398485",
+"title": "Administratiu/va de facturació",
+"town": "Granollers",
+"town_note": "",
+"url": "https://xaloc.diba.cat/ofertes-de-feina/398485",
+"published": "2026-12-22",
+"modified": "2026-12-22",
+"company": "",
+"salary": "",
+"text": "Empresa d'assessorament i gestió integral de residus industrials cerca Administratiu/va de facturació. Revisar i validar albarans, pesatges i documents de servei. Emetre factures, abonaments i rectificatives. Pujar-les a les plataformes. Quadrar la facturació de clients amb les factures dels proveïdors i albarans. Imputació de costos de proveïdors, revisant-ne el marge. Arxivar i classificar documentació. Valorització de materials del client i fer comanda de compra. Resoldre incidències en factures i albarans. SBA: 24.000 - 26.000 euros Capacitats requerides Organització i planificació, Atenció al detall, Capacitat analítica, Resolució de problemes, Comunicació efectiva, Treball en equip, Responsabilitat i autonomia, Adaptabilitat. Requisits Obligatoris Experiència en l'ocupació (mesos) 24 Titulació Cicle formatiu grau superior - Administració i Gestió - Administració i Finances Llengua Castellà - Nivell Experimentat C1 . Català - Nivell Experimentat C1 Informació d'interès Data d’incorporació 11/01/2026 Horari De dilluns a divendres de 8 a 17h (1h per dinar) Contracte Tipus Indefinit: ordinari Durada Indefinit",
+"flags": [
+"lang_level",
+"diploma",
+"exp:24"
+],
+"why": {
+"lang_level": "nivell experimentat c1 … nivell experimentat c1 informacio d interes data dincorporacio 11 01 2026 horari de dilluns a divendres de 8 a 17h 1h per dinar contracte tipus indefinit",
+"diploma": "requisits obligatoris experiencia en l ocupacio mesos 24 titulacio cicle formatiu grau superior"
+},
+"first_seen": "2026-12-22 20:31"
 },
 {
 "src": "xaloc",
@@ -25484,15 +25661,15 @@
 {
 "src": "xaloc",
 "id": "398065",
-"title": "Dependent/a expenedor/a de benzina",
+"title": "398065",
 "town": "Llinars del Vallès",
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398065",
-"published": "2026-12-04",
-"modified": "2026-12-17",
+"published": "",
+"modified": "",
 "company": "",
 "salary": "",
-"text": "Expenedor/a venedor/a en estació de servei a l'autopista. Atenció al públic, venda de carburants, cobrament a caixa, recepció i reposició i articles de la botiga de la benzinera Horari: torn de matí de 06:00 a 14:00 i torn de tarda 14:00 a 22:00 Dos llocs de treball, un indefint i l'altre contracte de suplència per baixa per IT de llarga durada, amb possibilitats de continuïtat. Salari: 1.200 euros nets + 3 pagues extres i variables a part Capacitats requerides Experiència atenció al públic Coneixements bàsics d'ofimàtica Recomanable tenir vehicle per arribar al lloc de feina Informació d'interès Data d’incorporació 16/12/2026 Contracte Tipus Indefinit: ordinari Durada Indefinit",
+"text": "",
 "flags": [],
 "why": {},
 "first_seen": "2026-12-04 22:09"
@@ -25602,6 +25779,30 @@
 },
 {
 "src": "xaloc",
+"id": "398489",
+"title": "0912 AJUDANT INSTAL·LACIÓ PLADUR",
+"town": "Lliçà de Vall",
+"town_note": "",
+"url": "https://xaloc.diba.cat/ofertes-de-feina/398489",
+"published": "2026-12-22",
+"modified": "2026-12-22",
+"company": "",
+"salary": "",
+"text": "Ajudar a l'oficial en la instal·lació de pladur (fals sostre) en obra nova, per aprendre l'ofici d'instal·lador i incorporar-se a empresa en expansió. Capacitats requerides Molt valorable carnet de carretoner i/o formació en PRL a la construcció. No es requereix experiència, formació a càrrec de l'empresa. Imprescindible capacitat d'aprenentatge, iniciativa i proactivitat. Contracte inicial de 6 mesos, renovable a indefinit. Salari inicial entre 1.300 i 1.500 euros bruts x 14 pagues, segons experiència. Horari de dill a div de 8 a 17 h. Incorporació a gener. Requisits Obligatoris Nivell acadèmic ESO Permís de conduir B Vehicle propi Sí Llengua Castellà Recomanables Formació professionalitzadora Instal·lació de plaques de guix laminat i falsos sostres Carnets especials Conductor/a de Carretó Elevador o Targeta professional de la construcció (TPC) Informació d'interès Data d’incorporació 18/01/2027 Horari Horari de dill a div de 8 a 17 h. Contracte Tipus Eventuals per circumstàncies de la producció Durada Més de 3 i menys de 6 mesos Prorrogable Sí Jornada Jornada 1 Indiferent de dilluns a divendres Jornada 2 Només jornada partida",
+"flags": [
+"forklift",
+"car",
+"diploma"
+],
+"why": {
+"forklift": "capacitats requerides molt valorable carnet de carretoner i o formacio en prl a la construccio … requisits obligatoris nivell academic eso permis de conduir b vehicle propi si llengua castella recomanables formacio professionalitzadora installacio de plaque",
+"car": "requisits obligatoris nivell academic eso permis de conduir b vehicle propi si llengua castella recomanables formacio professionalitzadora installacio de plaque",
+"diploma": "requisits obligatoris nivell academic eso permis de conduir b vehicle propi si llengua castella recomanables formacio professionalitzadora installacio de plaque"
+},
+"first_seen": "2026-12-22 20:31"
+},
+{
+"src": "xaloc",
 "id": "398290",
 "title": "AUXILIAR DE SERVEIS",
 "town": "Malgrat de Mar",
@@ -25643,6 +25844,27 @@
 "lang_level": "nivell independent b2 molt importants informatica programari d ofimatica … nivell experimentat c1 … nivell independent b1 recomanables nivell academic batxillerat informacio d interes data dincorporacio 16 12 2026 horari de dilluns a divendres de 9h a 13h i de"
 },
 "first_seen": "2026-12-15 20:21"
+},
+{
+"src": "xaloc",
+"id": "398488",
+"title": "Administratiu/va",
+"town": "Malgrat de Mar",
+"town_note": "",
+"url": "https://xaloc.diba.cat/ofertes-de-feina/398488",
+"published": "2026-12-22",
+"modified": "2026-12-22",
+"company": "",
+"salary": "",
+"text": "Realització de tasques administratives generals i suport diari a l'oficina. Gestió completa del procés de facturació, incloent-hi la creació, emissió i seguiment d'albarans, pressupostos i factures mitjançant programes de gestió. Atenció telefònica i presencial a clients i proveïdors, gestió del correu electrònic, recepció de visites i organització de l'arxiu documental. Introducció i actualització de dades en fulls de càlcul per al control intern i suport administratiu transversal a la resta de l'equip. Capacitats requerides Experiència prèvia com a administratiu/va amb domini d'ofimàtica (especialment Excel) i programes de facturació. Persona organitzada, resolutiva, amb atenció al detall i domini del català i del castellà. Requisits Obligatoris Llengua Català . Castellà Molt importants Informàtica Programari d'Ofimàtica - Usuari Avançat . Programari de gestió - Usuari Avançat Importants Experiència en l'ocupació (mesos) 12 Recomanables Nivell acadèmic BUP / Batxillerat superior Titulació Cicle formatiu grau mitjà - Administració - Gestió administrativa Informació d'interès Data d’incorporació 11/01/2027 Contracte Tipus Indefinit (convertits en) Durada Indefinit",
+"flags": [
+"diploma",
+"exp:12"
+],
+"why": {
+"diploma": "usuari avancat importants experiencia en l ocupacio mesos 12 recomanables nivell academic bup batxillerat superior titulacio cicle formatiu grau mitja"
+},
+"first_seen": "2026-12-22 20:31"
 },
 {
 "src": "xaloc",
@@ -25972,7 +26194,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398325",
 "published": "2026-12-16",
-"modified": "2026-12-21",
+"modified": "2026-12-22",
 "company": "",
 "salary": "",
 "text": "Ajudar en el taller en la fabricació de juntes de compensació tèxtils, es fan a mida amb diferents teixits tècnics. Fer servir cúter, tisores i silicona. Mesurar. Fer paquets per enviar per transport i càrrega i descàrrega quan es necessiti, del material fabricat i la recepció de teixits, tall de materials, entregues i recollides de materials. SI T'INTERESSA: 1) Apunta't a l'oferta i 2) Envia CURRICULUM a bt@ajmataro.cat indicant a l'assumpte el número d'oferta: 398325 Capacitats requerides IMPRESCINDIBLE: Carnet de conduir i castalà i castellà. VALORABLE: CFGM de soldadura i caldereria o similar. Experiència en el sector de confecció tèxtil i/o aïllaments tèrmics. Sou/brut/mensual: 1449,60 euros per 14 pagues. Requisits Obligatoris Permís de conduir B Informàtica Programari d'Ofimàtica - Usuari Bàsic Llengua Castellà - Nivell Independent B1 . Català - Nivell Bàsic A2 Molt importants Nivell acadèmic ESO Informació d'interès Data d’incorporació 15/01/2027 Salari mensual 1450€ Horari Dilluns a divendres: 7 a 15h Contracte Tipus Eventuals per circumstàncies de la producció Durada Entre 1 i 3 mesos Prorrogable Sí Jornada Jornada 1 Indiferent de dilluns a divendres Jornada 2 Només jornada intensiva",
