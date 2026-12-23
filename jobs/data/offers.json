@@ -1,47 +1,46 @@
 {
-"built": "2026-12-23 12:08 UTC",
+"built": "2026-12-23 20:09 UTC",
 "sources": {
 "xaloc": {
-"ok": true,
-"count": 142,
-"secs": 295,
-"at": "2026-12-23 12:13"
+"ok": false,
+"error": "URLError: <urlopen error timed out>",
+"at": "2026-12-23 20:12"
 },
 "feinaactiva": {
 "ok": true,
-"count": 627,
+"count": 629,
 "secs": 4,
-"at": "2026-12-23 12:13"
+"at": "2026-12-23 20:12"
 },
 "eurofirms": {
 "ok": true,
-"count": 61,
-"secs": 1,
-"at": "2026-12-23 12:13"
+"count": 63,
+"secs": 8,
+"at": "2026-12-23 20:12"
 },
 "randstad": {
 "ok": true,
-"count": 148,
-"secs": 184,
-"at": "2026-12-23 12:17"
+"count": 152,
+"secs": 182,
+"at": "2026-12-23 20:15"
 },
 "iman": {
 "ok": true,
-"count": 287,
-"secs": 48,
-"at": "2026-12-23 12:17"
+"count": 285,
+"secs": 53,
+"at": "2026-12-23 20:16"
 },
 "ras": {
 "ok": true,
-"count": 76,
-"secs": 5,
-"at": "2026-12-23 12:17"
+"count": 78,
+"secs": 10,
+"at": "2026-12-23 20:16"
 },
 "meditempus": {
 "ok": true,
 "count": 30,
 "secs": 1,
-"at": "2026-12-23 12:17"
+"at": "2026-12-23 20:16"
 }
 },
 "offers": [
@@ -115,6 +114,22 @@
 "flags": [],
 "why": {},
 "first_seen": "2026-12-08 03:45"
+},
+{
+"src": "eurofirms",
+"id": "024-007952",
+"title": "Técnico/a mantenimiento",
+"town": "Badalona",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/badalona/tecnico-a-mantenimiento-024-007952",
+"published": "2026-12-23",
+"modified": "",
+"company": "",
+"salary": "10 EUR/HOUR",
+"text": "Nuestro cliente se dedica al sector náutico. Buscamos un/a Operario de Mantenimento para incorporar en la zona de Badalona. Las funciones que tendrá que desarrollar son:\n Limpieza y orden de la nave.\n Retirar muebles y objetos, y trasladar material de un lugar a otro.\n Desmontar y montar muebles y estanterías.\n Dejar las zonas preparadas para que la empresa constructora pueda acceder y realizar los trabajos.\n Desmontar las mamparas de aluminio, madera y vidrio de las oficinas (tabiques prefabricados, no de obra).\n No trabajarán en las zonas de obra mientras la empresa constructora esté realizando sus trabajos.\n Dejar las zonas preparadas para que la empresa constructora pueda acceder y realizar los trabajos.\n Entre otras tareas propias del puesto de trabajo.",
+"flags": [],
+"why": {},
+"first_seen": "2026-12-23 20:09"
 },
 {
 "src": "eurofirms",
@@ -438,6 +453,22 @@
 },
 {
 "src": "eurofirms",
+"id": "097-004949",
+"title": "Manipulador/a",
+"town": "Llinars del Vallès",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/llinars-del-valles/manipulador-a-097-004949",
+"published": "2026-12-23",
+"modified": "",
+"company": "",
+"salary": "1424.5 EUR/MONTH",
+"text": "Desde Fundación Eurofirms estamos buscando un/a Operario/a de Manipulado y Estuchado para una importante empresa situada en Llinars del Vallès, Barcelona. La persona seleccionada deberá realizar las siguientes tareas:\n Preparar y comprobar los componentes correspondientes a la referencia en producción.\n Manipular y colocar encendedores, tapas, cartones, blísteres y demás componentes según el formato.\n Realizar las operaciones de montaje, cierre y acabado del producto que correspondan a cada referencia.\n Revisar visualmente el producto, detectar defectos y separar las unidades no conformes.\n Adaptarse a los cambios de referencia y coordinar el trabajo con los compañeros de la línea.\n Comunicar faltas de material, incidencias de calidad y anomalías del proceso a la jefa de equipo.\n Mantener el orden y la limpieza del puesto de trabajo.\n Entre otras tareas propias del puesto de trabajo.",
+"flags": [],
+"why": {},
+"first_seen": "2026-12-23 20:09"
+},
+{
+"src": "eurofirms",
 "id": "036-023369",
 "title": "Plegador/a",
 "town": "Lliçà d'Amunt",
@@ -451,6 +482,26 @@
 "flags": [],
 "why": {},
 "first_seen": "2026-11-24 10:56"
+},
+{
+"src": "eurofirms",
+"id": "036-023404",
+"title": "Empleo de Preparador/a de pedidos textil (PDA) - Lliçà d'Amunt, Lliçà D'amunt",
+"town": "Lliçà d'Amunt",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/llica-d-amunt/preparador-a-de-pedidos-textil--pda----llica-d-amunt-036-023404",
+"published": "",
+"modified": "",
+"company": "",
+"salary": "",
+"text": "Oferta de Empleo de Preparador/a de pedidos textil (PDA) - Lliçà d'Amunt - 26/10/2026\n Volver a la página principal\n Volver a inicio\n Idioma\n Español\n Català\n Login empresas\n Login candidatos\n Contacta\n Accede\n Login empresas\n Login candidatos\n Contacta\n Área privada\n Perfil\n Configuración\n Cerrar sesión\n ES\n Català\n Volver a ofertas\n Volver\n Preparador/a de pedidos textil (PDA) - Lliçà d'Amunt\n Lliçà D'amunt, Barcelona\n Empleo de Preparador/a de pedidos textil (PDA) - Lliçà d'Amunt, Lliçà D'amunt\n Fecha de publicación:\n 26/10/2026\n Horario:\n - Jornada completa de 40 horas semanales entre lunes y domingo en turno rotativo de mañana y tarde en horario entre 06:00h y 22:00h con los descansos establecidos por ley.\n Vacantes:\n30\n Salario:\n 10,56€ Bruto/hora\n Población:\n Lliçà D'amunt\n Iniciar sesión para inscribirte\n Comparte esta oferta\n Descripción de la oferta de empleo de Preparador/a de pedidos en Lliçà D'amunt\n ¿Buscas una oportunidad en un entorno dinámico dentro del sector textil?\n Seleccionamos personal como Preparador/a de Pedidos Textil para un importante centro logístico ubicado en Lliçà d'Amunt. Las tareas a realizar serán las siguientes:\n - Preparación de pedidos con PDA.\n- Clasificación de prendas de ropa.\n- Doblado y perchado de ropa.\n- Etiquetado y verificación de artículos.\n- Ubicación y organización de mercancía.\n- Mantenimiento del orden en la zona de trabajo.\n- Entre otras tareas propias del puesto de trabajo.\n Función:\n Preparador/a de pedidos\n Requisitos:\n - Imprescindible nivel fluido de castellano hablado y leído.\n-\nValorable experiencia en preparación de pedidos o almacén.\n- Valorable residencia cercana al puesto de trabajo.\n Formación:\n - ESO finalizada.\n Idiomas:\n - Castellano hablado y escrito correctamente.\n Iniciar sesión para inscribirte\n 109\n inscritos\n Otras ofertas de empleo de Preparador/a de pedidos en Barcelona\n Empleo de Preparador/a de pedidos en Santa Perpètua De Mogoda, Barcelona\n Santa Perpètua De Mogoda, B",
+"flags": [
+"lang_level"
+],
+"why": {
+"lang_level": "castellano hablado y escrito correctamente"
+},
+"first_seen": "2026-11-21"
 },
 {
 "src": "eurofirms",
@@ -775,28 +826,6 @@
 "flags": [],
 "why": {},
 "first_seen": "2026-12-21 11:07"
-},
-{
-"src": "eurofirms",
-"id": "062-017383",
-"title": "Ayudante de Camarero/a",
-"town": "Mataró",
-"town_note": "",
-"url": "https://jobs.eurofirms.com/es/es/mataro/ayudante-de-camarero-a-062-017383",
-"published": "2026-12-22",
-"modified": "",
-"company": "",
-"salary": "11.12-13.9 EUR/HOUR",
-"text": "🍽️ CAMARERO/A DE RESTAURANTE | MATARÓ\n Desde Eurofirms Mataró estamos buscando un/a CAMARERO/A para incorporarse a un restaurante ubicado en Mataró.\n Atención y servicio a los clientes.\n Toma de comandas y servicio de comidas y bebidas.\n Preparación y organización de las mesas.\n Mantenimiento del orden y limpieza de la zona de trabajo.\n Apoyo en las tareas generales del restaurante.",
-"flags": [
-"kitchen_meat_alcohol"
-],
-"why": {
-"kitchen_meat_alcohol": "ayudante de camarero a … camarero a de restaurante mataro … desde eurofirms mataro estamos buscando un a camarero a para incorporarse a un restaurante ubicado en mataro"
-},
-"first_seen": "2026-12-22 20:31",
-"repost_of": "eurofirms:062-017359",
-"repost_first_seen": "2026-12-07 16:50"
 },
 {
 "src": "eurofirms",
@@ -1883,25 +1912,6 @@
 "salary": "1521-1521 €/mes",
 "text": "Limpieza oficinas, salas de reuniones, vestuarios, aseos, zonas comunes, etc\nExperiència: Experiència 1 anys. Experiencia mínima de 1 año en puesto similar\nRequisits: \nEstudis: \nContracte laboral temporal (1 mesos)\nJornada completa",
 "flags": [
-"exp:1"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92326600",
-"title": "MONITOR/MONITORA ESPAI MIGDIA ESCOLA A BADALONA",
-"town": "Badalona",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326600",
-"published": "2026-10-09",
-"modified": "",
-"company": "SANED",
-"salary": "512-512 €/mes",
-"text": "Les tasques seran les pròpies d'un/a monitor/monitora del temps del migdia: educar en hàbits higiènics i alimentaris, dinamitzar el grup a través de jocs i activitats, i vetllar pel grup d'infants.\nExperiència: Experiència 1 anys. Experiència en el temps del migdia, centre obert, casals.. Competències / coneixements: Estudiants de l'àmbit educatiu.\nTítol de monitors/monitores o directors/directores d'educació en el lleure infantil i juvenil.\nIntegradors/es socials. TEI.\nCapacitat de treball en equip, responsable, amb iniciativa, resolutiu i amb habilitats comunicatives efectives/assertives i aptitud pedagògica.\nImprescindible nocions d'anglès.\nRequisits: català (parlat Superior, escrit Superior), espanyol (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral indefinit\nJornada parcial (12 hores - jornada setmanal)",
-"flags": [
-"english",
 "exp:1"
 ],
 "why": {},
@@ -3027,6 +3037,24 @@
 },
 {
 "src": "feinaactiva",
+"id": "FA92331236",
+"title": "EDUCADOR/A DEL SERVEI RUMB A LA FEINA A BADALONA",
+"town": "Badalona",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331236",
+"published": "2026-12-23",
+"modified": "",
+"company": "Casal dels Infants",
+"salary": "2202-2203 €/mes",
+"text": "Acollida dels/les participants: dur a terme les primeres accions d’atenció presencial amb les persones \nderivades al programa que es concreten en un compromís de participació.  \nAcompanyament a les persones per a la definició i execució del projecte professional: realitzar accions \nd’atenció individualitzada (principalment) que facilitin el disseny i el desplegament d’un projecte \nprofessional propi. \nDissenyar i executar  itineraris personals d’acompanyament a la Inserció, amb avaluació dels resultats. \nTreballar la informació de l’entorn laboral i posar-la a l’abast dels participants a través d’accions \nsocioeducatives i estratègies pedagògiques actives i participatives. \nAcompanyament a les persones durant el procés de recerca de feina: oferir suport i assessorament \nals i les participants mentre realitzen accions de recerca activa de feina (tant en el marc del propi \nprograma com a través d’autocandidatura). \nIdentificació de necessitats en relació al banc de recursos que s’ofereix als/les participants: analitzar \nquines accions grupals d’orientació i formació són més ajustades a les demandes i necessitats de les \npersones ateses i participar activament en el disseny d’ajustos i propostes de millora. \nProgramació, execució i avaluació d’espais grupals formals i no formals.  \nDinamització d’accions formatives grupals tan de competències transversals com tècniques.  \nCoordinació i treball en xarxa amb projectes, serveis i recursos tant de l’entitat com amb les xarxes \nlocals del territori.\nExperiència: Experiència 1 anys. Experiència mínima d’un any en el treball educatiu amb persones en risc social. \nExperiència en el disseny i acompanyament d’itineraris individuals d’orientació i inserció laboral de \npersones en situació o risc d’exclusió social.  \nExperiència en dinamització i coordinació d’activitats socioeducatives amb persones en desavantatge \nsocial. \nExperiència en dinamització i coordinació d’accions formatives transversals i tècniques amb persones \nen desavantatge social. \nExperiència en el treball amb la xarxa d’agents socials principalment els relacionat amb els serveis de \nla ciutat de Salt i de Girona.  \nConeixement del treball per competències. \nAlt nivell de coneixement de l’entorn Google Workspace. \nAlt nivell d’experiència en la gestió de base de dades. \nEs valorarà competències i expertesa en l’ús de tecnologies digitals per a l’èxit educatiu, la cura del \nbenestar digital i la creació maker.. Competències / coneixements: Imprescindibl",
+"flags": [
+"exp:1"
+],
+"why": {},
+"first_seen": "2026-12-23 20:09"
+},
+{
+"src": "feinaactiva",
 "id": "09202628828",
 "title": "ADMINISTRTIU/IVA COMERCIAL - 28828",
 "town": "Cabrera de Mar",
@@ -3309,25 +3337,6 @@
 ],
 "why": {},
 "first_seen": "2026-12-11 16:25"
-},
-{
-"src": "feinaactiva",
-"id": "FA92325560",
-"title": "MONITOR/MONITORA ESPAI MIGDIA ESCOLA A CANET DE MAR",
-"town": "Canet de Mar",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325560",
-"published": "2026-09-25",
-"modified": "",
-"company": "SANED",
-"salary": "512-512 €/mes",
-"text": "Les tasques seran les pròpies d'un/a monitor/monitora del temps del migdia: educar en hàbits higiènics i alimentaris, dinamitzar el grup a través de jocs i activitats, i vetllar pel grup d'infants.\nExperiència: Experiència 1 anys. Experiència en el temps del migdia, centre obert, casals.. Competències / coneixements: Estudiants de l'àmbit educatiu.\nTítol de monitors/monitores o directors/directores d'educació en el lleure infantil i juvenil.\nIntegradors/es socials. TEI.\nCapacitat de treball en equip, responsable, amb iniciativa, resolutiu i amb habilitats comunicatives efectives/assertives i aptitud pedagògica.\nImprescindible nocions d'anglès.\nRequisits: català (parlat Superior, escrit Superior), espanyol (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral indefinit\nJornada parcial (12 hores - jornada setmanal)",
-"flags": [
-"english",
-"exp:1"
-],
-"why": {},
-"first_seen": ""
 },
 {
 "src": "feinaactiva",
@@ -5560,6 +5569,27 @@
 "diploma": "formacio de cfgs en una especialitat vinculada a la fabricacio mecanica"
 },
 "first_seen": "2026-12-23 10:48"
+},
+{
+"src": "feinaactiva",
+"id": "FA92331228",
+"title": "RECEPCIONISTA POLIVALENT",
+"town": "Granollers",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331228",
+"published": "2026-12-23",
+"modified": "",
+"company": "Residència San José Granollers",
+"salary": "1221-1221 €/mes",
+"text": "El personal de Recepció i oficis varis cumpleix funcions fonmentals per garantir el funcionament diari del centre, el benestar, la seguretat i la qualitat de vida de les residents. Les principales funcions son:\n•\tAtención al públic i informació\n•\tControl d'accesos y seguretat\n•\tGestió d'incidencies\n•\tDistribució d'uniformes\n•\tSuport en els serveis de comedor en el rentat dels plats dels àpats principals\nExperiència: Experiència 3 mesos. Experiència en atenció al client. Competències / coneixements: Comunicació efectiva\nResolució de problemes\nAdaptabilitat i flexibilitat\nRequisits: català (parlat Mitjà, escrit Mitjà), espanyol (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral indefinit\nJornada parcial (1199 hores - jornada anual)",
+"flags": [
+"lang_level",
+"exp:3"
+],
+"why": {
+"lang_level": "catala parlat mitja escrit mitja espanyol parlat superior escrit superior"
+},
+"first_seen": "2026-12-23 20:09"
 },
 {
 "src": "feinaactiva",
@@ -9102,6 +9132,24 @@
 },
 {
 "src": "feinaactiva",
+"id": "FA92331229",
+"title": "OPERARIOS/AS LIMPIEZA - PALAFOLLS",
+"town": "Palafolls",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331229",
+"published": "2026-12-23",
+"modified": "",
+"company": "MPLUS SERVEIS INTEGRALS DE NETEJA, S.L.",
+"salary": "1000-1140 €/mes",
+"text": "Somos Mplus, Serveis Integrals de Neteja SL y estamos especializados en servicios de limpieza Industrial. \nBuscamos personas con experiencia demostrable en el sector de la limpieza, responsabilidad y disponibilidad inmediata de incorporación.\nLa principal misión del puesto es mantener las instalaciones del supermercado limpias, higiénicas y seguras para clientes y trabajadores, respetando los horarios comerciales y los protocolos de cada establecimiento. \nPRINCIPALES FUNCIONES: \n- Realizar tareas diarias de limpieza y mantenimiento básico de las instalaciones asignadas, asegurando unas condiciones óptimas de higiene, orden y salubridad en los espacios de trabajo y zonas comunes. \n- Limpieza de accesos, entradas, pasillos, zonas comunes y otras áreas asignadas. \n- Utilizar maquinaria específica de limpieza (fregadoras y otros equipos), cuando el puesto lo requiera y se disponga de formación. \n- Señalizar los suelos mojados y aplicar medidas preventivas para evitar caídas. \n- Control del material y productos de limpieza, comunicando al responsable las posibles incidencias o necesidades de reposición. \n- Cumplir las normas de prevención de riesgos laborales y utilizar adecuadamente los equipos de protección individual (EPI). \n- Cumplir con los horarios establecidos, frecuencias y protocolos establecidos por el supermercado.\nExperiència: Experiència 6 mesos. • Experiencia previa en limpieza (deseable).\n• Conocimiento del uso seguro de productos químicos y equipos de limpieza.. Competències / coneixements: EXPERIENCIA:\n- Se valorará experiencia previa en puestos similares (supermercados o grandes superficies). \n- Muy valorable aportar conocimientos del uso correcto de productos y maquinaria de limpieza (fregadoras, aspiradoras Industriales, etc.).\nFORMACIÓN:\n- Formación académica deseable: Educación Secundaria Obligatoria (ESO) o equivalente.\n- Castellano y catalán: comprensión oral y escrita – nivel medio deseable.\nRequisits: Disponibilitat de vehicle. espanyol (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral indefinit\nJornada parcial matí (30 hores - jornada setmanal)",
+"flags": [
+"exp:6"
+],
+"why": {},
+"first_seen": "2026-12-23 20:09"
+},
+{
+"src": "feinaactiva",
 "id": "09202633609",
 "title": "OPERARI/A DE PRODUCCIÓ - 33609",
 "town": "Parets del Vallès",
@@ -10219,6 +10267,27 @@
 ],
 "why": {},
 "first_seen": "2026-12-18 09:59"
+},
+{
+"src": "feinaactiva",
+"id": "09202635462",
+"title": "CONDUCTOR/A DE CAMIÓ",
+"town": "Sabadell",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/09202635462",
+"published": "2026-12-23",
+"modified": "",
+"company": "Oficina de Treball del SOC",
+"salary": "1948-1948 €/mes",
+"text": "Conduir un vehicle pesant de més de 3500 kg., carregar materials dels clients o proveïdors i descarregar-lo a les adreces que s'indiquin als albarans arreu de Catalunya.\nExperiència: Experiència 24 mesos. CONDUCTORS DE CAMIÓ, EN GENERAL\nRequisits: Permisos de conduir: c1\nEstudis: \nContracte laboral indefinit\nJornada completa",
+"flags": [
+"lang_level",
+"exp:24"
+],
+"why": {
+"lang_level": "c1"
+},
+"first_seen": "2026-12-23 20:09"
 },
 {
 "src": "feinaactiva",
@@ -17593,26 +17662,6 @@
 },
 {
 "src": "iman",
-"id": "administrativo-a-de-atencion-al-cliente-y-logistica",
-"title": "Administrativo/a de Atención al Cliente y Logística.",
-"town": "Parets del Vallès",
-"town_note": "",
-"url": "https://empleo.imancorp.es/jobs/administrativo-a-de-atencion-al-cliente-y-logistica",
-"published": "2026-11-26",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "Volver\n Volver\n Iniciar sesión\n ¡Aplica ahora!\n Parets del Vallès\n Atención a clientes\n Atención al cliente\n Logística\n Completa\n Presencial\n Empleado\n Logística\n Administrativo/a de Atención al Cliente y Logística.\n Publicada\n 26 de Noviembre\n Desde IMAN Temporing, empresa especializada en RRHH, queremos acompañarte en tu trayectoria laboral.\n #Conectamoseltalentoconlasoportunidades\n Desde la oficina Iman Temporing de Vilafranca del Penedés buscamos un/a Administrativo/a de Atención al cliente y logística para empresa ubicada en Parets del Vallés\n El/la candidato/a ideal será responsable de dar soporte al departamento de Atención al Cliente, colaborando en la gestión diaria de consultas e incidencias, así como en la organización y coordinación de rutas y repartos de transporte.\n Funciones:\n Dar soporte y apoyo al departamento de Atención al Cliente\n Atender incidencias y reclamaciones de clientes\n Preparar rutas y repartos de los transportes\n Tareas de soporte administrativo en general\n Se ofrece:\n SBA: 19.000€ a 21.000€ (a definir según perfil del candidato/a)\n Horario: Jornada completa de 9h a 18h o 7h a 15h (pendiente de definir)\n Contrato a través de ETT + posibilidad real de incorporación a empresa\n Posibilidad de combinar presencial y teletrabajo\n Requisitos mínimos\n Requisitos mínimos:\n Formación mínima: ESO o equivalente. Se valorará positivamente disponer de un Ciclo Formativo de Grado Medio en Gestión Administrativa, Actividades Comerciales o similar.\n Experiencia de 1 año desempeñando funciones de atención al cliente\n Conocimientos office a nivel usuario, especialmente Excel\n Resolución de problemas, capacidad de negociación y comunicación, orientación al cliente, responsabilidad, trabajo en equipo",
-"flags": [
-"diploma?"
-],
-"why": {
-"diploma": "se valorara positivamente disponer de un ciclo formativo de grado medio en gestion administrativa actividades comerciales o similar"
-},
-"first_seen": "2026-11-26 09:32"
-},
-{
-"src": "iman",
 "id": "administrativo-a-de-compras-e29d2f2c-71ad-4637-a633-296f7736aef7",
 "title": "ADMINISTRATIVO/A DE COMPRAS",
 "town": "Parets del Vallès",
@@ -18404,25 +18453,25 @@
 },
 {
 "src": "iman",
-"id": "manipulador-a-varios-turnos-a52f8af0-0f1c-48a4-af3c-973fa3e0e421",
+"id": "manipulador-a-varios-turnos-bca63ab7-47f1-4bc2-861c-5ddf43583229",
 "title": "Manipulador/a varios turnos",
 "town": "Sabadell",
 "town_note": "",
-"url": "https://empleo.imancorp.es/jobs/manipulador-a-varios-turnos-a52f8af0-0f1c-48a4-af3c-973fa3e0e421",
-"published": "2026-12-09",
+"url": "https://empleo.imancorp.es/jobs/manipulador-a-varios-turnos-bca63ab7-47f1-4bc2-861c-5ddf43583229",
+"published": "2026-12-23",
 "modified": "",
 "company": "",
 "salary": "",
-"text": "Volver\n Volver\n Iniciar sesión\n ¡Aplica ahora!\n Sabadell\n Compras, logística y almacén\n Almacén\n Fabricación de productos limpieza, cosmética y perfumes\n Completa\n Presencial\n Empleado\n Otros\n Manipulador/a varios turnos\n Publicada\n 9 de Diciembre\n Desde IMAN Temporing Sabadell, empresa especializada en RRHH, queremos acompañarte en tu trayectoria laboral.\n #Conectamoseltalentoconlasoportunidades\n Buscamos incorporar a varios/as manipuladores/as para diferentes empresas que fabrican productos cosméticos y sanitarios ubicadas en la zona Sabadell, Polinyà y alrededores.\n MUY VALORABLE experiencia previa en sectores como automoción, metal y/o plástico.\n ¿QUE FUNCIONES REALIZARAS?\n - Manipulación, embalaje y etiquetado del producto.\n- Realizar las tareas de extrusión, ensamblado e inyección.\n- Encajado de piezas.\n- Verificación de piezas.\n- Mantenimiento del orden y limpieza del puesto de trabajo.\n ¿QUE OFRECEMOS?\n - Horario: De Lunes a Viernes en turno fijo de mañana, tarde o noche. Incluso 5to turno!!\n- Salario: Desde 9,75€/hora brutos a 12,46 €/h brutos. (Entre 1,638€/m brutos - 2.050€/m brutos aprox.).\n- Contratos mensuales por ETT.\n ¡¡¡POSICIÓN ESTABLE!!!\n Requisitos mínimos\n - Vehículo propio.\n- Persona proactiva, comprometida y responsable.\n- Experiencia mínima de 6 meses en una posición similar.\n- Persona con ganas de formar parte de una gran empresa y en busca de posible estabilidad.\n Somos una empresa comprometida con la igualdad y no discriminamos por género, etnia, orientación sexual, diversidad funcional, edad u otros aspectos protegidos por la legislación. Éste proceso de selección se basa en criterios objetivos de profesionalidad, méritos y capacidad.",
+"text": "Volver\n Volver\n Iniciar sesión\n ¡Aplica ahora!\n Sabadell\n Compras, logística y almacén\n Almacén\n Fabricación de productos limpieza, cosmética y perfumes\n Completa\n Presencial\n Empleado\n Otros\n Manipulador/a varios turnos\n Publicada\n 23 de Diciembre\n Desde IMAN Temporing Sabadell, empresa especializada en RRHH, queremos acompañarte en tu trayectoria laboral.\n #Conectamoseltalentoconlasoportunidades\n Buscamos incorporar a varios/as manipuladores/as para diferentes empresas que fabrican productos cosméticos y sanitarios ubicadas en la zona Sabadell, Polinyà y alrededores.\n MUY VALORABLE experiencia previa en sectores como automoción, metal y/o plástico.\n ¿QUE FUNCIONES REALIZARAS?\n - Manipulación, embalaje y etiquetado del producto.\n- Realizar las tareas de extrusión, ensamblado e inyección.\n- Encajado de piezas.\n- Verificación de piezas.\n- Mantenimiento del orden y limpieza del puesto de trabajo.\n ¿QUE OFRECEMOS?\n - Horario: De Lunes a Viernes en turno fijo de mañana, tarde o noche. Incluso 5to turno!!\n- Salario: Desde 9,75€/hora brutos a 12,46 €/h brutos. (Entre 1,638€/m brutos - 2.050€/m brutos aprox.).\n- Contratos mensuales por ETT.\n ¡¡¡POSICIÓN ESTABLE!!!\n Requisitos mínimos\n - Vehículo propio.\n- Persona proactiva, comprometida y responsable.\n- Experiencia mínima de 6 meses en una posición similar.\n- Persona con ganas de formar parte de una gran empresa y en busca de posible estabilidad.\n Somos una empresa comprometida con la igualdad y no discriminamos por género, etnia, orientación sexual, diversidad funcional, edad u otros aspectos protegidos por la legislación. Éste proceso de selección se basa en criterios objetivos de profesionalidad, méritos y capacidad.",
 "flags": [
 "car"
 ],
 "why": {
 "car": "vehiculo propio"
 },
-"first_seen": "2026-12-09 12:47",
-"repost_of": "iman:manipulador-a-varios-turnos-43ef7e93-d60b-4cf2-a2b6-36f3636b1b0c",
-"repost_first_seen": ""
+"first_seen": "2026-12-23 20:09",
+"repost_of": "iman:manipulador-a-varios-turnos-a52f8af0-0f1c-48a4-af3c-973fa3e0e421",
+"repost_first_seen": "2026-12-09 12:47"
 },
 {
 "src": "iman",
@@ -18766,28 +18815,6 @@
 "why": {
 "car": "vehiculo propio para acceder al lugar de trabajo",
 "diploma": "fp grado medio o similar"
-},
-"first_seen": ""
-},
-{
-"src": "iman",
-"id": "camareros-as-de-sala-d5426c99-22eb-48cb-b586-7eab16b00534",
-"title": "Camareros/as de Sala",
-"town": "Vilassar de Mar",
-"town_note": "",
-"url": "https://empleo.imancorp.es/jobs/camareros-as-de-sala-d5426c99-22eb-48cb-b586-7eab16b00534",
-"published": "2026-11-09",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "Volver\n Volver\n Iniciar sesión\n ¡Aplica ahora!\n Vilassar de Mar\n Turismo y restauración\n Restauración\n Hostelería y restaurantes\n Completa\n Presencial\n Empleado\n Hostelería\n Camareros/as de Sala\n Publicada\n 9 de Noviembre\n Ya llegó el verano y con ello, tu oportunidad de trabajar: TE GUSTA LA ATENCIÓN AL CLIENTE? , ERES UN APASIONADO DEL SECTOR DE HOSTELERIA Y TIENES EXPERIENCIA COMO CAMERERO/A DE SALA? ESTA OPORTUNIDAD ES PARA TI!\n Desde IMAN, te ofrecemos la oportunidad de unirte a una taberna conocida por la zona de Vilassar de Mar, para trabajar como Camarero/a de Sala. La persona seleccionada será responsable de ofrecer un excelente servicio al cliente y garantizar una experiencia agradable durante el servicio.\n Funciones:\n Recibir y atender a los clientes, garantizando una experiencia cercana y profesional siguiendo los procedimientos establecidos.\n Preparar y servir pedidos en barra y sala (cafetería, bebidas y montaje de servicios fríos de barra).\n Resolver incidencias básicas de clientes durante el servicio y trasladar aquellas que requieran supervisión.\n Mantener la limpieza, el orden y la higiene de las zonas de atención al público, áreas de trabajo, utensilios y maquinaria.\n Se ofrece:\n Colaborar activamente con los equipos de sala y cocina para asegurar la correcta coordinación del servicio.\n Contrato temporal a través de ETT con posibilidad real de incorporación a la empresa.\n Jornadas laborales de 30h y 40h semanales.\n Salario de 11,90 € brutos/hora.\n Diferentes modalidades de jornada según necesidades del servicio.\n Posibilidad de ampliación de jornada durante la campaña de verano.\n Requisitos mínimos\n Experiencia mínima de 6 meses como camarero/a de sala y barra en entornos de restauración.\n Formación en Hostelería y Restauración (valorable).\n Vehículo propio.\n Disponibilidad para trabajar fines de semana y festivos.\n Disponibilidad para realizar turnos de mañana y tarde.\n Orientación al cliente, capacidad de trabajo en equipo y actitud proactiva.",
-"flags": [
-"car",
-"kitchen_meat_alcohol"
-],
-"why": {
-"car": "vehiculo propio",
-"kitchen_meat_alcohol": "camareros as de sala … camareros as de sala … desde iman te ofrecemos la oportunidad de unirte a una taberna conocida por la zona de vilassar de mar para trabajar como camarero a de sala"
 },
 "first_seen": ""
 },
@@ -19430,6 +19457,26 @@
 },
 {
 "src": "randstad",
+"id": "3033738",
+"title": "Atención al Cliente banca en ALELLA del 28/12 al 31/12",
+"town": "Alella",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/atencion-al-cliente-banca-alella-del-28-12-al-31-12-3033738/",
+"published": "2026-12-23",
+"modified": "",
+"company": "",
+"salary": "16.6-16.6 EUR/HOUR",
+"text": "- Atención al cliente en la zona de caja y gestión de operativa básica.\n - Apoyo en la comercialización de productos y servicios financieros.\n - Resolución de incidencias y consultas administrativas.\n - Soporte operativo general al equipo de la oficina para garantizar la excelencia en el servicio. Requisitos del puesto: - Formación académica: Grado Universitario o formación superior de la rama administrativa\n- Disponibilidad: Incorporación inmediata\n- Competencias: Orientación al cliente, capacidad de aprendizaje y dotes comunicativas. Formación: Grado\n Conocimientos: atencion al cliente banca\nTus beneficios: - Condiciones económicas: Salario competitivo de 16.60 euros brutos/hora\n- Días del 28/12 al 31/12 de 08:00h a 15:00h.\n- Formación: Formación especializada a cargo de la empresa antes de la incorporación (no remunerada) para garantizar tu éxito en el puesto de trabajo.\n- Proyección: Proyección profesional dentro de la entidad tras los periodos temporales.",
+"flags": [
+"diploma"
+],
+"why": {
+"diploma": "grado universitario o formacion superior de la rama administrativa"
+},
+"first_seen": "2026-12-23 20:09"
+},
+{
+"src": "randstad",
 "id": "3026738",
 "title": "Recepcionista incorporación 30/11",
 "town": "Arenys de Mar",
@@ -19948,27 +19995,6 @@
 "diploma": "fp grado medio"
 },
 "first_seen": "2026-11-30 09:52"
-},
-{
-"src": "randstad",
-"id": "3027800",
-"title": "Administrativo/a Contable con Odoo (Jornada Parcial 25h/semana)",
-"town": "Badalona",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/administrativo-a-contable-con-odoo-jornada-parcial-25h-semana-3027800/",
-"published": "2026-12-01",
-"modified": "",
-"company": "",
-"salary": "11.28-11.28 EUR/HOUR",
-"text": "Gestión, registro y contabilización de asientos contables.\nContabilización y revisión de facturas de clientes y proveedores.\nManejo operativo de los programas contables Odoo o Sage para la imputación de movimientos.\nApoyo en tareas administrativas y de control documental propias del área financiera. Requisitos del puesto: Formación: Ciclo Formativo de Grado Medio o Superior en Administración y Finanzas, Contabilidad o equivalente.\nExperiencia previa comprobable en puestos de administración contable y gestión de facturación.\nDominio imprescindible de Odoo o Sage.\nDisponibilidad: Incorporación inmediata. Formación: Ciclo Formativo Grado Medio\n Conocimientos: Odoo\n Experiencia: 1 año\nTus beneficios: Jornada parcial de 25 horas semanales, de lunes a viernes de 9:00 h a 14:00 h.\nContrato temporal con duración prevista hasta finales del año 2027.\nLa empresa está ubicada en Badalona (Zona Montigalà).\nSalario Bruto Anual (SBA): 12.500 eruos brutos/año (parte proporcional correspondiente a 25 horas semanales, sobre una base de 20.000 euros brutos/año para jornada completa).\nSalario hora: 11,24 euros brutos/hora (incluye salario base, parte proporcional de pagas extras y paga de vacaciones).\nConvenio colectivo aplicable: Contratación bajo el Convenio Colectivo Estatal de Empresas de Trabajo Temporal, aplicándose a efectos retributivos y de condiciones esenciales el Convenio Colectivo de Comercio para subsectores y empresas sin convenio propio.",
-"flags": [
-"diploma",
-"exp:1"
-],
-"why": {
-"diploma": "ciclo formativo de grado medio o superior en administracion y finanzas contabilidad o equivalente … ciclo formativo grado medio"
-},
-"first_seen": "2026-12-01 17:25"
 },
 {
 "src": "randstad",
@@ -20652,6 +20678,30 @@
 },
 {
 "src": "randstad",
+"id": "3033634",
+"title": "Administrativo/a de ventas y exportación",
+"town": "Granollers",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/administrativo-a-ventas-y-exportacion-3033634/",
+"published": "2026-12-23",
+"modified": "",
+"company": "",
+"salary": "13.14-13.14 EUR/HOUR",
+"text": "Gestión documental.\nEntrada presupuestos, pedidos, albaranes.\nAtención telefónica a nivel internacional. Requisitos del puesto: Perfil requerido\nFP Superior en Administración y Finanzas, ADE, Contabilidad y Finanzas o formación equivalente.\nExperiencia mínima orientativa de 1 año en puestos similares.\nExperiencia usando programas de gestión de ventas, se valora SAGE, AQUADYNAMICS. Formación: FP Grado Superior\n Idiomas: Inglés\n: B1\n Conocimientos: Administración\n Experiencia: 5 años\nTus beneficios: Contrato temporal con posibilidad de incorporación a empresa.\nHorario de lunes a jueves de 8:00 a 17:00, viernes de 8:00 a 14:00.",
+"flags": [
+"lang_level",
+"diploma",
+"english",
+"exp:5"
+],
+"why": {
+"lang_level": "b1",
+"diploma": "fp grado superior"
+},
+"first_seen": "2026-12-23 20:09"
+},
+{
+"src": "randstad",
 "id": "3025859",
 "title": "Mozo/a preparador de pedidos con PDA",
 "town": "La Roca del Vallès",
@@ -21144,6 +21194,24 @@
 },
 {
 "src": "randstad",
+"id": "3033631",
+"title": "Operario de prensa",
+"town": "Lliçà de Vall",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-prensa-3033631/",
+"published": "2026-12-23",
+"modified": "",
+"company": "",
+"salary": "14.95-14.95 EUR/HOUR",
+"text": "- Cortar el material que viene en bobinas (poliéster + fibra de vidrio), pesarlo según especificaciones gama, ponerlo en la base del molde y pulsar la botonera bimanual para empezar el ciclo de prensado.\n- Evacuar la pieza a la mesa de acabado, soplar el molde y limar el material sobrante de la pieza (rebaba), poner insertos en caso necesario y evacuar la pieza al embalaje destinado a tal efecto. Requisitos del puesto: - Valorable si estás acostumbrado a trabajar en entornos fabriles.\n- Imprescindible experiencia previa Formación: Educación Secundaria Obligatoria\n Conocimientos: Prensista\n Experiencia: 2 años\nTus beneficios: - Salario segun convenio, de 14,95 euros brutos/hora.\n- Horario de la posición: turno de mñana, de tarde y de noche (de 6:15 a 14:15, de 14:15 a 22:30, de 22:15 a 6:30 respectivamente). Cada 4 semanas rota el turno.",
+"flags": [
+"exp:2"
+],
+"why": {},
+"first_seen": "2026-12-23 20:09"
+},
+{
+"src": "randstad",
 "id": "3024471",
 "title": "Descarga puntual del 19.11 al 23.11!!!!!!",
 "town": "Martorelles",
@@ -21475,6 +21543,31 @@
 "diploma": "personas con formacion universitaria o formacion profesional … ciclo formativo grado medio … fp grado medio"
 },
 "first_seen": "2026-11-27 13:02"
+},
+{
+"src": "randstad",
+"id": "3033625",
+"title": "Operario/a producción químico con FP QUÍMICA y CARRETILLA FRONTAL",
+"town": "Montornès del Vallès",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-a-produccion-quimico-con-fp-quimica-y-carretilla-frontal-3033625/",
+"published": "2026-12-23",
+"modified": "",
+"company": "",
+"salary": "21.62-21.62 EUR/HOUR",
+"text": "Reportartando al encagardo de producción, tus funciones serían:\n-Fabricación y envasado de artículos.\n-Toma de muestras de producto terminado.\n-Realización de los análisis de control de proceso.\n-Control y mantenimiento del orden y limpieza del área de trabajo.\n-Ciclos de limpieza de equipos de producción.\n-Riguroso seguimiento de las guías de fabricación y envasado con especial atención a las normas de seguridad (personal y medioambiental: HS&E) y de calidad. Requisitos del puesto: -FP QUIMICA (IMPRESCINDIBLE)\n-CARNET CARRETILLERO y EXPERIENCIA CON FRONTAL (IMPRESCINDIBLE)\n-Coche propio\n-Disponibilidad inmediata Formación: Ciclo Formativo Grado Medio\n Conocimientos: Formación en Química\n, Carretilla elevadora frontal\n, Formación Profesional en Química\n Experiencia: 3 años\nTus beneficios: -Salario según convenio químico: SBA 37.705,02 euros\n-Turnos de 12h rotativos: de 6 a 18 y de 18 a 6\n-Rotación cada 15 días\n-Disponibilidad para trabajar: mañana/tarde/noche",
+"flags": [
+"forklift",
+"car",
+"diploma",
+"exp:3"
+],
+"why": {
+"forklift": "operario a produccion quimico con fp quimica y carretilla frontal … carnet carretillero y experiencia con frontal imprescindible … carretilla elevadora frontal",
+"car": "coche propio",
+"diploma": "ciclo formativo grado medio … formacion profesional en quimica"
+},
+"first_seen": "2026-12-23 20:09"
 },
 {
 "src": "randstad",
@@ -22306,6 +22399,30 @@
 },
 {
 "src": "randstad",
+"id": "3033741",
+"title": "Obrador de carne",
+"town": "Sabadell",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/obrador-carne-3033741/",
+"published": "2026-12-23",
+"modified": "",
+"company": "",
+"salary": "11.13-11.13 EUR/HOUR",
+"text": "- Manipulación, corte, preparación y elaboración de productos cárnicos en sala fría / obrador.\n- Envasado, etiquetado, pesaje y encajado del producto terminado.\n- Control visual de calidad y verificación del estado del producto y del embalaje.\n- Cumplimiento estricto de las normas de higiene, manipulación de alimentos y seguridad alimentaria.\n- Limpieza y desinfección de los utensilios, mesas de trabajo y zona de producción al finalizar el turno. Requisitos del puesto: - Experiencia previa mínima de 1 año en obrador de carne, industria alimentaria o puestos similares (muy valorable manejo de cuchillo, envasado o experiencia en sala fría).\n- Carnet de manipulador/a de alimentos (imprescindible o disponibilidad para obtenerlo).\n- Disponibilidad para trabajar en turno de mañana (06:00 a 14:00 h) y/o turno de tarde (13:00 a 21:00 h).\n- Tolerancia al trabajo en ambientes refrigerados.\n- Residencia en Sabadell o poblaciones cercanas (valorable vehículo propio para acceder al polígono Can Roqueta). Formación: Educación Secundaria Obligatoria\n Conocimientos: Operario\nTus beneficios: - Salario: 11,13 ¿/hora brutos.\n- Horario: Turno intensivo de mañana (06:00 a 14:00 h) o turno de tarde (13:00 a 21:00 h).\n- Contratación: Contratos temporales a través de ETT con posibilidades de continuidad según volumen de producción.\n- Ubicación: Polígono Industrial Can Roqueta, Sabadell.",
+"flags": [
+"car?",
+"kitchen_meat_alcohol"
+],
+"why": {
+"car": "residencia en sabadell o poblaciones cercanas valorable vehiculo propio para acceder al poligono can roqueta",
+"kitchen_meat_alcohol": "manipulacion corte preparacion y elaboracion de productos carnicos en sala fria obrador"
+},
+"first_seen": "2026-12-23 20:09",
+"repost_of": "randstad:3033323",
+"repost_first_seen": "2026-12-22 10:42"
+},
+{
+"src": "randstad",
 "id": "3027854",
 "title": "Recepcionista junior con inglés",
 "town": "Sant Adrià de Besòs",
@@ -22638,6 +22755,24 @@
 "car": "vehiculo propio para desplazarte al almacen"
 },
 "first_seen": ""
+},
+{
+"src": "ras",
+"id": "8942957",
+"title": "RECEPCIONISTA",
+"town": "Calella",
+"town_note": "location field 'Blanes', town found in text",
+"url": "https://empleo.ras-interim.es/jobs/8942957-recepcionista",
+"published": "2026-12-23",
+"modified": "",
+"company": "",
+"salary": "",
+"text": "Desde la oficina RAS BLANES seleccionamos RECEPCIONISTA CON INGLÉS para una empresa del sector industrial ubicada en la zona de Calella.\n 👌 TUS RESPONSABILIDADES\n Atención presencial y telefónica a clientes, proveedores y visitas.\n Gestión de llamadas, correos electrónicos y correspondencia.\n Atención y comunicación con clientes internacionales en inglés.\n Apoyo en tareas administrativas y gestión de documentación.\n 👍 ¿QUÉ NECESITAMOS DE TI?\n Experiencia previa en recepción, atención al cliente o administración.\n Nivel alto de inglés , tanto hablado como escrito.\n Buen manejo de herramientas ofimáticas.\n Persona organizada, resolutiva y con buenas habilidades comunicativas.\n 🤝 ¿QUÉ PODEMOS APORTARTE?\n Incorporación a una empresa consolidada del sector industrial.\n Jornada laboral completa (horario pendiente de concretar).\n Buen ambiente de trabajo y posibilidad de desarrollo profesional.\n Salario: según convenio.\n Contrato ETT + pase empresa.",
+"flags": [
+"english"
+],
+"why": {},
+"first_seen": "2026-12-23 20:09"
 },
 {
 "src": "ras",
@@ -23457,26 +23592,6 @@
 },
 {
 "src": "ras",
-"id": "8805274",
-"title": "Manipuladores/as",
-"town": "Mollet del Vallès",
-"town_note": "",
-"url": "https://empleo.ras-interim.es/jobs/8805274-manipuladores-as",
-"published": "2026-11-27",
-"modified": "",
-"company": "",
-"salary": "11.64 EUR/HOUR",
-"text": "Desde la oficina RAS INTERIM Mollet seleccionamos Manipuladores/as para empresa ubicada en Cerdanyola del Vallés.\n 👌 TUS RESPONSABILIDADES\n- Manipulación.\n- Empaquetado.\n- Envasado.\n 👍 ¿QUÉ NECESITAMOS DE TI?\n- Incorporación inmediata.\n- Disponibilidad para realizar turnos rotativos de mañana, tarde y noche (de forma semanal).\n- Experiencia en un puesto similar.\n- Vehículo propio.\n 🤝 ¿QUÉ PODEMOS APORTARTE?\n- Salario: 11,64 € brutos/hora.\n- Contratos fijos discontinuos.",
-"flags": [
-"car"
-],
-"why": {
-"car": "vehiculo propio"
-},
-"first_seen": "2026-11-27 08:44"
-},
-{
-"src": "ras",
 "id": "8806840",
 "title": "OPERARIO/A DE MONTAJE",
 "town": "Mollet del Vallès",
@@ -23552,6 +23667,28 @@
 "first_seen": "2026-12-18 09:59",
 "repost_of": "ras:8806840",
 "repost_first_seen": "2026-11-27 13:02"
+},
+{
+"src": "ras",
+"id": "8941456",
+"title": "Manipulador/a",
+"town": "Mollet del Vallès",
+"town_note": "",
+"url": "https://empleo.ras-interim.es/jobs/8941456-manipulador-a",
+"published": "2026-12-23",
+"modified": "",
+"company": "",
+"salary": "11.64 EUR/HOUR",
+"text": "Desde la oficina RAS INTERIM Mollet seleccionamos Manipulador/a para empresa ubicada en Cerdanyola del Vallés.\n 👌 TUS RESPONSABILIDADES\n- Manipulación.\n- Empaquetado.\n- Envasado.\n 👍 ¿QUÉ NECESITAMOS DE TI?\n- Incorporación inmediata.\n- Disponibilidad para realizar turnos rotativos de mañana, tarde y noche (de forma semanal).\n- Experiencia en un puesto similar.\n- Vehículo propio.\n 🤝 ¿QUÉ PODEMOS APORTARTE?\n- Salario: 11,64 € brutos/hora.\n- Contratos fijos discontinuos.",
+"flags": [
+"car"
+],
+"why": {
+"car": "vehiculo propio"
+},
+"first_seen": "2026-12-23 20:09",
+"repost_of": "ras:8623722",
+"repost_first_seen": ""
 },
 {
 "src": "ras",
@@ -23992,10 +24129,10 @@
 {
 "src": "ras",
 "id": "8939311",
-"title": "MOZO/A DE ALMACEN",
+"title": "OPERARIO/A DE ALMACEN",
 "town": "Sabadell",
 "town_note": "",
-"url": "https://empleo.ras-interim.es/jobs/8939311-mozo-a-de-almacen",
+"url": "https://empleo.ras-interim.es/jobs/8939311-operario-a-de-almacen",
 "published": "2026-12-23",
 "modified": "",
 "company": "",
@@ -24008,6 +24145,26 @@
 "forklift": "carnet de carretilla elevadora en vigor"
 },
 "first_seen": "2026-12-23 10:48"
+},
+{
+"src": "ras",
+"id": "8941562",
+"title": "OPERARIO/A CON CARNET DE CARRETILLA",
+"town": "Sabadell",
+"town_note": "",
+"url": "https://empleo.ras-interim.es/jobs/8941562-operario-a-con-carnet-de-carretilla",
+"published": "2026-12-23",
+"modified": "",
+"company": "",
+"salary": "12.46 EUR/HOUR",
+"text": "Desde la oficina RAS INTERIM SABADELL seleccionamos OPERARIO/A CON CARNET DE CARRETILLA para una empresa del sector químico ubicada en Castellar del Vallès.\n 👌 TUS RESPONSABILIDADES \n Preparación de materias primas y vertido de productos en ollas de producción industrial.\n Manejo y operación de máquinas de producción, resolución de incidencias básicas.\n Envasado y retractilado de producto terminado según estándares de calidad.\n Ubicación y movimiento de mercancías utilizando transpaleta o carretilla frontal (imprescindible carné y experiencia).\n Colaborar con tareas de almacén cuando sea necesario.\n Mantenimiento y limpieza del área de trabajo, siguiendo normas de seguridad química e industrial.\n 👍 ¿QUÉ NECESITAMOS DE TI? \n Experiencia previa trabajando en fábrica, preferiblemente como operario/a.\n Valorable formación en mecánica, electricidad o similar.\n Imprescindible carné de carretilla en vigor y experiencia en entornos industriales.\n Persona activa, responsable, puntual y con alta capacidad de trabajo físico.\n Orientación a la seguridad, limpieza y cumplimiento de procedimientos.\n Disponibilidad para realizar horarios rotativos, una semana de mañanas (6-14h) y otra de tardes (14-22h).\n Valorable residencia próxima a Castellar del Vallès y/o alrededores.\n 🤝 ¿QUÉ PODEMOS APORTARTE? \n Contrato mensual renovable\n Salario competitivo: 12,46€/h brutos/h.",
+"flags": [
+"forklift"
+],
+"why": {
+"forklift": "operario a con carnet de carretilla … desde la oficina ras interim sabadell seleccionamos operario a con carnet de carretilla para una empresa del sector quimico ubicada en castellar del valles … ubicacion y movimiento de mercancias utilizando transpaleta o carretilla frontal imprescindible carne y experiencia"
+},
+"first_seen": "2026-12-23 20:09"
 },
 {
 "src": "ras",
