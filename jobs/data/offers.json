@@ -1,47 +1,47 @@
 {
-"built": "2026-12-23 10:48 UTC",
+"built": "2026-12-23 12:08 UTC",
 "sources": {
 "xaloc": {
 "ok": true,
-"count": 141,
-"secs": 317,
-"at": "2026-12-23 10:53"
+"count": 142,
+"secs": 295,
+"at": "2026-12-23 12:13"
 },
 "feinaactiva": {
 "ok": true,
-"count": 628,
-"secs": 5,
-"at": "2026-12-23 10:53"
+"count": 627,
+"secs": 4,
+"at": "2026-12-23 12:13"
 },
 "eurofirms": {
 "ok": true,
 "count": 61,
 "secs": 1,
-"at": "2026-12-23 10:53"
+"at": "2026-12-23 12:13"
 },
 "randstad": {
 "ok": true,
 "count": 148,
-"secs": 186,
-"at": "2026-12-23 10:57"
+"secs": 184,
+"at": "2026-12-23 12:17"
 },
 "iman": {
 "ok": true,
 "count": 287,
-"secs": 52,
-"at": "2026-12-23 10:57"
+"secs": 48,
+"at": "2026-12-23 12:17"
 },
 "ras": {
 "ok": true,
 "count": 76,
-"secs": 7,
-"at": "2026-12-23 10:58"
+"secs": 5,
+"at": "2026-12-23 12:17"
 },
 "meditempus": {
 "ok": true,
 "count": 30,
 "secs": 1,
-"at": "2026-12-23 10:58"
+"at": "2026-12-23 12:17"
 }
 },
 "offers": [
@@ -2080,25 +2080,6 @@
 "lang_level": "catala parlat mitja escrit mitja",
 "kitchen_meat_alcohol": "camareros as y cocineros as … tareas propias de un a camarero a y un a cocinero a"
 },
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92327104",
-"title": "ADMINISTRATIU/IVA-ATENCIÓ CLIENT",
-"town": "Badalona",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327104",
-"published": "2026-10-19",
-"modified": "",
-"company": "ARRELS-ESPERANÇA ESCOLA",
-"salary": "1290-1290 €/mes",
-"text": "Tasques d'administració documental, gestió de pagaments amb TPV. Utilització programa informàtic educació Clickedu per la gestió, de comandes, pagaments i gestió interna d'avisos dels clients i usuaris. Coneixements d'eines informàtiques (internet, word i excel nivell avançat).\nExperiència: Experiència 3 anys. Es cerca personal administritatiu/va amb amplia experiència en l'atenció directa de venta i atenció al client. Experiència prèvia amb cobraments (tpv), organitzat/ada i amb coneixements demostrables en la utilització de quadres excel, word i internet.\nMolt valorable el coneixement de programes informàtics educatius com Clickedu.. Competències / coneixements: Coneixement d'excel i word nivell avançat\nServei de reprografia.\nComunicativa i amb experiència en l'atenció al client.\nMolt valorable la utilització de programes de gestió educativa com Clickedu.\nValorable el coneixement de l'anglès\nRequisits: català (parlat Superior, escrit Superior), espanyol (parlat Superior, escrit Superior), anglès (parlat Mitjà, escrit Mitjà)\nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"english",
-"exp:3"
-],
-"why": {},
 "first_seen": ""
 },
 {
@@ -8240,24 +8221,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "09202633230",
-"title": "ANALISTA DE SISTEMES, AMB CERTIFICAT DE DISCAPACITAT - 33230",
-"town": "Mollet del Vallès",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/09202633230",
-"published": "2026-11-26",
-"modified": "",
-"company": "Oficina de Treball del SOC",
-"salary": "5357-5357 €/mes",
-"text": "Les funcions consisteixen a dissenyar i governar solucions IT integrals que connectin les necessitats del negoci amb la tecnologia, actuar com a pont entre els equips de negoci i tecnologia, garantir que les solucions siguin escalables, segures i alineades amb l’arquitectura corporativa, els requisits regulatoris i els objectius de la companyia, col·laborar amb equips multidisciplinaris, supervisar la qualitat dels dissenys, impulsar la millora contínua i mentoritzar altres professionals.\nExperiència: \nRequisits: anglès (parlat Mitjà, escrit Mitjà)\nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"english"
-],
-"why": {},
-"first_seen": "2026-11-26 13:04"
-},
-{
-"src": "feinaactiva",
 "id": "09202633250",
 "title": "CAP D'EQUIP PER FABRICACIÓ DE PRODUCTES FARMACÈUTICS, AMB CERTIFICAT DE DISCAPACITAT - 33250",
 "town": "Mollet del Vallès",
@@ -12089,6 +12052,29 @@
 "car": "imprescindible vehicle propi"
 },
 "first_seen": "2026-12-23 10:48"
+},
+{
+"src": "feinaactiva",
+"id": "FA92331216",
+"title": "OPERARI/ÀRIA - PEÓ (H/D)",
+"town": "Sabadell",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331216",
+"published": "2026-12-23",
+"modified": "",
+"company": "INSTAECO SOLER, S.L.",
+"salary": "1221-1800 €/mes",
+"text": "Ajudar a l'oficial/a de 1ª i realitzar manteniments d'aparells de climatització.\nExperiència: Experiència 1 anys. Mínima 1 any. Competències / coneixements: Carnet de conduïr B\nTreball en equip\nIdiomes: Català i Castellà\nRequisits: Permisos de conduir: b. català (parlat Superior, escrit Mitjà)\nEstudis: \nContracte laboral indefinit\nJornada completa",
+"flags": [
+"car",
+"lang_level",
+"exp:1"
+],
+"why": {
+"car": "carnet de conduir b",
+"lang_level": "catala parlat superior escrit mitja"
+},
+"first_seen": "2026-12-23 12:08"
 },
 {
 "src": "feinaactiva",
@@ -24782,7 +24768,7 @@
 "town_note": "list town Caldes d'Estrac, location Caldes de Montbui",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398296",
 "published": "2026-12-15",
-"modified": "2026-12-18",
+"modified": "2026-12-23",
 "company": "",
 "salary": "",
 "text": "Cambrer/a restaurant per servei d'esmorzars. Funcions: servei d'aliments i begudes, preparació dels elements necessaris pel servei d'esmorzars, recollida i neteja de les instal·lacions, preparació de plats calents i freds (fregir bacon, cocció d'ous, etc). S'ofereix jornada completa, treballant de dimecres a diumenge de 6 a 13h. Incorporació estable, contracte indefinit. Sou brut anual: 24.725 euros. Capacitats requerides Experiència de dos anys fent funcions similars. Català i castellà alt, anglès nivell mig. Competències valorades per l'empresa: orientació al client, manipulació d'aliments, autonomia en la feina. Requisits Obligatoris Experiència en l'ocupació (mesos) 6 Llengua Català - Nivell Experimentat C1 Informació d'interès Data d’incorporació 01/02/2027 Contracte Tipus Indefinit: ordinari Durada Indefinit Jornada Jornada 1 Indiferent",
@@ -24806,7 +24792,7 @@
 "town_note": "list town Caldes d'Estrac, location Caldes de Montbui",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398306",
 "published": "2026-12-16",
-"modified": "2026-12-22",
+"modified": "2026-12-23",
 "company": "",
 "salary": "",
 "text": "Donar suport al Dpt de Tràfic. Funcions: Introducció, registre i actualització de viatges i serveis de transport, gestió, revisió i arxiu de documentació, recopilació i control d'albarans, justificants i doc. de transport, contacte i comunicació habitual amb els conductors, seguiment administratiu dels serveis i actualització dels seus estats, gestió d'incidències detectades, manteniment i actualització de BBDD i registres interns, entre altres. Jornada completa, contracte indefinit. Horari de dll a dv de 8 a 17h. Salari anual brut: 26.462,68 euros (14 pagues) Capacitats requerides CFGM o superior en gestió administrativa o similar. Excel i outlook alts. Ús d'eines informàtiques i sistemes de gestió. Es valorarà experiència fent funcions similars. Es valorarà coneixements de doc. de transport i gestió de viatges. Requisits Obligatoris Informàtica Programari d'Ofimàtica - Usuari Avançat Llengua Castellà - Nivell Experimentat C1 . Català - Nivell Experimentat C1 Molt importants Experiència en l'ocupació (mesos) 24 Titulació Cicle formatiu grau mitjà - Administració - Gestió administrativa Informació d'interès Data d’incorporació 11/01/2027 Contracte Tipus Indefinit: ordinari Durada Indefinit Jornada Jornada 2 Només jornada partida",
@@ -24968,15 +24954,38 @@
 "modified": "2026-12-23",
 "company": "",
 "salary": "",
-"text": "DOCENT PER AL CERTIFICAT DE PROFESSIONALITAT D'ATENCIÓ SOCIOSANITARIA A PERSONES DEPENDENTS EN INSTITUCIONS SOCIALS DOCENCIA ENTRE EL 16 DE FEBRER I EL 4 DE MARÇ Capacitats requerides Professional amb bones habilitats comunicatives, capacitat de planificació i organització de la feina i capacitat de treball en entorns col.laboratius i de lideratge en grups. Les persones interessades han de: * Apuntar-se a l'oferta a la XALOC * Enviar el currículum actualitzat a girofc@cardedu.cat indicant el num d'oferta 398516 Tasques desenvolupar Preparar els alumnes des d'una perspectiva d'aplicació pràctica per a l'activitat en un camp professional i la seva capacitació per a l'acompliment qualificat de les diferents professions. Proporcionar als alumnes una formació polivalent, funcional i tècnica que possibiliti la seva adaptació als canvis tecnològics i organitzatius relatius a la professió. Impartir lliçons des d'una perspectiva d'aplicació pràctica dels continguts tècnics apresos pels alumnes sobre les seves especialitats i supervisar el treball i la disciplina dels alumnes. Preparar, assignar i corregir exercicis pràctics. Examinar mitjançant proves i exàmens, a fi d'avaluar els progressos dels alumnes i atorgar la qualificació corresponent. Requisits Obligatoris Nivell acadèmic Diplomatura / Enginyeria tècnica Experiència en l'ocupació (mesos) 12 Titulació Grau - Ciències de la Salut - Infermeria Molt importants Llengua Castellà - Nivell Experimentat C1 . Català - Nivell Experimentat C1 Informació d'interès Data d’incorporació 16/02/2027 Horari dilluns a divendres de 9:30 a 14:30 Contracte Tipus Eventuals per circumstàncies de la producció Durada Menys d'un mes",
+"text": "DOCENT PER AL CERTIFICAT DE PROFESSIONALITAT D'ATENCIÓ SOCIOSANITARIA A PERSONES DEPENDENTS EN INSTITUCIONS SOCIALS DOCENCIA ENTRE EL 16 DE FEBRER I EL 4 DE MARÇ Capacitats requerides Professional amb bones habilitats comunicatives, capacitat de planificació i organització de la feina i capacitat de treball en entorns col.laboratius i de lideratge en grups. Les persones interessades han de: * Apuntar-se a l'oferta a la XALOC * Enviar el currículum actualitzat a girofc@cardedu.cat indicant el num d'oferta 398516 Tasques desenvolupar Preparar els alumnes des d'una perspectiva d'aplicació pràctica per a l'activitat en un camp professional i la seva capacitació per a l'acompliment qualificat de les diferents professions. Proporcionar als alumnes una formació polivalent, funcional i tècnica que possibiliti la seva adaptació als canvis tecnològics i organitzatius relatius a la professió. Impartir lliçons des d'una perspectiva d'aplicació pràctica dels continguts tècnics apresos pels alumnes sobre les seves especialitats i supervisar el treball i la disciplina dels alumnes. Preparar, assignar i corregir exercicis pràctics. Examinar mitjançant proves i exàmens, a fi d'avaluar els progressos dels alumnes i atorgar la qualificació corresponent. Requisits Obligatoris Nivell acadèmic Diplomatura / Enginyeria tècnica Experiència en l'ocupació (mesos) 12 Titulació Grau - Ciències de la Salut - Infermeria Molt importants Llengua Castellà - Nivell Experimentat C1 . Català - Nivell Experimentat C1 Informació d'interès Data d’incorporació 16/02/2027 Horari dilluns a divendres de 9:30 a 14:30 Contracte Tipus Treballador autònom Durada Menys d'un mes",
 "flags": [
 "lang_level",
 "exp:12"
 ],
 "why": {
-"lang_level": "nivell experimentat c1 … nivell experimentat c1 informacio d interes data dincorporacio 16 02 2027 horari dilluns a divendres de 9 30 a 14 30 contracte tipus eventuals per circumstancie"
+"lang_level": "nivell experimentat c1 … nivell experimentat c1 informacio d interes data dincorporacio 16 02 2027 horari dilluns a divendres de 9 30 a 14 30 contracte tipus treballador autonom durada "
 },
 "first_seen": "2026-12-23 10:48"
+},
+{
+"src": "xaloc",
+"id": "398526",
+"title": "Docent (Fisioterapeuta) per CP d'Atenció Sociosanitària",
+"town": "Cardedeu",
+"town_note": "",
+"url": "https://xaloc.diba.cat/ofertes-de-feina/398526",
+"published": "2026-12-23",
+"modified": "2026-12-23",
+"company": "",
+"salary": "",
+"text": "Tasques propies de docent (fisioterapeuta) per a modul de formació en Certificat de Professionalitat d'Atenció Sociosanitària a persones dependents en institucions socials. Contracte entre el 26 d'abril i el 13 de maig de 2027 Capacitats requerides Professional amb bones habilitats comunicatives, flexibilitat i gestió del canvi, planificació i organització, lideratge i direcció de grups. Les persones interessades han de: * Apuntarse a l'oferta a la XALOC * Enviar el seu currículum actualitzat a: girofc@cardedeu.cat indicant el núm d'oferta: 398526 Tasques desenvolupar Preparar els alumnes des d'una perspectiva d'aplicació pràctica per a l'activitat en un camp professional i la seva capacitació per a l'acompliment qualificat de les diferents professions. Proporcionar als alumnes una formació polivalent, funcional i tècnica que possibiliti la seva adaptació als canvis tecnològics i organitzatius relatius a la professió. Impartir lliçons des d'una perspectiva d'aplicació pràctica dels continguts tècnics apresos pels alumnes sobre les seves especialitats i supervisar el treball i la disciplina dels alumnes. Preparar, assignar i corregir exercicis pràctics. Examinar mitjançant proves i exàmens, a fi d'avaluar els progressos dels alumnes i atorgar la qualificació corresponent. Requisits Obligatoris Nivell acadèmic Llicenciatura / Enginyeria / Grau Experiència en l'ocupació (mesos) 12 Titulació Diplomatura / Enginyeria Tècnica - Ciències de la Salut - Infermeria Molt importants Llengua Català - Nivell Experimentat C1 . Castellà - Nivell Experimentat C1 Informació d'interès Data d’incorporació 26/04/2027 Horari dilluns a divendres de 9:30 a 14:30 Contracte Tipus Treballador autònom Durada Menys d'un mes Jornada Jornada 1 Indiferent de dilluns a divendres",
+"flags": [
+"lang_level",
+"diploma",
+"exp:12"
+],
+"why": {
+"lang_level": "nivell experimentat c1 … nivell experimentat c1 informacio d interes data dincorporacio 26 04 2027 horari dilluns a divendres de 9 30 a 14 30 contracte tipus treballador autonom durada ",
+"diploma": "requisits obligatoris nivell academic llicenciatura enginyeria grau experiencia en l ocupacio mesos 12 titulacio diplomatura enginyeria tecnica"
+},
+"first_seen": "2026-12-23 12:08"
 },
 {
 "src": "xaloc",
@@ -25216,7 +25225,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398426",
 "published": "2026-12-18",
-"modified": "2026-12-18",
+"modified": "2026-12-23",
 "company": "",
 "salary": "",
 "text": "Dinamització espai de gent gran. Acompanyament socioeducatiu de les persones usuàries, desenvolupament d'activitats, seguiment dels plans d'intervenció, coordinació amb l'equip tècnic i elaboració dels registres corresponents. Capacitats requerides Competències: habilitats socials, capacitat comunicativa, treball en equip, iniciativa, responsabilitat i empatia. Contracte: indefinit Salari: 19.921,25 ¿ (14 pagues) Horari: dilluns: 10 a 14.30 i 16 a 20, dimarts, dimecres i dijous: 10 a 13 i 16 a 20, Divendres: 10 a 14.15 i 16 a 20. Dissabte (1 dissabte de cada 3): 10 a 13 Requisits Obligatoris Nivell acadèmic Cicle formatiu grau superior Experiència en l'ocupació (mesos) 5 Titulació Cicle formatiu grau superior - Serveis socioculturals i a la comunitat - Integració social Molt importants Informàtica Programari d'Ofimàtica - Usuari Mitjà Importants Vehicle propi Sí Informació d'interès Data d’incorporació 04/01/2027 Contracte Tipus Indefinit: ordinari Durada Indefinit",
@@ -25457,16 +25466,18 @@
 {
 "src": "xaloc",
 "id": "398317",
-"title": "398317",
+"title": "Tallerista idiomes i/o bisuteria",
 "town": "Llinars del Vallès",
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398317",
-"published": "",
-"modified": "",
+"published": "2026-12-16",
+"modified": "2026-12-16",
 "company": "",
 "salary": "",
-"text": "",
-"flags": [],
+"text": "Docent per impartir algun dels següents tallers: Juguem en anglès: divendres de 17:15 a 18:15 Italià per divertir-se: divendres de 17:15 a 18:15 Bijuteria: divendres de 16:00 a 17:00 Salari: 20 euros bruts per hora Contracte fix discontinu Capacitats requerides Experiència en docència molt valorable. Informació d'interès Data d’incorporació 05/02/2027 Contracte Tipus Fix discontinu Durada Més de 6 i menys de 12 mesos",
+"flags": [
+"english"
+],
 "why": {},
 "first_seen": "2026-12-16 12:26"
 },
@@ -25518,7 +25529,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398489",
 "published": "2026-12-22",
-"modified": "2026-12-22",
+"modified": "2026-12-23",
 "company": "",
 "salary": "",
 "text": "Ajudar a l'oficial en la instal·lació de pladur (fals sostre) en obra nova, per aprendre l'ofici d'instal·lador i incorporar-se a empresa en expansió. Capacitats requerides Molt valorable carnet de carretoner i/o formació en PRL a la construcció. No es requereix experiència, formació a càrrec de l'empresa. Imprescindible capacitat d'aprenentatge, iniciativa i proactivitat. Contracte inicial de 6 mesos, renovable a indefinit. Salari inicial entre 1.300 i 1.500 euros bruts x 14 pagues, segons experiència. Horari de dill a div de 8 a 17 h. Incorporació a gener. Requisits Obligatoris Nivell acadèmic ESO Permís de conduir B Vehicle propi Sí Llengua Castellà Recomanables Formació professionalitzadora Instal·lació de plaques de guix laminat i falsos sostres Carnets especials Conductor/a de Carretó Elevador o Targeta professional de la construcció (TPC) Informació d'interès Data d’incorporació 18/01/2027 Horari Horari de dill a div de 8 a 17 h. Contracte Tipus Eventuals per circumstàncies de la producció Durada Més de 3 i menys de 6 mesos Prorrogable Sí Jornada Jornada 1 Indiferent de dilluns a divendres Jornada 2 Només jornada partida",
@@ -25652,7 +25663,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/397547",
 "published": "2026-11-19",
-"modified": "2026-12-17",
+"modified": "2026-12-23",
 "company": "",
 "salary": "",
 "text": "Instal·lació, manteniment i reparació de sistemes de calefacció, refrigeració i climatització. Manipulació segura de refrigerants, treballs de soldadura, configuració de sistemes d'automatització HVAC i el manteniment tant preventiu com correctiu d'equips domèstics, comercials i industrials, com calderes, bombes de calor, compressors i sistemes de ventilació. Si estàs interessat/ada en l'oferta cal que enviïs el CURRICULUM a rrhh@boquet.cat indicant a l'assumpte FRIGORISTA. Capacitats requerides IMPRESCINDIBLE: experiència en el sector de la refrigeració i climatització. Capacitat de diagnòstic d'averies i solucions. Saber treballar en equip i resoldre problemes de forma eficient. Carnet de conduir B i vehicle. VALORABLE: formació relacionada amb les tasques descrites. PRL's del sector. SOU: 32.000 euros bruts l'any per 14 pagues (segons categoria i experiència) Requisits Obligatoris Vehicle propi Sí Experiència en l'ocupació (mesos) 24 Llengua Castellà - Nivell Independent B2 Molt importants Llengua Català Carnets especials Operador frigorista Informació d'interès Data d’incorporació 14/12/2026 Salari mensual 2286€ Horari De dilluns a divendres de 7.45 a 15.45 hores Contracte Tipus Indefinit: ordinari Durada Indefinit Jornada Jornada 1 Indiferent de dilluns a divendres Jornada 2 Només jornada intensiva Jornada 3 Exclusivament matí",
@@ -25675,7 +25686,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/397598",
 "published": "2026-11-20",
-"modified": "2026-12-07",
+"modified": "2026-12-23",
 "company": "",
 "salary": "",
 "text": "Planificació, coordinació i seguiment de projectes vinculats a punts de recàrrega de vehicles elèctrics, gestionant les diferents actuacions, equips, subcontractistes i proveïdors. També realitzarà el control econòmic, de terminis i de qualitat dels treballs, així com el seguiment tècnic de les instal·lacions i la resolució d'incidències. Si estàs interessat/ada en l'oferta cal que enviïs el CURRICULUM a rrhh@boquet.cat indicant a l'assumpte ENGINYER/A ELÈCTRIC/A Capacitats requerides IMPRESCINDIBLE: Enginyeria Elèctrica, Industrial o similar. Coneixements d'instal·lacions elèctriques i planificar i fer el seguiment tècnic i econòmic de projectes. VALORABLE: experiència en punts de recàrrega de vehicles elèctrics (PRVE), instal·lacions d'enllaç amb companyies elèctriques i gestió d'obres o projectes d'instal·lacions. SOU: entre 35.000 i 45.000 euros bruts anuals X 14 pagues Requisits Obligatoris Permís de conduir B Titulació Grau - Enginyeria - Enginyeria Elèctrica Llengua Castellà - Nivell Independent B2 . Català - Nivell Independent B2 Informació d'interès Data d’incorporació 14/12/2026 Salari mensual 2500€ Horari Dl a dj de 8 a 14h i de 15 a 17h. Dv intensiu Contracte Tipus Indefinit: ordinari Durada Indefinit Jornada Jornada 1 Indiferent de dilluns a divendres Jornada 2 Només jornada partida",
@@ -25720,7 +25731,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398019",
 "published": "2026-12-03",
-"modified": "2026-12-17",
+"modified": "2026-12-23",
 "company": "",
 "salary": "",
 "text": "Fabricar ganivetes per a ús industrial amb màquines eina TORN, FRESA I RECTIFICADORA. SI T'INTERESSA: 1) Apunta't a l'oferta i 2) Envia CV a bt@ajmataro.cat indicant a l'assumpte el número d'oferta: 398019 Capacitats requerides IMPRESCINDIBLE: coneixements o experiència bàsica de les eines torn o fresa o rectificadora o de mecànica industrial. SOU: 2300 euros bruts mensuals per 12 pagues. Requisits Obligatoris Experiència en l'ocupació (mesos) 3 Llengua Castellà - Nivell Independent B2 Recomanables Titulació Cicle formatiu grau mitjà - Fabricació mecànica - Mecanització Llengua Català Informació d'interès Data d’incorporació 04/01/2027 Salari mensual 2300€ Horari dl a dj de 8 a 13.30h i 15 a 18h. Dv 8 a 14h Esforç físic Sí Contracte Tipus Indefinit: ordinari Durada Indefinit Jornada Jornada 1 Indiferent de dilluns a divendres Jornada 2 Només jornada partida",
@@ -25789,7 +25800,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398163",
 "published": "2026-12-10",
-"modified": "2026-12-17",
+"modified": "2026-12-23",
 "company": "",
 "salary": "",
 "text": "Muntatge complet de sistemes de depuració i filtració de piscines. Instal·lació d'accessoris i equipaments addicionals contractats per la clientela, com ara cloradors salins, bombes de calor, cobertes automàtiques, sistemes de regulació de pH i altres equips de tractament i climatització de l'aigua. Detecció i resolució d'incidències tècniques. SI T'INTERESSA: 1) Apunta't a l'oferta i 2) Envia CV a bt@ajmataro.cat indicant a l'assumpte el número d'oferta: 398163 Capacitats requerides IMPRESCINDIBLE: experiència demostrable en el sector de la instal·lació de piscines. CASTELLÀ I CATALÀ MIG-ALT. Carnet B i vehicle per arribar a l'empresa. HORARI: dl a dv de 7 a 15h amb opció de treballar dissabtes. SOU: 32.178,55 euros bruts anuals per 14 pagues. Requisits Obligatoris Permís de conduir B Vehicle propi Sí Experiència en l'ocupació (mesos) 12 Llengua Castellà - Nivell Independent B2 . Català - Nivell Independent B2 Informació d'interès Data d’incorporació 21/12/2026 Salari mensual 2298€ Horari Dl a dv de 7 a 15h (opció de db a part) Esforç físic Sí Contracte Tipus Indefinit: ordinari Durada Indefinit Jornada Jornada 1 Indiferent de dilluns a divendres Jornada 2 Només jornada intensiva Jornada 3 Exclusivament matí",
@@ -25812,7 +25823,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398211",
 "published": "2026-12-11",
-"modified": "2026-12-22",
+"modified": "2026-12-23",
 "company": "",
 "salary": "",
 "text": "Assistencials, activitats relacionades amb les persones, higiene corporal, ajuda psicomotriu, control de medicació i alimentació; atenció al domicili, tasques d'ordre i manteniment de la llar; compra i preparació d'aliments; comunicació i relacions externes i amb la família; acompanyament a petites gestions; activitats educatives dirigides a treballar i potenciar la reintegració social. SI T'INTERESSA: 1) Apunta't a l'oferta i 2) Envia CV a bt@ajmataro.cat indicant a l'assumpte el número d'oferta: 398211 Capacitats requerides IMPRESCINDIBLE: títol de TCAI, d'auxiliar d'infermeria o de tècnic/a en atenció sociosanitària. Pràctiques o experiència laboral prèvia en l'àmbit sociosanitari. VALORABLE: Dominar l'ús de grues de mobilització de persones usuàries. Tenir coneixements en l'ús del telèfon mòbil i de les seves aplicacions. CONTRACTE de 35h i 36h setmanals. SOU: 1380 euros bruts mensuals (per 37h/set) per 14 pagues. Requisits Obligatoris Experiència en l'ocupació (mesos) 1 Certificat de professionalitat Atenció sociosanitària a persones al domicili Llengua Castellà - Nivell Independent B2 Molt importants Permís de conduir B Vehicle propi Sí Titulació Cicle formatiu grau mitjà - Serveis socioculturals i a la comunitat - Atenció sociosanitària Formació professionalitzadora Atenció sociosanitària a persones dependents en institucions socials Recomanables Llengua Català - Nivell Independent B2 Informació d'interès Data d’incorporació 28/12/2026 Salari mensual 1380€ Horari Dl a dv en diferents horaris de mati i tarda Contracte Tipus Eventuals per circumstàncies de la producció Durada Més de 6 i menys de 12 mesos Jornada Jornada 1 Indiferent de dilluns a divendres Jornada 2 Només jornada parcial",
@@ -25902,7 +25913,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398301",
 "published": "2026-12-16",
-"modified": "2026-12-22",
+"modified": "2026-12-23",
 "company": "",
 "salary": "",
 "text": "Captació de nova clientela i identificació de les seves necessitats asseguradores. Assessorament personalitzat i comercialització de productes d'assegurances. Gestió, seguiment i fidelització de la cartera de la clientela. Tramitació de pòlisses, renovacions i gestió de les necessitats dels assegurats. Desenvolupament de la cartera i assoliment dels objectius comercials establerts. SI T'INTERESSA: 1) Apunta't a l'oferta i 2) Envia CV a bt@ajmataro.cat indicant a l'assumpte el número d'oferta: 398301 Capacitats requerides IMPRESCINDIBLE: experiència en l'ocupació o atenció al públic, orientant i detectant les necessitats de la clientela. Excel, Word, Internet, Canva, CRM. Vehicle. Habilitats comunicatives. CONTRACTE d'agència. SOU: fix 1500 + variable en funció d'objectius de 850 euros bruts per 12 pagues. HORARI en 1a fase de 9 a 14h. Després autogestió horària. Requisits Obligatoris Permís de conduir B Vehicle propi Sí Experiència en l'ocupació (mesos) 12 Informàtica Programari d'Ofimàtica - Usuari Mitjà Llengua Català - Nivell Experimentat C1 . Castellà - Nivell Experimentat C1 Informació d'interès Data d’incorporació 29/01/2027 Salari mensual 1500€ Horari En 1a fase de 9 a 14h. Després autogestió horària Atenció al públic Sí Contracte Tipus Indefinit: ordinari Durada Indefinit Jornada Jornada 1 Indiferent de dilluns a divendres",
@@ -25951,7 +25962,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398345",
 "published": "2026-12-17",
-"modified": "2026-12-17",
+"modified": "2026-12-23",
 "company": "",
 "salary": "",
 "text": "Comptabilització i control de factures de proveïdors, moviments bancaris i gestió de pagaments. Comptabilitat general (immobilitzat, provisions i periodificacions). Gestió de la presentació d'impostos amb suport extern i col·laboració en auditories financeres. Gestió d'assegurances de l'empresa i del risc de clients. Anàlisi d'informació financera, detecció d'anomalies i identificació de les causes. Si estàs interessat/ada en l'oferta cal que enviïs el CURRÍCULUM a rrhh@boquet.cat indicant a l'assumpte TÈCNIC/A DE FINANCES Capacitats requerides IMPRESCINDIBLE: formació en Administració i Finances, ADE, Economia o àmbit similar. Experiència mínima d'1 any en funcions comptables o financeres similars. Saber utilitzar IA (Copilot, ChatGPT, Claude o similars) en tasques de gestió, amb criteri i verificació dels resultats. SOU: 29.000 euros bruts anuals per 14 pagues Requisits Obligatoris Permís de conduir B Informàtica Programari d'Ofimàtica - Usuari Mitjà Llengua Castellà - Nivell Experimentat C1 . Català - Nivell Experimentat C1 Molt importants Titulació Grau - Ciències socials i jurídiques - Administració i Direcció d'Empreses Branca Títol universitari Economia Informació d'interès Data d’incorporació 29/01/2027 Salari mensual 2071€ Horari Dll a dj de 8 a 17h. Dv i estiu jornada intensiva Contracte Tipus Indefinit: ordinari Durada Indefinit Jornada Jornada 1 Indiferent de dilluns a divendres Jornada 2 Només jornada partida",
@@ -25999,7 +26010,7 @@
 "modified": "2026-12-23",
 "company": "",
 "salary": "",
-"text": "Dirigir, organitzar i motivar l' equip de botiga. Supervisar la reposició, qualitat i presentació dels productes. Gestionar comandes, inventaris, vendes i control de pèrdues. Garantir una excel·lent atenció a la clientela. Assegurar el compliment dels objectius comercials. SI T'INTERESSA: 1) Apunta't a l'oferta i 2) Envia CV a bt@ajmataro.cat indicant a l'assumpte el número d'oferta: 398473 Capacitats requerides IMPRESCINDIBLE: Experiència mínima d'1 any fent tasques similars en supermercats, hipermercats o distribució alimentària. Experiència en gestió d'equips. Es valorarà residència propera a Premià de Mar. SOU: entre 24.000 i 28.000 euros bruts anuals (per 12 o 14 pagues). HORARI torns rotatius quinzenals de 6 a 14h i 14 a 22h. Possibilitat de comissions (3.000 a 4.000 euros bruts anuals) Requisits Obligatoris Experiència en l'ocupació (mesos) 12 Llengua Castellà - Nivell Experimentat C1 . Català - Nivell Independent B2 Molt importants Nivell acadèmic ESO Informació d'interès Data d’incorporació 04/01/2027 Horari Torns rotatius de 6 a 14h i 14 a 22h Atenció al públic Sí Contracte Tipus Indefinit: ordinari Durada Indefinit Jornada Jornada 1 Indiferent Jornada 2 Només jornada intensiva",
+"text": "Dirigir, organitzar i motivar l'equip de botiga. Supervisar la reposició, qualitat i presentació dels productes. Gestionar comandes, inventaris, vendes i control de pèrdues. Garantir una excel·lent atenció a la clientela. Assegurar el compliment dels objectius comercials. SI T'INTERESSA: 1) Apunta't a l'oferta i 2) Envia CV a bt@ajmataro.cat indicant a l'assumpte el número d'oferta: 398473 Capacitats requerides IMPRESCINDIBLE: Experiència mínima d'1 any fent tasques similars en supermercats, hipermercats o distribució alimentària. Experiència en gestió d'equips. Es valorarà residència propera a Premià de Mar. SOU: entre 24.000 i 28.000 euros bruts anuals (per 12 o 14 pagues). HORARI: torns rotatius quinzenals de 6 a 14h i 14 a 22h. Possibilitat de comissions (3.000 a 4.000 euros bruts anuals) Requisits Obligatoris Experiència en l'ocupació (mesos) 12 Llengua Castellà - Nivell Experimentat C1 . Català - Nivell Independent B2 Molt importants Nivell acadèmic ESO Informació d'interès Data d’incorporació 04/01/2027 Horari Torns rotatius de 6 a 14h i 14 a 22h Atenció al públic Sí Contracte Tipus Indefinit: ordinari Durada Indefinit Jornada Jornada 1 Indiferent Jornada 2 Només jornada intensiva",
 "flags": [
 "lang_level",
 "exp:12"
