@@ -1,46 +1,46 @@
 {
-"built": "2026-12-24 10:52 UTC",
+"built": "2026-12-24 12:17 UTC",
 "sources": {
 "xaloc": {
 "ok": false,
 "error": "URLError: <urlopen error timed out>",
-"at": "2026-12-24 10:54"
+"at": "2026-12-24 12:20"
 },
 "feinaactiva": {
 "ok": true,
 "count": 629,
-"secs": 6,
-"at": "2026-12-24 10:55"
+"secs": 5,
+"at": "2026-12-24 12:20"
 },
 "eurofirms": {
 "ok": true,
 "count": 63,
-"secs": 1,
-"at": "2026-12-24 10:55"
+"secs": 2,
+"at": "2026-12-24 12:20"
 },
 "randstad": {
 "ok": true,
-"count": 144,
-"secs": 184,
-"at": "2026-12-24 10:58"
+"count": 149,
+"secs": 199,
+"at": "2026-12-24 12:23"
 },
 "iman": {
 "ok": true,
 "count": 285,
-"secs": 54,
-"at": "2026-12-24 10:59"
+"secs": 51,
+"at": "2026-12-24 12:24"
 },
 "ras": {
 "ok": true,
-"count": 78,
-"secs": 10,
-"at": "2026-12-24 10:59"
+"count": 79,
+"secs": 8,
+"at": "2026-12-24 12:24"
 },
 "meditempus": {
 "ok": true,
 "count": 29,
 "secs": 1,
-"at": "2026-12-24 10:59"
+"at": "2026-12-24 12:24"
 }
 },
 "offers": [
@@ -20049,12 +20049,12 @@
 },
 {
 "src": "randstad",
-"id": "3032828",
+"id": "3033831",
 "title": "Agente Comercial Seguros",
 "town": "Badalona",
 "town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/agente-comercial-seguros-3032828/",
-"published": "2026-12-21",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/agente-comercial-seguros-3033831/",
+"published": "2026-12-24",
 "modified": "",
 "company": "",
 "salary": "",
@@ -20063,9 +20063,29 @@
 "exp:2"
 ],
 "why": {},
-"first_seen": "2026-12-21 11:07",
-"repost_of": "randstad:3032523",
-"repost_first_seen": "2026-12-18 11:07"
+"first_seen": "2026-12-24 12:17",
+"repost_of": "randstad:3032828",
+"repost_first_seen": "2026-12-21 11:07"
+},
+{
+"src": "randstad",
+"id": "3033832",
+"title": "Agente Comercial Seguros",
+"town": "Badalona",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/agente-comercial-seguros-3033832/",
+"published": "2026-12-24",
+"modified": "",
+"company": "",
+"salary": "",
+"text": "¿Cómo será tu actividad?\n- Buscarás nuevos clientes.\n- Concertarás y planificarás visitas, gestionando tu propia agenda.\n- Comercializarás una gama de productos de referencia en el mercado de salud dirigida a particulares, autónomos y empresas.\n- Tendrás contactos de clientes potenciales como complemento a tu actividad.\n- Gestionarás tu propia cartera de clientes promoviendo la fidelización y nuevas ventas sobre la misma. Requisitos del puesto: ¿Qué requisitos debes cumplir?\n- Experiencia de al menos un año en puestos comerciales o en telemarketing.\n- Actitud emprendedora, vocación comercial y excelentes habilidades de\ncomunicación y negociación.\n- Proactividad y capacidad para trabajar de manera autónoma.\n- Habituado al uso de herramientas ofimáticas y soluciones digitales para la gestión de clientes (videollamada, CRM, etc.) Formación: Bachillerato\n Conocimientos: Venta de seguros\n Experiencia: 2 años\nTus beneficios: ¿Qué ofrecemos?\n- Total flexibilidad horaria. Serás dueño de tu tiempo.\n- Ingresos estables y crecientes.\n- Comisiones por las ventas que realices y las renovaciones de pólizas intermediadas por ti.\n- Acompañamiento en cada una de las etapas de tu crecimiento como agente.\n- Certificación como Agente de Seguros Exclusivo y un completo programa de formación continua.\n- Contactos de potenciales clientes como complemento a tu actividad.\n- Modernas herramientas digitales para desarrollar tu actividad y tu cartera: un portal online exclusivo, CRM y material promocional.",
+"flags": [
+"exp:2"
+],
+"why": {},
+"first_seen": "2026-12-24 12:17",
+"repost_of": "randstad:3032828",
+"repost_first_seen": "2026-12-21 11:07"
 },
 {
 "src": "randstad",
@@ -20104,6 +20124,27 @@
 "diploma": "personas con formacion universitaria o formacion profesional … ciclo formativo grado medio … fp grado medio"
 },
 "first_seen": ""
+},
+{
+"src": "randstad",
+"id": "3033817",
+"title": "Operario Polivalente + Frontal",
+"town": "Canovelles",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-polivalente-frontal-3033817/",
+"published": "2026-12-24",
+"modified": "",
+"company": "",
+"salary": "13.51-13.51 EUR/HOUR",
+"text": "operario de envasado de botellas de plástico\nubicación material con carretilla frontal, con experiencia Requisitos del puesto: Carnet carretilla y experiencia\nexperiencia en logística y almacén\nHorario flexible Formación: Sin estudios\n Conocimientos: Almacén\n, Carretilla frontal eléctrica\n, logistica\n Experiencia: 2 años\nTus beneficios: Salario: 13.51 la hora\nContratos semanales pero se prorogan cada semana\nFijo discontinuo,\nHorario flexible mañana y partido hasta las 16.30h",
+"flags": [
+"forklift",
+"exp:2"
+],
+"why": {
+"forklift": "ubicacion material con carretilla frontal con experiencia requisitos del puesto … carnet carretilla y experiencia … carretilla frontal electrica"
+},
+"first_seen": "2026-12-24 12:17"
 },
 {
 "src": "randstad",
@@ -20644,6 +20685,48 @@
 },
 {
 "src": "randstad",
+"id": "3033802",
+"title": "Técnico laboratorio Calidad Incorporación Inmediata",
+"town": "Granollers",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/tecnico-laboratorio-calidad-incorporacion-inmediata-3033802/",
+"published": "2026-12-24",
+"modified": "",
+"company": "",
+"salary": "20000-21000 EUR/YEAR",
+"text": "¿ Gestión y mantenimiento del sistema de calidad bajo normativas\n¿ Control documental, verificación de materias primas y control de producto terminado.\n¿ Gestión de no conformidades y realización diaria de análisis organolépticos (cata) de toda la producción láctea. Requisitos del puesto: ¿ Formación de CFGS en Laboratorio de Análisis y de Control de Calidad o Técnico/a Superior en Procesos y Calidad en la Industria Alimentaria.\n¿ Disponibilidad para incorporación inmediata y gusto por los productos lácteos (imprescindible para las pruebas de cata). Formación: Ciclo Formativo Grado Medio\n, FP Grado Superior\n: Laboratorio de análisis y control de calidad\n Conocimientos: Control de calidad\n Experiencia: 1 año\nTus beneficios: ¿ Horario intensivo de mañana de 07:00 a 15:00 horas y contratación con categoría de Oficial Especialista.\n¿ Incorporación inicial a través de ETT con plan real de paso a plantilla y asunción progresiva de mayores responsabilidades.",
+"flags": [
+"diploma",
+"exp:1"
+],
+"why": {
+"diploma": "formacion de cfgs en laboratorio de analisis y de control de calidad o tecnico a superior en procesos y calidad en la industria alimentaria … ciclo formativo grado medio … fp grado superior"
+},
+"first_seen": "2026-12-24 12:17"
+},
+{
+"src": "randstad",
+"id": "3033837",
+"title": "operario/a producción cadena de envasado",
+"town": "Granollers",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-a-produccion-cadena-envasado-3033837/",
+"published": "2026-12-24",
+"modified": "",
+"company": "",
+"salary": "12-12 EUR/HOUR",
+"text": "Te encargarás de:\n- manipular el producto en cinta transportadora, en cadena, a gran velocidad\n- vigilarás para que no se acumule producto en la cinta de la línea de producción\n- realizarás controles visuales de calidad\n- manejarás la transpaleta eléctrica\n- encajarás y empaquetarás producto Requisitos del puesto: - has de tener experiencia previa en este puesto, debes aportar 2 años como mínimo de experiencia como operario/a de producción, habiendo trabajado en cadena\n- debes haber manejado la transpaleta\n- has de poder realizar los tres turnos de trabajo: mañana, tarde y noche Formación: Educación Secundaria Obligatoria\n Idiomas: Catalán\n: B1\n, Castellano\n: B1\n Conocimientos: Transpaleta eléctrica\n Experiencia: 2 años\nTus beneficios: - salario de 12,02 euros brutos/hora más pluses para complementarlo\n- tendrás horario rotativo entre semana , debiendo de trabajar a tres turnos, mañana, tarde y noche\n- recibirás formación contínua\n- tendrás un buen ambiente de trabajo",
+"flags": [
+"lang_level",
+"exp:2"
+],
+"why": {
+"lang_level": "b1 … b1"
+},
+"first_seen": "2026-12-24 12:17"
+},
+{
+"src": "randstad",
 "id": "3026132",
 "title": "Dependiente/a",
 "town": "La Roca del Vallès",
@@ -21094,6 +21177,29 @@
 ],
 "why": {},
 "first_seen": "2026-12-23 20:09"
+},
+{
+"src": "randstad",
+"id": "3033842",
+"title": "Administrativo/a Logística Lliçà De Vall",
+"town": "Lliçà de Vall",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/administrativo-a-logistica-llica-vall-3033842/",
+"published": "2026-12-24",
+"modified": "",
+"company": "",
+"salary": "12.66-12.66 EUR/HOUR",
+"text": "FUNCIONES DE ADMINISTRATIVA LOGISTCA\nEXPEDICIONES\nENTRADA Y SALIDAD\nATENCION CLIENTE\nCONTROL ALBARANES Requisitos del puesto: VEHICULO PROPIO\nEXPERIENCIA PREVIA\nFLEXIBILIDAD HORARIA Formación: Educación primaria\n, Ciclo Formativo Grado Medio\n Conocimientos: administracion logi\n Experiencia: 2 años\nTus beneficios: HORARIO DE 9 A 13 Y 15 A 19H\nSALARIO: 12.66 EUROS\nESTABLE",
+"flags": [
+"car",
+"diploma",
+"exp:2"
+],
+"why": {
+"car": "vehiculo propio",
+"diploma": "ciclo formativo grado medio"
+},
+"first_seen": "2026-12-24 12:17"
 },
 {
 "src": "randstad",
@@ -22817,6 +22923,26 @@
 "lang_level": "carnet c o c1 cap"
 },
 "first_seen": "2026-12-11 16:25"
+},
+{
+"src": "ras",
+"id": "8435564",
+"title": "VERIFICADOR/A",
+"town": "Mataró",
+"town_note": "",
+"url": "https://empleo.ras-interim.es/jobs/8435564-verificador-a",
+"published": "2026-09-22",
+"modified": "",
+"company": "",
+"salary": "",
+"text": "Desde la oficina RAS INTERIM seleccionamos VERIFICADOR/A para una empresa ubicada en SANT ISCLE DE VALLALTA .\n 👌 TUS RESPONSABILIDADES\n Preparación y manipulación de muestras siguiendo los procedimientos establecidos.\n Realización de controles y ensayos básicos de laboratorio.\n Registro y seguimiento de los resultados obtenidos.\n Control de calidad de materias primas y producto terminado.\n Mantenimiento del orden, la limpieza y la correcta organización del material de laboratorio.\n Cumplimiento de las normas de seguridad, higiene y prevención de riesgos.\n 👍 ¿QUÉ NECESITAMOS DE TI?\n Experiencia previa como operario/a de laboratorio o en funciones similares.\n Formación relacionada con laboratorio, análisis, calidad o industria química.\n Persona responsable, organizada y con atención al detalle.\n Capacidad para trabajar siguiendo procedimientos y protocolos de calidad.\n Disponibilidad de incorporación inmediata.\n Vehículo propio o medio de transporte para acceder al centro de trabajo.\n 🤝 ¿QUÉ PODEMOS APORTARTE?\n Contrato estable con posibilidad de continuidad en la empresa.\n Horario de lunes a viernes de 07:00h a 15:00h.\n Salario 15-16€\n Incorporación inmediata.",
+"flags": [
+"car"
+],
+"why": {
+"car": "vehiculo propio o medio de transporte para acceder al centro de trabajo"
+},
+"first_seen": "2026-12-24 12:17"
 },
 {
 "src": "ras",
