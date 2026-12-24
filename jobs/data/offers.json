@@ -1,46 +1,46 @@
 {
-"built": "2026-12-24 07:27 UTC",
+"built": "2026-12-24 10:52 UTC",
 "sources": {
 "xaloc": {
 "ok": false,
 "error": "URLError: <urlopen error timed out>",
-"at": "2026-12-24 07:29"
+"at": "2026-12-24 10:54"
 },
 "feinaactiva": {
 "ok": true,
 "count": 629,
 "secs": 6,
-"at": "2026-12-24 07:29"
+"at": "2026-12-24 10:55"
 },
 "eurofirms": {
 "ok": true,
 "count": 63,
 "secs": 1,
-"at": "2026-12-24 07:29"
+"at": "2026-12-24 10:55"
 },
 "randstad": {
 "ok": true,
 "count": 144,
-"secs": 171,
-"at": "2026-12-24 07:32"
+"secs": 184,
+"at": "2026-12-24 10:58"
 },
 "iman": {
 "ok": true,
 "count": 285,
-"secs": 45,
-"at": "2026-12-24 07:33"
+"secs": 54,
+"at": "2026-12-24 10:59"
 },
 "ras": {
 "ok": true,
 "count": 78,
-"secs": 4,
-"at": "2026-12-24 07:33"
+"secs": 10,
+"at": "2026-12-24 10:59"
 },
 "meditempus": {
 "ok": true,
 "count": 29,
 "secs": 1,
-"at": "2026-12-24 07:33"
+"at": "2026-12-24 10:59"
 }
 },
 "offers": [
@@ -19434,26 +19434,6 @@
 },
 {
 "src": "randstad",
-"id": "3033738",
-"title": "Atención al Cliente banca en ALELLA del 28/12 al 31/12",
-"town": "Alella",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/atencion-al-cliente-banca-alella-del-28-12-al-31-12-3033738/",
-"published": "2026-12-23",
-"modified": "",
-"company": "",
-"salary": "16.6-16.6 EUR/HOUR",
-"text": "- Atención al cliente en la zona de caja y gestión de operativa básica.\n - Apoyo en la comercialización de productos y servicios financieros.\n - Resolución de incidencias y consultas administrativas.\n - Soporte operativo general al equipo de la oficina para garantizar la excelencia en el servicio. Requisitos del puesto: - Formación académica: Grado Universitario o formación superior de la rama administrativa\n- Disponibilidad: Incorporación inmediata\n- Competencias: Orientación al cliente, capacidad de aprendizaje y dotes comunicativas. Formación: Grado\n Conocimientos: atencion al cliente banca\nTus beneficios: - Condiciones económicas: Salario competitivo de 16.60 euros brutos/hora\n- Días del 28/12 al 31/12 de 08:00h a 15:00h.\n- Formación: Formación especializada a cargo de la empresa antes de la incorporación (no remunerada) para garantizar tu éxito en el puesto de trabajo.\n- Proyección: Proyección profesional dentro de la entidad tras los periodos temporales.",
-"flags": [
-"diploma"
-],
-"why": {
-"diploma": "grado universitario o formacion superior de la rama administrativa"
-},
-"first_seen": "2026-12-23 20:09"
-},
-{
-"src": "randstad",
 "id": "3026738",
 "title": "Recepcionista incorporación 30/11",
 "town": "Arenys de Mar",
@@ -20640,6 +20620,27 @@
 "diploma": "fp grado superior"
 },
 "first_seen": "2026-12-23 20:09"
+},
+{
+"src": "randstad",
+"id": "3033702",
+"title": "Administrativo/a de Producción (SAP)",
+"town": "Granollers",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/administrativo-a-produccion-sap-3033702/",
+"published": "2026-12-24",
+"modified": "",
+"company": "",
+"salary": "27000-28000 EUR/YEAR",
+"text": "En el día a día, te encargarás de la gestión administrativa vinculada a la operativa productiva y el soporte general:\nGestión de producción en SAP: Generación de órdenes de fabricación, imputación de materiales en dichas órdenes y control continuo de stocks a través del sistema.\nFacturación y pedidos: Gestión, registro y control de facturas, así como tramitación y seguimiento de pedidos internos y con proveedores.\nControl horario y partes: Seguimiento y control administrativo de los partes horarios del personal.\nSoporte administrativo general: Gestión documental en SAP y apoyo en las tareas administrativas cotidianas del área. Requisitos del puesto: Experiencia en entorno productivo: Experiencia previa realizando generación e imputación de materiales en órdenes de fabricación y control de stocks.\nConocimientos técnicos (imprescindible): Dominio o conocimientos sólidos del software SAP aplicado a la gestión administrativa y productiva.\nIdiomas: Dominio fluido de catalán y castellano.\nModalidad de trabajo: Disponibilidad para trabajar presencialmente (sin teletrabajo, salvo ocasiones excepcionales).\nPerfil personal: Persona organizada, metódica, autónoma y acostumbrada al manejo de documentación y seguimiento administrativo. Formación: Ciclo Formativo Grado Medio\n Conocimientos: Administración\n, Logística\n, SAP (ERP)\n Experiencia: 2 años\nTus beneficios: Estabilidad laboral: Contrato indefinido directo con la compañía.\nRetribución salarial: Entre 27.000 - 28.000 euros brutos/año.\nHorario de lunes a viernes: De 8:00 h a 17:00 h (con 1 hora para comer). Fines de semana libres.\nIncorporación prevista: Finales de enero.",
+"flags": [
+"diploma",
+"exp:2"
+],
+"why": {
+"diploma": "ciclo formativo grado medio"
+},
+"first_seen": "2026-12-24 10:52"
 },
 {
 "src": "randstad",
