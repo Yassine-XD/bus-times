@@ -1,46 +1,46 @@
 {
-"built": "2026-12-23 20:09 UTC",
+"built": "2026-12-24 07:27 UTC",
 "sources": {
 "xaloc": {
 "ok": false,
 "error": "URLError: <urlopen error timed out>",
-"at": "2026-12-23 20:12"
+"at": "2026-12-24 07:29"
 },
 "feinaactiva": {
 "ok": true,
 "count": 629,
-"secs": 4,
-"at": "2026-12-23 20:12"
+"secs": 6,
+"at": "2026-12-24 07:29"
 },
 "eurofirms": {
 "ok": true,
 "count": 63,
-"secs": 8,
-"at": "2026-12-23 20:12"
+"secs": 1,
+"at": "2026-12-24 07:29"
 },
 "randstad": {
 "ok": true,
-"count": 152,
-"secs": 182,
-"at": "2026-12-23 20:15"
+"count": 144,
+"secs": 171,
+"at": "2026-12-24 07:32"
 },
 "iman": {
 "ok": true,
 "count": 285,
-"secs": 53,
-"at": "2026-12-23 20:16"
+"secs": 45,
+"at": "2026-12-24 07:33"
 },
 "ras": {
 "ok": true,
 "count": 78,
-"secs": 10,
-"at": "2026-12-23 20:16"
+"secs": 4,
+"at": "2026-12-24 07:33"
 },
 "meditempus": {
 "ok": true,
-"count": 30,
+"count": 29,
 "secs": 1,
-"at": "2026-12-23 20:16"
+"at": "2026-12-24 07:33"
 }
 },
 "offers": [
@@ -19371,29 +19371,6 @@
 },
 {
 "src": "meditempus",
-"id": "administrativo-a-comercial-con-ingles",
-"title": "ADMINISTRATIVO/A COMERCIAL CON INGLÉS",
-"town": "Vilassar de Mar",
-"town_note": "",
-"url": "https://www.meditempus.com/oferta/administrativo-a-comercial-con-ingles/",
-"published": "2026-11-24",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "IAL CON INGLÉS Funciones Estamos buscando para empresa situada en Vilassar de Dalt un/a administrativo/a comercial con experiencia de al menos 3 años para Realizara las siguientes tareas: • Gestionar y desarrollar una cartera de clientes y distribuidores. • Contactar con clientes potenciales y reactivar cuentas. • Detectar necesidades y proponer soluciones de maquinaria adaptadas a cada aplicación. • Preparar presupuestos y realizar el seguimiento de las ofertas hasta su cierre. • Negociar precios y condiciones dentro de los criterios comerciales y de rentabilidad establecidos. • Aprender las características, aplicaciones y ventajas de nuestras máquinas, con el apoyo del equipo técnico. • Mantener actualizada la información en el CRM y planificar las próximas acciones comerciales. • Utilizar herramientas digitales, IA y automatización para mejorar la organización y el seguimiento, verificando siempre la información que se comparte con los clientes. • Colaborar con el equipo para alcanzar los objetivos comunes. Requisitos Formación en Grado Medio FP en Administración y experiencia de al menos 3 años en puesto similar al ofertado • Experiencia en venta B2B, preferiblemente de maquinaria, equipamiento o productos técnicos. • Iniciativa para generar oportunidades y proponer alternativas al cliente. • Capacidad para escuchar, asesorar, negociar y cerrar operaciones. • Facilidad e interés por aprender producto técnico y explicar sus aplicaciones. • Organización, constancia y autonomía para gestionar clientes y ofertas. • Soltura con herramientas informáticas, CRM y hojas de cálculo. • Responsabilidad sobre el propio trabajo y capacidad para colaborar en equipo. • Catalán y castellano e inglés • Vehículo propio Se ofrece Inicial ETT+ incorporación a empresa ( TRABAJO ESTABLE) Detalles de la oferta Publicación 24/11/2026 Fecha límite 24/12/2026 Población Vilassar de Mar Provincia Barcelona Número de vacantes 1 Inscribirme a esta oferta ¡Síguenos en LinkedIn! SOY EMPRESA BUS",
-"flags": [
-"car",
-"diploma",
-"english"
-],
-"why": {
-"car": "vehiculo propio se ofrece inicial ett incorporacion a empresa trabajo estable detalles de la oferta publicacion 24 11 2026 fecha limite 24 12 2026 poblacion vil",
-"diploma": "requisitos formacion en grado medio fp en administracion y experiencia de al menos 3 anos en puesto similar al ofertado"
-},
-"first_seen": "2026-11-27 08:44"
-},
-{
-"src": "meditempus",
 "id": "manipulador-a-en-vilassar-de-mar-dias-sueltos",
 "title": "MANIPULADOR/A EN VILASSAR DE MAR (DIAS SUELTOS)",
 "town": "Vilassar de Mar",
@@ -19957,24 +19934,6 @@
 },
 {
 "src": "randstad",
-"id": "3026003",
-"title": "Responsable de Cajas",
-"town": "Badalona",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/responsable-cajas-3026003/",
-"published": "2026-11-24",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "¡ERES UNA PIEZA FUNDAMENTAL EN EL EQUIPO! Tus funciones serán :\n- Gestionar el equipo de Cajas: seleccionar, acoger y formar a los nuevos empleados, acompañar y desarrollar a tus colaboradores, planificar las tareas y supervisar su desempeño asegurando la satisfacción de los clientes.\n- Asegurar el cobro, las devoluciones y el control de las mercancías, manejar los documentos contables relacionados con caja y gestionar las incidencias, garantizar la fiabilidad y el respeto de los procedimientos de cajas y la gestión del cofre y asistir a la línea de cajas.\n- Asegurar la correcta atención de los Clientes asegurando su satisfacción, garantizando la comodidad y fluidez del paso por cajas, gestionando las incidencias\n- Realizar la gestión administrativa: seguimiento de las tareas contables, archivo, administración de personal, etc.  Requisitos del puesto: ¿CUÁL ES NUESTRO PERFIL IDEAL?\nExperiencia como Responsable de Línea de Cajas en Mediana o Gran superficie de por lo menos 2 años\nHaber gestionado un equipo de por lo menos 20 cajeras/os. Formación: Educación primaria\n Conocimientos: Área de caja\n Experiencia: 2 años\nTus beneficios: ¿QUÉ TE OFRECEMOS POR TENER LA SANGRE NARANJA?\nContrato indefinido a jornada completa, en turnos rotativos de mañana y tarde, le lunes a sábado, en una empresa de sólidos resultados, con un plan de expansión ambicioso a nivel nacional e internacional, y que forma parte de uno de los grupos líderes en la distribución en Europa\nConviértete en accionista del grupo ADEO.\n25 días laborables de vacaciones.\nDía de tu cumpleaños libre.\n10% de descuento en tus compras OBRAMAT.\n50% del seguro de salud pagado por la empresa.\nCesta de Navidad.\nSeguro de vida.\nDescuentos en tus compras de Ocio, Belleza, Tecnología... Gracias a nuestro programa de fidelización \"Te lo mereces\".\nPlan personalizado de formación para potenciar las oportunidades de crecimiento dentro de la Compañía\nPlan Premium de TaxDown con revisión de expertos fiscales y protección total\nStream: Control total de tus finanzas. Puedes disponer de parte de tu salario de forma inmediata\nWellwo: Plataforma de salud (nutrición, actividad física y bienestar emocional)\nObramat es una empresa firmemente comprometida con la igualdad de oportunidades y la diversidad. Nuestra cultura se basa en el respeto mutuo y la no discriminación, garantizando un entorno de trabajo seguro y equitativo para todas las personas, independientemente de su sexo, origen, religión, discapacidad, edad, orientació",
-"flags": [
-"exp:2"
-],
-"why": {},
-"first_seen": "2026-11-24 23:37"
-},
-{
-"src": "randstad",
 "id": "3027216",
 "title": "Promotor/a (BADALONA - Turno rotativo mañana y tarde)",
 "town": "Badalona",
@@ -20165,24 +20124,6 @@
 "diploma": "personas con formacion universitaria o formacion profesional … ciclo formativo grado medio … fp grado medio"
 },
 "first_seen": ""
-},
-{
-"src": "randstad",
-"id": "3025991",
-"title": "Técnico/A Calidad Industrial/Producción Packaging",
-"town": "Canovelles",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/tecnico-a-calidad-industrial-produccion-packaging-3025991/",
-"published": "2026-11-24",
-"modified": "",
-"company": "",
-"salary": "10.84-10.84 EUR/HOUR",
-"text": "Ensayos físicos y control en planta: Realizar pruebas de calidad al cartón y producto acabado (medición de espesores, resistencia a la compresión, calidad de impresión), verificando que cumplen con el plano y la ficha técnica del cliente.\nResolución de incidencias y análisis (KPIs): Investigar la causa raíz en línea de producción ante partidas defectuosas o reclamaciones, analizar indicadores de calidad y gestionar las \"no conformidades\".\nNormativa y gestión documental: Asegurar el cumplimiento de los estándares de packaging (ISO 9001, BRCGS y FSC), manteniendo al día la trazabilidad y la documentación técnica.\nAuditorías y mejora continua: Dar soporte en auditorías internas y externas, impulsar mejoras en los procesos de fábrica y formar/sensibilizar al equipo en materia de calidad. Requisitos del puesto: Conocimientos en sistemas de calidad, análisis de datos y resolución de problemas.\nLaboratorio de Análisis y Control de Calidad\nDiseño y Gestión de la Producción Gráfica\nProgramación de la Producción en Fabricación Mecánica Formación: Grado\n: Grado en Química\n Conocimientos: Especialista en packaging\n, laboratorio de análisis y control de calidad\n, programación de la producción en fabricación mecánica\n, verificador/a de calidad en línea.\n Experiencia: 3 años\nTus beneficios: Horario: Turnos rotativos de mañana y tarde\n Salario: 10,84 /hora\nContrato: Estable, con clara intención de pase a fijo y crecimiento interno",
-"flags": [
-"exp:3"
-],
-"why": {},
-"first_seen": "2026-11-24 23:37"
 },
 {
 "src": "randstad",
@@ -20699,63 +20640,6 @@
 "diploma": "fp grado superior"
 },
 "first_seen": "2026-12-23 20:09"
-},
-{
-"src": "randstad",
-"id": "3025859",
-"title": "Mozo/a preparador de pedidos con PDA",
-"town": "La Roca del Vallès",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/mozo-a-preparador-pedidos-con-pda-3025859/",
-"published": "2026-11-24",
-"modified": "",
-"company": "",
-"salary": "9.5-11.11 EUR/HOUR",
-"text": "Manipulación\nPicking\nPreparacion de pedidos Requisitos del puesto: Carnet de carretillas\nExperiencia en Picking\nUso de PDA (radiofrecuencia)\nExperiencia en Almacén Formación: FP Grado Medio\n Conocimientos: -pda\n Experiencia: 2 años\nTus beneficios: Contratos ETT y posterior incorporación a empresa\n8 a 16h (horario inicial)",
-"flags": [
-"forklift",
-"diploma",
-"exp:2"
-],
-"why": {
-"forklift": "carnet de carretillas",
-"diploma": "fp grado medio"
-},
-"first_seen": "2026-11-24 10:56"
-},
-{
-"src": "randstad",
-"id": "3025950",
-"title": "Operario/a de Impresión Flexográfica (Flexo / Offset)",
-"town": "La Roca del Vallès",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-a-impresion-flexografica-flexo-offset-3025950/",
-"published": "2026-11-24",
-"modified": "",
-"company": "",
-"salary": "25000-25000 EUR/YEAR",
-"text": "Como Operario/a de Impresión Flexográfica en planta, te encargarás de:\nOperación de maquinaria: Preparación, ajuste, puesta en marcha y control autónomo de las máquinas de impresión flexográfica según las órdenes de trabajo.\nControl de calidad de impresión: Supervisión continua del registro, color, viscosidad de tintas y acabado durante toda la tirada, asegurando los estándares exigidos.\nGestión de materiales y utillajes: Manipulación cuidadosa de bobinas, clichés, planchas y soportes delicados, garantizando su correcto montaje y conservación.\nMantenimiento preventivo: Limpieza básica y mantenimiento de primer nivel de la línea de impresión para evitar paradas o incidencias. Requisitos del puesto: Experiencia: Experiencia previa demostrable operando maquinaria de impresión flexográfica u offset\nPerfil personal: Persona espabilada, ágil, meticulosa y con capacidad para trabajar de forma autónoma frente a máquina.\nAptitud operativa: Habituado/a a trabajar con materiales técnicos delicados y a la manipulación física de bobinas y utillajes con cierto peso.\nUbicación: Residencia en La Roca del Vallès o alrededores (o disponibilidad para desplazarse al centro de trabajo). Formación: Educación primaria\n Conocimientos: Flexografía\n Experiencia: 2 años\nTus beneficios: Retribución salarial: 25.000 ¿ brutos/año.\nHorario continuo rotativo (Mañana / Tarde):\nTurno de mañana: de 6:00 h a 14:00 h.\nTurno de tarde: de 14:00 h a 22:00 h.\n(Sin turno de noche y con fines de semana libres).\nIncorporación: Inmediata en una compañía sólida y en constante evolución tecnológica.",
-"flags": [
-"exp:2"
-],
-"why": {},
-"first_seen": "2026-11-24 14:12"
-},
-{
-"src": "randstad",
-"id": "3025952",
-"title": "Ayudante de Impresión Flexográfica (Con proyección a Operario/a)",
-"town": "La Roca del Vallès",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/ayudante-impresion-flexografica-con-proyeccion-a-operario-a-3025952/",
-"published": "2026-11-24",
-"modified": "",
-"company": "",
-"salary": "20000-22000 EUR/YEAR",
-"text": "Trabajando codo con codo con el equipo de impresión, tus responsabilidades serán:\nSoporte directo en máquina: Asistencia al operario/a de flexo durante los cambios de trabajo, tiradas y supervisión básica de la línea.\nPreparación de materiales y utillajes: Abastecimiento a pie de máquina de tintas, bobinas, cilindros y consumibles necesarios para las siguientes órdenes de producción.\nLimpieza y puesta a punto: Limpieza exhaustiva de tinteros, rodillos, clichés y componentes de la maquinaria para dejarla lista para el siguiente tiraje.\nAprendizaje progresivo: Adquisición paulatina de autonomía operativa en máquina con vistas a asumir el puesto de operario/a en el futuro. Requisitos del puesto: Perfil personal: Persona muy espabilada, dinámica, con iniciativa y capacidad de aprendizaje rápido para quedarse en máquina con autonomía.\nExperiencia: Valorable experiencia previa en entornos industriales, manipulación o artes gráficas (no imprescindible experiencia previa como maquinista, pero sí actitud y predisposición para tareas operativas repetitivas).\nAptitud física y cuidado: Capacidad para manipular materiales y bobinas con algo de peso, manteniendo al mismo tiempo rigor y cuidado con soportes técnicos delicados.\nUbicación: Residencia en La Roca del Vallès o alrededores (o disponibilidad para desplazarse a la planta). Formación: Educación primaria\n Conocimientos: Artes gráficas\nTus beneficios: Plan de carrera real: Posición concebida como cantera interna para evolucionar y promocionar a Operario/a de Impresión Flexográfica.\nRetribución salarial: Banda salarial de 20.000 ¿ a 22.000 ¿ brutos/año (según experiencia previa aportada).\nHorario continuo rotativo (Mañana / Tarde):\nTurno de mañana: de 6:00 h a 14:00 h.\nTurno de tarde: de 14:00 h a 22:00 h.\n(Sin turno de noche y con fines de semana libres).\nIncorporación: Inmediata en un entorno industrial moderno y consolidado.",
-"flags": [],
-"why": {},
-"first_seen": "2026-11-24 14:12"
 },
 {
 "src": "randstad",
@@ -21785,26 +21669,6 @@
 },
 {
 "src": "randstad",
-"id": "3025909",
-"title": "Atención al Cliente Sector Automoción (Recambios)",
-"town": "Pineda de Mar",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/atencion-al-cliente-sector-automocion-recambios-3025909/",
-"published": "2026-11-24",
-"modified": "",
-"company": "",
-"salary": "11.29-11.29 EUR/HOUR",
-"text": "Atender y gestionar de forma integral las consultas de clientes a través de canales telefónicos y escritos (correo electrónico y plataformas digitales).\nIdentificar, localizar y asesorar sobre piezas y recambios de automoción utilizando herramientas informáticas especializadas.\nRegistrar incidencias, pedidos y seguimientos con precisión y rapidez en el sistema de gestión.\nGarantizar una experiencia de cliente cercana, resolutiva y alineada con los estándares de calidad de la compañía. Requisitos del puesto: Excelentes habilidades de comunicación oral y escrita, con un trato educado, empático y orientado al cliente.\nAlta agilidad en mecanografía y soltura en el uso de atajos de teclado para gestionar gestiones en tiempo real.\nManejo fluido de herramientas informáticas (paquete Office, correo electrónico y navegación avanzada por internet).\nActitud proactiva, resolutiva y capacidad para trabajar con dinamismo.\nSe valorará positivamente (aunque no es imprescindible) contar con Formación Profesional de Grado Medio en Mecánica, Automoción o similar, o conocimientos previos del sector. Formación: Sin estudios\n Conocimientos: Microsoft Excel\nTus beneficios: Incorporación a una compañía sólida y líder en su sector, con un excelente ambiente de trabajo.\nFormación inicial y continua a cargo de la empresa para dominar los catálogos y herramientas técnicas de recambios.",
-"flags": [
-"diploma?"
-],
-"why": {
-"diploma": "se valorara positivamente aunque no es imprescindible contar con formacion profesional de grado medio en mecanica automocion o similar o conocimientos previos d"
-},
-"first_seen": "2026-11-24 10:56"
-},
-{
-"src": "randstad",
 "id": "3026973",
 "title": "Agente Comercial - Pineda de Mar (Barcelona)",
 "town": "Pineda de Mar",
@@ -22017,49 +21881,6 @@
 "lang_level": "ingles b2"
 },
 "first_seen": ""
-},
-{
-"src": "randstad",
-"id": "3025753",
-"title": "Carretillero Sabadell",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/carretillero-sabadell-3025753/",
-"published": "2026-11-24",
-"modified": "",
-"company": "",
-"salary": "11.05-11.05 EUR/HOUR",
-"text": "- Carga y descarga de camiones y contenedores mediante carretilla elevadora (frontal / retráctil).\n- Ubicación, reposición y extracción de mercancía paletizada en estanterías.\n- Abastecimiento continuo de materia prima y retirada de producto terminado a las líneas de producción o expedición.\n- Preparación de pedidos (picking), flejado y control de albaranes.\n- Mantenimiento del orden, limpieza y cumplimiento de las normativas de seguridad vial dentro del almacén. Requisitos del puesto: - Carnet de carretillero/a en vigor (imprescindible).\n- Experiencia previa mínima de 1 a 2 años en el manejo ágil y seguro de carretilla elevadora (valorable dominio de frontal y/o retráctil).\n- Disponibilidad para trabajar en turno fijo de tarde de lunes a viernes.\n- Residencia en Polinyà o poblaciones cercanas (muy valorable vehículo propio para acceder al polígono).\n- Persona responsable, precisa y comprometida con la seguridad laboral. Formación: Educación Secundaria Obligatoria\n Conocimientos: Carretillero\n Experiencia: 1 año\nTus beneficios: - Salario: 11,05 ¿/hora brutos.\n- Horario: Turno fijo de tarde de lunes a viernes (fines de semana libres).\n- Contratación: Contratos temporales a través de ETT con posibilidades de continuidad según necesidades de la empresa.\n- Ubicación: Polinyà.",
-"flags": [
-"forklift",
-"car?",
-"exp:1"
-],
-"why": {
-"forklift": "carretillero sabadell … carga y descarga de camiones y contenedores mediante carretilla elevadora frontal retractil … carnet de carretillero a en vigor imprescindible",
-"car": "residencia en polinya o poblaciones cercanas muy valorable vehiculo propio para acceder al poligono"
-},
-"first_seen": "2026-11-24 10:56"
-},
-{
-"src": "randstad",
-"id": "3025866",
-"title": "Manipulador/a TARDE",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/manipulador-a-tarde-3025866/",
-"published": "2026-11-24",
-"modified": "",
-"company": "",
-"salary": "13.49-13.49 EUR/HOUR",
-"text": "Tus funciones principales serán:\n-Ubicación de material en almacén.\n-Carga y descarga.\n-Preparación de pedidos con PDA. Requisitos del puesto: Disponibilidad completa de lunes a domingo\nExperiencia previa de con PDA. Formación: Educación primaria\n Idiomas: Castellano\n: A1\n Conocimientos: Terminal PDA\n Experiencia: 1 año\nTus beneficios: Salario según convenio 13, 49 euros brutos la hora.\nTurno de 14:00 a 22:00.",
-"flags": [
-"exp:1"
-],
-"why": {},
-"first_seen": "2026-11-24 10:56",
-"repost_of": "randstad:3022869",
-"repost_first_seen": ""
 },
 {
 "src": "randstad",
