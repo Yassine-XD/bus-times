@@ -1,46 +1,46 @@
 {
-"built": "2026-12-24 12:17 UTC",
+"built": "2026-12-24 20:12 UTC",
 "sources": {
 "xaloc": {
 "ok": false,
 "error": "URLError: <urlopen error timed out>",
-"at": "2026-12-24 12:20"
+"at": "2026-12-24 20:15"
 },
 "feinaactiva": {
 "ok": true,
-"count": 629,
+"count": 628,
 "secs": 5,
-"at": "2026-12-24 12:20"
+"at": "2026-12-24 20:15"
 },
 "eurofirms": {
 "ok": true,
-"count": 63,
-"secs": 2,
-"at": "2026-12-24 12:20"
+"count": 49,
+"secs": 1,
+"at": "2026-12-24 20:15"
 },
 "randstad": {
 "ok": true,
 "count": 149,
-"secs": 199,
-"at": "2026-12-24 12:23"
+"secs": 164,
+"at": "2026-12-24 20:18"
 },
 "iman": {
 "ok": true,
-"count": 285,
-"secs": 51,
-"at": "2026-12-24 12:24"
+"count": 286,
+"secs": 54,
+"at": "2026-12-24 20:19"
 },
 "ras": {
 "ok": true,
 "count": 79,
-"secs": 8,
-"at": "2026-12-24 12:24"
+"secs": 2,
+"at": "2026-12-24 20:19"
 },
 "meditempus": {
 "ok": true,
 "count": 29,
 "secs": 1,
-"at": "2026-12-24 12:24"
+"at": "2026-12-24 20:19"
 }
 },
 "offers": [
@@ -337,22 +337,6 @@
 },
 {
 "src": "eurofirms",
-"id": "042-015587",
-"title": "Repartidor/a",
-"town": "La Roca del Vallès",
-"town_note": "",
-"url": "https://jobs.eurofirms.com/es/es/roca-del-valles--la/repartidor-a-042-015587",
-"published": "2026-11-24",
-"modified": "",
-"company": "",
-"salary": "12.66 EUR/HOUR",
-"text": "Empresa del sector cosmético busca un/a Mozo/a Transportista para trabajar en Sabadell, Terrassa, St. Cugat o Barberà del Vallés y realizar las siguientes tareas:\n Abastecimiento a tiendas.\n Reparto de mercancía.\n Reposición de productos en tienda.\n Entre otras tareas propias del puesto de trabajo.",
-"flags": [],
-"why": {},
-"first_seen": "2026-11-24 15:42"
-},
-{
-"src": "eurofirms",
 "id": "021-021910",
 "title": "Mecánico/a tractores (Contrato estable)",
 "town": "Les Franqueses del Vallès",
@@ -431,28 +415,6 @@
 },
 {
 "src": "eurofirms",
-"id": "062-017249",
-"title": "Empleo de Manipulador/a, Llinars Del Vallès",
-"town": "Llinars del Vallès",
-"town_note": "",
-"url": "https://jobs.eurofirms.com/es/es/llinars-del-valles/manipulador-a-062-017249",
-"published": "",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "Oferta de Empleo de Manipulador/a - 10/11/2026\n Volver a la página principal\n Volver a inicio\n Idioma\n Español\n Català\n Login empresas\n Login candidatos\n Contacta\n Accede\n Login empresas\n Login candidatos\n Contacta\n Área privada\n Perfil\n Configuración\n Cerrar sesión\n ES\n Català\n Volver a ofertas\n Volver\n Manipulador/a\n Llinars Del Vallès, Barcelona\n Empleo de Manipulador/a, Llinars Del Vallès\n Fecha de publicación:\n 10/11/2026\n Horario:\n Jornada completa de 40 horas semanales entre lunes y viernes en turno mañana en horario entre 07:00h y 15:00h con los descansos establecidos por ley.\n Vacantes:\n1\n Salario:\n 9,61€ Bruto/hora\n Población:\n Llinars Del Vallès\n Iniciar sesión para inscribirte\n Comparte esta oferta\n Descripción de la oferta de empleo de Manipulador/a en Llinars Del Vallès\n 👕 MANIPULADOR/A TEXTIL - Llinars del vallés\n📢 ¿Te gustaría formar parte de una importante empresa del sector textil? ¡Esta puede ser tu oportunidad!\n- Posibilidad de desplazamiento en autobús de empresa.\n - Manipulación de prendas textiles.\n- Preparación de pedidos con PDA.\n- Alarmado y desalarmado de prendas.\n- Etiquetado, embolsado, envasado y perchado.\n- Preparación de cajas.\n- Control de calidad.\n- Entre otras tareas propias del puesto de trabajo.\n Función:\n Manipulador/a\n Requisitos:\n ✔️ Experiencia previa como manipulador/a, preferiblemente en empresas del sector textil.\n✔️ Agilidad manual y atención al detalle.\n✔️ Capacidad para realizar tareas repetitivas con precisión.\n✔️ Persona responsable, comprometida y con buena actitud.\n✔️ Disponibilidad para incorporación inmediata.\n✔️ Valorable vehículo propio para desplazarse.\n✔️ Valorable residencia cercana al puesto de trabajo.\n Formación:\n - ESO o equivalente.\n Idiomas:\n - Catalán y castellano hablado y escrito correctamente.\n Iniciar sesión para inscribirte\n 141\n inscritos\n Otras ofertas de empleo de Manipulador/a en Barcelona\n Empleo de Manipulador/a en L'hospitalet De Llobregat, Barcelona\n L'hospitalet De Llobre",
-"flags": [
-"car?",
-"lang_level"
-],
-"why": {
-"car": "valorable vehiculo propio para desplazarse",
-"lang_level": "catalan y castellano hablado y escrito correctamente"
-},
-"first_seen": "2026-11-21"
-},
-{
-"src": "eurofirms",
 "id": "097-004949",
 "title": "Manipulador/a",
 "town": "Llinars del Vallès",
@@ -466,22 +428,6 @@
 "flags": [],
 "why": {},
 "first_seen": "2026-12-23 20:09"
-},
-{
-"src": "eurofirms",
-"id": "036-023369",
-"title": "Plegador/a",
-"town": "Lliçà d'Amunt",
-"town_note": "",
-"url": "https://jobs.eurofirms.com/es/es/llica-d-amunt/plegador-a-036-023369",
-"published": "2026-11-24",
-"modified": "",
-"company": "",
-"salary": "16-17 EUR/HOUR",
-"text": "Empresa del sector metal especializada en corte láser busca un/a Plegador/a para trabajar en una empresa en Polinyà y realizar las siguientes tareas:\n Operar con máquinas de corte láser y plegadoras.\n Programación con control numérico.\n Interpretación de planos y especificaciones.\n Ajuste de parámetros básicos de la máquina.\n Verificación de la calidad de las piezas y medidas.\n Mantenimiento del orden y limpieza en el puesto de trabajo.\n Entre otras funciones propias del puesto.",
-"flags": [],
-"why": {},
-"first_seen": "2026-11-24 10:56"
 },
 {
 "src": "eurofirms",
@@ -657,106 +603,6 @@
 },
 {
 "src": "eurofirms",
-"id": "062-017300",
-"title": "Preparador/a de pedidos",
-"town": "Mataró",
-"town_note": "",
-"url": "https://jobs.eurofirms.com/es/es/mataro/preparador-a-de-pedidos-062-017300",
-"published": "2026-11-24",
-"modified": "",
-"company": "",
-"salary": "11.6-14.08 EUR/HOUR",
-"text": "Empresa del sector cárnico busca incorporar un/a Preparador/a de Pedidos con experiencia para reforzar su equipo logístico de una empresa situada en 📍Mataró. Las tareas a realizar serán las siguientes:\n Manejo de carretilla.\n Carga y descarga de mercancía.\n Preparación de pedidos (picking).\n Uso de PDA para la gestión de pedidos y ubicaciones.\n Preparación y ubicación de palet.\n Organización y mantenimiento del almacén.\n Entre otras tareas propias del puesto de trabajo.",
-"flags": [
-"forklift"
-],
-"why": {
-"forklift": "manejo de carretilla"
-},
-"first_seen": "2026-11-24 10:56"
-},
-{
-"src": "eurofirms",
-"id": "062-017303",
-"title": "Operario/a cárnico",
-"town": "Mataró",
-"town_note": "",
-"url": "https://jobs.eurofirms.com/es/es/mataro/operario-a-carnico-062-017303",
-"published": "2026-11-24",
-"modified": "",
-"company": "",
-"salary": "11.6-14.08 EUR/HOUR",
-"text": "🥩 Etiquetador/a.\n 📍 Empresa del sector cárnico busca incorporar un/a Etiquetador/a con experiencia para reforzar su equipo logístico de una empresa situada en Mataró.\n ¿Que harás en tu día a día?\n Etiquetaje de productos\n .\n Embalaje y preparación de pedidos\n .\n Manipulación de producto alimentario.\n Entre otras tareas propias del puesto de trabajo.",
-"flags": [],
-"why": {},
-"first_seen": "2026-11-24 15:42"
-},
-{
-"src": "eurofirms",
-"id": "062-017304",
-"title": "Operario/a de acabados textiles",
-"town": "Mataró",
-"town_note": "",
-"url": "https://jobs.eurofirms.com/es/es/mataro/operario-a-de-acabados-textiles-062-017304",
-"published": "2026-11-24",
-"modified": "",
-"company": "",
-"salary": "10.28 EUR/HOUR",
-"text": "🧵 ¿Te apasiona el mundo textil y te sientes cómodo/a trabajando con diferentes tipos de tejidos? ¡Esta oportunidad es para ti!\n Buscamos incorporar un/a Operario/a Textil para una empresa consolidada del sector ubicada en Mataró, donde podrás formar parte de un equipo dinámico y en crecimiento.\n Si eres una persona ágil, proactiva y con experiencia en manipulación de tejidos, ¡queremos conocerte!\n Las tareas a realizar serán las siguientes.\n Selección de piezas según las órdenes de fabricación.\n Apertura y despliegue de tejidos para su tratamiento posterior\n .\n Manipulación de distintos tipos de telas.\n Organización y preparación del material.\n Entre otras tareas propias del puesto de trabajo.",
-"flags": [],
-"why": {},
-"first_seen": "2026-11-24 15:42"
-},
-{
-"src": "eurofirms",
-"id": "062-017305",
-"title": "Operario/a de acabados textiles",
-"town": "Mataró",
-"town_note": "",
-"url": "https://jobs.eurofirms.com/es/es/mataro/operario-a-de-acabados-textiles-062-017305",
-"published": "2026-11-24",
-"modified": "",
-"company": "",
-"salary": "10.28 EUR/HOUR",
-"text": "🎨 ¡Buscamos Operario/a de Tintorería Industrial!\n para una empresa situada en Mataró.\n ¿Tienes experiencia en tintorería industrial?\n Si buscas estabilidad, formar parte de una empresa consolidada y seguir desarrollándote en el sector textil, ¡queremos conocerte!\n ¿Qué harás en tu día a día?\n Carga y descarga de tejido en maquinaria de tintura.\n Preparación de baños de tintura.\n Dosificación de colorantes y productos químicos.\n Control de temperaturas, tiempos y procesos de tintura.\n Verificación y seguimiento del color obtenido.\n Interpretación y aplicación de recetas de producción.\n Cumplimiento de los estándares de calidad y seguridad.\n Entre otras tareas propias del puesto de trabajo.",
-"flags": [],
-"why": {},
-"first_seen": "2026-11-24 15:42"
-},
-{
-"src": "eurofirms",
-"id": "062-017306",
-"title": "Operario/a textil",
-"town": "Mataró",
-"town_note": "",
-"url": "https://jobs.eurofirms.com/es/es/mataro/operario-a-textil-062-017306",
-"published": "2026-11-24",
-"modified": "",
-"company": "",
-"salary": "10.28 EUR/HOUR",
-"text": "🧵 ¡Buscamos Operario/a de Rame (Stenter) para el sector textil! para empresa situada en Barcelona.\n ¿Tienes experiencia en tintorería o acabados textiles? ¿Has trabajado con máquinas Rame (Stenter) y buscas una oportunidad estable donde seguir creciendo? ¡Queremos conocerte!\n ¿Qué harás en tu día a día?\n Alimentar el tejido a la máquina Rame.\n Ajustar los parámetros de producción:\n Temperatura\n Velocidad\n Ancho del tejido\n Tensión\n .\n Supervisar el proceso de secado y termofijado.\n Detectar posibles defectos durante la producción.\n Realizar controles de calidad del tejido acabado.\n Cumplimentar órdenes de fabricación.\n Mantener la máquina y el área de trabajo limpias y ordenadas.\n Entre otras tareas propias del puesto de trabajo.",
-"flags": [],
-"why": {},
-"first_seen": "2026-11-24 15:42"
-},
-{
-"src": "eurofirms",
-"id": "062-017310",
-"title": "Auxiliar de servicios",
-"town": "Mataró",
-"town_note": "",
-"url": "https://jobs.eurofirms.com/es/es/mataro/auxiliar-de-servicios-062-017310",
-"published": "2026-11-24",
-"modified": "",
-"company": "",
-"salary": "13.48 EUR/HOUR",
-"text": "🚛 Oferta de Empleo: Un/a Recambista\n 🔧\n ¿Tienes conocimientos de mecánica y te gusta el trato con clientes? ¡Esta puede ser tu oportunidad!\n Buscamos un/a Recambista para incorporarse a una empresa del sector de la automoción en barcelona, realizando funciones tanto de gestión de recambios como de reparto y soporte en taller. Las tareas a realizar serán las siguientes:\n Atención al cliente para la gestión y solicitud de recambios.\n Identificación de referencias en catálogos de piezas.\n Realización y seguimiento de pedidos a proveedores externos.\n Control de plazos de entrega y resolución de incidencias.\n Registro de entradas de material en el sistema.\n Control y gestión de stock.\n Mantenimiento del orden y la limpieza del almacén.\n Preparación y entrega de pedidos mediante furgoneta.\n Gestión de albaranes y documentación de entrega.\n Soporte puntual al equipo de mecánicos.\n Entre otras tareas propias del puesto de trabajo.",
-"flags": [],
-"why": {},
-"first_seen": "2026-11-24 15:42"
-},
-{
-"src": "eurofirms",
 "id": "062-017316",
 "title": "Asesor de inversores (sector inmobiliario) | Autónomo/a",
 "town": "Mataró",
@@ -866,26 +712,6 @@
 "forklift": "transportar jaulas con la carretilla y vaciar contenido en contenedores"
 },
 "first_seen": "2026-11-26 13:04"
-},
-{
-"src": "eurofirms",
-"id": "021-022208",
-"title": "Maquinista",
-"town": "Montornès del Vallès",
-"town_note": "",
-"url": "https://jobs.eurofirms.com/es/es/montornes-del-valles/maquinista-021-022208",
-"published": "2026-11-24",
-"modified": "",
-"company": "",
-"salary": "13.51 EUR/HOUR",
-"text": "En Eurofirms necesitamos incorporar un/a Maquinista para trabajar en empresa del sector Farmacéutico ubicada en Montornés del Vallès. Las tareas que tendrá que realizar son las siguientes:\n Alimentar las máquinas y líneas de producción mediante el suministro de materias primas y materiales auxiliares utilizando carretilla elevadora.\n Realizar el aprovisionamiento continuo de la maquinaria para garantizar la continuidad del proceso productivo.\n Trasladar y ubicar materias primas, producto semielaborado y producto acabado mediante carretilla elevadora.\n Cargar y descargar materiales, asegurando su correcta identificación y ubicación.\n Verificar el stock de materiales en línea y comunicar necesidades de reposición.\n Entre otras tareas propias del puesto de trabajo.",
-"flags": [
-"forklift"
-],
-"why": {
-"forklift": "alimentar las maquinas y lineas de produccion mediante el suministro de materias primas y materiales auxiliares utilizando carretilla elevadora … trasladar y ubicar materias primas producto semielaborado y producto acabado mediante carretilla elevadora"
-},
-"first_seen": "2026-11-24 10:56"
 },
 {
 "src": "eurofirms",
@@ -1080,84 +906,6 @@
 "flags": [],
 "why": {},
 "first_seen": "2026-12-01 21:54"
-},
-{
-"src": "eurofirms",
-"id": "062-017314",
-"title": "Mozo/a almacén",
-"town": "Vilassar de Dalt",
-"town_note": "",
-"url": "https://jobs.eurofirms.com/es/es/vilassar-de-dalt/mozo-a-almacen-062-017314",
-"published": "2026-11-24",
-"modified": "",
-"company": "",
-"salary": "9.7 EUR/HOUR",
-"text": "Eurofirms selecciona un/a Mozo/a de Almacén para una empresa situada en Villasar de Dalt. 📦\n Carga y descarga de mercancía.\n Ubicación de material en almacén.\n Apoyo en tareas generales de logística.\n Entre otras tareas propias del puesto de trabajo.",
-"flags": [],
-"why": {},
-"first_seen": "2026-11-24 15:42"
-},
-{
-"src": "eurofirms",
-"id": "062-017301",
-"title": "Camarero/a",
-"town": "Vilassar de Mar",
-"town_note": "",
-"url": "https://jobs.eurofirms.com/es/es/vilassar-de-mar/camarero-a-062-017301",
-"published": "2026-11-24",
-"modified": "",
-"company": "",
-"salary": "11.9-14.87 EUR/HOUR",
-"text": "🍽️ Únete a un restaurante con sabor de mar en Vilassar de Mar!\n ¿Te apasiona la atención al cliente/a y disfrutas trabajando en un ambiente dinámico y con buen equipo? Esta oportunidad es para tí!\n Buscamos Camarero/a para incorporarse en un reconocido restaurando de Vilassar de Mar, donde la buena gastronomía y el excelente servicio son protagonistas.\n Las tareas a realizar serán las siguientes:\n Atender los clientes/as de manera amable y profesional.\n Tomar pedidos de comer y bebida.\n Preparar y mantener el área de trabajo limpia y ordenada.\n Montar y recoger mesas antes y después del servicio.\n Gestionar cobros y manejo de caja (efectivo y TPV), cuando corresponda.\n Entre otras funciones propias del puesto de trabajo.",
-"flags": [
-"kitchen_meat_alcohol"
-],
-"why": {
-"kitchen_meat_alcohol": "camarero a … buscamos camarero a para incorporarse en un reconocido restaurando de vilassar de mar donde la buena gastronomia y el excelente servicio son protagonistas"
-},
-"first_seen": "2026-11-24 10:56"
-},
-{
-"src": "eurofirms",
-"id": "062-017302",
-"title": "Ayudante de cocina",
-"town": "Vilassar de Mar",
-"town_note": "",
-"url": "https://jobs.eurofirms.com/es/es/vilassar-de-mar/ayudante-de-cocina-062-017302",
-"published": "2026-11-24",
-"modified": "",
-"company": "",
-"salary": "11.9-14.87 EUR/HOUR",
-"text": "Para un restaurante en Vilassar de Mar buscamos un/a Ayudante de Cocina. Las funciones a realizar son las siguientes:\n Preparar ingredientes (cortar, pelar, porcionar y organizar alimentos antes del servicio).\n Mantener la limpieza y la orden en la cocina, utensilios y superficies de trabajo.\n Apoyar al cocinero en la elaboración básica de platos y en el montaje de preparaciones.\n Controlar y reponer productos necesarios para el servicio diario.\n Cumplir las normas de higiene y seguridad alimentaria durante todas las tareas.\n Entre otras funciones propias del puesto de trabajo.",
-"flags": [
-"kitchen_meat_alcohol"
-],
-"why": {
-"kitchen_meat_alcohol": "ayudante de cocina … para un restaurante en vilassar de mar buscamos un a ayudante de cocina … mantener la limpieza y la orden en la cocina utensilios y superficies de trabajo"
-},
-"first_seen": "2026-11-24 10:56"
-},
-{
-"src": "eurofirms",
-"id": "062-017307",
-"title": "Ayudante de cocina",
-"town": "Vilassar de Mar",
-"town_note": "",
-"url": "https://jobs.eurofirms.com/es/es/vilassar-de-mar/ayudante-de-cocina-062-017307",
-"published": "2026-11-24",
-"modified": "",
-"company": "",
-"salary": "11.12-13.9 EUR/HOUR",
-"text": "👨‍🍳 ¡Buscamos Ayudante de Cocina para unirse a nuestro equipo!\n ¿Te apasiona la gastronomía y disfrutas trabajando en un entorno dinámico? Si quieres formar parte de un equipo profesional donde podrás desarrollar tus habilidades culinarias y crecer profesionalmente, ¡esta oportunidad es para ti! Buscamos Ayudantes de cocina (H/M) para un restaurante ubicado en Vilassar de Mar.\n ¿Cuáles serán tus funciones?\n Realizar la producción de bases y preelaboraciones: fondos, salsas, cortes de vegetales, limpieza y preparación de carnes y pescados.\n Gestionar de forma autónoma la partida de fríos siguiendo las recetas e indicaciones del equipo de cocina.\n Colaborar en el emplatado y acabado de los platos durante el servicio.\n Garantizar que la mise en place de las diferentes estaciones esté preparada antes de cada turno.\n Comunicar incidencias relacionadas con falta de stock o productos en mal estado.\n Realizar la limpieza y desinfección de superficies, áreas de trabajo, cámaras y maquinaria de cocina.\n Cumplir rigurosamente las normas de higiene, seguridad alimentaria y APPCC.\n Etiquetar correctamente las elaboraciones indicando fechas de producción y caducidad.\n Entre otras tareas propias del puesto de trabajo.",
-"flags": [
-"kitchen_meat_alcohol"
-],
-"why": {
-"kitchen_meat_alcohol": "ayudante de cocina … buscamos ayudante de cocina para unirse a nuestro equipo … buscamos ayudantes de cocina h m para un restaurante ubicado en vilassar de mar"
-},
-"first_seen": "2026-11-24 15:42",
-"repost_of": "eurofirms:062-017302",
-"repost_first_seen": "2026-11-24 10:56"
 },
 {
 "src": "feinaactiva",
@@ -8831,27 +8579,6 @@
 ],
 "why": {
 "forklift": "experiencia com a carretoner a"
-},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92327735",
-"title": "AUXILIAR ADMINISTRATIVO/A",
-"town": "Montmeló",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327735",
-"published": "2026-10-27",
-"modified": "",
-"company": "Empresa Constructora",
-"salary": "1500-1800 €/mes",
-"text": "Registro de albaranes y pedidos de compra, registro y contabilización de facturas, control documental de las subcontratas, confección de ofertas, tareas de cierre.\nExperiència: Experiència 1 anys. Experiencia de 1 años en tareas administrativas.. Competències / coneixements:  Grado Superior de Administración y Finanzas y Conocimientos de SAP (ambos requisitos no son imprescindibles)\nTrabajo en equipo\nRequisits: Disponibilitat de vehicle\nEstudis: Grado Superior de Administración y Finanzas\nContracte laboral indefinit\nJornada completa",
-"flags": [
-"diploma",
-"exp:1"
-],
-"why": {
-"diploma": "grado superior de administracion y finanzas y conocimientos de sap ambos requisitos no son imprescindibles … grado superior de administracion y finanzas"
 },
 "first_seen": ""
 },
@@ -18167,6 +17894,22 @@
 },
 {
 "src": "iman",
+"id": "auxiliar-de-servicios-indefinido-completa-sabadell",
+"title": "Auxiliar de Servicios - Indefinido - Completa | Sabadell",
+"town": "Sabadell",
+"town_note": "",
+"url": "https://empleo.imancorp.es/jobs/auxiliar-de-servicios-indefinido-completa-sabadell",
+"published": "2026-12-24",
+"modified": "",
+"company": "",
+"salary": "",
+"text": "Volver\n Volver\n Iniciar sesión\n ¡Aplica ahora!\n Sabadell\n Profesiones, artes y oficios\n Otros oficios\n Servicios de seguridad\n Intensiva - Noche\n Presencial\n Empleado\n Otros\n Auxiliar de Servicios - Indefinido - Completa | Sabadell\n Publicada\n 24 de Diciembre\n En IMAN Corporación buscamos incorporar un/a Auxiliar de Servicios para trabajar en las instalaciones de uno de nuestros clientes en la zona de Sabadell (Barcelona).\n Si buscas una oportunidad laboral estable y tienes disponibilidad para trabajar en diferentes turnos, ¡esta oferta puede interesarte!\n ¿Cuáles serán tus funciones?\n Control de accesos.\n Realización de rondas de mantenimiento.\n Pesaje y control de camiones.\n Registro de información mediante herramientas informáticas.\n ¿Qué ofrecemos?\n Contrato indefinido.\n Jornada completa.\n Salario según convenio.\n Incorporación inmediata .\n Horario según cuadrante:\n De lunes a viernes: de 19:00 h a 07:00 h.\n Sábados: de 14:00 h a 22:00 h o de 22:00 h a 07:00 h.\n Domingos y festivos: de 07:00 h a 19:00 h o de 19:00 h a 07:00 h.\n Formación previa de aproximadamente 3 días.\n ¿Qué requisitos necesitas?\n Manejo básico de herramientas ofimáticas y ordenadores.\n Disponibilidad para trabajar en los turnos indicados.\n Persona responsable, organizada y con capacidad de adaptación.\n Incorporación según la fecha prevista.\n ¿Te interesa?\n ¡No dudes en inscribirte! En IMAN Corporación estamos comprometidos con la igualdad de género, por lo que este proceso se llevará a cabo respetando el principio de no discriminación e igualdad de oportunidades, y se basará en los méritos y las capacidades de los candidatos/as.\n Requisitos mínimos\n Manejo básico de herramientas ofimáticas y ordenadores.\n Disponibilidad para trabajar en los turnos indicados.\n Persona responsable, organizada y con capacidad de adaptación.\n Incorporación según la fecha prevista.",
+"flags": [],
+"why": {},
+"first_seen": "2026-12-24 20:12"
+},
+{
+"src": "iman",
 "id": "ayudante-de-cocinero-a-93d04ab2-1dc3-4fa8-878f-8544d38ae7a0",
 "title": "Ayudante de Cocinero/a",
 "town": "Sabadell",
@@ -24097,10 +23840,10 @@
 {
 "src": "ras",
 "id": "8941562",
-"title": "OPERARIO/A CON CARNET DE CARRETILLA",
+"title": "OPERARIO/A QUÍMICO/A CON CARNET DE CARRETILLA",
 "town": "Sabadell",
 "town_note": "",
-"url": "https://empleo.ras-interim.es/jobs/8941562-operario-a-con-carnet-de-carretilla",
+"url": "https://empleo.ras-interim.es/jobs/8941562-operario-a-quimico-a-con-carnet-de-carretilla",
 "published": "2026-12-23",
 "modified": "",
 "company": "",
@@ -24110,7 +23853,7 @@
 "forklift"
 ],
 "why": {
-"forklift": "operario a con carnet de carretilla … desde la oficina ras interim sabadell seleccionamos operario a con carnet de carretilla para una empresa del sector quimico ubicada en castellar del valles … ubicacion y movimiento de mercancias utilizando transpaleta o carretilla frontal imprescindible carne y experiencia"
+"forklift": "operario a quimico a con carnet de carretilla … desde la oficina ras interim sabadell seleccionamos operario a con carnet de carretilla para una empresa del sector quimico ubicada en castellar del valles … ubicacion y movimiento de mercancias utilizando transpaleta o carretilla frontal imprescindible carne y experiencia"
 },
 "first_seen": "2026-12-23 20:09"
 },
