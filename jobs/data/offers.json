@@ -1,46 +1,46 @@
 {
-"built": "2026-12-25 20:04 UTC",
+"built": "2026-12-26 07:17 UTC",
 "sources": {
 "xaloc": {
 "ok": false,
 "error": "URLError: <urlopen error timed out>",
-"at": "2026-12-25 20:07"
+"at": "2026-12-26 07:19"
 },
 "feinaactiva": {
 "ok": true,
 "count": 614,
-"secs": 10,
-"at": "2026-12-25 20:07"
+"secs": 6,
+"at": "2026-12-26 07:19"
 },
 "eurofirms": {
 "ok": true,
 "count": 44,
 "secs": 1,
-"at": "2026-12-25 20:07"
+"at": "2026-12-26 07:19"
 },
 "randstad": {
 "ok": true,
-"count": 144,
-"secs": 180,
-"at": "2026-12-25 20:10"
+"count": 145,
+"secs": 176,
+"at": "2026-12-26 07:22"
 },
 "iman": {
 "ok": true,
 "count": 286,
-"secs": 54,
-"at": "2026-12-25 20:11"
+"secs": 48,
+"at": "2026-12-26 07:23"
 },
 "ras": {
 "ok": true,
 "count": 79,
-"secs": 2,
-"at": "2026-12-25 20:11"
+"secs": 3,
+"at": "2026-12-26 07:23"
 },
 "meditempus": {
 "ok": true,
-"count": 29,
-"secs": 1,
-"at": "2026-12-25 20:11"
+"count": 34,
+"secs": 44,
+"at": "2026-12-26 07:24"
 }
 },
 "offers": [
@@ -18248,6 +18248,26 @@
 },
 {
 "src": "meditempus",
+"id": "administrativo-a-de-almacen",
+"title": "ADMINISTRATIVO/A DE ALMACÉN",
+"town": "Cabrera de Mar",
+"town_note": "",
+"url": "https://www.meditempus.com/oferta/administrativo-a-de-almacen/",
+"published": "2026-12-18",
+"modified": "",
+"company": "",
+"salary": "",
+"text": "ADMINISTRATIVO/A DE ALMACÉN - Meditempus ADMINISTRATIVO/A DE ALMACÉN - Meditempus Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto Login Empleado Cliente Home Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto ADMINISTRATIVO/A DE ALMACÉN Funciones Estamos buscando un/a Administrativo/a de Almacén para empresa del sector logística situada en Cabrera de Mar. Realizará tareas de : • Preparación y gestión administrativa de pedidos. • Elaboración y emisión de albaranes. • Gestión y control de las salidas de mercancía y expedición de bultos. • Control y seguimiento de los envíos. • Realización y actualización de inventarios. • Registro y control de movimientos de almacén. • Gestión de documentación relacionada con la actividad logística Requisitos • Experiencia previa mínima de 1 año en puestos de administración de almacén o logística. • Manejo de Excel • Conocimientos de gestión de pedidos, albaranes y expediciones. • Persona organizada, resolutiva y con capacidad de trabajo en equipo. • Atención al detalle y capacidad de gestión. • Formación en transporte y/o logística. • Vehículo propio • Disponibilidad para trabajar en jornada intensiva de 07:00 a 15:00 Se ofrece Inicial ETT + incorporación a empresa (trabajo estable) Banda salarial de 21 a 23k Detalles de la oferta Publicación 18/12/2026 Fecha límite 17/01/2027 Población Cabrera de Mar Provincia Barcelona Número de vacantes 1 Inscribirme a esta oferta ¡Síguenos en LinkedIn! SOY EMPRESA BUSC",
+"flags": [
+"car"
+],
+"why": {
+"car": "vehiculo propio"
+},
+"first_seen": "2026-12-26 07:17"
+},
+{
+"src": "meditempus",
 "id": "administrativo-a-de-trafico",
 "title": "ADMINISTRATIVO/A DE TRAFICO",
 "town": "Cabrera de Mar",
@@ -18390,6 +18410,27 @@
 },
 {
 "src": "meditempus",
+"id": "administrativo-a-dpt-contable-y-logistico-jornada-parcial-ingles-alto",
+"title": "Administrativo/a dpt.contable y logístico jornada parcial -inglés alto",
+"town": "Lliçà de Vall",
+"town_note": "",
+"url": "https://www.meditempus.com/oferta/administrativo-a-dpt-contable-y-logistico-jornada-parcial-ingles-alto/",
+"published": "2026-12-18",
+"modified": "",
+"company": "",
+"salary": "",
+"text": "Administrativo/a dpt.contable y logístico jornada parcial -inglés alto - Meditempus Administrativo/a dpt.contable y logístico jornada parcial -inglés alto - Meditempus Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto Login Empleado Cliente Home Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto Administrativo/a dpt.contable y logístico jornada parcial -inglés alto Funciones Empresa dedicada al montaje de armarios insonorizados precisa incorporar un/a Administrativo/a para dar soporte al departamento contable y logístico. Requisitos CFGS Administración y Finanzas o similar. Experiencia mínima de 3 años en el puesto. Nivel alto de ofimática. IMPRESCINDIBLE NIVEL alto de inglés. Disponibilidad de vehículo para llegar al puesto de trabajo. Disponibilidad de incorporación en enero. Se ofrece Incorporación por ETT. Jornada parcial 5-6h diarias. 14,65 euros brutos hora. Detalles de la oferta Publicación 18/12/2026 Fecha límite 16/02/2027 Población Lliçà de Vall Provincia Barcelona Número de vacantes 1 Inscribirme a esta oferta ¡Síguenos en LinkedIn! SOY EMPRESA BUSCO",
+"flags": [
+"diploma",
+"english"
+],
+"why": {
+"diploma": "requisitos cfgs administracion y finanzas o similar"
+},
+"first_seen": "2026-12-26 07:17"
+},
+{
+"src": "meditempus",
 "id": "lijador-a-barniz-empresa-carpinteria",
 "title": "Lijador/a barniz empresa carpintería",
 "town": "Lliçà de Vall",
@@ -18439,6 +18480,28 @@
 "car": "vehiculo propio se ofrece contrato temporal por ett del 9 al 23 de diciembre jornada de 40 horas semanales de lunes a viernes horario de 06 00 a 14 00 salario 1"
 },
 "first_seen": "2026-12-08 03:45"
+},
+{
+"src": "meditempus",
+"id": "electromecanico-a-2",
+"title": "Electromecánico/a",
+"town": "Mollet del Vallès",
+"town_note": "",
+"url": "https://www.meditempus.com/oferta/electromecanico-a-2/",
+"published": "2026-12-21",
+"modified": "",
+"company": "",
+"salary": "",
+"text": "a Funciones Empresa multinacional de mantenimiento industrial precisa incorporar un/a electromecánico/a especializado en el ámbito industrial para realizar el mantenimiento preventivo y correctivo eléctrico de maquinaria y líneas de producción. Como electromecánico/a te encargarás del mantenimiento de cuadros eléctricos, automatismos, PLC's, líneas de producción, maquinaria industrial como dosificadoras, llenadoras, paletizadoras, enfardadoras, etc. Las instalaciones del cliente se ubican en en Mollet del Vallés. Como electromecánico/a industrial tus responsabilidades incluirán: - Seguir los planes de mantenimiento preventivo y correctivo a corto, medio y largo plazo. - Diagnosticar, reparar y ajustar distintos tipos de maquinaria, instalaciones y equipos eléctricos - Montaje, instalación, puesta en marcha y reparación de equipos electromecánicos industriales. - Proponer modificaciones de las instalaciones de acuerdo con la documentación técnica para garantizar la viabilidad del montaje, resolviendo los problemas de su competencia e informando de otras contingencias. - Interpretación de esquemas eléctricos Si cuentas con la formación, experiencia requerida y en búsqueda de empleo como Electromecánico/a industrial ¡no dudes en inscribirte en nuestra oferta de empleo! Requisitos Formación CFGS/FPII en electricidad, automatismos o similar Valorable conocimientos de mantenimiento de automatismos y PLC Disponibilidad de incorporación inmediata Disponibilidad de trabajar a turnos rotativos Vehículo propio Se ofrece Trabajo estable con posibilidad de contrato por estructura de empresa Contrato inicial por ETT + incorporación a empresa Jornada de 40 horas semanales de lunes a domingo con los respectivos descansos (turnos según cuadrante) Salario bruto anual de 30.000€ + pluses Detalles de la oferta Publicación 21/12/2026 Fecha límite 31/01/2027 Población Mollet del Valles Provincia Barcelona Número de vacantes 2 Inscribirme a esta oferta ¡Síguenos en LinkedIn! SOY EMPRESA B",
+"flags": [
+"car?",
+"diploma?"
+],
+"why": {
+"car": "requisitos formacion cfgs fpii en electricidad automatismos o similar valorable conocimientos de mantenimiento de automatismos y plc disponibilidad de incorpora",
+"diploma": "requisitos formacion cfgs fpii en electricidad automatismos o similar valorable conocimientos de mantenimiento de automatismos y plc disponibilidad de incorpora"
+},
+"first_seen": "2026-12-26 07:17"
 },
 {
 "src": "meditempus",
@@ -18634,6 +18697,22 @@
 },
 {
 "src": "meditempus",
+"id": "administrativo-a-servicios-centralizados",
+"title": "ADMINISTRATIVO/A SERVICIOS CENTRALIZADOS",
+"town": "Sabadell",
+"town_note": "",
+"url": "https://www.meditempus.com/oferta/administrativo-a-servicios-centralizados/",
+"published": "2026-12-18",
+"modified": "",
+"company": "",
+"salary": "",
+"text": "ADMINISTRATIVO/A SERVICIOS CENTRALIZADOS - Meditempus ADMINISTRATIVO/A SERVICIOS CENTRALIZADOS - Meditempus Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto Login Empleado Cliente Home Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto ADMINISTRATIVO/A SERVICIOS CENTRALIZADOS Funciones - Revisar y validar los expedientes que gestionan.. - Atender la recepción, llamadas y gestión de tiquets mediante una plataforma - Hacer el control diario de todos los tramites que se realizan - Archivo y gestión documental de forma digital Requisitos - Persona organizada, metódica y proactiva - Responsable y capacidad de trabajo en equipo - Persona resolutiva y dinámica con capacidad de gestionar un gran volumen de faena - Empatía para gestionar situaciones difíciles con los gestores - Capacidad de seguir procesos con un método - Gestionar bajo \"timings\" - Se valorará los conocimientos de la normativa de vehiculos y de conductores y trámites de la DGT - Nivel avanzado de Microsoft Office - Catalán y castellano escritos y hablados Se ofrece - Contrato fijo discontinuo + contrato por empresa - Salario entre 18k-19k - Horario de lunes a miércoles de 9:00 a 17:00 - Jueves de 8:00 a 17:00 - Viernes de 8:00 a 15:00 Detalles de la oferta Publicación 18/12/2026 Fecha límite 01/01/2027 Población SABADELL Provincia Barcelona Número de vacantes 1 Inscribirme a esta oferta ¡Síguenos en LinkedIn! SOY EMPRESA BUSCO EMPL",
+"flags": [],
+"why": {},
+"first_seen": "2026-12-26 07:17"
+},
+{
+"src": "meditempus",
 "id": "operario-a-de-mantenimiento-sentmenat",
 "title": "OPERARIO/A DE MANTENIMIENTO SENTMENAT",
 "town": "Sabadell",
@@ -18653,6 +18732,22 @@
 "diploma": "cfgm mantenimiento o similar"
 },
 "first_seen": "2026-12-16 01:00"
+},
+{
+"src": "meditempus",
+"id": "operario-a-metal-sabadell",
+"title": "OPERARIO/A METAL SABADELL",
+"town": "Sabadell",
+"town_note": "",
+"url": "https://www.meditempus.com/oferta/operario-a-metal-sabadell/",
+"published": "2026-12-16",
+"modified": "",
+"company": "",
+"salary": "",
+"text": "OPERARIO/A METAL SABADELL - Meditempus OPERARIO/A METAL SABADELL - Meditempus Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto Login Empleado Cliente Home Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto OPERARIO/A METAL SABADELL Funciones Desde Meditempus Sabadell precisamos incorporar un/a operario/a del metal con experiencia en el sector. Las principales funciones serian: -Montaje de máquinas automáticas -Manipulación de piezas -Unión de componentes -Preparación de superficies Requisitos Disponibilidad incorporación inmediata Experiencia como operario/a en el sector del metal Se ofrece 14,78 euros brutos hora Horario: de 7:30h a 13:00h y de 13:30h a 16:00h (lunes-viernes) Contrato temporal a través de Meditempus Detalles de la oferta Publicación 16/12/2026 Fecha límite 30/12/2026 Población SABADELL Provincia Barcelona Número de vacantes 1 Inscribirme a esta oferta ¡Síguenos en LinkedIn! SOY EMPRESA BUSCO EMPL",
+"flags": [],
+"why": {},
+"first_seen": ""
 },
 {
 "src": "meditempus",
@@ -19371,6 +19466,28 @@
 },
 {
 "src": "randstad",
+"id": "3033798",
+"title": "Conductor/a VTC jornada completa turno tarde-noche (Barcelona)",
+"town": "Badalona",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/conductor-a-vtc-jornada-completa-turno-tarde-noche-barcelona-3033798/",
+"published": "2026-12-26",
+"modified": "",
+"company": "",
+"salary": "1400-1800 EUR/MONTH",
+"text": "Te encargarás de recoger clientes con puntualidad asegurando que lleguen correctamente a su destino. Requisitos del puesto: - Carnet de conducir tipo b con 8 o más puntos.\n- 2 años de antigüedad en el carnet de conducir.\n- Se valorará conocimientos en navegador Waze, así como de la ciudad de Barcelona. Formación: Sin estudios\n Conocimientos: Permiso de conducir clase B\nTus beneficios: Se acoge al Convenio Colectivo IAAVB2014 y de empresa: Vector Ronda Teleport, SL\n- Contrato indefinido (directamente con la empresa).\n- Sueldo fijo: 1.424,50¿ brutos / mes + incentivos mensuales por facturación, bonos semanales y propinas.\n- En jornada completa: dos días libres a la semana (Lunes a Jueves) y cada 5 semanas (Domingo y Lunes)\n- Sistema de descansos especiales cada 6 meses y 12 meses.\n- Vehículos de empresa, Todos los coches son CERO o ECO, y cuentan con coches tanto manuales como automáticos.\n - Tarjeta gasolina, seguro para tramitación de multas y teléfono móvil.\n- Formación a cargo de la empresa.\n- Promoción interna y desarrollo dentro de la compañía.\n- Puntos concertados de limpieza de vehículo.\n- Vehículo de empresa, tarjeta gasolina, seguro para tramitación de multas y teléfono móvil.\n- Promoción interna y desarrollo dentro de la compañía.\n- Sesiones de fisioterapia: a domicilio por 8¿ (la compañía pagará el 80% de la sesión)",
+"flags": [
+"car"
+],
+"why": {
+"car": "carnet de conducir tipo b con 8 o mas puntos … 2 anos de antiguedad en el carnet de conducir … permiso de conducir clase b"
+},
+"first_seen": "2026-12-26 07:17",
+"repost_of": "randstad:3032544",
+"repost_first_seen": "2026-12-18 19:14"
+},
+{
+"src": "randstad",
 "id": "3033831",
 "title": "Agente Comercial Seguros",
 "town": "Badalona",
@@ -19789,27 +19906,6 @@
 "diploma": "ciclo formativo grado superior"
 },
 "first_seen": ""
-},
-{
-"src": "randstad",
-"id": "3026594",
-"title": "Agente de Atención al Cliente (Sector Mensajería / Logística)",
-"town": "Granollers",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/agente-atencion-al-cliente-sector-mensajeria-logistica-3026594/",
-"published": "2026-11-26",
-"modified": "",
-"company": "",
-"salary": "21000-21000 EUR/YEAR",
-"text": "Integrándote en el equipo de Customer Service de la delegación de Granollers, te encargarás de:\nAtención multicanal: Gestión de consultas de clientes y destinatarios por vía telefónica y correo electrónico.\nSeguimiento de expediciones: Control y trazabilidad de envíos diarios, informando sobre estados de entrega y horarios.\nResolución de incidencias: Gestión ágil de entregas fallidas, cambios de dirección, roturas, extravíos o reclamaciones urgentes.\nCoordinación operativa: Comunicación directa y continua con el equipo de almacén, reparto y agencias colaboradoras para asegurar el cumplimiento de los plazos de entrega. Requisitos del puesto: Experiencia: Experiencia previa demostrable en atención al cliente dentro del sector de la mensajería, paquetería o logística urgente.\nHabilidades clave: Capacidad resolutiva, tolerancia al estrés en picos de trabajo, agilidad informática y excelentes dotes de comunicación.\nIdiomas: Dominio fluido de castellano y catalán.\nMovilidad y ubicación: Residencia en la comarca del Vallès (o alrededores cercanos) y disponer de vehículo propio para desplazarse hasta el centro de trabajo en Granollers.\nDisponibilidad: Disponibilidad para incorporación inmediata y flexibilidad dentro de la franja operativa de 8:00 h a 20:00 h. Formación: Educación primaria\n Conocimientos: Logística\n, Mensajería\n Experiencia: 1 año\nTus beneficios: Incorporación: Inmediata.\nRetribución salarial: 1.799 ¿ brutos/mes distribuidos en 12 pagas (21.588 ¿ brutos/año).\nJornada y horarios:\nContrato a jornada completa\nTurnos rotativos o asignados para cubrir la franja de servicio de 8:00 h a 20:00 h en las oficinas de Granollers\nIntegración en un equipo consolidado dentro de un sector en constante actividad.",
-"flags": [
-"car",
-"exp:1"
-],
-"why": {
-"car": "residencia en la comarca del valles o alrededores cercanos y disponer de vehiculo propio para desplazarse hasta el centro de trabajo en granollers"
-},
-"first_seen": "2026-11-26 13:04"
 },
 {
 "src": "randstad",
@@ -21623,6 +21719,28 @@
 },
 "first_seen": "2026-12-23 10:48",
 "repost_of": "randstad:3032573",
+"repost_first_seen": "2026-12-18 19:14"
+},
+{
+"src": "randstad",
+"id": "3033717",
+"title": "Conductor/a VTC jornada completa turno tarde-noche (Barcelona)",
+"town": "Sabadell",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/conductor-a-vtc-jornada-completa-turno-tarde-noche-barcelona-3033717/",
+"published": "2026-12-26",
+"modified": "",
+"company": "",
+"salary": "1400-1800 EUR/MONTH",
+"text": "Te encargarás de recoger clientes con puntualidad asegurando que lleguen correctamente a su destino. Requisitos del puesto: - Carnet de conducir tipo b con 8 o más puntos.\n- 2 años de antigüedad en el carnet de conducir.\n- Se valorará conocimientos en navegador Waze, así como de la ciudad de Barcelona. Formación: Sin estudios\n Conocimientos: Permiso de conducir clase B\nTus beneficios: Se acoge al Convenio Colectivo IAAVB2014 y de empresa: Vector Ronda Teleport, SL\n- Contrato indefinido (directamente con la empresa).\n- Sueldo fijo: 1.424,50 euros brutos / mes + incentivos mensuales por facturación, bonos semanales y propinas.\n- En jornada completa: dos días libres a la semana (Lunes a Jueves) y cada 5 semanas (Domingo y Lunes)\n- Sistema de descansos especiales cada 6 meses y 12 meses.\n- Vehículos de empresa, Todos los coches son CERO o ECO, y cuentan con coches tanto manuales como automáticos.\n - Tarjeta gasolina, seguro para tramitación de multas y teléfono móvil.\n- Formación a cargo de la empresa.\n- Promoción interna y desarrollo dentro de la compañía.\n- Puntos concertados de limpieza de vehículo.\n- Vehículo de empresa, tarjeta gasolina, seguro para tramitación de multas y teléfono móvil.\n- Promoción interna y desarrollo dentro de la compañía.\n- Sesiones de fisioterapia: a domicilio por 8¿ (la compañía pagará el 80% de la sesión)",
+"flags": [
+"car"
+],
+"why": {
+"car": "carnet de conducir tipo b con 8 o mas puntos … 2 anos de antiguedad en el carnet de conducir … permiso de conducir clase b"
+},
+"first_seen": "2026-12-26 07:17",
+"repost_of": "randstad:3032634",
 "repost_first_seen": "2026-12-18 19:14"
 },
 {
