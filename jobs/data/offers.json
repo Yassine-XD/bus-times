@@ -1,46 +1,46 @@
 {
-"built": "2026-12-27 11:41 UTC",
+"built": "2026-12-27 19:06 UTC",
 "sources": {
 "xaloc": {
 "ok": false,
 "error": "URLError: <urlopen error timed out>",
-"at": "2026-12-27 11:44"
+"at": "2026-12-27 19:08"
 },
 "feinaactiva": {
 "ok": true,
-"count": 614,
-"secs": 5,
-"at": "2026-12-27 11:44"
+"count": 612,
+"secs": 7,
+"at": "2026-12-27 19:08"
 },
 "eurofirms": {
 "ok": true,
 "count": 39,
-"secs": 1,
-"at": "2026-12-27 11:44"
+"secs": 2,
+"at": "2026-12-27 19:08"
 },
 "randstad": {
 "ok": true,
 "count": 139,
-"secs": 195,
-"at": "2026-12-27 11:47"
+"secs": 185,
+"at": "2026-12-27 19:11"
 },
 "iman": {
 "ok": true,
 "count": 286,
-"secs": 46,
-"at": "2026-12-27 11:48"
+"secs": 50,
+"at": "2026-12-27 19:12"
 },
 "ras": {
 "ok": true,
 "count": 79,
-"secs": 3,
-"at": "2026-12-27 11:48"
+"secs": 0,
+"at": "2026-12-27 19:12"
 },
 "meditempus": {
 "ok": true,
 "count": 33,
 "secs": 1,
-"at": "2026-12-27 11:48"
+"at": "2026-12-27 19:12"
 }
 },
 "offers": [
@@ -4263,44 +4263,6 @@
 "why": {
 "diploma": "titol fp de grau superior"
 },
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92327969",
-"title": "178. MECÀNIC/A DE TALLER",
-"town": "Granollers",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327969",
-"published": "2026-10-30",
-"modified": "",
-"company": "Empresa de Recursos Humans",
-"salary": "1900-2200 €/mes",
-"text": "Muntatge i assemblatge de peces, components i conjunts mecànics a partir de plànols tècnics complexos.\nRealització de treballs de mecanització de peces de dimensions petites i mitjanes mitjançant torn i fresadora.\nExecució de treballs de soldadura manual amb diferents tècniques: MIG, TIG i elèctrode.\nReparació, revisió i manteniment d'equips i sistemes mecànics.\nInterpretació de plànols complexos per garantir la precisió i qualitat dels muntatges.\nDetecció i resolució d'incidències mecàniques al taller, utilitzant els recursos disponibles.\nRealització de tasques de manteniment i implantacions a les plantes de recuperació dels clients.\nDesplaçaments puntuals a les instal·lacions dels clients, inicialment al Marroc i Egipte, i a altres països segons els nous projectes.\nCol·laboració amb l'equip de taller per garantir el bon funcionament dels processos de treball.\nExperiència: Experiència 2 anys. Experiència en soldadura MIG, TIG i elèctrode.. Competències / coneixements: - Coneixements avançats de mecànica industrial.\n- Coneixements de mecatrònica i sistemes mecànics.\n- Domini del torn i la fresadora.\n- Interpretació de plànols tècnics complexos.\n- Capacitat de muntatge, assemblatge, reparació i manteniment d'equips mecànics.\n- Es valoraran coneixements de francès o anglès.\nRequisits: Disponibilitat per viatjar. català (parlat Superior, escrit Superior), espanyol (parlat Superior, escrit Superior), francès (parlat Superior, escrit Superior), anglès (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"english",
-"exp:2"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92327974",
-"title": "182. ENGINYER/A DE PROCESSOS INDUSTRIALS",
-"town": "Granollers",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327974",
-"published": "2026-10-30",
-"modified": "",
-"company": "GROWING UP HR SL",
-"salary": "2500-3700 €/mes",
-"text": "Analitzar els dissenys i plànols tècnics mitjançant eines CAD, com SolidWorks, per definir els procediments de fabricació i assemblatge.\nEstructurar i gestionar els processos productius dins del sistema ERP, establint les fases de treball, els recursos necessaris i les llistes de materials (BOM).\nIdentificar les peces, els components i els utillatges necessaris per garantir un muntatge eficient i de qualitat.\nElaborar, revisar i estandarditzar la documentació tècnica, les instruccions de treball i els procediments de fabricació i muntatge.\nSupervisar el compliment dels estàndards de qualitat i les normatives ISO aplicables.\nAnalitzar els procediments de taller, incloent-hi treballs mecànics i de soldadura, per detectar oportunitats d'optimització.\nProposar millores en l'organització del magatzem, la gestió d'estocs i el control de materials.\nCol·laborar amb els equips d'enginyeria i taller per resoldre incidències i implementar noves metodologies que permetin optimitzar costos, temps i qualitat.\nExperiència: Experiència 3 anys. Experiència o coneixements en gestió de processos productius, estandardització i millora contínua.\nExperiència en departaments d'enginyeria de processos, mètodes, producció o industrialització.\nExperiència en entorns industrials de muntatge i assemblatge de components mecànics.\nExperiència en l'elaboració d'instruccions de fabricació i muntatge i documentació tècnica.\nExperiència en el sector de la defensa o aeronàutic.. Competències / coneixements: Coneixements de processos industrials, producció, muntatge i assemblatge mecànic.\nConeixements d'eines ERP per a la gestió d'estructures de producte, materials i processos.\nConeixements de programes de disseny CAD 3D, especialment SolidWorks o similars.\nConeixements de processos relacionats amb utillatges, soldadura i treballs del metall.\nConeixements de normatives ISO i sistemes de gestió de qualitat.\nConeixements en definició de necessitats de materials, gestió d'estocs i optimització de processos logístics interns.\nConeixements de metodologies de millora contínua.\nConeixements d'anglès tècnic.\nRequisits: català (parlat Superior, escrit Superior), espanyol (parlat Superior, escrit Superior), anglès (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"english",
-"exp:3"
-],
-"why": {},
 "first_seen": ""
 },
 {
