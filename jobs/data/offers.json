@@ -1,46 +1,46 @@
 {
-"built": "2026-12-26 19:04 UTC",
+"built": "2026-12-27 07:16 UTC",
 "sources": {
 "xaloc": {
 "ok": false,
 "error": "URLError: <urlopen error timed out>",
-"at": "2026-12-26 19:07"
+"at": "2026-12-27 07:19"
 },
 "feinaactiva": {
 "ok": true,
 "count": 614,
-"secs": 5,
-"at": "2026-12-26 19:07"
+"secs": 3,
+"at": "2026-12-27 07:19"
 },
 "eurofirms": {
 "ok": true,
 "count": 42,
 "secs": 1,
-"at": "2026-12-26 19:07"
+"at": "2026-12-27 07:19"
 },
 "randstad": {
 "ok": true,
-"count": 145,
-"secs": 162,
-"at": "2026-12-26 19:09"
+"count": 139,
+"secs": 175,
+"at": "2026-12-27 07:22"
 },
 "iman": {
 "ok": true,
 "count": 286,
-"secs": 43,
-"at": "2026-12-26 19:10"
+"secs": 45,
+"at": "2026-12-27 07:22"
 },
 "ras": {
 "ok": true,
 "count": 79,
-"secs": 0,
-"at": "2026-12-26 19:10"
+"secs": 2,
+"at": "2026-12-27 07:22"
 },
 "meditempus": {
 "ok": true,
-"count": 34,
-"secs": 1,
-"at": "2026-12-26 19:10"
+"count": 33,
+"secs": 31,
+"at": "2026-12-27 07:23"
 }
 },
 "offers": [
@@ -18330,6 +18330,28 @@
 },
 {
 "src": "meditempus",
+"id": "operarios-produccion-turnos-americanos-hmx-la-roca-del-valles",
+"title": "OPERARIOS PRODUCCIÓN TURNOS AMERICANOS (HMX) LA ROCA DEL VALLES",
+"town": "La Roca del Vallès",
+"town_note": "",
+"url": "https://www.meditempus.com/oferta/operarios-produccion-turnos-americanos-hmx-la-roca-del-valles/",
+"published": "2026-11-23",
+"modified": "",
+"company": "",
+"salary": "",
+"text": "OPERARIOS PRODUCCIÓN TURNOS AMERICANOS (HMX) LA ROCA DEL VALLES - Meditempus OPERARIOS PRODUCCIÓN TURNOS AMERICANOS (HMX) LA ROCA DEL VALLES - Meditempus Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto Login Empleado Cliente Home Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto OPERARIOS PRODUCCIÓN TURNOS AMERICANOS (HMX) LA ROCA DEL VALLES Funciones Buscamos para empresa del sector plástico situada en La Roca del Valles operarios/as de producción para trabajar en 5ª turno ( turno americano) turno rotativo de Noche, tarde y mañana. (7/7-5/2-7/7) Experiencia como operarios de al menos 1 año Carné de carretillero en vigor y manejo de carretilla frontal Alimentación de materia en maquinas, de molinos, trituradoras, mezcladoras control de salida de producto, Requisitos Experiencia de al menos 1 año como operarios IMPRESCINDIBLE Carne de carretillero en vigor Disponibilidad para trabajar a turnos mañana-tarde-noche Vehículo propio Incorporación inmediata tras entrevista Se ofrece Inicial ETT + incorporación a empresa Salario B/M 1700 € Aprox ( cuando se trabaja en turno de noche y turnos americanos se añade al salario los pluses correspondientes ) Detalles de la oferta Publicación 23/11/2026 Fecha límite 22/12/2026 Población La Roca del Valles Provincia Barcelona Número de vacantes 6 Inscribirme a esta oferta ¡Síguenos en LinkedIn! SOY EMPRESA",
+"flags": [
+"forklift",
+"car"
+],
+"why": {
+"forklift": "7 7 5 2 7 7 experiencia como operarios de al menos 1 ano carne de carretillero en vigor y manejo de carretilla frontal alimentacion de materia en maquinas de mo",
+"car": "7 7 5 2 7 7 experiencia como operarios de al menos 1 ano carne de carretillero en vigor y manejo de carretilla frontal alimentacion de materia en maquinas de mo"
+},
+"first_seen": "2026-11-27 08:44"
+},
+{
+"src": "meditempus",
 "id": "operario-a-montaje-sector-metal-turnos-manana-y-tarde-2",
 "title": "Operario/a montaje sector metal - turnos mañana y tarde",
 "town": "Les Franqueses del Vallès",
@@ -18388,22 +18410,6 @@
 "diploma": "requisitos cfgs administracion y finanzas o similar"
 },
 "first_seen": "2026-12-26 07:17"
-},
-{
-"src": "meditempus",
-"id": "lijador-a-barniz-empresa-carpinteria",
-"title": "Lijador/a barniz empresa carpintería",
-"town": "Lliçà de Vall",
-"town_note": "",
-"url": "https://www.meditempus.com/oferta/lijador-a-barniz-empresa-carpinteria/",
-"published": "2026-10-28",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "Lijador/a barniz empresa carpintería - Meditempus Lijador/a barniz empresa carpintería - Meditempus Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto Login Empleado Cliente Home Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto Lijador/a barniz empresa carpintería Funciones Empresa de carpintería de madera precisa incorporar de manera urgente lijadores/as de barniz. Requisitos Experiencia mínima de 1 año en el puesto. Disponibilidad de vehículo para llegar al puesto de trabajo. Se ofrece Incorporación inmediata. Contrato temporal por punta de faena. Horario 8-13h y 15-18. Viernes 7-14h. Salario 12,45 bruto hora. Detalles de la oferta Publicación 28/10/2026 Fecha límite 27/12/2026 Población Lliça de Vall Provincia Barcelona Número de vacantes 1 Inscribirme a esta oferta ¡Síguenos en LinkedIn! SOY EMPRESA BUSCO",
-"flags": [],
-"why": {},
-"first_seen": ""
 },
 {
 "src": "meditempus",
@@ -18747,26 +18753,6 @@
 },
 {
 "src": "meditempus",
-"id": "operario-montaje-de-metal-hmx",
-"title": "OPERARIO MONTAJE DE METAL (HMX)",
-"town": "Vilassar de Dalt",
-"town_note": "",
-"url": "https://www.meditempus.com/oferta/operario-montaje-de-metal-hmx/",
-"published": "2026-11-27",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "OPERARIO MONTAJE DE METAL (HMX) - Meditempus OPERARIO MONTAJE DE METAL (HMX) - Meditempus Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto Login Empleado Cliente Home Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto OPERARIO MONTAJE DE METAL (HMX) Funciones Estamos seleccionando a Operarios/as ( hxm) para montaje de componentes metálicos y con experiencia en utilización de sistemas de metrología ( pie de rey, palmer , etc) del sector metalúrgico para incorporar en una importante empresa situada en Vilassar de Dalt para realizar las siguientes funciones: - Montaje de componentes - Interpretación de planos - Verificación de las piezas con sistemas de medición - Mantenimiento menor de las máquinas - Orden y limpieza del puesto de trabajo. Requisitos Buscamos una persona con al menos 2 años de experiencia . - FPGM en Fabricación Mecánica y/o o mecánica - Sistemas de Metrología ( pie de rey, palmer ) - Muy valorable que tenga conocimientos de cnc ( no imprescindible) - Buscamos persona con actitud , proactiva e iniciativa para el aprendizaje - Vehículo propio - Imprescindible incorporación inmediata - Disponibilidad para trabajar de 06h a 14h Se ofrece - Contrato inicial a través de ETT y posibilidad incorporación directa en la plantilla de la compañía. - Salario 2.350€ aprox b/m - Estabilidad laboral Detalles de la oferta Publicación 27/11/2026 Fecha límite 27/12/2026 Población Vilassar de Dalt Provincia Barcelona Número de vacantes 2 Inscribirme a esta oferta ¡Síguenos en LinkedIn! SOY EMPRESA BU",
-"flags": [
-"car"
-],
-"why": {
-"car": "vehiculo propio"
-},
-"first_seen": "2026-11-28 08:44"
-},
-{
-"src": "meditempus",
 "id": "soldador-tig-hmx",
 "title": "SOLDADOR TIG (HMX)",
 "town": "Vilassar de Dalt",
@@ -18872,30 +18858,6 @@
 "first_seen": "2026-12-02 08:44",
 "repost_of": "randstad:3024647",
 "repost_first_seen": ""
-},
-{
-"src": "randstad",
-"id": "3026738",
-"title": "Recepcionista incorporación 30/11",
-"town": "Arenys de Mar",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/recepcionista-incorporacion-30-11-3026738/",
-"published": "2026-11-27",
-"modified": "",
-"company": "",
-"salary": "11.68-11.68 EUR/HOUR",
-"text": "Tus fuciones serán:\n- Recepción de documentación y archivo\n- Recepción de clientes\n- Atención telefónica Requisitos del puesto: - Grado medio o superior\n- Inglés alto\n- Disponibilidad para trabajar el 30 de NOVIEMBRE de 08:30 a 17:30h con 1hora para comer.\n- Experiencia previa en atención al cliente o recepción Formación: Ciclo Formativo Grado Medio\n Idiomas: Inglés\n: B2\n Experiencia: 1 año\nTus beneficios: - Trabajar en una empresa de moda reconocida\n- Salario según convenio\n- Aprender nuevas maneras de trabajo",
-"flags": [
-"lang_level",
-"diploma",
-"english",
-"exp:1"
-],
-"why": {
-"lang_level": "b2",
-"diploma": "grado medio o superior … ciclo formativo grado medio"
-},
-"first_seen": "2026-11-27 09:42"
 },
 {
 "src": "randstad",
@@ -19869,51 +19831,6 @@
 },
 {
 "src": "randstad",
-"id": "3027098",
-"title": "manipulador/a en Granollers",
-"town": "Granollers",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/manipulador-a-granollers-3027098/",
-"published": "2026-11-27",
-"modified": "",
-"company": "",
-"salary": "9.65-12.35 EUR/HOUR",
-"text": "Entre tus funciones a desarrollar formando parte de la plantilla serán:\n-Poner etiquetar\n-Ensobrar\n-Encajar\n-Revisar producto\n-Colocar producto estanterías de forma manual Requisitos del puesto: En tres los requisitos para la vacante:\n-Disponibilidad inmediata turnos rotativos o fijos\n-Experiencia en manipulación de productos\n-Vehículo propio\n- Leer y escribir en español. Formación: Sin estudios\n Conocimientos: almacen\nTus beneficios: El salario será entre 9,65 a 12,35 b/hora bruta dependiendo empresa\nContrato temporal y jornada completa\nContratos semanales o mensuales renovables\nturnos rotativos de mañana, tarde y noche o turnos fijos depende empresa",
-"flags": [
-"car"
-],
-"why": {
-"car": "vehiculo propio"
-},
-"first_seen": "2026-11-27 13:02",
-"repost_of": "randstad:3022983",
-"repost_first_seen": ""
-},
-{
-"src": "randstad",
-"id": "3027136",
-"title": "Mozo/a picking con carnet de carretilla TURNO MAÑANA O TARDE",
-"town": "Granollers",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/mozo-a-picking-con-carnet-carretilla-turno-manana-o-tarde-3027136/",
-"published": "2026-11-27",
-"modified": "",
-"company": "",
-"salary": "14.12-14.36 EUR/HOUR",
-"text": "- Gestión de pedidos.\n- Picking y preparación de pedidos\n-Carretilla recogepedidos para ubicar\n- Uso de pistola PDA\n- Uso de transpaleta eléctrica eléctrica. Requisitos del puesto: Formación: Educación Secundaria Obligatoria\nConocimientos: carretilla transpaleta eléctrica\nSe valora disponer de carnet de carretilla recogepedidos y experiéncia con la misma\n Experiencia mínima 3 años\n- Imprescindible experiencia en picking y dominio en carretilla transpaleta eléctrica y CARNET DE CARRETILLA\n- Disponer de vehículo propio para llegar al puesto de trabajo (dificil acceso en transporte público) Formación: Educación Secundaria Obligatoria\n Conocimientos: CSS (Cascading Style Sheets), HTML, ECMAScript\n Experiencia: 3 años\nTus beneficios: - Salario 13,88 euros/bruto hora.\n- Horario fijo de Tarde (Lunes a Viernes de 14:00 a 22:00) o Mañana (lunes a Viernes de 6:00 a 14:00)\n-Incorporación inmediata",
-"flags": [
-"forklift",
-"car",
-"exp:3"
-],
-"why": {
-"forklift": "mozo a picking con carnet de carretilla turno manana o tarde … carretilla recogepedidos para ubicar … carretilla transpaleta electrica",
-"car": "disponer de vehiculo propio para llegar al puesto de trabajo dificil acceso en transporte publico formacion"
-},
-"first_seen": "2026-11-27 14:53"
-},
-{
-"src": "randstad",
 "id": "3027489",
 "title": "Operario/a de línea de envasado cosmética",
 "town": "Granollers",
@@ -20124,29 +20041,6 @@
 "lang_level": "b1 … b1"
 },
 "first_seen": "2026-11-25 23:16"
-},
-{
-"src": "randstad",
-"id": "3027019",
-"title": "Conductor/a C+E lanzadera",
-"town": "La Roca del Vallès",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/conductor-a-ce-lanzadera-3027019/",
-"published": "2026-11-27",
-"modified": "",
-"company": "",
-"salary": "30000-32000 EUR/YEAR",
-"text": "- Transporte y traslado de mercancía (pescado) mediante vehículo articulado (tráiler) entre los tres centros productivos ubicados en La Roca del Vallès, Arenys de Munt y Mercabarna.\n- Supervisión del correcto estado de la mercancía durante el trayecto y control de la temperatura del equipo de frío.\n- Cumplimiento de los tiempos de tránsito establecidos entre centros y de la normativa vigente de conducción y descanso. Requisitos del puesto: - Documentación en vigor: Imprescindible disponer del carnet de conducir C+E, CAP y tarjeta de tacógrafo digital actualizados.\n- Carnets adicionales: Estar en posesión del carnet de carretillero/a.\n- Movilidad: Disponer de vehículo propio para desplazarse hasta el centro de trabajo en La Roca del Vallès.\n- Experiencia: Muy valorable contar con experiencia previa conduciendo tráiler frigorífico y gestionando el control de temperaturas. Formación: Educación Secundaria Obligatoria\n Experiencia: 1 año\nTus beneficios: - Salario competitivo: 30.000 ¿ brutos anuales.\n- Horario fijo e intensivo: De lunes a viernes, de 14:00 a 22:00 h (fines de semana libres).\n- Comodidad operativa: Ruta tipo lanzadera entre los tres centros de la empresa (La Roca del Vallès, Arenys de Munt y Mercabarna). No realizarás reparto a supermercados ni a cliente final.\n- Sin esfuerzo físico de carga: Las tareas de carga y descarga del género las realiza el personal de almacén en cada centro.\n- Proyecto a largo plazo: Contrato inicial estimado en 1 año para cobertura de excedencia, con posibilidades reales de continuidad en la empresa al finalizar dicho periodo.",
-"flags": [
-"forklift",
-"car",
-"exp:1"
-],
-"why": {
-"forklift": "estar en posesion del carnet de carretillero a",
-"car": "imprescindible disponer del carnet de conducir c e cap y tarjeta de tacografo digital actualizados … disponer de vehiculo propio para desplazarse hasta el centro de trabajo en la roca del valles"
-},
-"first_seen": "2026-11-27 13:02"
 },
 {
 "src": "randstad",
@@ -20604,27 +20498,6 @@
 },
 {
 "src": "randstad",
-"id": "3026892",
-"title": "Manipulador/a- contrato hasta el 31/12 de 8 a 17h",
-"town": "Martorelles",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/manipulador-a-contrato-31-12-8-a-17h-3026892/",
-"published": "2026-11-27",
-"modified": "",
-"company": "",
-"salary": "9.71-9.71 EUR/HOUR",
-"text": "Funciones propias de manipulación Requisitos del puesto: Disponibilidad de incorporación inmediata\nVehículo propio y carnet de conducir Formación: Educación Secundaria Obligatoria\n Conocimientos: Control de productos, Manipulación de productos, Aplicación de productos\n Experiencia: 2 años\nTus beneficios: Salario: 9,71 euros brutos/hora\nHorario: 8 a 17h\nIncorporación el próximo Lunes 30/11 hasta el 31/12, con posibilidad de alargarse",
-"flags": [
-"car",
-"exp:2"
-],
-"why": {
-"car": "vehiculo propio y carnet de conducir formacion"
-},
-"first_seen": "2026-11-27 13:02"
-},
-{
-"src": "randstad",
 "id": "3030962",
 "title": "Mozo/a con carnet de carretilla en vigor.",
 "town": "Martorelles",
@@ -21036,27 +20909,6 @@
 "lang_level": "nivel alto de ingles c1 para interlocucion fluida y formacion internacional … b2"
 },
 "first_seen": ""
-},
-{
-"src": "randstad",
-"id": "3026733",
-"title": "Administrativo/a Customer Service",
-"town": "Parets del Vallès",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/administrativo-a-customer-service-3026733/",
-"published": "2026-11-27",
-"modified": "",
-"company": "",
-"salary": "16.05-16.05 EUR/HOUR",
-"text": "En el día a día del departamento de atención al cliente internacional, te encargarás de:\nAtender consultas por vía telefónica, correo electrónico y otros canales, informando sobre disponibilidad de stock, plazos de entrega y características técnicas de producto.\nTramitación de pedidos y seguimiento: Gestionar íntegramente los pedidos desde su recepción hasta la entrega, realizando seguimiento de estados y resolviendo incidencias.\nSoporte al departamento comercial: Colaborar en la gestión de riesgos de clientes y otros trámites administrativos derivados de la operativa comercial. Requisitos del puesto: Experiencia: Mínimo 2 años de experiencia en funciones similares de Customer Service / Administración Comercial, con experiencia imprescindible en resolución telefónica de incidencias con clientes.\nConocimientos técnicos y formación:\nBuen dominio del paquete Office, especialmente Excel.\nValorable formación de Ciclo Formativo de Grado Superior, así como experiencia previa con el ERP SAP.\nPerfil personal: Persona polivalente, resolutiva, comunicativa, habituada al trabajo en equipo y con habilidad para gestionar y resolver conflictos. Formación: Educación Secundaria Obligatoria\n Conocimientos: Administración\n, Atención al cliente\n, SAP (ERP)\n Experiencia: 2 años\nTus beneficios: Contrato de sustitución, con una duración aproximada de 1 año.\nRetribución: Salario competitivo acorde a la experiencia y valía aportadas por el/la candidato/a.\nFlexibilidad horaria: Entrada flexible entre las 08:00 h y las 08:30 h, y salida entre las 17:00 h y las 18:00 h.",
-"flags": [
-"diploma?",
-"exp:2"
-],
-"why": {
-"diploma": "valorable formacion de ciclo formativo de grado superior asi como experiencia previa con el erp sap"
-},
-"first_seen": "2026-11-27 08:44"
 },
 {
 "src": "randstad",
