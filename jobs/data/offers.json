@@ -1,46 +1,46 @@
 {
-"built": "2026-12-27 19:06 UTC",
+"built": "2026-12-28 08:08 UTC",
 "sources": {
 "xaloc": {
 "ok": false,
 "error": "URLError: <urlopen error timed out>",
-"at": "2026-12-27 19:08"
+"at": "2026-12-28 08:10"
 },
 "feinaactiva": {
 "ok": true,
-"count": 612,
-"secs": 7,
-"at": "2026-12-27 19:08"
+"count": 613,
+"secs": 6,
+"at": "2026-12-28 08:10"
 },
 "eurofirms": {
 "ok": true,
 "count": 39,
-"secs": 2,
-"at": "2026-12-27 19:08"
+"secs": 1,
+"at": "2026-12-28 08:10"
 },
 "randstad": {
 "ok": true,
-"count": 139,
-"secs": 185,
-"at": "2026-12-27 19:11"
+"count": 137,
+"secs": 200,
+"at": "2026-12-28 08:13"
 },
 "iman": {
 "ok": true,
 "count": 286,
 "secs": 50,
-"at": "2026-12-27 19:12"
+"at": "2026-12-28 08:14"
 },
 "ras": {
 "ok": true,
 "count": 79,
 "secs": 0,
-"at": "2026-12-27 19:12"
+"at": "2026-12-28 08:14"
 },
 "meditempus": {
 "ok": true,
 "count": 33,
 "secs": 1,
-"at": "2026-12-27 19:12"
+"at": "2026-12-28 08:14"
 }
 },
 "offers": [
@@ -797,6 +797,29 @@
 "diploma": "grau universitari cfgs o estudis similars"
 },
 "first_seen": "2026-12-01 17:25"
+},
+{
+"src": "feinaactiva",
+"id": "FA92331258",
+"title": "ADMINISTRATIU/IVA",
+"town": "Alella",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331258",
+"published": "2026-12-28",
+"modified": "",
+"company": "Entitat del tercer sector",
+"salary": "1300-1500 €/mes",
+"text": "Suport a la gestió econòmica i comptable.\nSuport en la gestió patrimonial, seguiment de serveis i proveïdors externs\nCoordinació i comunicació amb famílies i persones assistides.\nCoordinació amb els diferents equips i professionals.\nGestió i tramitació amb organismes i administracions públiques.\nSuport a la gestió administrativa i documental.\nCol·laboració en l'organització i difusió de continguts i informació de la Fundació.\nSuport en l'elaboració de documentació i informes.\nExperiència: Experiència 1 anys. Experiència mínima d'un any en tasques de gestió administrativa, econòmica i/o comptable. Es valorarà especialment l'experiència en entitats del tercer sector o de l'àmbit social.. Competències / coneixements: Titulació CFGS en Administració i Finances / Grau universitari similar.\nCapacitat organitzativa i resolutiva.\nAutonomia, iniciativa i responsabilitat.\nCapacitat de treball en equip.\nHabilitats comunicatives i relacionals.\nDomini del català i castellà, parlat i escrit.\nCarnet B i vehicle propi.\nES VALORARÀ:\nExperiència en el tercer sector i/o en l'àmbit social.\nConeixements de comptabilitat i gestió econòmica\nConeixements d'ofimàtica.\nConeixements i/o experiència en gestió de xarxes socials.\nDiscreció i confidencialitat en el tractament de la informació.\nExperiència en coordinació amb famílies i administracions públiques.\nRequisits: Disponibilitat de vehicle: automòbil, Permisos de conduir: b. català (parlat Superior, escrit Superior), espanyol (parlat Superior, escrit Superior)\nEstudis: Administració i Finances, Gestió Administrativa\nContracte laboral indefinit\nJornada completa",
+"flags": [
+"car",
+"diploma",
+"exp:1"
+],
+"why": {
+"car": "carnet b i vehicle propi",
+"diploma": "titulacio cfgs en administracio i finances grau universitari similar"
+},
+"first_seen": "2026-12-28 08:08"
 },
 {
 "src": "feinaactiva",
@@ -2379,25 +2402,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "FA92330397",
-"title": "AUXILIAR ADMINISTRATIVO/A CONTABILIDAD",
-"town": "Badalona",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330397",
-"published": "2026-12-10",
-"modified": "",
-"company": "ASESORIA",
-"salary": "1529-1600 €/mes",
-"text": "Funciones propias del lugar de trabajo.\nExperiència: Experiència 1 anys. Se valorará experiencia previa en tareas administrativas y contables, preferiblemente en asesorías, gestorías o departamentos de contabilidad de empresas.\nConocimientos de registro de facturas y gestión documental.\nSe valorará el manejo de programas de contabilidad, especialmente A3ECO.\nNo obstante, se tendrán en cuenta candidaturas sin experiencia previa que dispongan de formación en administración y finanzas, conocimientos contables y motivación para aprender y desarrollarse profesionalmente.. Competències / coneixements: Buscamos una persona organizada, responsable, proactiva, con conocimientos básicos de contabilidad, facilidad para trabajar con herramientas digitales y ganas de aprender y desarrollarse profesionalmente.\nRequisits: català (parlat Superior, escrit Superior), espanyol (parlat Superior, escrit Superior), anglès (parlat Mitjà, escrit Mitjà)\nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"english",
-"exp:1"
-],
-"why": {},
-"first_seen": "2026-12-10 15:24"
-},
-{
-"src": "feinaactiva",
 "id": "FA92330463",
 "title": "ADMINISTRATIU/IVA ADMISSIONS",
 "town": "Badalona",
@@ -2888,6 +2892,24 @@
 ],
 "why": {},
 "first_seen": "2026-12-11 16:25"
+},
+{
+"src": "feinaactiva",
+"id": "FA92331250",
+"title": "MONITOR/MONITORA ESPAI MIGDIA ESCOLA A CALELLA.",
+"town": "Calella",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331250",
+"published": "2026-12-28",
+"modified": "",
+"company": "SANED",
+"salary": "346-346 €/mes",
+"text": "Les tasques seran les pròpies d'un/a monitor/monitora del temps del migdia: educar en hàbits higiènics i alimentaris, dinamitzar el grup a través de jocs i activitats, i vetllar pel grup d'infants.\nExperiència: Experiència 1 anys. Experiència en el temps del migdia, centre obert, casals.. Competències / coneixements: Estudiants de l'àmbit educatiu.\nTítol de monitors/monitores o directors/directores d'educació en el lleure infantil i juvenil.\nIntegradors/es socials. TEI.\nCapacitat de treball en equip, responsable, amb iniciativa, resolutiu i amb habilitats comunicatives efectives/assertives i aptitud pedagògica.\nRequisits: català (parlat Superior, escrit Superior), espanyol (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral indefinit\nJornada parcial (8 hores - jornada setmanal)",
+"flags": [
+"exp:1"
+],
+"why": {},
+"first_seen": "2026-12-28 08:08"
 },
 {
 "src": "feinaactiva",
@@ -5066,6 +5088,40 @@
 },
 {
 "src": "feinaactiva",
+"id": "FA92331251",
+"title": "MECÁNICO/A DE MANTENIMIENTO",
+"town": "Granollers",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331251",
+"published": "2026-12-28",
+"modified": "",
+"company": "GRUP D'AUTOMOCIÓ I SERVEIS PRUNA, S.L.",
+"salary": "1500- €/mes",
+"text": "-Realización de operaciones de mantenimiento preventivo y correctivo (cambios de aceite, filtros, frenos, neumáticos, distribuciones, etc.) siguiendo los estándares de calidad de BMW y MINI.\n-Revisión pre-entrega de vehículos nuevos y acondicionamiento mecánico de vehículos de ocasión.\n-Control y verificación de los puntos de seguridad del vehículo antes de su entrega al cliente.\n-Cumplimiento de los tiempos de intervención y protocolos de taller establecidos.\n-Mantenimiento del orden, limpieza y seguridad en el puesto de trabajo y herramientas asignadas.\nExperiència: Competències / coneixements: • Perfil técnico, meticuloso y orientado a la calidad del trabajo.\n• Persona dinámica, organizada, responsable y con iniciativa.\n• Capacidad de trabajar de forma autónoma y en equipo dentro del taller.\nRequisits: Permisos de conduir: b\nEstudis: \nContracte laboral indefinit\nJornada completa",
+"flags": [],
+"why": {},
+"first_seen": "2026-12-28 08:08"
+},
+{
+"src": "feinaactiva",
+"id": "FA92331257",
+"title": "OPERARIO/A DE LIMPIEZA ÓPTICA (GRANOLLERS)",
+"town": "Granollers",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331257",
+"published": "2026-12-28",
+"modified": "",
+"company": "Empresa del sector de la limpieza",
+"salary": "165-165 €/mes",
+"text": "Limpieza de instalaciones y baños.\nExperiència: Experiència 6 mesos. 6 meses/1 año de experiencia\nRequisits: \nEstudis: \nContracte laboral indefinit\nJornada parcial (4 hores - jornada setmanal)",
+"flags": [
+"exp:6"
+],
+"why": {},
+"first_seen": "2026-12-28 08:08"
+},
+{
+"src": "feinaactiva",
 "id": "09202632100",
 "title": "TÈCNIC/A EN INTEGRACIÓ SOCIAL",
 "town": "La Roca del Vallès",
@@ -6061,6 +6117,24 @@
 },
 {
 "src": "feinaactiva",
+"id": "FA92331270",
+"title": "LIMPIADOR/A CENTRO COMERCIAL - LLIÇÀ D'AMUNT",
+"town": "Lliçà d'Amunt",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331270",
+"published": "2026-12-28",
+"modified": "",
+"company": "EULEN.SA",
+"salary": "882-882 €/mes",
+"text": "- Limpieza de centro comercial (suelos, superficies, mobiliario)\n- Limpieza de lavabos, escaleras, vaciado de papeleras y reposición de estas\nExperiència: Experiència 3 mesos. Experiencia en limpieza de instalaciones. Competències / coneixements: - Residencia en Lliçà d'Amunt o alrededores \n- Disponibilidad para la incorporación inmediata\nRequisits: \nEstudis: \nContracte laboral temporal (2 mesos)\nJornada parcial (27 hores - jornada setmanal)",
+"flags": [
+"exp:3"
+],
+"why": {},
+"first_seen": "2026-12-28 08:08"
+},
+{
+"src": "feinaactiva",
 "id": "FA92326119",
 "title": "AUXILIARS ADMINISTRATIUS/IVES A CENTRES EDUCATIUS AL VALLÈS ORIENTAL (SUBSTITUCIÓ DE CURTA DURADA)",
 "town": "Lliçà de Vall",
@@ -6283,22 +6357,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "FA92325726",
-"title": "DINAMITZACIÓ ESPAI JOVE - MALGRAT DE MAR",
-"town": "Malgrat de Mar",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325726",
-"published": "2026-09-28",
-"modified": "",
-"company": "Puntuajocs SL",
-"salary": "1342-1343 €/mes",
-"text": "Dinamitzar l’Espai Jove i fomentar la participació dels i les joves.\nOrganitzar i conduir activitats, tallers i propostes socioeducatives.\nAcompanyar i orientar els joves en les seves necessitats, inquietuds i iniciatives.\nPromoure la convivència, la cohesió de grup i el respecte dins l’espai.\nDonar suport en la planificació, seguiment i valoració de les activitats desenvolupades.\nExperiència: \nRequisits: \nEstudis: \nContracte laboral indefinit\nJornada parcial (25 hores - jornada setmanal)",
-"flags": [],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
 "id": "FA92326482",
 "title": "GRADUAT/DA O TÈCNIC/A TRIBUTARI/ÀRIA - ASSESSOR/A FISCAL I COMPTABLE",
 "town": "Malgrat de Mar",
@@ -6469,27 +6527,6 @@
 ],
 "why": {
 "car": "carnet de conducir c obligatorio … permiso de conducir c en vigor"
-},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "09202628658",
-"title": "CUINERS/ES ESPECIALITATS DEL PAKISTAN (28658)",
-"town": "Mataró",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/09202628658",
-"published": "2026-09-28",
-"modified": "",
-"company": "Oficina de Treball del SOC",
-"salary": "1400-1400 €/mes",
-"text": "Preparació d'especialitats de cuina pakistanesa\nExperiència: Experiència 12 mesos. Experiència en cuina pakistanesa\nRequisits: \nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"kitchen_meat_alcohol",
-"exp:12"
-],
-"why": {
-"kitchen_meat_alcohol": "cuiners es especialitats del pakistan 28658 … preparacio d especialitats de cuina pakistanesa … experiencia en cuina pakistanesa"
 },
 "first_seen": ""
 },
@@ -7646,6 +7683,26 @@
 "first_seen": "2026-12-23 10:48",
 "repost_of": "feinaactiva:FA92325496",
 "repost_first_seen": ""
+},
+{
+"src": "feinaactiva",
+"id": "FA92331252",
+"title": "MECÁNICOS/AS DE MANTENIMIENTO",
+"town": "Mataró",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331252",
+"published": "2026-12-28",
+"modified": "",
+"company": "GRUP D'AUTOMOCIÓ I SERVEIS PRUNA, S.L.",
+"salary": "1500- €/mes",
+"text": "Detalle de las funciones del puesto de trabajo\nRealización de operaciones de mantenimiento preventivo y rápido (cambios de aceite, filtros, pastillas y discos de freno, neumáticos, baterías, niveles, etc.) siguiendo los estándares de calidad de BMW y MINI.\nRevisión pre-entrega de vehículos nuevos y acondicionamiento básico de vehículos de ocasión.\nVerificación y control de los puntos de seguridad del vehículo antes de su entrega al cliente.\nApoyo en tareas generales de taller y preparación de intervenciones bajo la supervisión del equipo técnico.\nCumplimiento de los tiempos de intervención y protocolos de taller establecidos.\nMantenimiento del orden, limpieza y seguridad en el puesto de trabajo y herramientas asignadas.\nExperiència: Competències / coneixements: • Perfil técnico, meticuloso y orientado a la calidad del trabajo.\n• Persona dinámica, organizada, responsable y con iniciativa.\n• Capacidad de trabajar de forma autónoma y en equipo dentro del taller.\nRequisits: Permisos de conduir: b\nEstudis: títol fp de grau superior - manteniment de vehicles autopropulsats (automoció o aeronaus)\nContracte laboral indefinit\nJornada completa",
+"flags": [
+"diploma"
+],
+"why": {
+"diploma": "titol fp de grau superior"
+},
+"first_seen": "2026-12-28 08:08"
 },
 {
 "src": "feinaactiva",
@@ -9619,27 +9676,6 @@
 ],
 "why": {},
 "first_seen": "2026-12-23 10:48"
-},
-{
-"src": "feinaactiva",
-"id": "FA92325724",
-"title": "MÉDICO/A DEL TRABAJO",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325724",
-"published": "2026-09-28",
-"modified": "",
-"company": "IKEA Ibérica S.A.",
-"salary": "",
-"text": "Desempeñar las funciones de vigilancia de la Salud (Medicina del Trabajo) como especialidad del Servicio de Prevención Propio.​\nMedicina preventiva para los empleados/as de la empresa.​\nMedicina asistencial y de primeros auxilios en accidentes sufridos por trabajadores/as en las instalaciones de la empresa, visitantes y clientes/as.​\nRealizar las acciones preventivas necesarias para garantizar la adecuada protección de la seguridad y la salud de los trabajadores/as, asesorando y asistiendo para ello a la empresa, a los trabajadores/as y sus representantes y a los órganos de representación especializados.​\nColaborar con el servicio de prevención en:​\nInformación y Formación de trabajadores/as en materia de prevención de riesgos laborales.​\nPrestación de primeros auxilios y planes de emergencia.​\nVigilancia de la salud de los trabajadores/as en relación con los riesgos derivados del trabajo.​\nElaborar y conservar a disposición de la autoridad laboral la documentación relativa a las obligaciones establecidas en la Ley de Prevención de riesgos laborales y normativa de desarrollo.​\nFunciones específicas​:\nLa vigilancia y el control de la salud de los trabajadores/as. Para ello deberá conocer y aplicar los protocolos de vigilancia sanitaria específica según riesgos laborales que el ministerio de sanidad y consumo elabore.​\nPromover con carácter general la prevención en la empresa.​\nProponer medidas para el control y reducción de los riesgos.​\nRealizar actividades de información y formación básica de los trabajadores/as en materia de seguridad y salud.​\nParticipar en la planificación de la actividad preventiva y dirigir las actualizaciones a desarrollar en casos de emergencia y primeros auxilios.\nOtras funciones​:\nEl/la médico del trabajo deberá elaborar y conservar a disposición de la autoridad laboral la siguiente documentación relativa a las obligaciones establecidas en la Ley de Prevención de riesgos laborales y normativa de desarrollo:​\nPráctica de controles del estado de salud de los trabajadores/as previstos en el artículo 22 de la Ley de Prevención de riesgos laborales y conclusiones obtenidas de los mismos en los términos recogidos en el último párrafo del apartado 4 del citado artículo.​\nRelación de accidentes de trabajo y enfermedades profesionales que hayan causado al trabajador/a una incapacidad laboral superior a un día de trabajo.​\nEl/la médico del trabajo estará obligado a notificar por escrito a la autoridad laboral los daños para la salud de los",
-"flags": [
-"diploma",
-"exp:3"
-],
-"why": {
-"diploma": "licenciado a en medicina y cirugia"
-},
-"first_seen": ""
 },
 {
 "src": "feinaactiva",
@@ -12149,21 +12185,26 @@
 },
 {
 "src": "feinaactiva",
-"id": "FA92325717",
-"title": "LIMPIADOR/A",
-"town": "Tordera",
+"id": "FA92331278",
+"title": "LIMPIADOR/A EN TIANA",
+"town": "Tiana",
 "town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325717",
-"published": "2026-09-28",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331278",
+"published": "2026-12-28",
 "modified": "",
-"company": "Empresa de neteja",
-"salary": "600-600 €/mes",
-"text": "Limpieza general de oficinas, lavabos, vesturarios, laboratorios, comedor.\nExperiència: Experiència 1 anys. Limpieza general\nRequisits: Disponibilitat de vehicle, Permisos de conduir: b\nEstudis: \nContracte laboral indefinit\nJornada parcial (20 hores - jornada setmanal)",
+"company": "PLANA FABREGA",
+"salary": "151-151 €/mes",
+"text": "Apoyo en las tareas generales de limpieza y acondicionamiento de espacios.\nExperiència: Experiència 1 anys. Experiencia en puesto similar. Competències / coneixements: Imprescindible vehículo propio si no eres de Tiana\nRequisits: Permisos de conduir: b, a. espanyol (parlat Superior, escrit Superior), català (parlat Mitjà, escrit Mitjà)\nEstudis: \nContracte laboral indefinit\nJornada parcial matí (4 hores - jornada setmanal)",
 "flags": [
+"car",
+"lang_level",
 "exp:1"
 ],
-"why": {},
-"first_seen": ""
+"why": {
+"car": "imprescindible vehiculo propio si no eres de tiana",
+"lang_level": "espanyol parlat superior escrit superior catala parlat mitja escrit mitja"
+},
+"first_seen": "2026-12-28 08:08"
 },
 {
 "src": "feinaactiva",
@@ -12654,27 +12695,6 @@
 "first_seen": "2026-12-17 11:34"
 },
 {
-"src": "feinaactiva",
-"id": "FA92330940",
-"title": "PEÓ DE RSU INCORPORACIÓ IMMEDIATA!!!! (TORN DE NIT)(H/D)",
-"town": "Vilassar de Mar",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330940",
-"published": "2026-12-18",
-"modified": "",
-"company": "Empresa de recollida d'escombraries",
-"salary": "1951-1951 €/mes",
-"text": "Realitzarà varis servei de recollida de residus: recollida comercial, recollida de desbordaments i voluminosos en àrees de contenidors i neteja exterior de contenidors. Tot en el municipi de Vilassar de Mar i en torn de nit (de 21:30 a 4:40).\nExperiència: Experiència 1 mesos. Es valorarà experiència prèvia en serveis de recollida d'escombraries (tot i que no és imprescindible).\nRequisits: Permisos de conduir: b. català (parlat Mitjà, escrit Baix), espanyol (parlat Mitjà, escrit Mitjà)\nEstudis: \nContracte laboral temporal (1 mesos)\nJornada completa",
-"flags": [
-"lang_level",
-"exp:1"
-],
-"why": {
-"lang_level": "catala parlat mitja escrit baix espanyol parlat mitja escrit mitja"
-},
-"first_seen": "2026-12-18 09:59"
-},
-{
 "src": "iman",
 "id": "operario-a-mecanizado-89e1ef40-4ff3-492a-a46d-18736dd80e07",
 "title": "OPERARIO/A MECANIZADO",
@@ -13016,7 +13036,7 @@
 "town": "Badalona",
 "town_note": "",
 "url": "https://empleo.imancorp.es/jobs/vigilante-nocturno-centro-de-investigacion",
-"published": "2025-12-30",
+"published": "2026-12-30",
 "modified": "",
 "company": "",
 "salary": "",
@@ -19637,27 +19657,6 @@
 },
 {
 "src": "randstad",
-"id": "2972357",
-"title": "Gerente Pyme - Granollers",
-"town": "Granollers",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/gerente-pyme-granollers-2972357/",
-"published": "2026-04-27",
-"modified": "",
-"company": "",
-"salary": "50000-55000 EUR/YEAR",
-"text": "Tus funciones serán :\n-Definición de la visión, misión y los objetivos a corto y largo plazo.\n- Análisis del mercado y la competencia para tomar decisiones clave.\n- Elaboración de presupuestos y supervisión de ingresos, gastos y el flujo de caja para asegurar la rentabilidad.\n- Diseñar estrategias de marketing y ventas, gestiona la relación con clientes y busca nuevas oportunidades de negocio. Requisitos del puesto: Formación:\n- Más de 5 años de experiencia como Gestor de Pymes en una entidad bancaria\n- Licenciatura en ADE, Económicas y/ Empresariales\n- Disponer de todas las certificaciones de MIFID II, Lcci y seguros Formación: Licenciado\n: Administración y Dirección de Empresas\n Conocimientos: Asesor comercial de pymes\n Experiencia: 4 años\nTus beneficios: Tus beneficios:\n- Contrato indefinido\n- Salario Fijo + Salario Variable\n- Beneficios Sociales\n- Crecimiento Profesional\n- Oficina de Granollers",
-"flags": [
-"diploma",
-"exp:4"
-],
-"why": {
-"diploma": "licenciado"
-},
-"first_seen": ""
-},
-{
-"src": "randstad",
 "id": "2991773",
 "title": "Process Design Engineer (Pharma & Biotech)",
 "town": "Granollers",
@@ -19929,28 +19928,6 @@
 "lang_level": "b1 … b1"
 },
 "first_seen": "2026-12-24 12:17"
-},
-{
-"src": "randstad",
-"id": "3026132",
-"title": "Dependiente/a",
-"town": "La Roca del Vallès",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/dependiente-a-3026132/",
-"published": "2026-11-25",
-"modified": "",
-"company": "",
-"salary": "11.87-11.87 EUR/HOUR",
-"text": "Dependiente en tienda, atención al cliente. Requisitos del puesto: Saber Ingles y si sabes Frances es un plus. Formación: Educación primaria\n Idiomas: Francés\n: B1\n, Inglés\n: B1\n Conocimientos: Moda\n Experiencia: 1 año\nTus beneficios: Horario 40h semanales, distribuidas de Lunes a Domingo, dentro del horario de 9h a 22h.\nSalario de 11,87¿ bruto hora.\nContrato hasta finales de diciembre.",
-"flags": [
-"lang_level",
-"english",
-"exp:1"
-],
-"why": {
-"lang_level": "b1 … b1"
-},
-"first_seen": "2026-11-25 23:16"
 },
 {
 "src": "randstad",
