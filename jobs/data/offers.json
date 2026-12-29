@@ -1,47 +1,47 @@
 {
-"built": "2026-12-29 13:26 UTC",
+"built": "2026-12-29 21:30 UTC",
 "sources": {
 "xaloc": {
 "ok": true,
 "count": 125,
-"secs": 290,
-"at": "2026-12-29 13:31"
+"secs": 288,
+"at": "2026-12-29 21:34"
 },
 "feinaactiva": {
 "ok": true,
-"count": 619,
-"secs": 11,
-"at": "2026-12-29 13:31"
+"count": 620,
+"secs": 5,
+"at": "2026-12-29 21:34"
 },
 "eurofirms": {
 "ok": true,
-"count": 54,
-"secs": 1,
-"at": "2026-12-29 13:31"
+"count": 67,
+"secs": 12,
+"at": "2026-12-29 21:35"
 },
 "randstad": {
 "ok": true,
-"count": 140,
-"secs": 178,
-"at": "2026-12-29 13:34"
+"count": 142,
+"secs": 260,
+"at": "2026-12-29 21:39"
 },
 "iman": {
 "ok": true,
-"count": 285,
-"secs": 50,
-"at": "2026-12-29 13:35"
+"count": 284,
+"secs": 49,
+"at": "2026-12-29 21:40"
 },
 "ras": {
 "ok": true,
-"count": 81,
-"secs": 7,
-"at": "2026-12-29 13:35"
+"count": 82,
+"secs": 9,
+"at": "2026-12-29 21:40"
 },
 "meditempus": {
 "ok": true,
 "count": 31,
 "secs": 1,
-"at": "2026-12-29 13:35"
+"at": "2026-12-29 21:40"
 }
 },
 "offers": [
@@ -99,6 +99,22 @@
 "flags": [],
 "why": {},
 "first_seen": "2026-12-01 17:25"
+},
+{
+"src": "eurofirms",
+"id": "024-007691",
+"title": "Electromecánico/a",
+"town": "Badalona",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/badalona/electromecanico-a-024-007691",
+"published": "2026-12-29",
+"modified": "",
+"company": "",
+"salary": "36000 EUR/YEAR",
+"text": "Para importante empresa del sector de la robótica, ubicada en Badalona, necesitamos incorporar un/a Electromecánico/a SAT para realizar las tareas siguientes:\n Realizar el montaje, mantenimiento, reparación y puesta en marcha de AGVs e instalaciones automáticas tanto en las instalaciones propias como en las del cliente.\n Entre otras tareas propias del puesto de trabajo.",
+"flags": [],
+"why": {},
+"first_seen": "2026-12-29 21:30"
 },
 {
 "src": "eurofirms",
@@ -182,6 +198,126 @@
 },
 {
 "src": "eurofirms",
+"id": "021-022228",
+"title": "Técnico/a control de calidad",
+"town": "Canovelles",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/canovelles/tecnico-a-control-de-calidad-021-022228",
+"published": "2026-11-25",
+"modified": "",
+"company": "",
+"salary": "A convenir EUR/YEAR",
+"text": "Desde eurofirms buscamos incorporar un/a Técnico/a de Control de calidad para una empresa del sector del cartón ondulado ubicada en Canovelles, las tareas a realizar serán las siguientes:\n Las tareas son los controles de laboratorio y gestión de reclamaciones.control de calidad.\n Conocimiento de sistemas de gestión de calidad (ISO 9001, BRCGS Packaging, FSC, etc.).\n Interpretación de especificaciones técnicas, planos y requisitos de cliente.\n Apoyo en auditorías internas y externas.\n Análisis de datos e indicadores de calidad (KPIs).\n Metodologías de resolución de problemas:\n Gestión documental y trazabilidad.\n Elaboración de informes claros y precisos.\n Comunicación eficaz con clientes.\n Entre otras tareas propias del puesto de trabajo.",
+"flags": [],
+"why": {},
+"first_seen": "2026-11-25 15:26"
+},
+{
+"src": "eurofirms",
+"id": "021-021829",
+"title": "Comercial",
+"town": "Granollers",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/granollers/comercial-021-021829",
+"published": "2026-11-16",
+"modified": "",
+"company": "",
+"salary": "28.0-33.0 EUR/YEAR",
+"text": "En Eurofirms buscamos incorporar a un/a Comercial para una empresa de la industria hidráulica en Granollers para el equipo comercial. La persona seleccionada realizará las siguientes funciones:\n Gestión y control de clientes/as existentes.\n Prospección de nuevos mercados y búsqueda de nuevos/as clientes/as.\n Análisis de mercados gestionados.\n Reportes semanales de visitas.\n Gestión de la propia zona.\n Entre otras tareas propias del puesto de trabajo.",
+"flags": [],
+"why": {},
+"first_seen": ""
+},
+{
+"src": "eurofirms",
+"id": "021-021859",
+"title": "Mecánico/a vehículos",
+"town": "Granollers",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/granollers/mecanico-a-vehiculos-021-021859",
+"published": "2026-12-29",
+"modified": "",
+"company": "",
+"salary": "12-14 EUR/HOUR",
+"text": "Desde Eurofirms buscamos incorporar a un/a Recambista para una empresa del sector automovilístico ubicada en Granollers, las tareas a realizar serán las siguientes:\n Identificar el material necesario de taller.\n Realizar pedidos de recambios.\n Elaborar presupuestos.\n Coordinar las entregas de material.\n Devolución e intercambio de piezas.\n Cobro de recambios y accesorios por mostrador, realizar seguimiento de los pedidos, preparar y gestionar el envío de piezas a través de un proveedor.\n Entre otras tareas propias del puesto de trabajo.",
+"flags": [],
+"why": {},
+"first_seen": "2026-11-21"
+},
+{
+"src": "eurofirms",
+"id": "021-021897",
+"title": "Operario/a envasado",
+"town": "Granollers",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/granollers/operario-a-envasado-021-021897",
+"published": "2026-11-26",
+"modified": "",
+"company": "",
+"salary": "12-13 EUR/HOUR",
+"text": "Desde Eurofirms buscamos incorporar a un/a Operario/a de Envasado para una empresa dedicada al sector de pinturas industriales. La persona seleccionada realizará las siguientes funciones:\n Envasar pintura de depósitos fijos o móviles a IBC.\n Identificar el depósito de pintura a envasar.\n Seguir las instrucciones de control de proceso de envase (tipo de envase, de filtro a utilizar, etiquetas adicionales, muestras de retención o para el cliente, etc).\n Conectar mediante mangueras el depósito con la bomba de envasado.\n Buscar los envases con la carretilla, colocarlos en la línea de envasado, etiquetarlos antes de envasar. - Llenarlos con la envasadora y retirarlos de la línea y ubicarlos, con la carretilla, en la zona para que se los lleven al almacén.\n En depósitos móviles (envasadora manual, línea pequeña); buscar el depósito a envasar, agitarlo. Los depósitos móviles se envasan conectando una bomba al depósito mediante mangueras y se pasa por el filtro. - Igual que en las líneas grandes hay que ir a buscar los envases, ponerlos manualmente en la línea, etiquetarlos y sacarlos de la línea a un palet mediante un polipasto. Después de envasar, limpiar un poco las paredes del depósito y el filtro de envase.\n En depósitos fijos (envasadoras semi automáticas, líneas grandes); se tiene que agitar la pintura antes de envasar y durante el envase hasta que el agitador deja de tocar la pintura.\n Mantenimiento y orden de la limpieza del puesto de trabajo (disposición de dar soporte a la limpieza de la zona limpieza y producción) : limpiar depósitos vacíos y la envasadora con disolvente.\n Entre otras tareas propias del puesto de trabajo.",
+"flags": [
+"forklift"
+],
+"why": {
+"forklift": "buscar los envases con la carretilla colocarlos en la linea de envasado etiquetarlos antes de envasar … llenarlos con la envasadora y retirarlos de la linea y ubicarlos con la carretilla en la zona para que se los lleven al almacen"
+},
+"first_seen": "2026-11-26 13:04"
+},
+{
+"src": "eurofirms",
+"id": "021-022134",
+"title": "Empleo de Comercial, Granollers",
+"town": "Granollers",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/granollers/comercial-021-022134",
+"published": "",
+"modified": "",
+"company": "",
+"salary": "",
+"text": "Oferta de Empleo de Comercial - 16/11/2026\n Volver a la página principal\n Volver a inicio\n Idioma\n Español\n Català\n Login empresas\n Login candidatos\n Contacta\n Accede\n Login empresas\n Login candidatos\n Contacta\n Área privada\n Perfil\n Configuración\n Cerrar sesión\n ES\n Català\n Volver a ofertas\n Volver\n Selección\n Comercial\n Granollers, Barcelona\n Empleo de Comercial, Granollers\n Fecha de publicación:\n 16/11/2026\n Horario:\n Jornada completa de 40 horas semanales entre lunes y viernes en turno partido en horario entre 08:00h y 17:00h con los descansos establecidos por ley.\n Vacantes:\n1\n Salario:\n A concretar\n Población:\n Granollers\n Iniciar sesión para inscribirte\n Comparte esta oferta\n Descripción de la oferta de empleo de Comercial en Granollers\n Empresa de compra venta, comercialización, distribución, exportación, importación al por mayor y menor de articulos o elementos para decoración de viviendas, locales, edificios, articulos de bricolage y de textil hogar, busca incorporar un Perfil comercial para la zona de Granollers.\n - Desarrollo y gestión comercial de la nueva línea de productos de aislamiento térmico.\n- Prescripción técnica de soluciones ante arquitectos, ingenieros, constructoras y promotoras.\n- Gestión y fidelización de nuestra cartera de clientes actual, además de la captación de nuevas oportunidades de negocio.\n- Asesoramiento técnico a clientes sobre los productos y sistemas ofrecidos.\n- Reporte de actividad y seguimiento de objetivos de ventas.\n- Entre otras tareas propias del puesto de trabajo.\n Función:\n Comercial\n Requisitos:\n - Experiencia demostrable en el sector de la construcción o materiales de edificación, específicamente en la labor de venta y prescripción (trato con arquitectos, constructores y promotores).\n- Perfil comercial orientado a resultados, con habilidades de negociación y comunicación.\n- Edad comprendida preferiblemente entre 30 y 50 años, con madurez profesional para gestionar relaciones B2B de alto nivel.\n- Residencia en la zona del Vallès Oriental o alrededores (para",
+"flags": [],
+"why": {},
+"first_seen": "2026-11-21"
+},
+{
+"src": "eurofirms",
+"id": "021-022177",
+"title": "Electricista",
+"town": "Granollers",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/granollers/electricista-021-022177",
+"published": "2026-11-23",
+"modified": "",
+"company": "",
+"salary": "A convenir EUR/YEAR",
+"text": "Seleccionamos un/a oficial de 1ª Electricista Industrial para empresa especializada en servicios de mantenimiento e instalaciones eléctricas ubicada en granollers. La persona seleccionada realizará las siguientes funciones:\n Instalación y reparación de cableado, cuadros eléctricos y sistemas de iluminación.\n Diagnóstico y resolución de averías eléctricas.\n Mantenimiento preventivo y correctivo de instalaciones.\n Lectura e interpretación de planos y esquemas eléctricos.\n Verificación de continuidad, aislamiento y seguridad de circuitos.\n Montaje de canalizaciones, mecanismos y protecciones eléctricas.\n Cumplimiento de normativas de seguridad y protocolos de trabajo.\n Elaboración de informes técnicos y registro de intervenciones.\n Entre otras tareas propias del puesto de trabajo.",
+"flags": [],
+"why": {},
+"first_seen": "2026-11-23 15:50",
+"repost_of": "eurofirms:021-021913",
+"repost_first_seen": "2026-11-23 13:34"
+},
+{
+"src": "eurofirms",
+"id": "021-022188",
+"title": "Electricista",
+"town": "Granollers",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/granollers/electricista-021-022188",
+"published": "2026-11-23",
+"modified": "",
+"company": "",
+"salary": "A convenir EUR/YEAR",
+"text": "Desde Eurofirms estamos en búsqueda de un/a Oficial 1ª Electricista para incorporarse a una empresa en barcelona líder en su sector, especializada en servicios de mantenimiento e instalaciones eléctricas industriales. Las funciones ha realizar son las siguientes:\n Realizar mantenimientos preventivos y correctivos en instalaciones eléctricas industriales.\n Diagnosticar y reparar averías eléctricas.\n Ejecutar trabajos de instalaciones y montajes eléctricos.\n Interpretar esquemas eléctricos y documentación técnica.\n Entre otras tareas propias del puesto de trabajo.",
+"flags": [],
+"why": {},
+"first_seen": "2026-11-23 15:50",
+"repost_of": "eurofirms:021-021913",
+"repost_first_seen": "2026-11-23 13:34"
+},
+{
+"src": "eurofirms",
 "id": "021-022237",
 "title": "Mecánico/a de Mantenimiento",
 "town": "Granollers",
@@ -246,6 +382,26 @@
 },
 {
 "src": "eurofirms",
+"id": "021-021465",
+"title": "Operario/a de producción",
+"town": "La Roca del Vallès",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/roca-del-valles--la/operario-a-de-produccion-021-021465",
+"published": "2026-12-29",
+"modified": "",
+"company": "",
+"salary": "13-14 EUR/MONTH",
+"text": "Desde Eurofirms buscamos un Operario/a de Producción para una empresa de fabricación de envases y embalajes de plástico en La Roca del Vallès.\n Manipulación de mercancía.\n Encajado de piezas.\n Cierre de cajas.\n Paletizado.\n Entre otras tareas propias del puesto.\n Uso de carretilla elevadora.\n Entre otras tareas propias del puesto de trabajo.",
+"flags": [
+"forklift"
+],
+"why": {
+"forklift": "uso de carretilla elevadora"
+},
+"first_seen": "2026-12-29 21:30"
+},
+{
+"src": "eurofirms",
 "id": "021-022448",
 "title": "Mozo/a Almacén",
 "town": "La Roca del Vallès",
@@ -299,6 +455,58 @@
 "forklift": "reparacion y mantenimiento preventivo y correctivo de carretillas elevadoras"
 },
 "first_seen": "2026-12-17 19:16"
+},
+{
+"src": "eurofirms",
+"id": "042-015587",
+"title": "Repartidor/a",
+"town": "La Roca del Vallès",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/roca-del-valles--la/repartidor-a-042-015587",
+"published": "2026-11-24",
+"modified": "",
+"company": "",
+"salary": "12.66 EUR/HOUR",
+"text": "Empresa del sector cosmético busca un/a Mozo/a Transportista para trabajar en Sabadell, Terrassa, St. Cugat o Barberà del Vallés y realizar las siguientes tareas:\n Abastecimiento a tiendas.\n Reparto de mercancía.\n Reposición de productos en tienda.\n Entre otras tareas propias del puesto de trabajo.",
+"flags": [],
+"why": {},
+"first_seen": "2026-11-24 15:42"
+},
+{
+"src": "eurofirms",
+"id": "021-021226",
+"title": "Carretillero/a",
+"town": "Les Franqueses del Vallès",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/franqueses-del-valles--les/carretillero-a-021-021226",
+"published": "2026-12-29",
+"modified": "",
+"company": "",
+"salary": "13.71-14.9 EUR/HOUR",
+"text": "Desde Eurofirms, buscamos un Carretillero/a para sector químico con experiencia mínima de 2 años para empresa ubicada en Las Franquesas del Vallés.\n Ubicación de palets de producto acabado que salen de la línea de producción.\n Ubicación en almacén.\n Preparación de pedidos.\n Entre otras vacantes propias del puesto.",
+"flags": [
+"forklift"
+],
+"why": {
+"forklift": "carretillero a … desde eurofirms buscamos un carretillero a para sector quimico con experiencia minima de 2 anos para empresa ubicada en las franquesas del valles"
+},
+"first_seen": "2026-11-21"
+},
+{
+"src": "eurofirms",
+"id": "021-021578",
+"title": "Operario/a de máquina de fabricación plástica",
+"town": "Les Franqueses del Vallès",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/franqueses-del-valles--les/operario-a-de-maquina-de-fabricacion-plastica-021-021578",
+"published": "2026-12-29",
+"modified": "",
+"company": "",
+"salary": "13.12-15.48 EUR/HOUR",
+"text": "Desde Eurofirms buscamos a un/a Operario/a de Inyección plástica para empresa del sector químico ubicada en les Franqueses del Vallés. Las tareas a realizar serán las siguientes:\n Alimentación de la máquina de inyección.\n Verificación de producto.\n Detección de errores en la producción.\n Eliminación de rebabas.\n Entre otras tareas propias del puesto de trabajo.",
+"flags": [],
+"why": {},
+"first_seen": "2026-12-29 21:30"
 },
 {
 "src": "eurofirms",
@@ -666,6 +874,22 @@
 },
 {
 "src": "eurofirms",
+"id": "062-017358",
+"title": "Mecánico/a Industrial",
+"town": "Mataró",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/mataro/mecanico-a-industrial-062-017358",
+"published": "2026-12-29",
+"modified": "",
+"company": "",
+"salary": "36000 EUR/YEAR",
+"text": "Empresa del sector industrial búsqueda uno/a Mecánico/a Industrial para trabajar en Mataró y realizar las tareas siguientes:\n Mantenimiento preventivo de las centrífugas decantadores para garantizar el correcto funcionamiento de los equipos.\n Diagnóstico y reparación de averías mecánicas.\n Desmontaje, revisión, reparación y montaje de centrífugas industriales.\n Participación en el reacondicionamiento de equipos y en procesos de fabricación y montaje.\n Control y gestión del stock de recambios.",
+"flags": [],
+"why": {},
+"first_seen": "2026-12-29 21:30"
+},
+{
+"src": "eurofirms",
 "id": "062-017368",
 "title": "Operario/a cárnico",
 "town": "Mataró",
@@ -744,21 +968,23 @@
 },
 {
 "src": "eurofirms",
-"id": "021-022310",
+"id": "021-021860",
 "title": "Operario/a de producción",
 "town": "Montornès del Vallès",
 "town_note": "",
-"url": "https://jobs.eurofirms.com/es/es/montornes-del-valles/operario-a-de-produccion-021-022310",
-"published": "2026-12-03",
+"url": "https://jobs.eurofirms.com/es/es/montornes-del-valles/operario-a-de-produccion-021-021860",
+"published": "2026-11-26",
 "modified": "",
 "company": "",
-"salary": "11.25-12.75 EUR/HOUR",
-"text": "Desde Eurofirms buscamos Manipuladores/as para montaje de plástico para una importante empresa ubicada en Montornès del Vallès.\n Si tienes experiencia en manipulación y buscas una oportunidad estable en entorno industrial, ¡queremos conocerte!\n Las tareas que tendrás que realizar serán las siguientes:\n Montaje de productos de plástico según plano.\n Organización y mantenimiento del espacio de trabajo.\n Verificación y control de calidad de las piezas producidas.\n Entre otras tareas propias del puesto de trabajo.",
-"flags": [],
-"why": {},
-"first_seen": "2026-12-03 16:50",
-"repost_of": "eurofirms:021-021860",
-"repost_first_seen": "2026-11-26 13:04"
+"salary": "10-11 EUR/HOUR",
+"text": "Desde eurofirms buscamos incorporar un/a Guillotinista de papel y cartón para una empresa ubicada en Montornés del Valles, las tareas a realizar serán las siguientes:\n Guillotinar papel y cartón.\n Paletizar papel y cartón.\n Transportar jaulas con la carretilla y vaciar contenido en contenedores.\n Realizar las tareas que se le asigne de soporte a producción, mantenimiento y limpieza.\n Cumplir normas de calidad, seguridad y medio ambiente.\n Entre otras tareas propias del puesto de trabajo.",
+"flags": [
+"forklift"
+],
+"why": {
+"forklift": "transportar jaulas con la carretilla y vaciar contenido en contenedores"
+},
+"first_seen": "2026-11-26 13:04"
 },
 {
 "src": "eurofirms",
@@ -3215,6 +3441,25 @@
 },
 {
 "src": "feinaactiva",
+"id": "FA92331376",
+"title": "ASESOR/A COMERCIAL DE VENTAS",
+"town": "Calella",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331376",
+"published": "2026-12-29",
+"modified": "",
+"company": "CONNEXIA DUAL",
+"salary": "1450-1450 €/mes",
+"text": "Asesoramiento personalizado: Escuchar al cliente para ofrecerle la mejor solución en la compra de equipos (móviles, internet, tablets, ordenadores y accesorios, etc. ) y servicios de electricidad o gas; logrando el mejor ahorro y adaptándose siempre a las necesidades del usuario.\nCierre de ventas: Cumplir y superar los objetivos de venta individuales y de la tienda.\nServicios añadidos: Promover la venta de servicios complementarios (seguros, financiaciones, extensiones de garantía, configuraciones).\nGestión de tienda: Mantener el orden, la limpieza y el atractivo visual de la exposición (visual merchandising).\nControl de stock: Apoyar en el inventario, recepción de mercancía y reposición de producto\nExperiència: Experiència 1 anys. Indispensables Experiencia en el sector:  Asesoramiento personalizado en portabilidades, altas nuevas, convergentes (fibra + móvil + TV) y financiación de terminales. Cumplimiento de objetivos diarios de conversión, venta cruzada de seguros y accesorios, y activación de servicios digitales. Resolución de incidencias de primer nivel (facturación, cobertura, activaciones) manteniendo una valoración de satisfacción (NPS/CSAT) superior al 90 %. • Control de stock, auditoría básica de contratos y cumplimiento de normativas de protección de datos y portabilida.. Competències / coneixements: Habilidades interpersonales: Conocimientos Ofimáticos.\nCapacidad de comunicación, debes ser muy persuasivo, empático y capaz de trabajar en equipo.\nResponsabilidad y Puntualidad.\n Orientación a resultados: Afán de superación, proactividad, competitividad y ambición. \nPersona motivada por los retos, los objetivos comerciales y las comisiones.\nRequisits: Disponibilitat de vehicle: automòbil, moto. català (parlat Superior, escrit Superior), espanyol (parlat Superior, escrit Superior), anglès (parlat Mitjà, escrit Mitjà)\nEstudis: \nContracte laboral indefinit\nJornada completa",
+"flags": [
+"english",
+"exp:1"
+],
+"why": {},
+"first_seen": "2026-12-29 21:30"
+},
+{
+"src": "feinaactiva",
 "id": "FA92327049",
 "title": "AUXILIAR TÈCNIC/A EDUCATIU/IVA SUBSTITUCIO",
 "town": "Canet de Mar",
@@ -4116,24 +4361,6 @@
 ],
 "why": {},
 "first_seen": "2026-12-01 08:45"
-},
-{
-"src": "feinaactiva",
-"id": "09202635083",
-"title": "OFICIALS/LES 1A CONSTRUCCIÓ",
-"town": "Granollers",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/09202635083",
-"published": "2026-12-17",
-"modified": "",
-"company": "Oficina de Treball del SOC",
-"salary": "1800-1800 €/mes",
-"text": "Execució de tot tipus de treballs de construcció, utilitzant els diferents materials propis de l'obra. Organització i control dels materials necessaris per a l'execució dels treballs. Planificació, organització i supervisió dels temps i processos de treball.\nExperiència: Experiència 2 anys. Oficial/a 1a construcció.\nRequisits: Permisos de conduir: b\nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"exp:2"
-],
-"why": {},
-"first_seen": "2026-12-17 19:16"
 },
 {
 "src": "feinaactiva",
@@ -9472,6 +9699,26 @@
 },
 {
 "src": "feinaactiva",
+"id": "09202635772",
+"title": "AUXILIARS D'INFORMACIÓ",
+"town": "Pineda de Mar",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/09202635772",
+"published": "2026-12-29",
+"modified": "",
+"company": "Oficina de Treball del SOC",
+"salary": "1400-1400 €/mes",
+"text": "Amb l'objectiu de facilitar experiència laboral en llocs de treball d'informadors/res ambientals, les tasques a desenvolupar per les persones participants consistiran en informar, sensibilitzar i difondre actituds cíviques. Col·laborar en atenció i informació a la ciutadania. Control d'accessos, si s'escau. Atenció telefònica i presencial, si s'escau. Suport en la preparació d'activitats. Digitalització de documentació, si s'escau. I, tasques de suport en les dependències municipals.\nExperiència: \nRequisits: espanyol (parlat Mitjà, escrit Mitjà), català (parlat Mitjà, escrit Mitjà)\nEstudis: \nContracte laboral temporal (9 mesos)\nJornada completa",
+"flags": [
+"lang_level"
+],
+"why": {
+"lang_level": "espanyol parlat mitja escrit mitja catala parlat mitja escrit mitja"
+},
+"first_seen": "2026-12-29 21:30"
+},
+{
+"src": "feinaactiva",
 "id": "FA92326333",
 "title": "FORMADOR/A - DINAMITZADOR/A DIGITAL",
 "town": "Pineda de Mar",
@@ -13213,22 +13460,6 @@
 "diploma": "cfgm de automocion o similiar"
 },
 "first_seen": ""
-},
-{
-"src": "iman",
-"id": "operario-a-sector-metal-e7ac14dd-baf4-4635-ba55-8a000890d4fc",
-"title": "OPERARIO/A (SECTOR METAL)",
-"town": "Badalona",
-"town_note": "",
-"url": "https://empleo.imancorp.es/jobs/operario-a-sector-metal-e7ac14dd-baf4-4635-ba55-8a000890d4fc",
-"published": "2026-11-26",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "Volver\n Volver\n Iniciar sesión\n ¡Aplica ahora!\n Badalona\n 27.000 € - 27.000 €\n Bruto/año\n Calidad, producción e I+D\n Gestión de la calidad\n Fabricación de productos metálicos, hierro, acero\n Intensiva - Mañana\n Presencial\n Empleado\n Otros\n OPERARIO/A (SECTOR METAL)\n Publicada\n 26 de Noviembre\n Desde IMAN Temporing, empresa especializada en RRHH, queremos acompañarte en tu trayectoria laboral.\n #Conectamoseltalentoconlasoportunidades\n Estamos en busqueda de un/a OPERARIO/A (sector metal) para una importante empresa ubicada en Badalona.\n Condiciones:\n Contrato FIJO-DISCONTINUO incorporación inmediata. Renovación semanal.\n Horario lunes a viernes de 6.00 a 14.00h.\n Salario: 15,87 euros brutos/hora.\n Funciones:\n Preparación de pedidos.\n Mantener organizada y limpia el área de trabajo.\n Cambios de formato del producto en línea.\n Control de calidad.\n Requisitos mínimos\n Persona polivalente,\n Experiencia en el sector metal.\n Proximidad al puesto de trabajo.\n Disponibilidad de incorporación inmediata.\n Si crees que cumples con los requisitos ¡Apuntate! ¡ Te estamos esperando !",
-"flags": [],
-"why": {},
-"first_seen": "2026-11-26 14:58"
 },
 {
 "src": "iman",
@@ -20729,6 +20960,28 @@
 },
 {
 "src": "randstad",
+"id": "3034381",
+"title": "Atención al Cliente banca en MALGRAT DE MAR",
+"town": "Malgrat de Mar",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/atencion-al-cliente-banca-malgrat-mar-3034381/",
+"published": "2026-12-29",
+"modified": "",
+"company": "",
+"salary": "12-13 EUR/HOUR",
+"text": "- Atención al cliente en la zona de caja y gestión de operativa básica.\n - Apoyo en la comercialización de productos y servicios financieros.\n - Resolución de incidencias y consultas administrativas.\n - Soporte operativo general al equipo de la oficina para garantizar la excelencia en el servicio. Requisitos del puesto: - Formación académica: Grado Universitario o formación superior de la rama administrativa\n- Disponibilidad: Incorporación inmediata.\n- Competencias: Orientación al cliente, capacidad de aprendizaje y dotes comunicativas.\n- Imprescindible nivel C2 de catalán. Formación: Grado\n, FP Grado Superior\n Conocimientos: atencion al cliente banca\nTus beneficios: - Horario de lunes a viernes 8:00 a 15:00 y jueves por la tarde hasta las 19h.\n- Salario: 12,41 euros brutos/hora.\n- Contratos temporales por sustitución de vacaciones o bajas médicas.\n- Formación: Formación especializada a cargo de la empresa antes de la incorporación (no remunerada) para garantizar tu éxito en el puesto de trabajo.\n- Proyección: Proyección profesional dentro de la entidad tras los periodos temporales.",
+"flags": [
+"lang_level",
+"diploma"
+],
+"why": {
+"lang_level": "imprescindible nivel c2 de catalan",
+"diploma": "grado universitario o formacion superior de la rama administrativa … fp grado superior"
+},
+"first_seen": "2026-12-29 21:30"
+},
+{
+"src": "randstad",
 "id": "3024471",
 "title": "Descarga puntual del 19.11 al 23.11!!!!!!",
 "town": "Martorelles",
@@ -20860,6 +21113,22 @@
 "forklift": "carretillero o carretillera … operar carretilla elevadora frontal y retractil transpaleta manual y electrica y carros para el traslado eficiente de mercancias entre almacenes y lineas de pro … dominio y experiencia de al menos 2 anos en el manejo de transpaleta manual y electrica asi como carretilla frontal y retractil imprescindible carnet de carreti"
 },
 "first_seen": "2026-12-10 15:24"
+},
+{
+"src": "randstad",
+"id": "3034387",
+"title": "Manipulador Manipuladora de Productos Cosméticos hogar INCORPORACIÓN INMEDIATA",
+"town": "Mataró",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/manipulador-manipuladora-productos-cosmeticos-hogar-incorporacion-inmediata-3034387/",
+"published": "2026-12-29",
+"modified": "",
+"company": "",
+"salary": "9.63-9.63 EUR/HOUR",
+"text": "Manipulación y envasado de productos cosméticos para el hogar\nMantenimiento del orden y limpieza de las instalaciones.\nAsegurar el correcto flujo de la línea de producción. Requisitos del puesto: Disponibilidad para incorporación inmediata\nCapacidad para trabajar en turnos de mañana\nActitud proactiva y atención al detalle en tareas manuales. Formación: Sin estudios\n Conocimientos: Manipulación en línea de montaje\nTus beneficios: Horario: 6 A 14 y de 9 a 17. Puede ser uno u otro\nUbicación: Mataró\nContrato: Semanal con posibilidad de prórroga",
+"flags": [],
+"why": {},
+"first_seen": "2026-12-29 21:30"
 },
 {
 "src": "randstad",
@@ -23676,6 +23945,26 @@
 "car": "carnet de conducir c e en vigor"
 },
 "first_seen": "2026-12-28 12:20"
+},
+{
+"src": "ras",
+"id": "8952876",
+"title": "CARRETILLERO/A",
+"town": "Tordera",
+"town_note": "location field 'Blanes', town found in text",
+"url": "https://empleo.ras-interim.es/jobs/8952876-carretillero-a",
+"published": "2026-12-29",
+"modified": "",
+"company": "",
+"salary": "",
+"text": "Desde la oficina RAS BLANES seleccionamos CARRETILLERO/A para empresa del sector RECICLAJE ubicada en la zona de TORDERA\n 👌 TUS RESPONSABILIDADES\n- Carga y descarga de palets, recepción de productos.\n- Abastecimiento y organización del almacén\n- Preparación y ubicación de pedidos\n- Control y revisión de mercancías\n 👍 ¿QUÉ NECESITAMOS DE TI?\n- Buen manejo de la carretilla.\n- Persona responsable y con autonomía.\n- Buena actitud y buen trato con el cliente.\n 🤝 ¿QUÉ PODEMOS APORTARTE?\n- Rotativo M/T/N\n- Experiencia previa\n- ETT + Posibilidad pase a empresa\n- Salario 10,83€/hora bruto",
+"flags": [
+"forklift"
+],
+"why": {
+"forklift": "carretillero a … desde la oficina ras blanes seleccionamos carretillero a para empresa del sector reciclaje ubicada en la zona de tordera … buen manejo de la carretilla"
+},
+"first_seen": "2026-12-29 21:30"
 },
 {
 "src": "xaloc",
