@@ -1,47 +1,47 @@
 {
-"built": "2026-12-29 08:21 UTC",
+"built": "2026-12-29 11:33 UTC",
 "sources": {
 "xaloc": {
 "ok": true,
-"count": 124,
-"secs": 249,
-"at": "2026-12-29 08:25"
+"count": 125,
+"secs": 275,
+"at": "2026-12-29 11:38"
 },
 "feinaactiva": {
 "ok": true,
-"count": 615,
-"secs": 3,
-"at": "2026-12-29 08:25"
+"count": 616,
+"secs": 6,
+"at": "2026-12-29 11:38"
 },
 "eurofirms": {
 "ok": true,
-"count": 52,
+"count": 54,
 "secs": 1,
-"at": "2026-12-29 08:25"
+"at": "2026-12-29 11:38"
 },
 "randstad": {
 "ok": true,
-"count": 138,
-"secs": 179,
-"at": "2026-12-29 08:28"
+"count": 139,
+"secs": 180,
+"at": "2026-12-29 11:41"
 },
 "iman": {
 "ok": true,
 "count": 285,
-"secs": 45,
-"at": "2026-12-29 08:29"
+"secs": 49,
+"at": "2026-12-29 11:42"
 },
 "ras": {
 "ok": true,
-"count": 80,
-"secs": 0,
-"at": "2026-12-29 08:29"
+"count": 81,
+"secs": 31,
+"at": "2026-12-29 11:42"
 },
 "meditempus": {
 "ok": true,
 "count": 31,
 "secs": 1,
-"at": "2026-12-29 08:29"
+"at": "2026-12-29 11:42"
 }
 },
 "offers": [
@@ -299,6 +299,22 @@
 "forklift": "reparacion y mantenimiento preventivo y correctivo de carretillas elevadoras"
 },
 "first_seen": "2026-12-17 19:16"
+},
+{
+"src": "eurofirms",
+"id": "021-021910",
+"title": "Mecánico/a tractores (Contrato estable)",
+"town": "Les Franqueses del Vallès",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/franqueses-del-valles--les/mecanico-a-tractores--contrato-estable--021-021910",
+"published": "2026-11-27",
+"modified": "",
+"company": "",
+"salary": "32.0 EUR/YEAR",
+"text": "Eurofirms selecciona un/a Mecánico/a de Vehículos pesados de forma estable (contrato indefinido) para empresa del sector metal situada en La Ametlla del Vallés. La persona seleccionada desempeñará las siguientes funciones:\n Reparaciones y diagnósticos de equipos agrícolas (tractores, equipos de recolección y de cultivo, equipos de agricultura de precisión, entre otros).\n Mantenimiento correctivo y preventivo de los equipos.\n Configuración y preparación de equipos nuevos o de ocasión, garantizando un entrega óptima al cliente.\n Completar informes y trámites administrativos correspondientes a cada gestión del taller (ficha de trabajo, comunicación técnica con el fabricante, entre otros).\n Organización general del taller.\n Entre otras tareas propias del puesto de trabajo.",
+"flags": [],
+"why": {},
+"first_seen": "2026-11-27 22:54"
 },
 {
 "src": "eurofirms",
@@ -685,6 +701,26 @@
 "flags": [],
 "why": {},
 "first_seen": "2026-12-21 11:07"
+},
+{
+"src": "eurofirms",
+"id": "036-023278",
+"title": "Empleo de Técnico/a laboral, Mollet Del Vallès",
+"town": "Mollet del Vallès",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/mollet-del-valles/tecnico-a-laboral-036-023278",
+"published": "",
+"modified": "",
+"company": "",
+"salary": "",
+"text": "Oferta de Empleo de Técnico/a laboral - 16/11/2026\n Volver a la página principal\n Volver a inicio\n Idioma\n Español\n Català\n Login empresas\n Login candidatos\n Contacta\n Accede\n Login empresas\n Login candidatos\n Contacta\n Área privada\n Perfil\n Configuración\n Cerrar sesión\n ES\n Català\n Volver a ofertas\n Volver\n Selección\n Técnico/a laboral\n Mollet Del Vallès, Barcelona\n Empleo de Técnico/a laboral, Mollet Del Vallès\n Fecha de publicación:\n 16/11/2026\n Horario:\n - Jornada completa de 40 horas semanales entre lunes y viernes en turno partido en horario entre 08:00h y 18:00h con los descansos establecidos por ley.\n Vacantes:\n1\n Salario:\n A concretar\n Población:\n Mollet Del Vallès\n Iniciar sesión para inscribirte\n Comparte esta oferta\n Descripción de la oferta de empleo de Técnico/a laboral en Mollet Del Vallès\n En Eurofirms necesitamos incorporar un/a Técnico/a Laboral para trabajar en empresa del sector de la asesoría ubicada en Mollet. Las tareas que tendrá que realizar son las siguientes:\n - Gestión de nóminas, seguros sociales y contratos laborales utilizando el software SAGE.\n- Apoyo en la elaboración y presentación de modelos oficiales ante organismos públicos.\n- Mantenimiento y actualización de base de datos de empleados y documentación laboral.\n- Asistencia en la resolución de incidencias relacionadas con nóminas y cotizaciones.\n- Entre otras tareas propias del puesto de trabajo.\n Función:\n Técnico/a laboral\n Requisitos:\n - Experiencia mínima de 1 año.\n- Buscamos a una persona proactiva.\n- Valorable residencia cercana al puesto de trabajo.\n Formación:\n - Grado Medio o Grado Superior en Administracion y Finanzas o similares.\n Idiomas:\n - Catellano hablado y escrito correctamente.\n Iniciar sesión para inscribirte\n 79\n inscritos\n ¿No tienes cuenta?\n Crea tu perfil en Eurofirms y descubre miles de ofertas adaptadas a ti.\n Regístrate\n Iniciar sesión para inscribirte\n Usuario\n Contraseña",
+"flags": [
+"diploma"
+],
+"why": {
+"diploma": "grado medio o grado superior en administracion y finanzas o similares"
+},
+"first_seen": "2026-11-21"
 },
 {
 "src": "eurofirms",
@@ -1085,6 +1121,27 @@
 ],
 "why": {},
 "first_seen": ""
+},
+{
+"src": "feinaactiva",
+"id": "09202635534",
+"title": "ADMINISTRATIU/VA (PROGRAMA JOVES EN PRÀCTIQUES 2026)",
+"town": "Arenys de Mar",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/09202635534",
+"published": "2026-12-29",
+"modified": "",
+"company": "Oficina de Treball del SOC",
+"salary": "1500-1500 €/mes",
+"text": "- Atenció public/telefònica de l'oficina de turisme\n - Suport a accions de turisme gastronòmic\n - Suport al/la tècnic/a de Turisme\nExperiència: \nRequisits: anglès (parlat Mitjà, escrit Mitjà)\nEstudis: títol fp de grau mig - administració, títol fp de grau superior - administració, títol fp de grau superior - comerç i màrqueting\nContracte laboral temporal (12 mesos)\nJornada completa",
+"flags": [
+"diploma",
+"english"
+],
+"why": {
+"diploma": "administracio titol fp de grau superior … administracio titol fp de grau superior"
+},
+"first_seen": "2026-12-29 11:33"
 },
 {
 "src": "feinaactiva",
@@ -5396,6 +5453,26 @@
 },
 {
 "src": "feinaactiva",
+"id": "FA92331353",
+"title": "DOCENTE DE CONTABILIDAD (H/M)",
+"town": "Granollers",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331353",
+"published": "2026-12-29",
+"modified": "",
+"company": "C.F. Estudi Imatge S.L.",
+"salary": "1221- €/mes",
+"text": "Impartir acciones de formación profesional para el empleo.\nExperiència: Competències / coneixements: Experiencia profesional mínima de 1 año en el ámbito de la contabilidad.\nCertificado de Profesionalidad de Docencia de la Formación Profesional para el Empleo (SSCE0110) o acreditación equivalente.\nConocimientos de contabilidad general y gestión contable.\nCapacidad de comunicación, organización y transmisión de conocimientos.\nRequisits: \nEstudis: \nContracte laboral indefinit\nJornada completa",
+"flags": [
+"diploma"
+],
+"why": {
+"diploma": "impartir acciones de formacion profesional para el empleo … certificado de profesionalidad de docencia de la formacion profesional para el empleo ssce0110 o acreditacion equivalente"
+},
+"first_seen": "2026-12-29 11:33"
+},
+{
+"src": "feinaactiva",
 "id": "09202632100",
 "title": "TÈCNIC/A EN INTEGRACIÓ SOCIAL",
 "town": "La Roca del Vallès",
@@ -5756,21 +5833,23 @@
 },
 {
 "src": "feinaactiva",
-"id": "FA92331146",
+"id": "FA92331355",
 "title": "LIMPIADOR/A SUST LES FRANQUESES",
 "town": "Les Franqueses del Vallès",
 "town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331146",
-"published": "2026-12-22",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331355",
+"published": "2026-12-29",
 "modified": "",
 "company": "FACILITY EUROPE CC, S.L.",
-"salary": "1221-1221 €/mes",
-"text": "Limpieza de fabrica, baños, vestuarios, oficinas, despachos y zonas comunes\nExperiència: Experiència 3 mesos. 3 meses\nRequisits: Disponibilitat de vehicle\nEstudis: \nContracte laboral temporal (1 mesos)\nJornada completa",
+"salary": "1216-1217 €/mes",
+"text": "Limpieza de nave,oficinas,vestuarios,baños y zonas comunes.\nExperiència: Experiència 3 mesos. 3 meses\nRequisits: Disponibilitat de vehicle\nEstudis: \nContracte laboral temporal (1 mesos)\nJornada completa",
 "flags": [
 "exp:3"
 ],
 "why": {},
-"first_seen": "2026-12-22 12:33"
+"first_seen": "2026-12-29 11:33",
+"repost_of": "feinaactiva:FA92331146",
+"repost_first_seen": "2026-12-22 12:33"
 },
 {
 "src": "feinaactiva",
@@ -9535,25 +9614,6 @@
 "diploma": "titulacio de graduat escolar eso de formacio professional de primer grau o equivalent i coneixements de nivell de suficiencia de llengua catalana c1"
 },
 "first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92330270",
-"title": "COMERCIAL",
-"town": "Premià de Dalt",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330270",
-"published": "2026-12-04",
-"modified": "",
-"company": "SINAMEDIC S.L.",
-"salary": "2400-2600 €/mes",
-"text": "Visitar hospitals zona Catalunya, de la ma del comercial de l'empresa fabricant, tant per fer seguiment del suministre com per ofertar noves propostes. Controlar vendes i reportar al fabricant.\nExperiència: Experiència 1 anys. Experiencia en el ambit sanitari, perque entengui l' ús del material que s'ofereix\nRequisits: Disponibilitat per viatjar, Permisos de conduir: b. català (parlat Superior, escrit Superior), anglès (parlat Mitjà, escrit Mitjà)\nEstudis: títol fp de grau mig - comerç i màrqueting, títol fp de grau mig - sanitat\nContracte laboral indefinit\nJornada completa",
-"flags": [
-"english",
-"exp:1"
-],
-"why": {},
-"first_seen": "2026-12-04 22:09"
 },
 {
 "src": "feinaactiva",
@@ -19606,6 +19666,30 @@
 },
 {
 "src": "randstad",
+"id": "3034240",
+"title": "Administrativo de 15:00 a 19:00 h en Badalona",
+"town": "Badalona",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/administrativo-1500-a-1900-h-badalona-3034240/",
+"published": "2026-12-29",
+"modified": "",
+"company": "",
+"salary": "11.01-11.01 EUR/HOUR",
+"text": "- Atender a los usuarios que llegan en recepción.\n- Atención multicanal (presencial, telefónica, mail).\n- Gestión de agendas de los distintos profesionales del centro, así como organizar los ditintontos espacios y dependencias del centro.\n- Dar soporte administrativo i gestión documental, así como colaborar con los distintos organismos.\n- Control y gestión de la BBDD y confidencialidad de esta. Requisitos del puesto: - Experiencia previa como personal administrativo.\n- Catalán, castellano e inglés. Formación: Licenciado\n Idiomas: Catalán\n: B2\n Conocimientos: Microsoft Office\n Experiencia: 1 año\nTus beneficios: Salario según convenio de 11,01¿ brutos / hora.\nHorario de turno de tarde: de 15:00 a 19:00 de lunes a viernes.\nContrato temporal.\nOficinas ubicadas a pocos metros de la estación de metro La Salut (Badalona).",
+"flags": [
+"lang_level",
+"diploma",
+"english",
+"exp:1"
+],
+"why": {
+"lang_level": "b2",
+"diploma": "licenciado"
+},
+"first_seen": "2026-12-29 11:33"
+},
+{
+"src": "randstad",
 "id": "3030755",
 "title": "Reponedor/Reponedora",
 "town": "Cabrera de Mar",
@@ -21824,19 +21908,22 @@
 {
 "src": "randstad",
 "id": "3031688",
-"title": "Operario de producción",
+"title": "Técnico/a Auxiliar de Planta Piloto",
 "town": "Tordera",
 "town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-produccion-3031688/",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/tecnico-a-auxiliar-planta-piloto-3031688/",
 "published": "2026-12-16",
 "modified": "",
 "company": "",
 "salary": "12-13 EUR/HOUR",
-"text": "- Apoyar al equipo de Planta Piloto en la preparación de materias primas y packaging necesarios para las producciones.\n- Dar soporte en la preparación y ejecución de fabricaciones y ensayos piloto, siguiendo las instrucciones del equipo de Planta Piloto.\n- Colaborar en operaciones de proceso como preparación de jarabes y llenado.\n- Apoyar en la preparación, limpieza y puesta a punto de los equipos antes y después de las fabricaciones.\n- Colaborar en la ejecución de tareas de limpieza y sanitización de equipos, incluyendo CIP cuando sea necesario.\n- Dar soporte en la cumplimentación de registros de producción, calidad y trazabilidad.\n- Colaborar en el mantenimiento del orden y la limpieza de las instalaciones siguiendo los estándares de seguridad y calidad. Requisitos del puesto: Formación: Titulación técnica (FP o similar) en industria alimentaria, química, procesos industriales o áreas afines.\nExperiencia: Se valorará positivamente experiencia previa en entornos de producción alimentaria o de bebidas.\nResidencia: Preferiblemente en Tordera o municipios cercanos.\nDisponibilidad: Incorporación prevista para el mes de enero, con disponibilidad para realizar una semana inicial de prueba. Formación: Educación primaria\n Conocimientos: no necesarios\n Experiencia: 1 año",
+"text": "- Apoyar al equipo de Planta Piloto en la preparación de materias primas y packaging necesarios para las producciones.\n- Dar soporte en la preparación y ejecución de fabricaciones y ensayos piloto, siguiendo las instrucciones del equipo de Planta Piloto.\n- Colaborar en operaciones de proceso como preparación de jarabes y llenado.\n- Apoyar en la preparación, limpieza y puesta a punto de los equipos antes y después de las fabricaciones.\n- Colaborar en la ejecución de tareas de limpieza y sanitización de equipos, incluyendo CIP cuando sea necesario.\n- Dar soporte en la cumplimentación de registros de producción, calidad y trazabilidad.\n- Colaborar en el mantenimiento del orden y la limpieza de las instalaciones siguiendo los estándares de seguridad y calidad. Requisitos del puesto: - Formación: Titulación técnica (FP o similar) en industria alimentaria, química, procesos industriales o áreas afines.\n- Experiencia: Se valorará positivamente experiencia previa en entornos de producción alimentaria o de bebidas.\n- Residencia: Preferiblemente en Tordera o municipios cercanos.\n- Disponibilidad: Incorporación prevista para el mes de enero, con disponibilidad para realizar una semana inicial de prueba. Formación: Educación primaria\n, Ciclo Formativo Grado Medio\n, FP Grado Medio\n Conocimientos: Industria alimentaria\n, no necesarios\n Experiencia: 1 año",
 "flags": [
+"diploma",
 "exp:1"
 ],
-"why": {},
+"why": {
+"diploma": "ciclo formativo grado medio … fp grado medio"
+},
 "first_seen": "2026-12-16 14:48"
 },
 {
@@ -23455,6 +23542,28 @@
 },
 {
 "src": "ras",
+"id": "8950946",
+"title": "MANIPULADOR/A SECTOR AROMÁTICO",
+"town": "Sabadell",
+"town_note": "",
+"url": "https://empleo.ras-interim.es/jobs/8950946-manipulador-a-sector-aromatico",
+"published": "2026-12-29",
+"modified": "",
+"company": "",
+"salary": "9.53 EUR/HOUR",
+"text": "Desde la oficina RAS INTERIM Sabadell seleccionamos personal para manipulación de ambientadores y velas en Barberà.\n 👌 TUS RESPONSABILIDADES\n- Manipulación y montaje de ambientadores y velas.\n- Control de calidad visual y verificación de peso/medidas.\n- Envasado, etiquetado y preparación de pedidos.\n- Abastecimiento y apoyo en línea de producción.\n- Cumplimiento de normas de higiene y seguridad en el puesto.\n 👍 ¿QUÉ NECESITAMOS DE TI?\n- Disponibilidad inmediata.\n- Vehículo propio imprescindible para incorporacíon al puesto.\n- Disponibilidad para turno rotativo semanal (mañana/tarde).\n- Capacidad para trabajar con ritmo productivo y seguir instrucciones de producción.\n- Experiencia previa en producción o manipulación de producto, valorable.\n 🤝 ¿QUÉ PODEMOS APORTARTE?\n- HORARIO: Turno rotativo semanal mañana/tarde: 05:45-14:00 / 14:00-22:15.\n- SALARIO: 9,53€ brutos/hora.\n- CONTRATO: Fijo discontinuo, depende de la producción.\n- INCORPORACIÓN: inmediata.",
+"flags": [
+"car"
+],
+"why": {
+"car": "vehiculo propio imprescindible para incorporacion al puesto"
+},
+"first_seen": "2026-12-29 11:33",
+"repost_of": "ras:8568074",
+"repost_first_seen": ""
+},
+{
+"src": "ras",
 "id": "8883275",
 "title": "CARRETILLERO/A",
 "town": "Sant Celoni",
@@ -24122,7 +24231,7 @@
 "town_note": "list town Caldes d'Estrac, location Caldes de Montbui",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398306",
 "published": "2026-12-16",
-"modified": "2026-12-23",
+"modified": "2026-12-29",
 "company": "",
 "salary": "",
 "text": "Donar suport al Dpt de Tràfic. Funcions: Introducció, registre i actualització de viatges i serveis de transport, gestió, revisió i arxiu de documentació, recopilació i control d'albarans, justificants i doc. de transport, contacte i comunicació habitual amb els conductors, seguiment administratiu dels serveis i actualització dels seus estats, gestió d'incidències detectades, manteniment i actualització de BBDD i registres interns, entre altres. Jornada completa, contracte indefinit. Horari de dll a dv de 8 a 17h. Salari anual brut: 26.462,68 euros (14 pagues) Capacitats requerides CFGM o superior en gestió administrativa o similar. Excel i outlook alts. Ús d'eines informàtiques i sistemes de gestió. Es valorarà experiència fent funcions similars. Es valorarà coneixements de doc. de transport i gestió de viatges. Requisits Obligatoris Informàtica Programari d'Ofimàtica - Usuari Avançat Llengua Castellà - Nivell Experimentat C1 . Català - Nivell Experimentat C1 Molt importants Experiència en l'ocupació (mesos) 24 Titulació Cicle formatiu grau mitjà - Administració - Gestió administrativa Informació d'interès Data d’incorporació 11/01/2027 Contracte Tipus Indefinit: ordinari Durada Indefinit Jornada Jornada 2 Només jornada partida",
@@ -24169,7 +24278,7 @@
 "town_note": "list town Caldes d'Estrac, location Caldes de Montbui",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398490",
 "published": "2026-12-22",
-"modified": "2026-12-28",
+"modified": "2026-12-29",
 "company": "",
 "salary": "",
 "text": "Es requereix operari/ària per portar la bugaderia en residència geriàtrica. Funcions: recollir la roba de les habitacions, separar-la segons tipus i necessitats, rentar-la en les màquines del servei, doblegar-la, i col·locar-la en les habitacions sabent en quina habitació va cada peça de roba. S'ofereix contracte estable, treballant de dilluns a diumenge de 7:30 a 14:30h, amb un dia de festa rotatiu. Capacitats requerides Es requereix experiència fent funcions similars. Competències valorades per l'empresa: autonomia, responsabilitat, atenció al detall. Informació d'interès Data d’incorporació 28/12/2026 Contracte Tipus Indefinit: ordinari Durada Indefinit Jornada Jornada 1 Indiferent Jornada 2 Només jornada intensiva Jornada 3 Exclusivament matí",
@@ -25211,7 +25320,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398446",
 "published": "2026-12-21",
-"modified": "2026-12-24",
+"modified": "2026-12-29",
 "company": "",
 "salary": "",
 "text": "Planificació, redacció i publicació de continguts mensuals a LinkedIn. Redacció, maquetació i enviament del butlletí mensual i de les comunicacions del Clúster. Actualització i manteniment dels continguts de la pàgina web: notícies, projectes i agenda d'activitats. Coordinació amb l'equip per a l'organització, difusió i seguiment de jornades i activitats. Suport administratiu i preparació de documentació per a la presentació i justificació de projectes. SI T'INTERESSA: 1) Apunta't a l'oferta i 2) Envia CURRICULUM a bt@ajmataro.cat indicant a l'assumpte el número d'oferta: 398446 Capacitats requerides IMPRESCINDIBLE: Formació en Periodisme, Comunicació Audiovisual, Publicitat o una disciplina equivalent. Excel·lent capacitat de redacció i nivell C1 de català.Capacitat analítica, responsabilitat, autonomia i iniciativa per gestionar tasques diverses. Horari: Dill. a Dij. de 9 a 16:30h i Div. de 9 a 14:00h.Sou/brut/mensual: 2000 euros per 12 pagues. Requisits Obligatoris Nivell acadèmic Llicenciatura / Enginyeria / Grau Llengua Català - Nivell Independent B2 . Castellà - Nivell Independent B2 . Anglès - Nivell Independent B2 Molt importants Titulació Diplomatura / Enginyeria Tècnica - Ciències socials i jurídiques - Publicitat i Relacions Públiques Informació d'interès Data d’incorporació 01/02/2027 Salari mensual 2000€ Horari Dill. a Dij. de 9 a 16:30h i Div. de 9 a 14:00h. Contracte Tipus Indefinit: ordinari Durada Indefinit Jornada Jornada 1 Indiferent de dilluns a divendres Jornada 2 Només jornada intensiva",
@@ -25257,7 +25366,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398476",
 "published": "2026-12-22",
-"modified": "2026-12-23",
+"modified": "2026-12-29",
 "company": "",
 "salary": "",
 "text": "Tasques pròpies de comptabilitat i assessorament fiscal, així com elaboració d'impostos, informes comptables i tasques pròpies del departament fiscal i comptable. Comptabilització de factures emeses i rebudes. Conciliació bancaria. Introducció d'assentaments comptables. Confecció d'impostos trimestrals i anuals. Nocions de confecció de comptes anuals. Atenció telefònica a clients. SI T'INTERESSA: 1) Apunta't a l'oferta i 2) Envia CURRICULUM a bt@ajmataro.cat indicant a l'assumpte el número d'oferta 398476 Capacitats requerides IMPRESCINDIBLE: Coneixements de programes de comptabilitat i fiscal. Formació de Grau Superior en Administració o finances o similar. VALORABLE: Coneixement de l'entorn A3 HORARI: dill a div. de 7:30 a 13:00h. Jornada de 27.50hores. Salari brut: 1102,21 euros/mensuals Requisits Obligatoris Nivell acadèmic Cicle formatiu grau superior Experiència en l'ocupació (mesos) 12 Llengua Català - Nivell Independent B2 . Castellà - Nivell Independent B2 Molt importants Titulació Cicle formatiu grau superior - Administració i Gestió - Administració i Finances Informació d'interès Data d’incorporació 04/01/2027 Salari mensual 1102€ Contracte Tipus Indefinit: ordinari Durada Indefinit Jornada Jornada 1 Indiferent de dilluns a divendres Jornada 2 Només jornada parcial Jornada 3 Exclusivament matí",
@@ -25922,7 +26031,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/397334",
 "published": "2026-11-11",
-"modified": "2026-12-15",
+"modified": "2026-12-29",
 "company": "",
 "salary": "",
 "text": "Administratiu/iva comercial Atenció als clients, gestió telefònica i gestió de dades en els sistemes informàtics Capacitats requerides Si estàs interessat/da en l'oferta cal que t'inscriguis i enviïs el teu cv a ocupacio@tordera.cat Requisits Obligatoris Llengua Castellà . Català Molt importants Nivell acadèmic Cicle formatiu grau mitjà Titulació Cicle formatiu grau mitjà - Administració - Gestió administrativa Llengua Anglès Informació d'interès Data d’incorporació 11/11/2026 Horari 17 a 21 h Contracte Tipus Indefinit: ordinari Durada Indefinit Jornada Jornada 1 Indiferent Jornada 2 Només jornada parcial Jornada 3 Exclusivament tarda",
@@ -25964,7 +26073,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/397332",
 "published": "2026-11-11",
-"modified": "2026-12-15",
+"modified": "2026-12-29",
 "company": "",
 "salary": "",
 "text": "Fabricació, muntatge i ajut d'elements de fusteria Capacitats requerides Si estàs interessat/da cal que t'apuntis a l'oferta i enviïs el teu cv a ocupacio@tordera.cat Requisits Obligatoris Nivell acadèmic ESO Permís de conduir B Vehicle propi Sí Molt importants Llengua Castellà . Català Informació d'interès Data d’incorporació 16/11/2026 Horari 6 a 15h Contracte Tipus Fix discontinu Durada Indefinit Jornada Jornada 1 Indiferent de dilluns a divendres Jornada 2 Només jornada intensiva Jornada 3 Exclusivament matí",
@@ -25984,7 +26093,7 @@
 "town_note": "",
 "url": "https://xaloc.diba.cat/ofertes-de-feina/398284",
 "published": "2026-12-15",
-"modified": "2026-12-28",
+"modified": "2026-12-29",
 "company": "",
 "salary": "",
 "text": "Gestions administrativa per gestoria Capacitats requerides Si estàs interessat/da t'has d'apuntar a l'oferta i enviar el teu cv a ocupacio@tordera.cat Requisits Obligatoris Titulació Cicle formatiu grau mitjà - Administració - Gestió administrativa Llengua Català . Castellà Molt importants Nivell acadèmic Cicle formatiu grau mitjà Informació d'interès Data d’incorporació 02/01/2027 Horari mitja jornada matins Contracte Tipus Temps parcial: indefinit Durada Indefinit Jornada Jornada 1 Indiferent de dilluns a divendres Jornada 2 Només jornada parcial Jornada 3 Exclusivament matí",
@@ -26091,6 +26200,26 @@
 "flags": [],
 "why": {},
 "first_seen": "2026-12-17 11:34"
+},
+{
+"src": "xaloc",
+"id": "398576",
+"title": "Administratiu/va (Programa Joves en pràctiques)",
+"town": "Vilanova del Vallès",
+"town_note": "",
+"url": "https://xaloc.diba.cat/ofertes-de-feina/398576",
+"published": "2026-12-29",
+"modified": "2026-12-29",
+"company": "",
+"salary": "",
+"text": "Administratiu/va a l'àrea de serveis territorials de l'Ajuntament de Vilanova del Vallès. Tasques: seguiment dels expedients, recollir, comprovar i tramitar la documentació relacionada, elaborar documents administratius, Gestionar les entrades i sortides de documentació i atenció directa al públic. Incorporació febrer 2027, durada contracte 12 mesos, horari dilluns a divendres de 8.00 a 15:00h. Imprescindible formació CFGS Administració. Capacitats requerides Contractació a travès del Programa Joves en Pràctiques, requisits obligatoris: persones entre 16 i 29 anys, inscrites a l'Oficina de Treball com a demandants d'ocupació, ser beneficiaris del sistema nacional de Garantia Juvenil, estar en possessió d'un títol de grau superior d'administració i que hagin obtingut el títol en els últims 3 anys anteriors a la data de la contractació. Requisits Obligatoris Titulació Cicle formatiu grau superior - Administració i Gestió - Administració i Finances Informació d'interès Data d’incorporació 10/02/2027 Contracte Tipus Per a l'obtenció de pràctica professional. (Reforma laboral 2022) Durada Més de 6 i menys de 12 mesos Prorrogable No",
+"flags": [
+"diploma"
+],
+"why": {
+"diploma": "imprescindible formacio cfgs administracio … persones entre 16 i 29 anys inscrites a l oficina de treball com a demandants d ocupacio ser beneficiaris del sistema nacional de garantia juvenil estar en poss … requisits obligatoris titulacio cicle formatiu grau superior"
+},
+"first_seen": "2026-12-29 11:33"
 },
 {
 "src": "xaloc",
