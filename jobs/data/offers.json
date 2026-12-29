@@ -1,47 +1,47 @@
 {
-"built": "2026-12-28 14:03 UTC",
+"built": "2026-12-28 23:56 UTC",
 "sources": {
 "xaloc": {
 "ok": true,
 "count": 124,
-"secs": 264,
-"at": "2026-12-28 14:07"
+"secs": 246,
+"at": "2026-12-29 00:00"
 },
 "feinaactiva": {
 "ok": true,
-"count": 622,
-"secs": 5,
-"at": "2026-12-28 14:07"
+"count": 613,
+"secs": 3,
+"at": "2026-12-29 00:00"
 },
 "eurofirms": {
 "ok": true,
-"count": 39,
+"count": 52,
 "secs": 1,
-"at": "2026-12-28 14:07"
+"at": "2026-12-29 00:00"
 },
 "randstad": {
 "ok": true,
-"count": 98,
-"secs": 874,
-"at": "2026-12-28 14:22"
+"count": 137,
+"secs": 156,
+"at": "2026-12-29 00:03"
 },
 "iman": {
 "ok": true,
 "count": 285,
-"secs": 52,
-"at": "2026-12-28 14:23"
+"secs": 47,
+"at": "2026-12-29 00:04"
 },
 "ras": {
 "ok": true,
-"count": 79,
-"secs": 3,
-"at": "2026-12-28 14:23"
+"count": 80,
+"secs": 4,
+"at": "2026-12-29 00:04"
 },
 "meditempus": {
 "ok": true,
 "count": 33,
 "secs": 1,
-"at": "2026-12-28 14:23"
+"at": "2026-12-29 00:04"
 }
 },
 "offers": [
@@ -131,6 +131,22 @@
 "flags": [],
 "why": {},
 "first_seen": "2026-12-23 20:09"
+},
+{
+"src": "eurofirms",
+"id": "062-017319",
+"title": "Manipulador/a",
+"town": "Cabrera de Mar",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/cabrera-de-mar/manipulador-a-062-017319",
+"published": "2026-11-25",
+"modified": "",
+"company": "",
+"salary": "9.76 EUR/HOUR",
+"text": "📦 Manipulador/a.\n 📍 Cabrera de Mar\n ¿Buscas una oportunidad laboral estable y con posibilidad de aprender? ¡Esta puede ser tu oportunidad!\n ✅ Funciones\n Carga y descarga de mercancía.\n Ubicación y movimiento de material en almacén.\n Apoyo en las tareas generales del almacén.\n Uso de PDA para la gestión de los pedidos.\n Entre otras tareas propias del puesto de trabajo.",
+"flags": [],
+"why": {},
+"first_seen": "2026-11-25 23:16"
 },
 {
 "src": "eurofirms",
@@ -500,6 +516,106 @@
 },
 {
 "src": "eurofirms",
+"id": "062-017300",
+"title": "Preparador/a de pedidos",
+"town": "Mataró",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/mataro/preparador-a-de-pedidos-062-017300",
+"published": "2026-11-24",
+"modified": "",
+"company": "",
+"salary": "11.6-14.08 EUR/HOUR",
+"text": "Empresa del sector cárnico busca incorporar un/a Preparador/a de Pedidos con experiencia para reforzar su equipo logístico de una empresa situada en 📍Mataró. Las tareas a realizar serán las siguientes:\n Manejo de carretilla.\n Carga y descarga de mercancía.\n Preparación de pedidos (picking).\n Uso de PDA para la gestión de pedidos y ubicaciones.\n Preparación y ubicación de palet.\n Organización y mantenimiento del almacén.\n Entre otras tareas propias del puesto de trabajo.",
+"flags": [
+"forklift"
+],
+"why": {
+"forklift": "manejo de carretilla"
+},
+"first_seen": "2026-11-24 10:56"
+},
+{
+"src": "eurofirms",
+"id": "062-017303",
+"title": "Operario/a cárnico",
+"town": "Mataró",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/mataro/operario-a-carnico-062-017303",
+"published": "2026-11-24",
+"modified": "",
+"company": "",
+"salary": "11.6-14.08 EUR/HOUR",
+"text": "🥩 Etiquetador/a.\n 📍 Empresa del sector cárnico busca incorporar un/a Etiquetador/a con experiencia para reforzar su equipo logístico de una empresa situada en Mataró.\n ¿Que harás en tu día a día?\n Etiquetaje de productos\n .\n Embalaje y preparación de pedidos\n .\n Manipulación de producto alimentario.\n Entre otras tareas propias del puesto de trabajo.",
+"flags": [],
+"why": {},
+"first_seen": "2026-11-24 15:42"
+},
+{
+"src": "eurofirms",
+"id": "062-017304",
+"title": "Operario/a de acabados textiles",
+"town": "Mataró",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/mataro/operario-a-de-acabados-textiles-062-017304",
+"published": "2026-11-24",
+"modified": "",
+"company": "",
+"salary": "10.28 EUR/HOUR",
+"text": "🧵 ¿Te apasiona el mundo textil y te sientes cómodo/a trabajando con diferentes tipos de tejidos? ¡Esta oportunidad es para ti!\n Buscamos incorporar un/a Operario/a Textil para una empresa consolidada del sector ubicada en Mataró, donde podrás formar parte de un equipo dinámico y en crecimiento.\n Si eres una persona ágil, proactiva y con experiencia en manipulación de tejidos, ¡queremos conocerte!\n Las tareas a realizar serán las siguientes.\n Selección de piezas según las órdenes de fabricación.\n Apertura y despliegue de tejidos para su tratamiento posterior\n .\n Manipulación de distintos tipos de telas.\n Organización y preparación del material.\n Entre otras tareas propias del puesto de trabajo.",
+"flags": [],
+"why": {},
+"first_seen": "2026-11-24 15:42"
+},
+{
+"src": "eurofirms",
+"id": "062-017305",
+"title": "Operario/a de acabados textiles",
+"town": "Mataró",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/mataro/operario-a-de-acabados-textiles-062-017305",
+"published": "2026-11-24",
+"modified": "",
+"company": "",
+"salary": "10.28 EUR/HOUR",
+"text": "🎨 ¡Buscamos Operario/a de Tintorería Industrial!\n para una empresa situada en Mataró.\n ¿Tienes experiencia en tintorería industrial?\n Si buscas estabilidad, formar parte de una empresa consolidada y seguir desarrollándote en el sector textil, ¡queremos conocerte!\n ¿Qué harás en tu día a día?\n Carga y descarga de tejido en maquinaria de tintura.\n Preparación de baños de tintura.\n Dosificación de colorantes y productos químicos.\n Control de temperaturas, tiempos y procesos de tintura.\n Verificación y seguimiento del color obtenido.\n Interpretación y aplicación de recetas de producción.\n Cumplimiento de los estándares de calidad y seguridad.\n Entre otras tareas propias del puesto de trabajo.",
+"flags": [],
+"why": {},
+"first_seen": "2026-11-24 15:42"
+},
+{
+"src": "eurofirms",
+"id": "062-017306",
+"title": "Operario/a textil",
+"town": "Mataró",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/mataro/operario-a-textil-062-017306",
+"published": "2026-11-24",
+"modified": "",
+"company": "",
+"salary": "10.28 EUR/HOUR",
+"text": "🧵 ¡Buscamos Operario/a de Rame (Stenter) para el sector textil! para empresa situada en Barcelona.\n ¿Tienes experiencia en tintorería o acabados textiles? ¿Has trabajado con máquinas Rame (Stenter) y buscas una oportunidad estable donde seguir creciendo? ¡Queremos conocerte!\n ¿Qué harás en tu día a día?\n Alimentar el tejido a la máquina Rame.\n Ajustar los parámetros de producción:\n Temperatura\n Velocidad\n Ancho del tejido\n Tensión\n .\n Supervisar el proceso de secado y termofijado.\n Detectar posibles defectos durante la producción.\n Realizar controles de calidad del tejido acabado.\n Cumplimentar órdenes de fabricación.\n Mantener la máquina y el área de trabajo limpias y ordenadas.\n Entre otras tareas propias del puesto de trabajo.",
+"flags": [],
+"why": {},
+"first_seen": "2026-11-24 15:42"
+},
+{
+"src": "eurofirms",
+"id": "062-017310",
+"title": "Auxiliar de servicios",
+"town": "Mataró",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/mataro/auxiliar-de-servicios-062-017310",
+"published": "2026-11-24",
+"modified": "",
+"company": "",
+"salary": "13.48 EUR/HOUR",
+"text": "🚛 Oferta de Empleo: Un/a Recambista\n 🔧\n ¿Tienes conocimientos de mecánica y te gusta el trato con clientes? ¡Esta puede ser tu oportunidad!\n Buscamos un/a Recambista para incorporarse a una empresa del sector de la automoción en barcelona, realizando funciones tanto de gestión de recambios como de reparto y soporte en taller. Las tareas a realizar serán las siguientes:\n Atención al cliente para la gestión y solicitud de recambios.\n Identificación de referencias en catálogos de piezas.\n Realización y seguimiento de pedidos a proveedores externos.\n Control de plazos de entrega y resolución de incidencias.\n Registro de entradas de material en el sistema.\n Control y gestión de stock.\n Mantenimiento del orden y la limpieza del almacén.\n Preparación y entrega de pedidos mediante furgoneta.\n Gestión de albaranes y documentación de entrega.\n Soporte puntual al equipo de mecánicos.\n Entre otras tareas propias del puesto de trabajo.",
+"flags": [],
+"why": {},
+"first_seen": "2026-11-24 15:42"
+},
+{
+"src": "eurofirms",
 "id": "062-017316",
 "title": "Asesor de inversores (sector inmobiliario) | Autónomo/a",
 "town": "Mataró",
@@ -513,6 +629,24 @@
 "flags": [],
 "why": {},
 "first_seen": "2026-11-25 15:26"
+},
+{
+"src": "eurofirms",
+"id": "062-017318",
+"title": "Manipulador/a",
+"town": "Mataró",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/mataro/manipulador-a-062-017318",
+"published": "2026-11-25",
+"modified": "",
+"company": "",
+"salary": "9.61 EUR/HOUR",
+"text": "👉 ¿Buscas una oportunidad laboral y tienes experiencia en manipulación de prendas? ¡Te estamos buscando! 🚀 Buscamos Manipuladores/as para incorporación inmediata.\n ✅ Funciones principales:\n 👕 Clasificación de prendas textiles.\n 🧺 Doblado y preparación de prendas.\n 📦 Envasado y encajado de productos.\n 🧹 Mantenimiento del orden y limpieza del puesto de trabajo",
+"flags": [],
+"why": {},
+"first_seen": "2026-11-25 23:16",
+"repost_of": "eurofirms:062-017308",
+"repost_first_seen": "2026-11-24 15:42"
 },
 {
 "src": "eurofirms",
@@ -720,6 +854,22 @@
 },
 {
 "src": "eurofirms",
+"id": "062-017317",
+"title": "Conductor/a",
+"town": "Teià",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/teia/conductor-a-062-017317",
+"published": "2026-11-25",
+"modified": "",
+"company": "",
+"salary": "10.7 EUR/HOUR",
+"text": "Empresa del sector bebidas busca un/a Conductor/a para trabajar en Premiá de Dalt y realizar las siguientes tareas:\n Conducir vehículos rígidos de distinto tonelaje (furgones/camiones ligeros de 3.500 kg, camiones medianos de 7.500 kg y camiones pesados de más de 18.000 kg)\n Supervisar la carga en almacén.\n Operar la plataforma elevadora del camión y utilizar transpaleta manual o eléctrica para descargar los palets y trasladarlos hasta el almacén o punto indicado.\n Entre otras tareas propias del puesto de trabajo.",
+"flags": [],
+"why": {},
+"first_seen": "2026-11-25 15:26"
+},
+{
+"src": "eurofirms",
 "id": "011-012042",
 "title": "Granjero/a",
 "town": "Tordera",
@@ -733,6 +883,84 @@
 "flags": [],
 "why": {},
 "first_seen": "2026-12-01 21:54"
+},
+{
+"src": "eurofirms",
+"id": "062-017314",
+"title": "Mozo/a almacén",
+"town": "Vilassar de Dalt",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/vilassar-de-dalt/mozo-a-almacen-062-017314",
+"published": "2026-11-24",
+"modified": "",
+"company": "",
+"salary": "9.7 EUR/HOUR",
+"text": "Eurofirms selecciona un/a Mozo/a de Almacén para una empresa situada en Villasar de Dalt. 📦\n Carga y descarga de mercancía.\n Ubicación de material en almacén.\n Apoyo en tareas generales de logística.\n Entre otras tareas propias del puesto de trabajo.",
+"flags": [],
+"why": {},
+"first_seen": "2026-11-24 15:42"
+},
+{
+"src": "eurofirms",
+"id": "062-017301",
+"title": "Camarero/a",
+"town": "Vilassar de Mar",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/vilassar-de-mar/camarero-a-062-017301",
+"published": "2026-11-24",
+"modified": "",
+"company": "",
+"salary": "11.9-14.87 EUR/HOUR",
+"text": "🍽️ Únete a un restaurante con sabor de mar en Vilassar de Mar!\n ¿Te apasiona la atención al cliente/a y disfrutas trabajando en un ambiente dinámico y con buen equipo? Esta oportunidad es para tí!\n Buscamos Camarero/a para incorporarse en un reconocido restaurando de Vilassar de Mar, donde la buena gastronomía y el excelente servicio son protagonistas.\n Las tareas a realizar serán las siguientes:\n Atender los clientes/as de manera amable y profesional.\n Tomar pedidos de comer y bebida.\n Preparar y mantener el área de trabajo limpia y ordenada.\n Montar y recoger mesas antes y después del servicio.\n Gestionar cobros y manejo de caja (efectivo y TPV), cuando corresponda.\n Entre otras funciones propias del puesto de trabajo.",
+"flags": [
+"kitchen_meat_alcohol"
+],
+"why": {
+"kitchen_meat_alcohol": "camarero a … buscamos camarero a para incorporarse en un reconocido restaurando de vilassar de mar donde la buena gastronomia y el excelente servicio son protagonistas"
+},
+"first_seen": "2026-11-24 10:56"
+},
+{
+"src": "eurofirms",
+"id": "062-017302",
+"title": "Ayudante de cocina",
+"town": "Vilassar de Mar",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/vilassar-de-mar/ayudante-de-cocina-062-017302",
+"published": "2026-11-24",
+"modified": "",
+"company": "",
+"salary": "11.9-14.87 EUR/HOUR",
+"text": "Para un restaurante en Vilassar de Mar buscamos un/a Ayudante de Cocina. Las funciones a realizar son las siguientes:\n Preparar ingredientes (cortar, pelar, porcionar y organizar alimentos antes del servicio).\n Mantener la limpieza y la orden en la cocina, utensilios y superficies de trabajo.\n Apoyar al cocinero en la elaboración básica de platos y en el montaje de preparaciones.\n Controlar y reponer productos necesarios para el servicio diario.\n Cumplir las normas de higiene y seguridad alimentaria durante todas las tareas.\n Entre otras funciones propias del puesto de trabajo.",
+"flags": [
+"kitchen_meat_alcohol"
+],
+"why": {
+"kitchen_meat_alcohol": "ayudante de cocina … para un restaurante en vilassar de mar buscamos un a ayudante de cocina … mantener la limpieza y la orden en la cocina utensilios y superficies de trabajo"
+},
+"first_seen": "2026-11-24 10:56"
+},
+{
+"src": "eurofirms",
+"id": "062-017307",
+"title": "Ayudante de cocina",
+"town": "Vilassar de Mar",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/vilassar-de-mar/ayudante-de-cocina-062-017307",
+"published": "2026-11-24",
+"modified": "",
+"company": "",
+"salary": "11.12-13.9 EUR/HOUR",
+"text": "👨‍🍳 ¡Buscamos Ayudante de Cocina para unirse a nuestro equipo!\n ¿Te apasiona la gastronomía y disfrutas trabajando en un entorno dinámico? Si quieres formar parte de un equipo profesional donde podrás desarrollar tus habilidades culinarias y crecer profesionalmente, ¡esta oportunidad es para ti! Buscamos Ayudantes de cocina (H/M) para un restaurante ubicado en Vilassar de Mar.\n ¿Cuáles serán tus funciones?\n Realizar la producción de bases y preelaboraciones: fondos, salsas, cortes de vegetales, limpieza y preparación de carnes y pescados.\n Gestionar de forma autónoma la partida de fríos siguiendo las recetas e indicaciones del equipo de cocina.\n Colaborar en el emplatado y acabado de los platos durante el servicio.\n Garantizar que la mise en place de las diferentes estaciones esté preparada antes de cada turno.\n Comunicar incidencias relacionadas con falta de stock o productos en mal estado.\n Realizar la limpieza y desinfección de superficies, áreas de trabajo, cámaras y maquinaria de cocina.\n Cumplir rigurosamente las normas de higiene, seguridad alimentaria y APPCC.\n Etiquetar correctamente las elaboraciones indicando fechas de producción y caducidad.\n Entre otras tareas propias del puesto de trabajo.",
+"flags": [
+"kitchen_meat_alcohol"
+],
+"why": {
+"kitchen_meat_alcohol": "ayudante de cocina … buscamos ayudante de cocina para unirse a nuestro equipo … buscamos ayudantes de cocina h m para un restaurante ubicado en vilassar de mar"
+},
+"first_seen": "2026-11-24 15:42",
+"repost_of": "eurofirms:062-017302",
+"repost_first_seen": "2026-11-24 10:56"
 },
 {
 "src": "feinaactiva",
@@ -909,24 +1137,6 @@
 "company": "Intress",
 "salary": "152-250 €/mes",
 "text": "Què faràs?\nAnalitzar la situació personal, familiar i social de l'infant, adolescent o jove amb la finalitat d'elaborar el projecte d'intervenció educatiu individual\nRealitzar acompanyament en el mitjà i suport per a realitzar gestions, suport comunitari i/o entrenament amb la finalitat de desenvolupar habilitats socials i millorar la relació familiar.\nRevisar el Projecte Educatiu Individualitzat dels menors i/o famílies per a registrar el seu correcte desenvolupament.\nIntervenir des d'un vincle significatiu amb els nens, nenes, adolescents o joves i contribuir d'aquesta manera al creixement harmoniós, estable i reparador.\nParticipar en les assemblees per a recollir propostes sobre el funcionament del Centre i les necessitats dels nens, nenes i joves i poder oferir respostes i diàleg.\nAcompanyar a les famílies en el desenvolupament de les activitats de la vida diària que facilitin el desenvolupament dels nens i nenes, atenent aspectes com les pautes d'alimentació, d'higiene, de descans i d'estimulació i joc.\nExperiència: Experiència 1 anys. Experiència professional necessària:\nExperiència realitzant tasques d'intervenció i atenció en col·lectius i famílies amb dificultats d'integració socio-comunitària.\nExperiència en recursos socials pels sectors de població atesa.\nRequisits: català (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral indefinit\nJornada parcial (5 hores - jornada setmanal)",
-"flags": [
-"exp:1"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92325760",
-"title": "COMERCIAL IMMOBILIARI/ÀRIA I ESPECIALISTA EN MÀRQUETING DIGITAL",
-"town": "Arenys de Munt",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325760",
-"published": "2026-09-29",
-"modified": "",
-"company": "Estudi23",
-"salary": "1221-1300 €/mes",
-"text": "Les principals funcions seran la prospecció i captació de propietaris, contacte telefònic i seguiment de potencials clients, gestió de leads i CRM, així com suport en la comercialització d’immobles.\nTambé s’encarregarà de la creació, gestió i seguiment de campanyes de Google Ads i Meta Ads, generació de leads, creació de contingut per a xarxes socials, disseny de creativitats amb Canva, edició de vídeos curts i suport en el desenvolupament i promoció de noves línies de negoci de l’empresa.\nExperiència: Experiència 1 anys. Experiència mínima d’1 any en màrqueting digital, gestió de campanyes publicitàries (Google Ads i/o Meta Ads), captació de leads o funcions comercials.\nEs valorarà especialment l’experiència en venda telefònica, captació de clients, experiència sector immobiliari.. Competències / coneixements: Perfil comercial amb coneixements de màrqueting digital, orientat a la captació de clients i generació de noves oportunitats de negoci.\nRequisits: Permisos de conduir: b+e\nEstudis: \nContracte laboral indefinit\nJornada parcial (40 hores - jornada mensual)",
 "flags": [
 "exp:1"
 ],
@@ -1366,27 +1576,6 @@
 "flags": [],
 "why": {},
 "first_seen": "2026-12-28 12:20"
-},
-{
-"src": "feinaactiva",
-"id": "FA92325751",
-"title": "MONITORS/ES MULTIESPORTS",
-"town": "Badalona",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325751",
-"published": "2026-09-29",
-"modified": "",
-"company": "ASSOCIACIO DIVERJOC FONT D'EN FARGAS",
-"salary": "",
-"text": "Preparar i dinamitzar activitats esportives adaptades a l’edat dels infants.\nIntroduir i practicar diferents esports i jocs motrius.\nFomentar el treball en equip, la cooperació i els hàbits saludables.\nAdaptar les activitats als diferents nivells i capacitats dels participants.\nVetllar per la seguretat i el benestar dels infants durant l’activitat.\nExperiència: Experiència 2 anys. Experiència treballant amb infants.\nEs valorarà experiència com a monitor/a d’esports o multiesports.. Competències / coneixements: Es valorarà disposar del títol de monitor/a de lleure.\nEs valoraran estudis o formació relacionada amb l’àmbit esportiu o educatiu.\nPersona dinàmica, responsable, activa i amb iniciativa.\nRequisits: català (parlat Mitjà, escrit Superior)\nEstudis: \nContracte laboral temporal (9 mesos)\nJornada parcial (2 hores - fix i periòdic de caràcter discontinu)",
-"flags": [
-"lang_level",
-"exp:2"
-],
-"why": {
-"lang_level": "catala parlat mitja escrit superior"
-},
-"first_seen": ""
 },
 {
 "src": "feinaactiva",
@@ -3283,6 +3472,24 @@
 },
 {
 "src": "feinaactiva",
+"id": "09202635609",
+"title": "TÈCNIC/CA EN INTEGRACIÓ SOCIAL",
+"town": "Cardedeu",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/09202635609",
+"published": "2026-12-28",
+"modified": "",
+"company": "Oficina de Treball del SOC",
+"salary": "1500-1500 €/mes",
+"text": "Busquem a un/a professional que es responsabilitzi de l'atenció directa de persones que viuen al seu domicili i són ateses des del Servei d'Acompanyament a la Vida Independent, oferint els suports necessaris per la millora de la seva qualitat de vida i autodeterminació.\nExperiència: Experiència 24 mesos. TÈCNIC/CA EN INTEGRACIÓ SOCIAL\nRequisits: Permisos de conduir: b\nEstudis: \nContracte laboral indefinit\nJornada completa",
+"flags": [
+"exp:24"
+],
+"why": {},
+"first_seen": "2026-12-28 23:56"
+},
+{
+"src": "feinaactiva",
 "id": "FA92326310",
 "title": "PRESCRIPTOR/A",
 "town": "Cardedeu",
@@ -3781,22 +3988,6 @@
 ],
 "why": {},
 "first_seen": "2026-12-23 10:48"
-},
-{
-"src": "feinaactiva",
-"id": "09202627582",
-"title": "TÈCNICS/QUES D'EMERGÈNCIES SANITÀRIES",
-"town": "Granollers",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/09202627582",
-"published": "2026-09-29",
-"modified": "",
-"company": "Oficina de Treball del SOC",
-"salary": "2400-2400 €/mes",
-"text": "Atenció urgent: valorar i assistir el pacient aplicant SVB/SVA sota supervisió.\nTransport: conduir, mobilitzar, immobilitzar i evacuar el pacient amb seguretat.\nSeguiment i suport: controlar l’estat durant el trasllat i oferir suport psicològic bàsic.\nCoordinació i logística: gestionar emergències, mantenir el material i vehicle preparats i aplicar protocols de prevenció.\nExperiència: \nRequisits: Disponibilitat de vehicle: automòbil, Permisos de conduir: b. català (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [],
-"why": {},
-"first_seen": ""
 },
 {
 "src": "feinaactiva",
@@ -7942,22 +8133,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "FA92325747",
-"title": "AGENT COMERCIAL",
-"town": "Mollet del Vallès",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325747",
-"published": "2026-09-29",
-"modified": "",
-"company": "Empresa del sector comercial",
-"salary": "1300-8000 €/mes",
-"text": "Prospecció comercial: contactaràs amb potencials clients i detectaràs noves oportunitats de negoci.\nAssessorament i venda: analitzaràs les necessitats de cada client i li proposaràs les solucions asseguradores més adequades.\nSeguiment comercial: gestionaràs les oportunitats generades a través de campanyes, contactes i accions comercials.\nGestió de cartera: faràs seguiment dels clients per generar noves oportunitats i fomentar-ne la fidelització.\nCompliment d’objectius: treballaràs amb objectius comercials i participaràs activament en les campanyes de l’oficina.\nExperiència: Competències / coneixements: Orientació comercial i a resultats.\nOrientació al client.\nComunicació i capacitat de negociació.\nProactivitat i iniciativa.\nOrganització i seguiment.\nCapacitat de treball per objectius.\nAutonomia i responsabilitat.\nCapacitat de fidelització i tracte personal.\nRequisits: català (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral indefinit\nJornada parcial matí (6 hores - jornada setmanal)",
-"flags": [],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
 "id": "FA92325878",
 "title": "OFICIALS/ALES DE 1A / 2A O 3A – FABRICACIÓ I MUNTATGE DE FUSTERIA D'ALUMINI I SERRALLERIA (SECTOR METALL BARCELONA)",
 "town": "Mollet del Vallès",
@@ -8483,45 +8658,6 @@
 ],
 "why": {},
 "first_seen": "2026-12-09 12:47"
-},
-{
-"src": "feinaactiva",
-"id": "FA92325785",
-"title": "PERSONAL DE LIMPIEZA CON COCHE PROPIO",
-"town": "Montornès del Vallès",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325785",
-"published": "2026-09-29",
-"modified": "",
-"company": "Empresa de serveis",
-"salary": "",
-"text": "Limpieza oficinas y empresas\nExperiència: Experiència 12 mesos. Experiencia en el sector de mínimo 1 año en limpieza de empresas y oficinas\nRequisits: Disponibilitat de vehicle, Permisos de conduir: b. espanyol (parlat Mitjà, escrit Mitjà)\nEstudis: \nContracte laboral indefinit\nJornada parcial matí (20 hores - jornada setmanal)",
-"flags": [
-"car",
-"exp:12"
-],
-"why": {
-"car": "personal de limpieza con coche propio"
-},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92325826",
-"title": "LIMPIADOR/A OFICINAS/ MAÑANAS",
-"town": "Montornès del Vallès",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325826",
-"published": "2026-09-29",
-"modified": "",
-"company": "EULEN.SA",
-"salary": "1068-1068 €/mes",
-"text": "Limpieza de vestuarios, pasillos, baños, oficinas, laboratorio.\nExperiència: Experiència 3 mesos. Limpieza general\nRequisits: \nEstudis: \nContracte laboral temporal (1 mesos)\nJornada parcial (35 hores - jornada setmanal)",
-"flags": [
-"exp:3"
-],
-"why": {},
-"first_seen": ""
 },
 {
 "src": "feinaactiva",
@@ -9768,86 +9904,6 @@
 ],
 "why": {},
 "first_seen": "2026-12-23 10:48"
-},
-{
-"src": "feinaactiva",
-"id": "FA92325734",
-"title": "CONDUCTOR/A",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325734",
-"published": "2026-09-29",
-"modified": "",
-"company": "GASOILS CRUELLA",
-"salary": "",
-"text": "Distribución en camión cisterna a particulares  y empresas   para la zona del valles.\nExperiència: Experiència 1 anys. Si dispones de los permisos solicitados y ganas de aprender, pero te falta experiencia, contacta con nosotros, te ayudamos a formarte.. Competències / coneixements: Indispensable permisos de conducir C.\nADR (básico y cisternas).\nCAP.\nTarjeta tacógrafo.\nRequisits: Disponibilitat de vehicle, Permisos de conduir: c. català (parlat Mitjà, escrit Mitjà), espanyol (parlat Mitjà, escrit Mitjà)\nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"lang_level",
-"exp:1"
-],
-"why": {
-"lang_level": "catala parlat mitja escrit mitja espanyol parlat mitja escrit mitja"
-},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92325740",
-"title": "PERSONAL DE MECÀNICA (H/D)",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325740",
-"published": "2026-09-29",
-"modified": "",
-"company": "Empresa d'automoció",
-"salary": "2300-2500 €/mes",
-"text": "Realitzaràs diagnosi d’avaries, reparacions mecàniques, ajustos tècnics i revisions de sistemes electrohidràulics, pneumàtics i elèctrics bàsics.\nTambé participaràs en la gestió del taller, recanvis i registre d’intervencions, treballant conjuntament amb l’equip de manteniment.\nExperiència: Experiència 2 anys. Experiencia en mecanica i preferiblement en autobus o autocar.. Competències / coneixements: Coneixements informàtics per poder fer un informe.\nAdaptabilitat\nProactivitat\nImplicació al projecte\nExperiència en manteniment preventiu i correctiu.\nConeixements de mecànica, electromecànica i diagnosi d’avaries.\nExperiència en maquinària pesada o entorn de taller.\nFormació tècnica en mecànica industrial, electromecànica o similar.\nEs valorarà carnet de conduir B.\nCapacitat de treball en equip, organització i compromís amb la seguretat laboral.\nImprescindible experiència en manteniment i reparació d’autobusos i autocars.\nRequisits: Disponibilitat de vehicle, Permisos de conduir: b. espanyol (parlat Mitjà, escrit Mitjà), anglès (parlat Baix, escrit Baix)\nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"car?",
-"english",
-"exp:2"
-],
-"why": {
-"car": "es valorara carnet de conduir b"
-},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92325776",
-"title": "PEÓN OPERARIO/A",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325776",
-"published": "2026-09-29",
-"modified": "",
-"company": "TECNIQUES EN XAPA GENEALS 2008, S.L",
-"salary": "",
-"text": "Trabajos con chapa fina de cizalla, plegadora, interpretar planos, cilindro.\nExperiència: \nRequisits: \nEstudis: \nContracte laboral temporal (3 mesos)\nJornada intensiva",
-"flags": [],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92325813",
-"title": "TRANSPORTISTA DE REMOLQUES Y SOPORTE DE ALMACÉN (SABADELL) (H/D)",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325813",
-"published": "2026-09-29",
-"modified": "",
-"company": "Empresa transport",
-"salary": "",
-"text": "• Transporte nacional e internacional de remolques de casas móviles.\n• Desplazamientos puntuales fuera de España (principalmente a Francia, Portugal y Alemania).\n• Apoyo y soporte general en las tareas del almacén de la empresa durante los periodos sin servicios de transporte activos.\n• Uso de herramientas manuales para tareas auxiliares o de acondicionamiento.\nExperiència: Experiència 6 mesos. • Experiencia en transporte con vehículos articulados (B+E), valorando especialmente la experiencia en rutas internacionales.\n• Valorable experiencia previa en funciones de soporte de almacén y destreza en el manejo de herramientas manuales.. Competències / coneixements:  Se requiere:\n•\tCarnet de conducir B+E, \n•\tDisponibilidad y flexibilidad horaria para adaptar la jornada según las necesidades de la operativa diaria.\n•\tDisponibilidad total para viajar a nivel internacional de manera puntual (Francia, Portugal y Alemania).\n•\tConocimientos prácticos en el manejo de herramientas manuales (taladros, atornilladores, etc.).\nRequisits: Disponibilitat per viatjar, Permisos de conduir: b+e\nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"car",
-"exp:6"
-],
-"why": {
-"car": "carnet de conducir b e"
-},
-"first_seen": ""
 },
 {
 "src": "feinaactiva",
@@ -13127,7 +13183,7 @@
 "town": "Badalona",
 "town_note": "",
 "url": "https://empleo.imancorp.es/jobs/vigilante-de-seguridad-b34fc409-9457-4520-902a-777466933ba4",
-"published": "2025-12-31",
+"published": "2026-12-31",
 "modified": "",
 "company": "",
 "salary": "",
@@ -18961,26 +19017,6 @@
 },
 {
 "src": "randstad",
-"id": "3034201",
-"title": "Atención al Cliente banca en ALELLA",
-"town": "Alella",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/atencion-al-cliente-banca-alella-3034201/",
-"published": "2026-12-28",
-"modified": "",
-"company": "",
-"salary": "16-17 EUR/HOUR",
-"text": "- Atención al cliente en la zona de caja y gestión de operativa básica.\n - Apoyo en la comercialización de productos y servicios financieros.\n - Resolución de incidencias y consultas administrativas.\n - Soporte operativo general al equipo de la oficina para garantizar la excelencia en el servicio. Requisitos del puesto: - Formación académica: Grado Universitario o formación superior de la rama administrativa\n- Disponibilidad: Incorporación inmediata\n- Competencias: Orientación al cliente, capacidad de aprendizaje y dotes comunicativas. Formación: Grado\n Conocimientos: atencion al cliente banca\nTus beneficios: - Condiciones económicas: Salario competitivo de 16.60 euros brutos/hora\n- Días 29, 30 y 31 de diciembre.\n- Horario de lunes a viernes 08:00h a 15:00h.\n- Formación: Formación especializada a cargo de la empresa antes de la incorporación (no remunerada) para garantizar tu éxito en el puesto de trabajo.\n- Proyección: Proyección profesional dentro de la entidad tras los periodos temporales.",
-"flags": [
-"diploma"
-],
-"why": {
-"diploma": "grado universitario o formacion superior de la rama administrativa"
-},
-"first_seen": "2026-12-28 14:03"
-},
-{
-"src": "randstad",
 "id": "3029247",
 "title": "Técnico/a mantenimiento industrial",
 "town": "Arenys de Mar",
@@ -19001,6 +19037,334 @@
 "first_seen": "2026-12-04 22:09",
 "repost_of": "randstad:3019733",
 "repost_first_seen": ""
+},
+{
+"src": "randstad",
+"id": "3027784",
+"title": "Tejedor o tejedora con experiencia",
+"town": "Argentona",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/tejedor-o-tejedora-con-experiencia-3027784/",
+"published": "2026-12-01",
+"modified": "",
+"company": "",
+"salary": "10.85-10.85 EUR/HOUR",
+"text": "Conducir máquinas de tejer cintas y anudar.\nAlimentar la máquina o supervisar el buen funcionamiento de la alimentación automática.\nVigilar el buen funcionamiento de las máquinas, instalaciones y accesorios y su correcto ajuste (paso de hilos, controles regulares de las piezas de la máquina, indicadores, aparatos de medida,,,,)\nConducir las máquinas e instalaciones de producción.\nIntervenir para reparar roturas u obstrucciones y corregir los desperfectos, o en caso de mal funcionamiento del dispositivo de reparación automática, volviendo a poner la máquina en funcionamiento.\nTomar las medidas necesarias para corregir las averías imprevistas que afecten a las máquinas, instalaciones, accesorios y material.\nControlar la calidad de los productos, detección de taras o desperfectos según las normas de calidad establecidas.\nParticipar en la puesta a punto, montaje o ajuste de las máquinas en los cambios de partida, averías o reparaciones.\nMantener en buen estado de limpieza la máquina\nIntervenir en el mantenimiento simple de los equipos, máquinas y herramientas.\nCumplir con las normas de seguridad de su puesto de trabajo.\nRegistrar los datos técnicos relativos al desarrollo del trabajo y a los resultados de la producción y de la calidad. Requisitos del puesto: - Experiencia previa como tejedor o tejedora\n- Vehículo para desplazarse hasta el centro de trabajo Formación: Educación Secundaria Obligatoria\n Conocimientos: Tejeduría\nTus beneficios: - Puesto de tejedor o tejedora, se ofrece formación\n- Contrato temporal (inicialmente 2 meses), con continuidad con Randstad + incorporación por empresa\n- Incorporación inmediata (posibilidad de esperar a preavisos)\n- Salario: 10,85 euros brutos hora\n- Horarios rotativos de forma semanal de Mañana (6 a 14 ) y tarde (14 a 22)\n- Oportunidad de trabajar en una empresa en expansión con buen clima laboral",
+"flags": [],
+"why": {},
+"first_seen": "2026-12-01 17:25",
+"repost_of": "randstad:3018179",
+"repost_first_seen": ""
+},
+{
+"src": "randstad",
+"id": "3027786",
+"title": "Cosedor o cosedora para sección de tejeduría",
+"town": "Argentona",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/cosedor-o-cosedora-seccion-tejeduria-3027786/",
+"published": "2026-12-01",
+"modified": "",
+"company": "",
+"salary": "10.85-10.85 EUR/HOUR",
+"text": "Conducir máquinas de tejer cintas y anudar.\nAlimentar la máquina o supervisar el buen funcionamiento de la alimentación automática.\nVigilar el buen funcionamiento de las máquinas, instalaciones y accesorios y su correcto ajuste (paso de hilos, controles regulares de las piezas de la máquina, indicadores, aparatos de medida,,,,)\nConducir las máquinas e instalaciones de producción.\nIntervenir para reparar roturas u obstrucciones y corregir los desperfectos, o en caso de mal funcionamiento del dispositivo de reparación automática, volviendo a poner la máquina en funcionamiento.\nTomar las medidas necesarias para corregir las averías imprevistas que afecten a las máquinas, instalaciones, accesorios y material.\nControlar la calidad de los productos, detección de taras o desperfectos según las normas de calidad establecidas.\nParticipar en la puesta a punto, montaje o ajuste de las máquinas en los cambios de partida, averías o reparaciones.\nMantener en buen estado de limpieza la máquina\nIntervenir en el mantenimiento simple de los equipos, máquinas y herramientas.\nCumplir con las normas de seguridad de su puesto de trabajo.\nRegistrar los datos técnicos relativos al desarrollo del trabajo y a los resultados de la producción y de la calidad. Requisitos del puesto: - Experiencia previa como tejedor o tejedora\n- Vehículo para desplazarse hasta el centro de trabajo Formación: Educación Secundaria Obligatoria\n Conocimientos: Tejeduría\nTus beneficios: - Puesto de tejedor o tejedora, se ofrece formación\n- Contrato temporal (inicialmente 2 meses), con continuidad con Randstad + incorporación por empresa\n- Incorporación inmediata (posibilidad de esperar a preavisos)\n- Salario: 10,85 euros brutos hora\n- Horarios rotativos de forma semanal de Mañana (6 a 14 ) y tarde (14 a 22)\n- Oportunidad de trabajar en una empresa en expansión con buen clima laboral",
+"flags": [],
+"why": {},
+"first_seen": "2026-12-01 17:25"
+},
+{
+"src": "randstad",
+"id": "3028929",
+"title": "Operario u operaria sector textil",
+"town": "Argentona",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-u-operaria-sector-textil-3028929/",
+"published": "2026-12-03",
+"modified": "",
+"company": "",
+"salary": "10.04-10.04 EUR/HOUR",
+"text": "Unir rollos de loop y descolapsar hook y loop.\nEs un trabajado que requiere fuerza física Requisitos del puesto: - experiencia previa en manipulación textil\n- Carnet de conducir y vehículo propio\n- Se trabaja con gafas de protección ocular toda la jornada Formación: Educación Secundaria Obligatoria\n Conocimientos: operario industiral\n Experiencia: 1 año\nTus beneficios: Contrato inicial hasta el 29/01/2027, con continuidad por trabajo temporal y posibilidad de incorporación por empresa.\nIncorporación el miercoles 9 de diciembre\nHorario rotativo semanal de mañanas (6-14h) y tardes (14-22h)\n- Salario 10,04 euros brutos hora",
+"flags": [
+"car",
+"exp:1"
+],
+"why": {
+"car": "carnet de conducir y vehiculo propio"
+},
+"first_seen": "2026-12-03 16:50",
+"repost_of": "randstad:3025471",
+"repost_first_seen": "2026-11-23 13:34"
+},
+{
+"src": "randstad",
+"id": "3029867",
+"title": "Urdidor o urdidora textil",
+"town": "Argentona",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/urdidor-o-urdidora-textil-3029867/",
+"published": "2026-12-09",
+"modified": "",
+"company": "",
+"salary": "10.04-10.04 EUR/HOUR",
+"text": "urdir plegadores y cargar filetas del urdidor\ntrabajo al detalle\ntrabajo fino Requisitos del puesto: - experiencia previa en manipulación textil\n- Carnet de conducir y vehículo propio\n- Se trabaja con gafas de protección ocular y tapones auditivos toda la jornada Formación: Educación Secundaria Obligatoria\n Conocimientos: operario industiral\n Experiencia: 1 año\nTus beneficios: Contrato inicial hasta el 05/02/2027, con continuidad por trabajo temporal y posibilidad de incorporación por empresa.\nIncorporación el próximo lunes\nHorario rotativo semanal de mañanas (6-14h) y tardes (14-22h)\n- Salario 10,04 euros brutos hora",
+"flags": [
+"car",
+"exp:1"
+],
+"why": {
+"car": "carnet de conducir y vehiculo propio"
+},
+"first_seen": "2026-12-09 12:47",
+"repost_of": "randstad:3029025",
+"repost_first_seen": "2026-12-03 16:50"
+},
+{
+"src": "randstad",
+"id": "3029873",
+"title": "Tejedor o tejedora con experiencia",
+"town": "Argentona",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/tejedor-o-tejedora-con-experiencia-3029873/",
+"published": "2026-12-09",
+"modified": "",
+"company": "",
+"salary": "10.85-10.85 EUR/HOUR",
+"text": "Conducir máquinas de tejer cintas y anudar.\nAlimentar la máquina o supervisar el buen funcionamiento de la alimentación automática.\nVigilar el buen funcionamiento de las máquinas, instalaciones y accesorios y su correcto ajuste (paso de hilos, controles regulares de las piezas de la máquina, indicadores, aparatos de medida,,,,)\nConducir las máquinas e instalaciones de producción.\nIntervenir para reparar roturas u obstrucciones y corregir los desperfectos, o en caso de mal funcionamiento del dispositivo de reparación automática, volviendo a poner la máquina en funcionamiento.\nTomar las medidas necesarias para corregir las averías imprevistas que afecten a las máquinas, instalaciones, accesorios y material.\nControlar la calidad de los productos, detección de taras o desperfectos según las normas de calidad establecidas.\nParticipar en la puesta a punto, montaje o ajuste de las máquinas en los cambios de partida, averías o reparaciones.\nMantener en buen estado de limpieza la máquina\nIntervenir en el mantenimiento simple de los equipos, máquinas y herramientas.\nCumplir con las normas de seguridad de su puesto de trabajo.\nRegistrar los datos técnicos relativos al desarrollo del trabajo y a los resultados de la producción y de la calidad. Requisitos del puesto: - Experiencia previa como tejedor o tejedora\n- Vehículo para desplazarse hasta el centro de trabajo Formación: Educación Secundaria Obligatoria\n Conocimientos: Tejeduría\nTus beneficios: - Puesto de tejedor o tejedora, se ofrece formación\n- Contrato temporal (inicialmente 2 meses), con continuidad con Randstad + incorporación por empresa\n- Incorporación inmediata (posibilidad de esperar a preavisos)\n- Salario: 10,85 euros brutos hora\n- Horarios rotativos de forma semanal de Mañana (6 a 14 ) y tarde (14 a 22)\n- Oportunidad de trabajar en una empresa en expansión con buen clima laboral",
+"flags": [],
+"why": {},
+"first_seen": "2026-12-09 12:47",
+"repost_of": "randstad:3027784",
+"repost_first_seen": "2026-12-01 17:25"
+},
+{
+"src": "randstad",
+"id": "3029940",
+"title": "Manipulador u Manipuladora Industrial",
+"town": "Argentona",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/manipulador-u-manipuladora-industrial-3029940/",
+"published": "2026-12-09",
+"modified": "",
+"company": "",
+"salary": "9.67-12 EUR/HOUR",
+"text": "Preparación y abastecimiento de las materias primas necesarias para el proceso productivo.\nConducción y supervisión del proceso de revisado y tapeado de producto.\nOperación y manejo de la maquinaria asignada en la línea de producción.\nPreparación, verificación y acondicionamiento del material fabricado para su posterior envío y expedición. Requisitos del puesto: Experiencia previa demostrable como manipulador o manipuladora en entornos industriales.\nConocimientos y experiencia en el manejo de maquinaria de producción.\nDisponer de vehículo o movilidad propia para desplazarse hasta el centro de trabajo en Argentona.\nDisponibilidad horaria para trabajar en turnos rotativos de mañana y tarde, así como disponibilidad para cubrir turno fijo de noche si el puesto lo requiere. Formación: Educación primaria\n Conocimientos: manipulador en lidl barcelona\n Experiencia: 1 año\nTus beneficios: Salario competitivo de 9,67 ¿ brutos/hora para turnos rotativos, con posibilidad de alcanzar los 12,00 ¿ brutos/hora en caso de asignación a turno fijo de noche.\nJornada laboral en turnos rotativos de mañana (de 06:00 a 14:00 h) y de tarde (de 14:00 a 22:00 h), o posibilidad de turno fijo de noche según necesidades de producción.\nIncorporación a través de Randstad en una compañía referente de su sector, con acompañamiento continuo durante todo el proceso.",
+"flags": [
+"car",
+"exp:1"
+],
+"why": {
+"car": "disponer de vehiculo o movilidad propia para desplazarse hasta el centro de trabajo en argentona"
+},
+"first_seen": "2026-12-09 12:47",
+"repost_of": "randstad:3025592",
+"repost_first_seen": "2026-11-23 15:50"
+},
+{
+"src": "randstad",
+"id": "3029964",
+"title": "Operario u operaria sector textil",
+"town": "Argentona",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-u-operaria-sector-textil-3029964/",
+"published": "2026-12-09",
+"modified": "",
+"company": "",
+"salary": "10.04-10.04 EUR/HOUR",
+"text": "Máquinas de Revisado y tapeado. Preparar materias primas necesarias, conducir el proceso de revisado y tapeado y preparar el material fabricado para su envío.\nMáquinas de Troquelar plano. Preparar materias primas necesarias, montar troquel correspondiente, conducir el proceso de precos y preparar el material fabricado para su envío. Requisitos del puesto: - experiencia previa en manipulación textil\n- Carnet de conducir y vehículo propio\n- Se trabaja con gafas de protección ocular toda la jornada Formación: Educación Secundaria Obligatoria\n Conocimientos: operario industiral\n Experiencia: 1 año\nTus beneficios: Contrato inicial hasta el 29/01/2027, con continuidad por trabajo temporal y posibilidad de incorporación por empresa.\nIncorporación el próximo lunes\nHorario rotativo semanal de mañanas (6-14h) y tardes (14-22h)\n- Salario 10,04 euros brutos hora",
+"flags": [
+"car",
+"exp:1"
+],
+"why": {
+"car": "carnet de conducir y vehiculo propio"
+},
+"first_seen": "2026-12-09 12:47",
+"repost_of": "randstad:3028929",
+"repost_first_seen": "2026-12-03 16:50"
+},
+{
+"src": "randstad",
+"id": "3029965",
+"title": "Operario u operaria sector textil horario nocturno",
+"town": "Argentona",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-u-operaria-sector-textil-horario-nocturno-3029965/",
+"published": "2026-12-09",
+"modified": "",
+"company": "",
+"salary": "12.07-12.07 EUR/HOUR",
+"text": "Máquinas de Revisado y tapeado. Preparar materias primas necesarias, conducir el proceso de revisado y tapeado y preparar el material fabricado para su envío. Requisitos del puesto: - experiencia previa en manipulación textil\n- Carnet de conducir y vehículo propio\n- Se trabaja con gafas de protección ocular toda la jornada Formación: Educación Secundaria Obligatoria\n Conocimientos: operario industiral\n Experiencia: 1 año\nTus beneficios: Contrato inicial hasta el 26/02/2027, con continuidad por trabajo temporal y posibilidad de incorporación por empresa.\nIncorporación el próximo lunes\nHorario fijo de noche 22.00-6.00h\n- Salario 12,07 euros b /h (incluido plus nocturnidad)",
+"flags": [
+"car",
+"exp:1"
+],
+"why": {
+"car": "carnet de conducir y vehiculo propio"
+},
+"first_seen": "2026-12-09 12:47",
+"repost_of": "randstad:3025288",
+"repost_first_seen": "2026-11-23 13:34"
+},
+{
+"src": "randstad",
+"id": "3029966",
+"title": "Carretillero o carretillera retráctil y frontal",
+"town": "Argentona",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/carretillero-o-carretillera-retractil-y-frontal-3029966/",
+"published": "2026-12-09",
+"modified": "",
+"company": "",
+"salary": "11.57-11.57 EUR/HOUR",
+"text": "Flujo de entrada\nGarantizar la fiabilidad del stock recibido, verificando las cantidades declaradas frente a las realmente recibidas, la correcta identificación externa del material, su aspecto exterior y su integridad física.\nPreparación de pedidos\nGarantizar la satisfacción de nuestros clientes externos mediante la correcta preparación de los pedidos, verificando las cantidades preparadas frente a las solicitadas, el embalaje adecuado y la correcta identificación de los envíos, minimizando así las reclamaciones y devoluciones.\nEnfardado y carga de camiones\nGarantizar la seguridad de los materiales durante el transporte hasta nuestros clientes mediante un enfardado adecuado, que los proteja frente a golpes, rozaduras y/o posibles roturas durante la manipulación, carga y transporte. Asimismo, controlar que las cantidades expedidas coincidan con las indicadas en el packing list.\nGestión de RRMM / WIP\nGarantizar la entrega puntual de los materiales que forman parte de los diferentes procesos productivos, antes y después de su entrada y/o salida del almacén, asegurando al mismo tiempo la fiabilidad del stock.\nServicio externo\nPreparación de pedidos para su posterior envío a nuestros manipuladores externos, así como recepción en nuestras instalaciones de los productos terminados generados por estos, cumpliendo los requisitos de la compañía en cuanto a control de cantidades, aspecto exterior, correcta identificación, etc.\nUtilización de carretillas elevadoras y/o transpaletas para el movimiento de materiales entre los almacenes y las diferentes áreas de producción: tejeduría, telares, Fab-Pack, adhesivos y acabados.\nCumplir en todo momento con los estándares de seguridad de VESA y los requisitos BRC Requisitos del puesto: -Carnet de carretillero en vigor\n-Uso de Transpaleta Manual, transpaleta Eléctrica, Frontal y Retráctil (y trilateral)\n-Experiencia previa con la carretilla\n-Disponibilidad horaria\n-Vehículo propio Formación: Educación Secundaria Obligatoria\n Conocimientos: Carretilla\n Experiencia: 3 años\nTus beneficios: Salario bruto por hora: 11.57 euros\nHorario rotativo semanal de mañana (6:00 a 14:00h) y tarde (14.00 a 22.00h)\nContrato temporal por sustitución de larga duración, con opción de continuidad e incorporación por empresa\nIncorporación el próximo lunes\nTrabajar en un ambiente agradable y dinámico",
+"flags": [
+"forklift",
+"car",
+"exp:3"
+],
+"why": {
+"forklift": "carretillero o carretillera retractil y frontal … utilizacion de carretillas elevadoras y o transpaletas para el movimiento de materiales entre los almacenes y las diferentes areas de produccion … carnet de carretillero en vigor",
+"car": "vehiculo propio formacion"
+},
+"first_seen": "2026-12-09 12:47",
+"repost_of": "randstad:3027772",
+"repost_first_seen": "2026-12-01 17:25"
+},
+{
+"src": "randstad",
+"id": "3031096",
+"title": "Personal para fábrica turno diurno",
+"town": "Argentona",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/personal-fabrica-turno-diurno-3031096/",
+"published": "2026-12-14",
+"modified": "",
+"company": "",
+"salary": "10.04-10.04 EUR/HOUR",
+"text": "Máquinas corte - soldado - straps. Control de calidad del producto acabado\nMáquinas de Revisado y tapeado. Preparar materias primas necesarias, conducir el proceso de revisado y tapeado y preparar el material fabricado para su envío.\nMáquinas de adhesivado Hotmelt. Preparar materias primas necesarias, dar soporte en la conducción del proceso de adhesivado y enrollado y preparar el material fabricado para su envío.\nConducir máquina de aprestar, interpretar especificaciones e instrucciones de proceso, interpretar planes y tareas de fabricación. Requisitos del puesto: - experiencia previa en manipulación textil\n- Carnet de conducir y vehículo propio\n- Se trabaja con gafas de protección ocular toda la jornada Formación: Educación Secundaria Obligatoria\n Conocimientos: operario industiral\n Experiencia: 1 año\nTus beneficios: Contrato inicial hasta el 26 de febrero 2027, con continuidad por trabajo temporal y posibilidad de incorporación por empresa.\nIncorporación el próximo miércoles\nHorario rotativo semanal de mañanas (6-14h) y tardes (14-22h)\n- Salario 10,04 euros brutos hora",
+"flags": [
+"car",
+"exp:1"
+],
+"why": {
+"car": "carnet de conducir y vehiculo propio"
+},
+"first_seen": "2026-12-14 19:57",
+"repost_of": "randstad:3026421",
+"repost_first_seen": "2026-11-25 15:26"
+},
+{
+"src": "randstad",
+"id": "3031167",
+"title": "Operario u operaria sector textil",
+"town": "Argentona",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-u-operaria-sector-textil-3031167/",
+"published": "2026-12-14",
+"modified": "",
+"company": "",
+"salary": "10.04-10.04 EUR/HOUR",
+"text": "Máquinas de Revisado y tapeado. Preparar materias primas necesarias, conducir el proceso de revisado y tapeado y preparar el material fabricado para su envío.\nMáquinas de Troquelar plano. Preparar materias primas necesarias, montar troquel correspondiente, conducir el proceso de precos y preparar el material fabricado para su envío. Requisitos del puesto: - experiencia previa en manipulación textil\n- Carnet de conducir y vehículo propio\n- Se trabaja con gafas de protección ocular toda la jornada Formación: Educación Secundaria Obligatoria\n Conocimientos: operario industiral\n Experiencia: 1 año\nTus beneficios: Contrato inicial hasta el 26 de febrero 2027, con continuidad por trabajo temporal y posibilidad de incorporación por empresa.\nIncorporación el próximo miércoles\nHorario rotativo semanal de mañanas (6-14h) y tardes (14-22h)\n- Salario 10,04 euros brutos hora",
+"flags": [
+"car",
+"exp:1"
+],
+"why": {
+"car": "carnet de conducir y vehiculo propio"
+},
+"first_seen": "2026-12-14 19:57",
+"repost_of": "randstad:3029964",
+"repost_first_seen": "2026-12-09 12:47"
+},
+{
+"src": "randstad",
+"id": "3033292",
+"title": "Operario u operaria sector textil",
+"town": "Argentona",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-u-operaria-sector-textil-3033292/",
+"published": "2026-12-22",
+"modified": "",
+"company": "",
+"salary": "10.04-10.04 EUR/HOUR",
+"text": "Máquinas de Revisado y tapeado. Preparar materias primas necesarias, conducir el proceso de revisado y tapeado y preparar el material fabricado para su envío.\nMáquinas de Troquelar plano. Preparar materias primas necesarias, montar troquel correspondiente, conducir el proceso de precos y preparar el material fabricado para su envío. Requisitos del puesto: - experiencia previa en manipulación textil\n- Carnet de conducir y vehículo propio\n- Se trabaja con gafas de protección ocular toda la jornada Formación: Educación Secundaria Obligatoria\n Conocimientos: operario industiral\n Experiencia: 1 año\nTus beneficios: Contrato inicial hasta de febrero 2027, con continuidad por trabajo temporal y posibilidad de incorporación por empresa.\nIncorporación el lunes día 4 de enero\nHorario rotativo semanal de mañanas (6-14h) y tardes (14-22h)\n- Salario 10,04 euros brutos hora",
+"flags": [
+"car",
+"exp:1"
+],
+"why": {
+"car": "carnet de conducir y vehiculo propio"
+},
+"first_seen": "2026-12-22 20:31",
+"repost_of": "randstad:3031167",
+"repost_first_seen": "2026-12-14 19:57"
+},
+{
+"src": "randstad",
+"id": "3033293",
+"title": "Personal para fábrica turno diurno",
+"town": "Argentona",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/personal-fabrica-turno-diurno-3033293/",
+"published": "2026-12-22",
+"modified": "",
+"company": "",
+"salary": "10.04-10.04 EUR/HOUR",
+"text": "Máquinas corte - soldado - straps. Control de calidad del producto acabado\nMáquinas de Revisado y tapeado. Preparar materias primas necesarias, conducir el proceso de revisado y tapeado y preparar el material fabricado para su envío.\nMáquinas de adhesivado Hotmelt. Preparar materias primas necesarias, dar soporte en la conducción del proceso de adhesivado y enrollado y preparar el material fabricado para su envío.\nConducir máquina de aprestar, interpretar especificaciones e instrucciones de proceso, interpretar planes y tareas de fabricación. Requisitos del puesto: - experiencia previa en manipulación textil\n- Carnet de conducir y vehículo propio\n- Se trabaja con gafas de protección ocular toda la jornada Formación: Educación Secundaria Obligatoria\n Conocimientos: operario industiral\n Experiencia: 1 año\nTus beneficios: Contrato inicial hasta de febrero 2027, con continuidad por trabajo temporal y posibilidad de incorporación por empresa.\nIncorporación el lunes día 4 de enero\nHorario rotativo semanal de mañanas (6-14h) y tardes (14-22h)\n- Salario 10,04 euros brutos hora",
+"flags": [
+"car",
+"exp:1"
+],
+"why": {
+"car": "carnet de conducir y vehiculo propio"
+},
+"first_seen": "2026-12-22 20:31",
+"repost_of": "randstad:3031096",
+"repost_first_seen": "2026-12-14 19:57"
+},
+{
+"src": "randstad",
+"id": "3033295",
+"title": "Operario u operaria sector textil 4 to turno",
+"town": "Argentona",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-u-operaria-sector-textil-4-to-turno-3033295/",
+"published": "2026-12-22",
+"modified": "",
+"company": "",
+"salary": "12.07-12.07 EUR/HOUR",
+"text": "Unir rollos de loop y descolapsar hook y loop. Y cargar y descragar las maquinas de tintura Requisitos del puesto: - experiencia previa en manipulación textil\n- Carnet de conducir y vehículo propio\n- Se trabaja con gafas de protección ocular toda la jornada Formación: Educación Secundaria Obligatoria\n Conocimientos: operario industiral\n Experiencia: 1 año\nTus beneficios: Contrato inicial hasta el 19/02/2027, con continuidad por trabajo temporal y posibilidad de incorporación por empresa.\nIncorporación el lunes día 4 de enero\nHorario fijo de noche 22.00-6.00h inicialmente hasta abril, luego pase al 4to turno (fines de semana, festivos, vacaciones -agosto y diciembre-, y un dia entre semana)\n- Salario 12,07 euros b /h (incluido plus nocturnidad)",
+"flags": [
+"car",
+"exp:1"
+],
+"why": {
+"car": "carnet de conducir y vehiculo propio"
+},
+"first_seen": "2026-12-22 20:31"
+},
+{
+"src": "randstad",
+"id": "3033397",
+"title": "Urdidor o urdidora textil",
+"town": "Argentona",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/urdidor-o-urdidora-textil-3033397/",
+"published": "2026-12-22",
+"modified": "",
+"company": "",
+"salary": "10.04-10.04 EUR/HOUR",
+"text": "urdir plegadores y cargar filetas del urdidor\ntrabajo al detalle\ntrabajo fino Requisitos del puesto: - experiencia previa en manipulación textil\n- Carnet de conducir y vehículo propio\n- Se trabaja con gafas de protección ocular y tapones auditivos toda la jornada Formación: Educación Secundaria Obligatoria\n Conocimientos: operario industiral\n Experiencia: 1 año\nTus beneficios: Contrato inicial hasta el 05/02/2027, con continuidad por trabajo temporal y posibilidad de incorporación por empresa.\nIncorporación el lunes día 4 de enero\nHorario rotativo semanal de mañanas (6-14h) y tardes (14-22h)\n- Salario 10,04 euros brutos hora",
+"flags": [
+"car",
+"exp:1"
+],
+"why": {
+"car": "carnet de conducir y vehiculo propio"
+},
+"first_seen": "2026-12-22 20:31",
+"repost_of": "randstad:3029867",
+"repost_first_seen": "2026-12-09 12:47"
 },
 {
 "src": "randstad",
@@ -19519,6 +19883,280 @@
 },
 {
 "src": "randstad",
+"id": "2991773",
+"title": "Process Design Engineer (Pharma & Biotech)",
+"town": "Granollers",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/process-design-engineer-pharma-biotech-2991773/",
+"published": "2026-07-09",
+"modified": "",
+"company": "",
+"salary": "",
+"text": "Actuar como el especialista técnico y referente en tecnología de procesos de la compañía, liderando el diseño conceptual y de detalle de sistemas críticos (CIP/SIP), garantizando la transferencia de conocimiento interna y ofreciendo soporte de alto nivel tanto a equipos multidisciplinares como a clientes estratégicos.\n- Diseño de ingeniería: Responsable del diseño conceptual, básico y de detalle de sistemas de limpieza Clean-in-Place (CIP) y esterilización Sterilization-in-Place (SIP) aplicados a la maquinaria de la industria farmacéutica y biotecnológica.\n- Desarrollo de diagramas (P&IDs): Elaboración, revisión y aprobación de Diagramas de Tuberías e Instrumentación (P&IDs) detallados, asegurando el cumplimiento de normativas internacionales (como ASME BPE, ISPE, GMP).\n- Modelado 3D: Supervisión y/o ejecución del diseño y distribución en entornos 3D de las líneas de proceso, tuberías, válvulas y componentes asociados, optimizando la ergonomía, el drenabilidad y el espacio.\n- Especificación de componentes: Definición y selección de instrumentación, bombas, válvulas y materiales aptos para entornos estériles y de alta exigencia.\n- Participar puntualmente en reuniones técnicas clave con potenciales clientes para aportar solvencia técnica, defender la solución de proceso propuesta y generar confianza. Requisitos del puesto: Ingeniería Mecánica, Industrial o Química.\nDominio de SolidWorks y AutoCAD (o programas similares).\nDisponibilidad para trabajar de forma 100% presencial en Granollers.\nExperiencia previa realizando diseño procesos de maquinaria.\nCompetencias necesarias:\n- Persona metódica con capacidad de planificación y organización.\n- Capacidad de análisis y desarrollo de sistemas mecánicos.\n- Rigor profesional, trabajo en equipo y discreción.\n- Orientación a resultados y a la mejora continua Formación: Ingeniero Técnico\n Conocimientos: Ingeniería de procesos\n Experiencia: 3 años\nTus beneficios: Contrato indefinido.\nSalario valorable según la experiencia aportada.\nHorario con entrada y salida flexible: De lunes a jueves (entrada de 07:30h a 08:00h y salida a partir de las 16:30h). Viernes jornada intensiva hasta las 13:30h/14:00h.\nClases de idiomas gratuitas.\nCantina con menú subvencionado.\nPlan de carrera y formación continua.\nBuen ambiente de trabajo en una empresa líder en tecnología puntera.",
+"flags": [
+"exp:3"
+],
+"why": {},
+"first_seen": ""
+},
+{
+"src": "randstad",
+"id": "3007405",
+"title": "Ingeniero o Ingeniera Técnico",
+"town": "Granollers",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/ingeniero-o-ingeniera-tecnico-3007405/",
+"published": "2026-09-17",
+"modified": "",
+"company": "",
+"salary": "",
+"text": "La misión del puesto es diseñar los conjuntos y sistemas mecánicos complejos de los proyectos con un alto grado de autonomía. Requisitos del puesto: - Ingeniería Mecánica o afines.\n- Dominio de SolidWorks y Autocad.\n- Será un plus si hablas inglés.\n- Disponibilidad para trabajar de forma 100% presencial en Granollers.\nCompetencias que vas a necesitar demostrar para el puesto:\n Metódico/a.\n Capacidad de planificación/organización.\n Capacidad de análisis y desarrollo de sistemas mecánicos.\n Rigor profesional.\n Trabajo en equipo.\n Discreción.\n Orientación a resultados y a la mejora continua. Formación: Ingeniero Superior\n Conocimientos: Engineering\n Experiencia: 10 años\nTus beneficios: - Contrato indefinido\n- Salario valorable según la experiencia aportada\n- Horario con entrada y salida flexible\n- Clases de idiomas gratuitas\n- Cantina con menu subvencionado\n- Plan de carrera\n- Buen ambiente de trabajo y la oportunidad de formar parte de una empresa que apuesta por la tecnología más puntera del sector",
+"flags": [
+"english",
+"exp:10"
+],
+"why": {},
+"first_seen": ""
+},
+{
+"src": "randstad",
+"id": "3015829",
+"title": "Agente Comercial - Granollers (Barcelona)",
+"town": "Granollers",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/agente-comercial-granollers-barcelona-3015829/",
+"published": "2026-10-19",
+"modified": "",
+"company": "",
+"salary": "",
+"text": "- Combinarás la formación con actividad comercial, participando activamente en la comercialización de productos y servicios del mundo asegurador y financiero.\n- Gestionarás tu propia cartera de clientes, identificando nuevas oportunidades.\n- Desarrollarás tu propio negocio como socio de una compañía internacional, sólida y referente en el mercado. Requisitos del puesto: - Personas con formación universitaria o formación profesional\n- Se valorará tu experiencia previa en ventas, negocio propio, o áreas relacionadas (no es imprescindible experiencia en seguros o servicios financieros).\n- Motivación para emprender y capacidad para trabajar de manera autónoma.\n- Excelentes habilidades de comunicación, puntos comerciales y visión de cliente.\n- Deseo de aprender y crecer profesionalmente.\n- Residencia en Granollers o alrededores.\n- Alta como autónomo. Formación: Ciclo Formativo Grado Medio\n, FP Grado Medio\n Idiomas: Catalán\n: B2\n Conocimientos: Adaptación a productos comerciales\nTus beneficios: - Programa formativo:Programa formativo de 3 años utilizando tecnología avanzada y métodos innovadores para garantizar una experiencia formativa completa. Transcurridos estos 3 años, tendrás la oportunidad de especializarte en el ámbito financiero y de empresas.\n- Experiencia dual: Durante el programa, integrarás formación con actividades comerciales reales, promoviendo la venta de productos y servicios del sector asegurador y financiero, lo que permitirá aplicar y consolidar los conocimientos adquiridos.\n- Becas económicas durante los primeros 4 años para apoyar tu crecimiento profesional.\n- Sistema de comisiones basado en objetivos de producción a partir del cuarto mes, con oportunidades de extracomisiones.\n- Mentoría continua: Acompañamiento por un/a tutor/a con experiencia durante toda la formación y aprendiendo de los/as mejores con el soporte de líderes en la industria aseguradora.\n- Entorno de crecimiento: La formación recibida te permitirá adquirir las habilidades necesarias para tu propio desarrollo personal y profesional con las que podrás emprender tu propio negocio.\n- Respaldo de una compañía líder a nivel internacional",
+"flags": [
+"lang_level",
+"diploma"
+],
+"why": {
+"lang_level": "b2",
+"diploma": "personas con formacion universitaria o formacion profesional … ciclo formativo grado medio … fp grado medio"
+},
+"first_seen": ""
+},
+{
+"src": "randstad",
+"id": "3018129",
+"title": "Temporal Warehouse Specialist",
+"town": "Granollers",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/temporal-warehouse-specialist-3018129/",
+"published": "2026-10-27",
+"modified": "",
+"company": "",
+"salary": "32000-36000 EUR/YEAR",
+"text": "Control de producción diaria: Realizar el seguimiento y control del plan de producción diario del almacén. Entrada de mercancías y WMS: Supervisar la descarga de mercancías entrantes y controlar su entrada en el sistema WMS. Control y mantenimiento de stock: Ejecutar los procesos de control de stock y mantener los niveles de inventario, incluyendo ubicaciones de almacenamiento externo. Flujo de materiales: Controlar el flujo de productos entre las diferentes ubicaciones de almacenamiento. Logística inversa: Gestionar y responsabilizarse del proceso de devoluciones, rechazos y destrucción de productos. Resolución de incidencias: Solventar problemas operativos (troubleshooting) en el día a día del centro de distribución. Gestión de reclamaciones: Liderar la gestión y resolución de reclamaciones (claims). Reporting y KPIs: Generar y dar seguimiento a los informes de indicadores clave de rendimiento (KPIs). Coordinación con transporte: Seguir el plan de carga de pedidos, sincronizarse con el equipo de transporte local y dar apoyo en las operaciones diarias de carga. Colaboración interdepartamental: Coordinarse estrechamente con Almacén, Project Managers, DRP, operadores logísticos (3PL) y Customer Service. Requisitos del puesto: Requisitos esenciales:\nFormación académica: Título en estudios técnicos con un claro interés en la Cadena de Suministro (Supply Chain).\nIdiomas: Fluidez en inglés y español, tanto oral como escrito.\nCapacidad analítica: Perfil analítico orientado a datos y métricas.\nCompetencias personales y de gestión:\n-Rigor en la ejecución y alta atención al detalle.\n-Autonomía y capacidad de trabajar de forma independiente y en equipo. -Organización y excelente gestión del tiempo.\n-Persona dinámica, proactiva, orientada a resultados, con adaptabilidad y resiliencia.\nComunicación y colaboración: Fuertes habilidades comunicativas y capacidad para colaborar con diferentes organizaciones a nivel internacional.\nEnfoque tecnológico y formativo:\n-Mentalidad digital y disposición a integrarse en la transformación digital de la compañía.\n-Capacidad y disposición tanto para aprender como para enseñar sobre operativas y procesos de almacén.\n-Destreza para registrar, archivar y actualizar datos con precisión.\n Requisitos deseables:\n-Experiencia previa en la ejecución y control de almacenes.\n-Conocimientos de SAP a nivel de usuario avanzado. Formación: Educación Secundaria Obligatoria\n, Ciclo Formativo Grado Superior\n Idiomas: Inglés\n: C1\n Conocimientos: supply",
+"flags": [
+"lang_level",
+"diploma",
+"english",
+"exp:2"
+],
+"why": {
+"lang_level": "c1",
+"diploma": "ciclo formativo grado superior"
+},
+"first_seen": ""
+},
+{
+"src": "randstad",
+"id": "3027489",
+"title": "Operario/a de línea de envasado cosmética",
+"town": "Granollers",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-a-linea-envasado-cosmetica-3027489/",
+"published": "2026-11-30",
+"modified": "",
+"company": "",
+"salary": "12-12 EUR/HOUR",
+"text": "Te encargarás de:\n- manipular el producto en cinta transportadora, en cadena, a gran velocidad\n- vigilarás para que no se acumule producto en la cinta de la línea de producción\n- realizarás control de calidad visual del producto\n- manejarás la transpaleta eléctrica Requisitos del puesto: - has de tener experiencia previa en este puesto, debes aportar un año y medio como mínimo de experiencia como operario/a de envasado en línea de producción\n- debes haber manejado la transpaleta\n- has de mostrar gran capacidad de trabajar a ritmos altos de producción Formación: Educación Secundaria Obligatoria\n Idiomas: Catalán\n: B1\n, Castellano\n: B1\n Conocimientos: Línea de envasado\n Experiencia: 1 año\nTus beneficios: - salario de 12,02¿ brutos/hora complementado con pluses\n- puedes realizar un horario entre semana , de lunes a viernes, o fines de semana y festivos, 4º turno\n- recibirás formación contínua\n- formarás parte de una gran empresa con buen ambiente de trabajo",
+"flags": [
+"lang_level",
+"exp:1"
+],
+"why": {
+"lang_level": "b1 … b1"
+},
+"first_seen": "2026-11-30 14:20"
+},
+{
+"src": "randstad",
+"id": "3028922",
+"title": "Maquinista sector alimentación",
+"town": "Granollers",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/maquinista-sector-alimentacion-3028922/",
+"published": "2026-12-03",
+"modified": "",
+"company": "",
+"salary": "12-15 EUR/HOUR",
+"text": "En este puesto técnico con turnos rotativos, te encargarás de supervisar las líneas de producción, ajustar los parámetros de la maquinaria y garantizar el control de calidad. Requisitos del puesto: No es necesaria formación. Formación: Sin estudios\n Conocimientos: Maquinista\n Experiencia: 2 años\nTus beneficios: El sueldo son de 12 a 15¿ brutos la hora.",
+"flags": [
+"exp:2"
+],
+"why": {},
+"first_seen": "2026-12-03 16:50",
+"repost_of": "randstad:3019778",
+"repost_first_seen": ""
+},
+{
+"src": "randstad",
+"id": "3029255",
+"title": "Administratiu/va Polivalent (Mitja Jornada Matins)",
+"town": "Granollers",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/administratiu-va-polivalent-mitja-jornada-matins-3029255/",
+"published": "2026-12-04",
+"modified": "",
+"company": "",
+"salary": "25000-25000 EUR/YEAR",
+"text": "En col·laboració directa amb la responsable d'administració, t'encarregaràs de:\nSuport administratiu integral: Assistència directa a la responsable d'administració en la gestió diària del departament.\nCompres, magatzem i producció: Gestió de compres a proveïdors, control d'estoc/magatzem i suport administratiu a l'àrea de producció (taller).\nFacturació i àrea comercial: Emissió i control de facturació i gestió d'administració comercial.\nAtenció i oficina: Atenció telefònica i presencial a clients, així com tasques generals de suport d'oficina. Requisitos del puesto: Experiència: Mínima d'1 any en posicions administratives similars, amb capacitat demostrada per treballar de manera autònoma des del primer dia (formació inicial breu).\nFormació: Formació bàsica en administració o gestió empresarial.\nPerfil personal: Persona molt organitzada, resolutiva, amb iniciativa i acostumada a treballar amb independència.\nMobilitat: Imprescindible disposar de vehicle propi per accedir al centre de treball (Polígon Industrial Font del Ràdium, Granollers). Formación: Educación primaria\n Conocimientos: Administración\n Experiencia: 2 años\nTus beneficios: Projecció d'estabilitat: Contracte inicial temporal amb clara perspectiva de pas a plantilla fixa.\nRetribució salarial: 14.015,75 euros bruts/any (corresponent a la mitja jornada).\nHorari còmode de matins amb flexibilitat:\nDe dilluns a dijous: franja entre les 7:00 h i les 13:00 h.\nDivendres: franja entre les 7:00 h i les 14:00 h.\n(Horari exacte de mitja jornada a concretar dins d'aquestes franges segons la teva disponibilitat).\nTardes i caps de setmana lliures.",
+"flags": [
+"car",
+"exp:2"
+],
+"why": {
+"car": "imprescindible disposar de vehicle propi per accedir al centre de treball poligon industrial font del radium granollers"
+},
+"first_seen": "2026-12-04 22:09"
+},
+{
+"src": "randstad",
+"id": "3030067",
+"title": "Técnico/a de Regulatory Affairs (Cosmética / Key User Veeva)",
+"town": "Granollers",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/tecnico-a-regulatory-affairs-cosmetica-key-user-veeva-3030067/",
+"published": "2026-12-10",
+"modified": "",
+"company": "",
+"salary": "30000-35000 EUR/YEAR",
+"text": "- **Gestión avanzada de ecosistemas digitales (Veeva):** Administrar, estructurar y mantener los *Master Regulatory Dossiers* (MRDs) dentro de la plataforma Veeva, liderando tareas de migración de expedientes y garantizando la máxima calidad e integridad del dato.\n- **Referente técnico interno (*Key User*):** Actuar como primer punto de contacto y soporte operativo para resolver incidencias y dudas del equipo respecto al uso y flujos de trabajo en Veeva.\n- **Arquitectura de expedientes globales:** Recopilar, adaptar y ensamblar la documentación técnica y científica desde los distintos sistemas internos para construir los *dossiers* de registro internacional y los *Product Information Files* (PIF).\n- **Auditoría y control de calidad:** Validar la exactitud, coherencia y trazabilidad de la documentación recopilada frente a los marcos regulatorios de distintos mercados globales.\n- **Colaboración multidisciplinar:** Interactuar de forma constante con equipos de Formulación, Seguridad, Analítica, Marketing y Legal para desbloquear incidencias documentales y agilizar los tiempos de salida al mercado (*time-to-market*).\n- **Monitorización y *reporting*:** Realizar el seguimiento continuo del estado de los proyectos en las herramientas corporativas, ejecutar ediciones documentales y generar informes periódicos de avance para la toma de decisiones. Requisitos del puesto: - **Formación académica:** Grado universitario en Ciencias (Química, Farmacia, Biología, Biotecnología o afines), Administración de Empresas, o trayectoria profesional equivalente en gestión documental/regulatoria.\n- **Mentalidad *Tech-Savvy*:** Alta competencia digital, dominio avanzado del paquete Microsoft Office y rápida curva de aprendizaje en nuevos entornos de software. Se valorará muy positivamente contar con experiencia previa en **Veeva** u otros sistemas de gestión documental electrónica (EDMS).\n- **Comunicación internacional:** Dominio fluido del español y **nivel avanzado de inglés (oral y escrito)**, imprescindible para operar en un entorno global y redactar documentación técnica.\n- **Competencias clave:** Perfil altamente meticuloso, con capacidad analítica para gestionar grandes volúmenes de datos sin perder precisión, excelentes habilidades interpersonales y agilidad para adaptarse a cambios de prioridades bajo plazos exigentes.\n- **Afinidad con la industria:** Interés genuino por el sector cosmético y conocimiento de las tendencias y productos actuales del mercado (muy valorable).",
+"flags": [
+"lang_level",
+"diploma",
+"english",
+"exp:1"
+],
+"why": {
+"lang_level": "comunicacion internacional dominio fluido del espanol y nivel avanzado de ingles oral y escrito imprescindible para operar en un entorno global y redactar docum",
+"diploma": "formacion academica grado universitario en ciencias quimica farmacia biologia biotecnologia o afines administracion de empresas o trayectoria profesional equiva … ciclo formativo grado medio"
+},
+"first_seen": "2026-12-10 15:24"
+},
+{
+"src": "randstad",
+"id": "3030296",
+"title": "Operario de producción lácteos",
+"town": "Granollers",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-produccion-lacteos-3030296/",
+"published": "2026-12-10",
+"modified": "",
+"company": "",
+"salary": "10-15 EUR/HOUR",
+"text": "¿ Alimentación, control y supervisión de las líneas de producción, procesado y envasado de productos lácteos.\n¿ Limpieza, desinfección y orden del puesto de trabajo y la maquinaria cumpliendo estrictamente con las normativas de higiene y seguridad alimentaria (APPCC).\n¿ Detección y aviso de incidencias técnicas o desviaciones en la línea. Requisitos del puesto: Experiencia de 1-2 años Formación: Sin estudios\n Conocimientos: Líneas de producción\n, Operario\n Experiencia: 2 años\nTus beneficios: Cte. por baja de sustitución de paternidad. En un principio de 6 meses.\nHorario de 7h a 15h o de 6h a 15h de lunes a viernes. Si están contentos es muy probable que hagan un cte. estable Salario según convenio.",
+"flags": [
+"exp:2"
+],
+"why": {},
+"first_seen": "2026-12-10 18:51"
+},
+{
+"src": "randstad",
+"id": "3033634",
+"title": "Administrativo/a de ventas y exportación",
+"town": "Granollers",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/administrativo-a-ventas-y-exportacion-3033634/",
+"published": "2026-12-23",
+"modified": "",
+"company": "",
+"salary": "13.14-13.14 EUR/HOUR",
+"text": "Gestión documental.\nEntrada presupuestos, pedidos, albaranes.\nAtención telefónica a nivel internacional. Requisitos del puesto: Perfil requerido\nFP Superior en Administración y Finanzas, ADE, Contabilidad y Finanzas o formación equivalente.\nExperiencia mínima orientativa de 1 año en puestos similares.\nExperiencia usando programas de gestión de ventas, se valora SAGE, AQUADYNAMICS. Formación: FP Grado Superior\n Idiomas: Inglés\n: B1\n Conocimientos: Administración\n Experiencia: 5 años\nTus beneficios: Contrato temporal con posibilidad de incorporación a empresa.\nHorario de lunes a jueves de 8:00 a 17:00, viernes de 8:00 a 14:00.",
+"flags": [
+"lang_level",
+"diploma",
+"english",
+"exp:5"
+],
+"why": {
+"lang_level": "b1",
+"diploma": "fp grado superior"
+},
+"first_seen": "2026-12-23 20:09"
+},
+{
+"src": "randstad",
+"id": "3033702",
+"title": "Administrativo/a de Producción (SAP)",
+"town": "Granollers",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/administrativo-a-produccion-sap-3033702/",
+"published": "2026-12-24",
+"modified": "",
+"company": "",
+"salary": "27000-28000 EUR/YEAR",
+"text": "En el día a día, te encargarás de la gestión administrativa vinculada a la operativa productiva y el soporte general:\nGestión de producción en SAP: Generación de órdenes de fabricación, imputación de materiales en dichas órdenes y control continuo de stocks a través del sistema.\nFacturación y pedidos: Gestión, registro y control de facturas, así como tramitación y seguimiento de pedidos internos y con proveedores.\nControl horario y partes: Seguimiento y control administrativo de los partes horarios del personal.\nSoporte administrativo general: Gestión documental en SAP y apoyo en las tareas administrativas cotidianas del área. Requisitos del puesto: Experiencia en entorno productivo: Experiencia previa realizando generación e imputación de materiales en órdenes de fabricación y control de stocks.\nConocimientos técnicos (imprescindible): Dominio o conocimientos sólidos del software SAP aplicado a la gestión administrativa y productiva.\nIdiomas: Dominio fluido de catalán y castellano.\nModalidad de trabajo: Disponibilidad para trabajar presencialmente (sin teletrabajo, salvo ocasiones excepcionales).\nPerfil personal: Persona organizada, metódica, autónoma y acostumbrada al manejo de documentación y seguimiento administrativo. Formación: Ciclo Formativo Grado Medio\n Conocimientos: Administración\n, Logística\n, SAP (ERP)\n Experiencia: 2 años\nTus beneficios: Estabilidad laboral: Contrato indefinido directo con la compañía.\nRetribución salarial: Entre 27.000 - 28.000 euros brutos/año.\nHorario de lunes a viernes: De 8:00 h a 17:00 h (con 1 hora para comer). Fines de semana libres.\nIncorporación prevista: Finales de enero.",
+"flags": [
+"diploma",
+"exp:2"
+],
+"why": {
+"diploma": "ciclo formativo grado medio"
+},
+"first_seen": "2026-12-24 10:52"
+},
+{
+"src": "randstad",
+"id": "3033802",
+"title": "Técnico laboratorio Calidad Incorporación Inmediata",
+"town": "Granollers",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/tecnico-laboratorio-calidad-incorporacion-inmediata-3033802/",
+"published": "2026-12-24",
+"modified": "",
+"company": "",
+"salary": "20000-21000 EUR/YEAR",
+"text": "¿ Gestión y mantenimiento del sistema de calidad bajo normativas\n¿ Control documental, verificación de materias primas y control de producto terminado.\n¿ Gestión de no conformidades y realización diaria de análisis organolépticos (cata) de toda la producción láctea. Requisitos del puesto: ¿ Formación de CFGS en Laboratorio de Análisis y de Control de Calidad o Técnico/a Superior en Procesos y Calidad en la Industria Alimentaria.\n¿ Disponibilidad para incorporación inmediata y gusto por los productos lácteos (imprescindible para las pruebas de cata). Formación: Ciclo Formativo Grado Medio\n, FP Grado Superior\n: Laboratorio de análisis y control de calidad\n Conocimientos: Control de calidad\n Experiencia: 1 año\nTus beneficios: ¿ Horario intensivo de mañana de 07:00 a 15:00 horas y contratación con categoría de Oficial Especialista.\n¿ Incorporación inicial a través de ETT con plan real de paso a plantilla y asunción progresiva de mayores responsabilidades.",
+"flags": [
+"diploma",
+"exp:1"
+],
+"why": {
+"diploma": "formacion de cfgs en laboratorio de analisis y de control de calidad o tecnico a superior en procesos y calidad en la industria alimentaria … ciclo formativo grado medio … fp grado superior"
+},
+"first_seen": "2026-12-24 12:17"
+},
+{
+"src": "randstad",
+"id": "3033837",
+"title": "operario/a producción cadena de envasado",
+"town": "Granollers",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-a-produccion-cadena-envasado-3033837/",
+"published": "2026-12-24",
+"modified": "",
+"company": "",
+"salary": "12-12 EUR/HOUR",
+"text": "Te encargarás de:\n- manipular el producto en cinta transportadora, en cadena, a gran velocidad\n- vigilarás para que no se acumule producto en la cinta de la línea de producción\n- realizarás controles visuales de calidad\n- manejarás la transpaleta eléctrica\n- encajarás y empaquetarás producto Requisitos del puesto: - has de tener experiencia previa en este puesto, debes aportar 2 años como mínimo de experiencia como operario/a de producción, habiendo trabajado en cadena\n- debes haber manejado la transpaleta\n- has de poder realizar los tres turnos de trabajo: mañana, tarde y noche Formación: Educación Secundaria Obligatoria\n Idiomas: Catalán\n: B1\n, Castellano\n: B1\n Conocimientos: Transpaleta eléctrica\n Experiencia: 2 años\nTus beneficios: - salario de 12,02 euros brutos/hora más pluses para complementarlo\n- tendrás horario rotativo entre semana , debiendo de trabajar a tres turnos, mañana, tarde y noche\n- recibirás formación contínua\n- tendrás un buen ambiente de trabajo",
+"flags": [
+"lang_level",
+"exp:2"
+],
+"why": {
+"lang_level": "b1 … b1"
+},
+"first_seen": "2026-12-24 12:17"
+},
+{
+"src": "randstad",
 "id": "3030854",
 "title": "Promotor o promotora perfumería LA ROCA DEL VALLÉS Campaña Navidad",
 "town": "La Roca del Vallès",
@@ -19605,6 +20243,196 @@
 "kitchen_meat_alcohol": "cambrer a … experiencia d almenys 6 mesos de cambrer a portant safata … descompte del 20 en tots els nostres productes de xarcuteria i degustacio"
 },
 "first_seen": "2026-12-17 10:27"
+},
+{
+"src": "randstad",
+"id": "3018057",
+"title": "Electromecanico/a Especialista en Electricidad",
+"town": "Les Franqueses del Vallès",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/electromecanico-a-especialista-electricidad-3018057/",
+"published": "2026-10-27",
+"modified": "",
+"company": "",
+"salary": "34000-36000 EUR/YEAR",
+"text": "En dependencia directa del Responsable de Mantenimiento, te encargarás de asegurar el correcto funcionamiento de la maquinaria de producción (principalmente líneas de extrusión de soplado e inyección):\nFoco Eléctrico Primario (90% de la jornada): Lectura, diagnóstico e interpretación constante de esquemas y planos eléctricos complejos para la realización de los planes de mantenimiento preventivo de máquinas, periféricos y sistemas de aprovisionamiento.\nMantenimiento Correctivo y Mecánico (10% de la jornada): Resolución puntual de averías mecánicas básicas, ajustes hidráulicos y neumáticos en planta.\nSupervisión de Seguridad: Velar por la seguridad operativa y el correcto funcionamiento de todas las instalaciones industriales de la planta.\nRegistro de Actividad: Reportar e introducir en el sistema informático todas las acciones preventivas, correctivas y de mejora realizadas para asegurar la trazabilidad.\nNormativa de Planta: Cumplir estrictamente con las medidas de Seguridad Laboral (LOTO), normas de higiene (Seguridad Alimentaria) y requisitos de Eficiencia Energética de la planta. Requisitos del puesto: Formación Académica: CFGS / FPII en Automatización y Robótica Industrial, Equipos e Instalaciones Electrotécnicas, Electromecánica o formación técnica equivalente.\nConocimientos Técnicos Críticos: Experiencia sólida y demostrable enfocada en electricidad industrial. Capacidad fluida para leer e interpretar planos y esquemas eléctricos.\nCertificaciones valorables: Carnet de carretillas elevadoras, puente grúa, plataforma elevadora (PEMP), trabajos en altura y espacios confinados.\nExperiencia Valorable: Experiencia previa en el mantenimiento de maquinaria del sector plástico (extrusión, soplado o inyección).\nUbicación: Residencia preferiblemente cercana a la planta de Les Franqueses del Vallès / Granollers / Cardedeu para facilitar los tiempos de respuesta durante las guardias de fin de semana.\nAptitudes: Persona altamente responsable, puntual, orientada al detalle, con iniciativa para la resolución de problemas y habituada a seguir rigurosos procedimientos de seguridad. Formación: FP Grado Superior\n Experiencia: 5 años\nTus beneficios: Salario de Base: Entre 34.000 ¿ y 36.000 ¿ brutos anuales de base (fijado según la valía y conocimientos técnicos del candidato).\nPlus de Nocturnidad: Retribución adicional por las horas trabajadas en el turno de noche (al margen del salario base).\nSistema de Guardias Remunerado (Fin de semana): Frecuencia aproximada de cada ",
+"flags": [
+"forklift",
+"diploma",
+"exp:5"
+],
+"why": {
+"forklift": "carnet de carretillas elevadoras puente grua plataforma elevadora pemp trabajos en altura y espacios confinados",
+"diploma": "cfgs fpii en automatizacion y robotica industrial equipos e instalaciones electrotecnicas electromecanica o formacion tecnica equivalente … fp grado superior"
+},
+"first_seen": ""
+},
+{
+"src": "randstad",
+"id": "3021083",
+"title": "Coordinador De Marketing",
+"town": "Les Franqueses del Vallès",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/coordinador-marketing-3021083/",
+"published": "2026-11-05",
+"modified": "",
+"company": "",
+"salary": "",
+"text": "Buscamos una Coordinadora de Marketing para apoyar a la Directora de Marketing en la ejecución del Plan deMarketing de la compañía.\nLa posición será responsable de: coordinar y ejecutar acciones y campañas de marketing, gestionar contenidos y materiales de marca y producto, organizar eventos, coordinar proveedores, mantener las plataformas y bases de datos de marketing y realizar el seguimiento y reporting de las acciones desarrolladas. Requisitos del puesto: -Grado universitario en Marketing, Comunicación, Publicidad o similar.\n-Experiencia deseable de 3 años en un departamento de Marketing o posición similar.\n-Experiencia demostrable en la ejecución y coordinación de campañas y acciones de marketing tanto offline como digitales.\n-Experiencia coordinando proveedores, agencias y diferentes stakeholders.\n-Idiomas: español nivel nativo e inglés nivel C1. Se valorará positivamente el conocimiento de otros idiomas Formación: Grado\n, Grado\n: Grado en Organización de Eventos, Protocolo y Relaciones Institucionales\n Idiomas: Inglés\n: C1\n Conocimientos: Ferias\n, Eventos\n Experiencia: 3 años\nTus beneficios: - Salario acorde a la posición y experiencia demostrable.\n- Oportunidad de carrera y desarrollo profesional en una importante empresa.\n- Trabajar en un ambiente agradable y dinámico, con un equipo de profesionales muy\ncompetente y comprometido.",
+"flags": [
+"lang_level",
+"diploma",
+"english",
+"exp:3"
+],
+"why": {
+"lang_level": "espanol nivel nativo e ingles nivel c1 … c1",
+"diploma": "grado universitario en marketing comunicacion publicidad o similar"
+},
+"first_seen": ""
+},
+{
+"src": "randstad",
+"id": "3029426",
+"title": "Carretillero PALISTA Con Experiencia Horario Partido",
+"town": "Les Franqueses del Vallès",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/carretillero-palista-con-experiencia-horario-partido-3029426/",
+"published": "2026-12-04",
+"modified": "",
+"company": "",
+"salary": "23853-23853 EUR/YEAR",
+"text": "80% carga y descarga de camiones y ubicación del material con carretilla frontal y 20% picking con pda Requisitos del puesto: CARNET EN VIGOR\nMINIMO 5 AÑOS Imprescindible carnet carretilla y mucha habilidad con ella ya que moverá sacas que no son 100% estables Formación: Sin estudios\nTus beneficios: 23.853¿ BRUTO ANUAL\nHORARIO: lunes a viernes de 8 o 9 a 17 o 18h con una hora para comer",
+"flags": [
+"forklift"
+],
+"why": {
+"forklift": "carretillero palista con experiencia horario partido … 80 carga y descarga de camiones y ubicacion del material con carretilla frontal y 20 picking con pda requisitos del puesto … minimo 5 anos imprescindible carnet carretilla y mucha habilidad con ella ya que movera sacas que no son 100 estables formacion"
+},
+"first_seen": "2026-12-04 22:09"
+},
+{
+"src": "randstad",
+"id": "3029614",
+"title": "Operario/A Químico y Frontal Les franqueses",
+"town": "Les Franqueses del Vallès",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-a-quimico-y-frontal-les-franqueses-3029614/",
+"published": "2026-12-07",
+"modified": "",
+"company": "",
+"salary": "13.4-13.4 EUR/HOUR",
+"text": "Dosificación y Pesaje: Realizar el pesaje y la dosificación de materias primas (polvos, resinas, aditivos químicos) siguiendo las fórmulas exactas de la empresa.\nCarga de Reactores/Mezcladoras: Introducir los componentes en las máquinas industriales de mezcla de forma segura.\nControl del Proceso: Vigilar los parámetros de las máquinas (temperatura, tiempo de mezclado, presión) para asegurar que el producto químico se fabrique correctamente.\nUso de la Carretilla Frontal (Toro): Transportar palets con materias primas desde el almacén hasta la zona de producción, y mover el producto terminado (sacos, bidones o botes) hacia el almacén de expedición. Requisitos del puesto: Carnet de carretilla\nExperiencia en química Formación: Educación primaria\n Conocimientos: Carretillas elevadoras\nTus beneficios: Lunes a viernes: 6 a 14h\nPosibilidad de pasar a plantilla después de 3 meses",
+"flags": [
+"forklift"
+],
+"why": {
+"forklift": "uso de la carretilla frontal toro … carnet de carretilla … carretillas elevadoras"
+},
+"first_seen": "2026-12-07 16:50",
+"repost_of": "randstad:3022009",
+"repost_first_seen": ""
+},
+{
+"src": "randstad",
+"id": "3029891",
+"title": "Palista Con Frontal en les Franqueses turno Americano",
+"town": "Les Franqueses del Vallès",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/palista-con-frontal-les-franqueses-turno-americano-3029891/",
+"published": "2026-12-09",
+"modified": "",
+"company": "",
+"salary": "14.4-17 EUR/HOUR",
+"text": "Alimentación de material al inicio de la planta, mediante carretilla frontal\nVaciado de diferentes tipos de contenedores donde se recogen los diferentes flujos de material que se van generando en la planta, (rechazos, materiales férricos, etc)\nEnsacado y ubicación del producto final en las diferentes zonas de almacén.\nCuidado y limpieza de los equipos utilizados diariamente. Requisitos del puesto: Carnet en vigor Formación: Sin estudios\n Conocimientos: Carné de palista\n, Carné de carretilla elevadora, Carretilla elevadora frontal, Carretilla elevadora lateral\nTus beneficios: Se trabaja en Turno americano M/T/N 24/7, 2 días de mañana, 2 días de tarde\ny 2 días de noche con 4 días de descanso.\nSalario base 14,4\nPlus noche: 2,9",
+"flags": [
+"forklift"
+],
+"why": {
+"forklift": "alimentacion de material al inicio de la planta mediante carretilla frontal … carne de carretilla elevadora carretilla elevadora frontal carretilla elevadora lateral"
+},
+"first_seen": "2026-12-09 17:17"
+},
+{
+"src": "randstad",
+"id": "3029977",
+"title": "Operario Triaje turno americano en Les Franqueses",
+"town": "Les Franqueses del Vallès",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-triaje-turno-americano-les-franqueses-3029977/",
+"published": "2026-12-09",
+"modified": "",
+"company": "",
+"salary": "11.65-13 EUR/HOUR",
+"text": "- separar los diferentes tipos de materiales que pasan por la cinta transportadora. (PET COLOR, PEAD, FILM ETC) y diferentes tipos de\nimpropios\ntambién realizar trabajos de mantenimiento de orden y limpieza en la planta. Requisitos del puesto: No es necesario un nivel de estudios mínimos. Formación: Sin estudios\n Conocimientos: Triaje\nTus beneficios: Se trabaja en Turno americano M/T/N 24/7, 2 días de mañana, 2 días de tarde y 2 días de noche con 4 días de descanso.\nSe trabajan fines de semana y festivos.\nHora base: 11,67\nPlus noche: 2,72",
+"flags": [],
+"why": {},
+"first_seen": "2026-12-09 17:17",
+"repost_of": "randstad:3017489",
+"repost_first_seen": ""
+},
+{
+"src": "randstad",
+"id": "3031082",
+"title": "Operarios/a maquinista líneas envasado tarde (Farma Veterinaria) inicio 07/1/2027",
+"town": "Les Franqueses del Vallès",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operarios-a-maquinista-lineas-envasado-tarde-farma-veterinaria-inicio-07-1-2027-3031082/",
+"published": "2026-12-14",
+"modified": "",
+"company": "",
+"salary": "13.51-13.51 EUR/HOUR",
+"text": "- Carga del producto.Acondicionamiento secundario .\n- Estuchado.Limpieza de las salas, el manejo y limpieza de la maquinaria siguiendo los procedimientos establecidos.\n- Preparación de las salas y los equipos realizando el despeje de línea, así como los elementos necesarios para la fabricación.\n- Realización de cambios de formato y ajustes necesarios para el correcto funcionamiento de la máquina y el proceso.\n-Aplicar los principios de \"Lean Manufacturing\" adaptados a la linea en cuestión: 5'S, QCO, etc.  Requisitos del puesto: - Experiencia demostrable en el manejo, ajuste y operación de etiquetadoras, marcadoras y estuchadoras.\n- Capacidad analítica frente problemas complejos para analizar causas, proponer soluciones e implementarlas. \n- Conocimiento y ejecución de los módulos de Lean Manufacturing para las actividades del departamento. alta capacidad de aprendizaje y gestión de problemas complejos.\n- Capacidad de trabajo en equipo con capacidad de trabajo autónomo. \n- Conocimiento en seguridad de maquinas principalmente en líneas de envasado y paletizadoras, así como los procedimientos necesarios para cumplirlas. Formación: Ciclo Formativo Grado Medio\n Conocimientos: Ingeniería mecatrónica\n Experiencia: 2 años\nTus beneficios: - Contrato temporal jornada completa. (mientras dure la implantación/fase del proyecto SAP S/4HANA) mínimo 6 meses.\n- Fecha de incorporación 07 de enero del 2027.\n- Retribución de 13,51 euros.\n- Horario de lunes a viernes turno fijo de tarde de 14:00 a 22:15\n- Comedor semibonificado",
+"flags": [
+"diploma",
+"exp:2"
+],
+"why": {
+"diploma": "ciclo formativo grado medio"
+},
+"first_seen": "2026-12-14 19:57"
+},
+{
+"src": "randstad",
+"id": "3032170",
+"title": "Carretillero PALISTA Con Experiencia Horario Partido",
+"town": "Les Franqueses del Vallès",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/carretillero-palista-con-experiencia-horario-partido-3032170/",
+"published": "2026-12-17",
+"modified": "",
+"company": "",
+"salary": "23853-23853 EUR/YEAR",
+"text": "80% carga y descarga de camiones y ubicación del material con carretilla frontal y 20% picking con pda Requisitos del puesto: CARNET EN VIGOR\nMINIMO 5 AÑOS Imprescindible carnet carretilla y mucha habilidad con ella ya que moverá sacas que no son 100% estables Formación: Sin estudios\n Conocimientos: Carretilla elevadora frontal\nTus beneficios: 23.853¿ BRUTO ANUAL\nHORARIO: lunes a viernes de 8 o 9 a 17 o 18h con una hora para comer",
+"flags": [
+"forklift"
+],
+"why": {
+"forklift": "carretillero palista con experiencia horario partido … 80 carga y descarga de camiones y ubicacion del material con carretilla frontal y 20 picking con pda requisitos del puesto … minimo 5 anos imprescindible carnet carretilla y mucha habilidad con ella ya que movera sacas que no son 100 estables formacion"
+},
+"first_seen": "2026-12-17 10:27"
+},
+{
+"src": "randstad",
+"id": "3032179",
+"title": "Palista Con Frontal en les Franqueses turno Americano",
+"town": "Les Franqueses del Vallès",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/palista-con-frontal-les-franqueses-turno-americano-3032179/",
+"published": "2026-12-17",
+"modified": "",
+"company": "",
+"salary": "12.35-14 EUR/HOUR",
+"text": "Alimentación de material al inicio de la planta, mediante carretilla frontal\nVaciado de diferentes tipos de contenedores donde se recogen los diferentes flujos de material que se van generando en la planta, (rechazos, materiales férricos, etc)\nEnsacado y ubicación del producto final en las diferentes zonas de almacén.\nCuidado y limpieza de los equipos utilizados diariamente. Requisitos del puesto: Carnet en vigor Formación: Sin estudios\n Conocimientos: Carné de palista\n, Carné de carretilla elevadora, Carretilla elevadora frontal, Carretilla elevadora lateral\nTus beneficios: Se trabaja en Turno americano M/T/N 24/7, 2 días de mañana, 2 días de tarde\ny 2 días de noche con 4 días de descanso.\nSalario base 12,35\nPlus noche: 2,9\nplus festivo: +35",
+"flags": [
+"forklift"
+],
+"why": {
+"forklift": "alimentacion de material al inicio de la planta mediante carretilla frontal … carne de carretilla elevadora carretilla elevadora frontal carretilla elevadora lateral"
+},
+"first_seen": "2026-12-17 11:34",
+"repost_of": "randstad:3029891",
+"repost_first_seen": "2026-12-09 17:17"
 },
 {
 "src": "randstad",
@@ -20025,6 +20853,76 @@
 ],
 "why": {},
 "first_seen": "2026-12-01 17:25"
+},
+{
+"src": "randstad",
+"id": "3016950",
+"title": "Técnico/a de Mantenimiento Electromecánico",
+"town": "Montornès del Vallès",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/tecnico-a-mantenimiento-electromecanico-3016950/",
+"published": "2026-10-22",
+"modified": "",
+"company": "",
+"salary": "36400-42000 EUR/YEAR",
+"text": "En tu día a día, formando parte de un equipo de 2 técnicos por turno, te encargarás de: Ejecutar el mantenimiento preventivo y correctivo de carácter mecánico (cambios de formato, husillos, hileras y mantenimiento de equipos de gran tamaño). Diagnosticar y resolver de forma autónoma e inmediata incidencias eléctricas en baja tensión para evitar paradas de línea. Interpretación de esquemas eléctricos, rebarmado de cuadros e intervención en entradas/salidas de PLC y variadores de frecuencia. Garantizar el óptimo funcionamiento operativo de las líneas de extrusión y maquinaria pesada de proceso continuo. Requisitos del puesto: Formación: FGM o CFGS en Electromecánica, Mantenimiento Industrial, Electricidad o Automatización. Experiencia: Mínimo 3 años de experiencia en mantenimiento de plantas industriales de proceso continuo (sector plástico, metal, papelera, química pesada o similares). (Nota: Perfiles procedentes exclusivamente de entorno laboratorio o farmacéutico no se ajustan a la dinámica de planta). Conocimientos técnicos:Eléctricos (imprescindibles): Lectura e interpretación de esquemas eléctricos, baja tensión, rearmado de cuadros e interpretación de entradas/salidas de PLC y variadores. Mecánicos: Nociones o experiencia en neumática, hidráulica y mecánica industrial. Valorable: Carnet de carretilla elevadora, formación en trabajos en altura y prevención de riesgo eléctrico (RD 614). Formación: Ciclo Formativo Grado Superior\n Conocimientos: Electricidad\n Experiencia: 5 años\nTus beneficios: Contrato indefinido desde el primer día con un período de prueba de 3 meses e incorporación inmediata.\nSalario competitivo: Salario base de 36.400 año, con una horquilla de 36.400 a 42.000 brutos/año que incluye pluses de nocturnidad y rotación. Compensación adicional por guardias y horas extra.\nJornada y Horario: Turnos rotativos de Noche, Tarde y Mañana (N-T-M) con cambio cada 15 días, organizados de lunes a sábado por la mañana.",
+"flags": [
+"forklift",
+"diploma",
+"exp:5"
+],
+"why": {
+"forklift": "carnet de carretilla elevadora formacion en trabajos en altura y prevencion de riesgo electrico rd 614",
+"diploma": "fgm o cfgs en electromecanica mantenimiento industrial electricidad o automatizacion … ciclo formativo grado superior"
+},
+"first_seen": ""
+},
+{
+"src": "randstad",
+"id": "3026981",
+"title": "Agente Comercial - Montornés del Vallés (Barcelona)",
+"town": "Montornès del Vallès",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/agente-comercial-montornes-del-valles-barcelona-3026981/",
+"published": "2026-11-27",
+"modified": "",
+"company": "",
+"salary": "",
+"text": "- Combinarás la formación con actividad comercial, participando activamente en la comercialización de productos y servicios del mundo asegurador y financiero.\n- Gestionarás tu propia cartera de clientes, identificando nuevas oportunidades.\n- Desarrollarás tu propio negocio como socio de una compañía internacional, sólida y referente en el mercado. Requisitos del puesto: - Personas con formación universitaria o formación profesional\n- Se valorará tu experiencia previa en ventas, negocio propio, o áreas relacionadas (no es imprescindible experiencia en seguros o servicios financieros).\n- Motivación para emprender y capacidad para trabajar de manera autónoma.\n- Excelentes habilidades de comunicación, puntos comerciales y visión de cliente.\n- Deseo de aprender y crecer profesionalmente.\n- Residencia en Montornés del Vallés o alrededores.\n- Alta como autónomo. Formación: Ciclo Formativo Grado Medio\n, FP Grado Medio\n Idiomas: Catalán\n: B2\n Conocimientos: Adaptación a productos comerciales\nTus beneficios: - Programa formativo:Programa formativo de 3 años utilizando tecnología avanzada y métodos innovadores para garantizar una experiencia formativa completa. Transcurridos estos 3 años, tendrás la oportunidad de especializarte en el ámbito financiero y de empresas.\n- Experiencia dual: Durante el programa, integrarás formación con actividades comerciales reales, promoviendo la venta de productos y servicios del sector asegurador y financiero, lo que permitirá aplicar y consolidar los conocimientos adquiridos.\n- Becas económicas durante los primeros 4 años para apoyar tu crecimiento profesional.\n- Sistema de comisiones basado en objetivos de producción a partir del cuarto mes, con oportunidades de extracomisiones.\n- Mentoría continua: Acompañamiento por un/a tutor/a con experiencia durante toda la formación y aprendiendo de los/as mejores con el soporte de líderes en la industria aseguradora.\n- Entorno de crecimiento: La formación recibida te permitirá adquirir las habilidades necesarias para tu propio desarrollo personal y profesional con las que podrás emprender tu propio negocio.\n- Respaldo de una compañía líder a nivel internacional",
+"flags": [
+"lang_level",
+"diploma"
+],
+"why": {
+"lang_level": "b2",
+"diploma": "personas con formacion universitaria o formacion profesional … ciclo formativo grado medio … fp grado medio"
+},
+"first_seen": "2026-11-27 13:02"
+},
+{
+"src": "randstad",
+"id": "3033625",
+"title": "Operario/a producción químico con FP QUÍMICA y CARRETILLA FRONTAL",
+"town": "Montornès del Vallès",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-a-produccion-quimico-con-fp-quimica-y-carretilla-frontal-3033625/",
+"published": "2026-12-23",
+"modified": "",
+"company": "",
+"salary": "21.62-21.62 EUR/HOUR",
+"text": "Reportartando al encagardo de producción, tus funciones serían:\n-Fabricación y envasado de artículos.\n-Toma de muestras de producto terminado.\n-Realización de los análisis de control de proceso.\n-Control y mantenimiento del orden y limpieza del área de trabajo.\n-Ciclos de limpieza de equipos de producción.\n-Riguroso seguimiento de las guías de fabricación y envasado con especial atención a las normas de seguridad (personal y medioambiental: HS&E) y de calidad. Requisitos del puesto: -FP QUIMICA (IMPRESCINDIBLE)\n-CARNET CARRETILLERO y EXPERIENCIA CON FRONTAL (IMPRESCINDIBLE)\n-Coche propio\n-Disponibilidad inmediata Formación: Ciclo Formativo Grado Medio\n Conocimientos: Formación en Química\n, Carretilla elevadora frontal\n, Formación Profesional en Química\n Experiencia: 3 años\nTus beneficios: -Salario según convenio químico: SBA 37.705,02 euros\n-Turnos de 12h rotativos: de 6 a 18 y de 18 a 6\n-Rotación cada 15 días\n-Disponibilidad para trabajar: mañana/tarde/noche",
+"flags": [
+"forklift",
+"car",
+"diploma",
+"exp:3"
+],
+"why": {
+"forklift": "operario a produccion quimico con fp quimica y carretilla frontal … carnet carretillero y experiencia con frontal imprescindible … carretilla elevadora frontal",
+"car": "coche propio",
+"diploma": "ciclo formativo grado medio … formacion profesional en quimica"
+},
+"first_seen": "2026-12-23 20:09"
 },
 {
 "src": "randstad",
@@ -21085,6 +21983,22 @@
 "forklift": "carretillero a retractil … desde la oficina ras interim bcn industrial seleccionamos carretilleros as retractil para incorporarse a una importante empresa del sector quimico dedicada a la … manejo de carretilla elevadora especialmente retractil"
 },
 "first_seen": "2026-12-10 15:24"
+},
+{
+"src": "ras",
+"id": "8949148",
+"title": "OPERARIO/A DE PLANTA - SECTOR QUÍMICO",
+"town": "Badalona",
+"town_note": "location field 'Barcelona', town found in text",
+"url": "https://empleo.ras-interim.es/jobs/8949148-operario-a-de-planta-sector-quimico",
+"published": "2026-12-28",
+"modified": "",
+"company": "",
+"salary": "11.67 EUR/HOUR",
+"text": "Desde la oficina RAS INTERIM BCN INDUSTRIAL seleccionamos OPERARIO/A DE PLANTA para empresa del sector químico ubicada en BADALONA .\n 👌 TUS RESPONSABILIDADES\n Limpieza de utensilios y equipos de producción (cubas, útiles varios) y limpieza general de fábrica.\n Transporte interno de materiales entre laboratorio y fábrica.\n Descarga de camiones de materias primas y toma de muestras para su envío a control de calidad.\n Envasado de producto terminado en bidones y etiquetado según las especificaciones del cliente.\n 👍 ¿QUÉ NECESITAMOS DE TI?\n Experiencia previa en entornos industriales o de producción, preferiblemente en el sector químico.\n Persona responsable, organizada y cuidadosa con el orden y la limpieza.\n Capacidad para realizar tareas de manipulación, envasado y movimiento de materiales.\n Disponibilidad de incorporación inmediata.\n 🤝 ¿QUÉ PODEMOS APORTARTE?\n Jornada completa de lunes a viernes, en horario intensivo de 7:00 a 15:00 h.\n Contrato de sustitución por una duración estimada de 2-3 meses, con posibilidad de alargarse.\n Salario de 11,67 € brutos/hora .\n Incorporación lo antes posible.",
+"flags": [],
+"why": {},
+"first_seen": "2026-12-28 23:56"
 },
 {
 "src": "ras",
