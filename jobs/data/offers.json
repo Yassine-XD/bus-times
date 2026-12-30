@@ -1,47 +1,46 @@
 {
-"built": "2026-12-30 07:55 UTC",
+"built": "2026-12-30 11:11 UTC",
 "sources": {
 "xaloc": {
-"ok": true,
-"count": 125,
-"secs": 257,
-"at": "2026-12-30 07:59"
+"ok": false,
+"error": "URLError: <urlopen error timed out>",
+"at": "2026-12-30 11:17"
 },
 "feinaactiva": {
 "ok": true,
-"count": 615,
+"count": 613,
 "secs": 5,
-"at": "2026-12-30 07:59"
+"at": "2026-12-30 11:17"
 },
 "eurofirms": {
 "ok": true,
 "count": 64,
 "secs": 1,
-"at": "2026-12-30 07:59"
+"at": "2026-12-30 11:17"
 },
 "randstad": {
 "ok": true,
-"count": 136,
-"secs": 222,
-"at": "2026-12-30 08:03"
+"count": 137,
+"secs": 179,
+"at": "2026-12-30 11:20"
 },
 "iman": {
 "ok": true,
 "count": 284,
 "secs": 48,
-"at": "2026-12-30 08:04"
+"at": "2026-12-30 11:21"
 },
 "ras": {
 "ok": true,
-"count": 82,
-"secs": 4,
-"at": "2026-12-30 08:04"
+"count": 83,
+"secs": 6,
+"at": "2026-12-30 11:21"
 },
 "meditempus": {
 "ok": true,
 "count": 30,
 "secs": 1,
-"at": "2026-12-30 08:04"
+"at": "2026-12-30 11:21"
 }
 },
 "offers": [
@@ -4035,6 +4034,27 @@
 "car": "imprescindible carnet de conduir b"
 },
 "first_seen": "2026-12-22 10:42"
+},
+{
+"src": "feinaactiva",
+"id": "09202635819",
+"title": "CONDUCTORS/ES DE CAMIÓ FORMIGONERA",
+"town": "El Masnou",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/09202635819",
+"published": "2026-12-30",
+"modified": "",
+"company": "Oficina de Treball del SOC",
+"salary": "2056-2056 €/mes",
+"text": "-Traslladar formigó des de planta fins a punt d´obra\n-Posicionar el vehicle i gestionar la descàrrega en el punt indicat\n-Neteja diària bàsica del vehicle\n-Revisió d´albarans i coordinació amb planta\nExperiència: Experiència 6 mesos. Valorable experiència\nRequisits: Permisos de conduir: c1, c\nEstudis: \nContracte laboral indefinit\nJornada completa",
+"flags": [
+"lang_level",
+"exp:6"
+],
+"why": {
+"lang_level": "c1 c"
+},
+"first_seen": "2026-12-30 11:11"
 },
 {
 "src": "feinaactiva",
@@ -8250,24 +8270,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "09202633250",
-"title": "CAP D'EQUIP PER FABRICACIÓ DE PRODUCTES FARMACÈUTICS, AMB CERTIFICAT DE DISCAPACITAT - 33250",
-"town": "Mollet del Vallès",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/09202633250",
-"published": "2026-11-26",
-"modified": "",
-"company": "Oficina de Treball del SOC",
-"salary": "3642-3642 €/mes",
-"text": "Les funcions consisteixen a coordinar i supervisar la producció farmacèutica garantint el compliment de les GMP, la qualitat, la seguretat i la productivitat; gestionar incidències, documentació, indicadors i processos de qualitat; liderar i desenvolupar l’equip; impulsar la millora contínua; participar en projectes tècnics i col·laborar de manera transversal amb les àrees de Qualitat, Enginyeria, Supply Chain i Compres.\nExperiència: \nRequisits: anglès (parlat Mitjà, escrit Mitjà)\nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"english"
-],
-"why": {},
-"first_seen": "2026-11-26 13:04"
-},
-{
-"src": "feinaactiva",
 "id": "09202635036",
 "title": "FORMADOR/A CP ASSAJOS MICROBIOLOGICS I BIOTECNOLÒGICS - 35036",
 "town": "Mollet del Vallès",
@@ -9031,42 +9033,6 @@
 ],
 "why": {},
 "first_seen": "2026-12-23 20:09"
-},
-{
-"src": "feinaactiva",
-"id": "09202634869",
-"title": "TÈCNIC/A LABORATORI D'INDÚSTRIES ALIMENTÀRIES-34869",
-"town": "Parets del Vallès",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/09202634869",
-"published": "2026-12-16",
-"modified": "",
-"company": "Oficina de Treball del SOC",
-"salary": "2000- €/mes",
-"text": "Elaboració de prototips, proves de laboratori, gestió de mostres i assajos d'R+D. Preparar formulacions, matèries primeres, realitzant els ajustos requerits. Preparar, identificar, emmagatzemar i gestionar mostres per enviaments, assegurant la seva traçabilitat\nExperiència: Experiència 48 mesos. Experiència mínima de 4 anys en laboratori d'aplicacions, desenvolupament de producte o planta pilot del sector alimentari, amb coneixements de matèries primeres i processos d'elaboració\nRequisits: \nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"exp:48"
-],
-"why": {},
-"first_seen": "2026-12-16 14:48"
-},
-{
-"src": "feinaactiva",
-"id": "09202634880",
-"title": "TÈCNIC/A EN CONTROL DE QUALITAT EN INDÚSTRIES ALIMENTÀRIES-34880",
-"town": "Parets del Vallès",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/09202634880",
-"published": "2026-12-16",
-"modified": "",
-"company": "Oficina de Treball del SOC",
-"salary": "1500- €/mes",
-"text": "Anàlisi de productes, fisicoquímiques, microbiològiques i organolèptiques; verificació d'equips i control de qualitat; donar suport al responsable en projectes d'innovació o en la implementació de nous mètodes que es requereixin\nExperiència: Experiència 24 mesos. Experiència mínima de 2 anys en laboratoris amb tasques de control qualitat industria alimentària\nRequisits: Disponibilitat de vehicle\nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"exp:24"
-],
-"why": {},
-"first_seen": "2026-12-16 12:26"
 },
 {
 "src": "feinaactiva",
@@ -10283,27 +10249,6 @@
 ],
 "why": {
 "lang_level": "catala parlat mitja escrit mitja espanyol parlat superior escrit superior"
-},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92326497",
-"title": "ADMINISTRATIVO/A",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326497",
-"published": "2026-10-08",
-"modified": "",
-"company": "CENTRE METAL.LÚRGIC",
-"salary": "",
-"text": "Atención telefonica, pasar albarnes, facturar y soporte al taller\nExperiència: Experiència 5 anys. Experiència prèvia indispensable\nRequisits: Disponibilitat de vehicle. català (parlat Mitjà, escrit Mitjà), espanyol (parlat Superior, escrit Mitjà)\nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"lang_level",
-"exp:5"
-],
-"why": {
-"lang_level": "catala parlat mitja escrit mitja espanyol parlat superior escrit mitja"
 },
 "first_seen": ""
 },
@@ -11894,6 +11839,46 @@
 },
 {
 "src": "feinaactiva",
+"id": "FA92331398",
+"title": "TORNER/A CONVENCIONAL + CNC",
+"town": "Sabadell",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331398",
+"published": "2026-12-30",
+"modified": "",
+"company": "CENTRE METAL.LÚRGIC",
+"salary": "1800-2000 €/mes",
+"text": "Funcions bàsiques d'un torner\nExperiència: Experiència 2 anys. Amb experiència\nRequisits: Disponibilitat de vehicle. espanyol (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral indefinit\nJornada completa",
+"flags": [
+"exp:2"
+],
+"why": {},
+"first_seen": "2026-12-30 11:11",
+"repost_of": "feinaactiva:FA92325644",
+"repost_first_seen": ""
+},
+{
+"src": "feinaactiva",
+"id": "FA92331399",
+"title": "TORNERO/A 26.122",
+"town": "Sabadell",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331399",
+"published": "2026-12-30",
+"modified": "",
+"company": "CENTRE METAL.LÚRGIC",
+"salary": "1800-2000 €/mes",
+"text": "Tornero convencional de piezas grandes\nExperiència: Experiència 10 anys. Experiencia de 10 años.. Competències / coneixements: TORNO CONVENCIONAL\nRequisits: Disponibilitat de vehicle. espanyol (parlat Superior, escrit Mitjà)\nEstudis: \nContracte laboral indefinit\nJornada completa",
+"flags": [
+"exp:10"
+],
+"why": {},
+"first_seen": "2026-12-30 11:11",
+"repost_of": "feinaactiva:FA92325621",
+"repost_first_seen": ""
+},
+{
+"src": "feinaactiva",
 "id": "FA92326165",
 "title": "CUINER/A ESCOLA BRESSOL SANT ADRIA DE BESSOS (SUBSTITUCIONS)",
 "town": "Sant Adrià de Besòs",
@@ -13114,27 +13099,6 @@
 "diploma": "titulo de fp de grado medio certificado de profesionalidad en dependencia apd o auxiliar de enfermeria"
 },
 "first_seen": "2026-12-11 07:16"
-},
-{
-"src": "feinaactiva",
-"id": "FA92331000",
-"title": "PERSONAL SOCIOSANITARI – TARDA – VILASSAR",
-"town": "Vilassar de Dalt",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331000",
-"published": "2026-12-18",
-"modified": "",
-"company": "",
-"salary": "1650- €/mes",
-"text": "- Supervisió i atenció diurna: Vetllar pel benestar i la seguretat dels usuaris durant tot el torn de tarda.\n- Tasques organitzatives i del centre: Realitzar registres, tasques organitzatives pròpies del servei i alguna tasca domèstica vinculada al funcionament del centre.\n- Foment de l'autonomia i acompanyament: Col·laborar en el manteniment d'hàbits i rutines diàries dels usuaris, promovent la seva autonomia personal i social amb empatia i sensibilitat.\nExperiència: Experiència 6 mesos. Experència mínima de pràctiques realitzant tasques amb persones amb discapacitat intel·lectual. Competències / coneixements: Orientació a persones amb discapacitat intel·lectual\n•\tTitulació: Cicle Formatiu de Grau Superior (CFGS) en Integració Social.\n•\tCompetències: Orientació a persones amb discapacitat intel·lectual, sensibilitat social, empatia, capacitat de treball en equip i habilitats per a la resolució de conflictes en entorns sociosanitaris.\nRequisits: \nEstudis: \nContracte laboral temporal (1 mesos)\nJornada completa",
-"flags": [
-"diploma",
-"exp:6"
-],
-"why": {
-"diploma": "cicle formatiu de grau superior cfgs en integracio social"
-},
-"first_seen": "2026-12-18 19:14"
 },
 {
 "src": "feinaactiva",
@@ -15561,28 +15525,6 @@
 },
 {
 "src": "iman",
-"id": "manipulador-a-02296bf4-da5a-4a55-898b-57def1ea67f4",
-"title": "Manipulador/a",
-"town": "Lliçà de Vall",
-"town_note": "",
-"url": "https://empleo.imancorp.es/jobs/manipulador-a-02296bf4-da5a-4a55-898b-57def1ea67f4",
-"published": "2026-12-22",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "Volver\n Volver\n Iniciar sesión\n ¡Aplica ahora!\n Lliçà de Vall\n 18.000 € - 18.000 €\n Bruto/año\n Compras, logística y almacén\n Almacén\n Logística\n Completa\n Presencial\n Empleado\n Logística\n Manipulador/a\n Publicada\n 22 de Diciembre\n Buscamos tres manipulador/as para una empresa ubicada en Lliça de Vall.\n La incorporación es inmediata, 24 de diciembre y con contrato inicial de un mes prorrogable.\n Las personas seleccionada se encargará de diversas tareas relacionadas con la manipulación, retractilado, control de salida de producto en línea de producción.\n En este puesto, serás responsable de:\n Manipular productos de papel en línea de producción.\n Seguir procedimientos de calidad y seguridad en el trabajo.\n Colaborar con el equipo para alcanzar los objetivos de producción\n Mantener el área de trabajo limpio y ordenado.\n Ofrecemos horarios rotativos de mañana y de tarde con cambio cada dos semanas.\n Requisitos mínimos\n Los requisitos mínimos son:\n Experiencia previa en manipulación de productos o en un entorno de producción.\n Capacidad para trabajar en equipo y bajo presión.\n Disponibilidad para horarios rotativos de mañana y tarde\n Valoraremos la atención al detalle y el compromiso con la seguridad.\n Disponer de vehículo para llegar al centro de trabajo.",
-"flags": [
-"car"
-],
-"why": {
-"car": "disponer de vehiculo para llegar al centro de trabajo"
-},
-"first_seen": "2026-12-22 20:31",
-"repost_of": "iman:manipulador-a-af7da8b8-b404-40ec-b2b1-d7c037380e45",
-"repost_first_seen": ""
-},
-{
-"src": "iman",
 "id": "manipulador-a-af7da8b8-b404-40ec-b2b1-d7c037380e45",
 "title": "Manipulador/a",
 "town": "Lliçà de Vall",
@@ -17769,6 +17711,24 @@
 "diploma": "formacion minima de grado medio en administrativo logistica o similar"
 },
 "first_seen": "2026-12-28 12:20"
+},
+{
+"src": "iman",
+"id": "administrativo-a-logistica-d1baca4c-da94-4cfe-973c-fdc9a1ac12c3",
+"title": "Administrativo/a logística",
+"town": "Sabadell",
+"town_note": "",
+"url": "https://empleo.imancorp.es/jobs/administrativo-a-logistica-d1baca4c-da94-4cfe-973c-fdc9a1ac12c3",
+"published": "2026-12-30",
+"modified": "",
+"company": "",
+"salary": "",
+"text": "Volver\n Volver\n Iniciar sesión\n ¡Aplica ahora!\n Sabadell\n Compras, logística y almacén\n Distribución y logística\n Fabricación de productos metálicos, hierro, acero\n Completa\n Presencial\n Empleado\n Logística\n Administrativo/a logística\n Publicada\n 30 de Diciembre\n Desde IMAN Temporing Sabadell, empresa especializada en RRHH, queremos acompañarte en tu trayectoria laboral.\n #Conectamoseltalentoconlasoportunidades\n Estamos buscando incorporar a un/a administrativo/a con experiencia en el sector de la logística para una importante empresa dedicada al sector de la metalúrgica ubicada cerca de Sabadell. ¿Eres una persona organizada, resolutiva y con ganas de asumir nuevos retos? ¡Sigue leyendo!\n ¿QUE FUNCIONES REALIZARAS?\n Serás un pilar fundamental dentro del departamento logístico, apoyando en tareas administrativas clave que aseguran el buen funcionamiento de la operativa diaria. Tus principales responsabilidades serán:\n Elaboración y gestión de facturación de albaranes.\n Coordinación y seguimiento de transportes y envíos.\n Gestión de entradas y salidas en el sistema de inventario (SAP).\n Atención y gestión de correos electrónicos y documentación.\n Control y registro de stock mediante Excel.\n Identificación y resolución de incidencias logísticas.\n ¿QUE OFRECEMOS?\n - Horario: Lunes a Viernes de 7:30h a 15:20h.\n - Salario: 16.54€ brutos/hora (2778€ brutos/mes aprox.).\n - Contrato mensuales por ETT.\n - Convenio: SIDEROMETALURGICA DE BARCELONA (INDUSTRIA)\n Requisitos mínimos\n Experiencia previa en puestos administrativos en entornos logísticos o industriales.\n Manejo fluido de Excel y herramientas ofimáticas.\n Capacidad para trabajar en equipo, gestionar múltiples tareas y adaptarte con rapidez.\n Buena comunicación y actitud resolutiva ante incidencias.\n Valorable experiencia previa en el sector metalúrgico.\n Somos una empresa comprometida con la igualdad y no discriminamos por género, etnia, orientación sexual, diversidad funcional, edad u otros aspectos protegidos por la legislación. Éste proceso de selección se basa en criterios objetivos de profesionalidad, méritos y capacidad.",
+"flags": [],
+"why": {},
+"first_seen": "2026-12-30 11:11",
+"repost_of": "iman:administrativo-a-logistica-75cef67d-c006-47fb-87b5-bcb9dc8e1180",
+"repost_first_seen": "2026-12-28 12:20"
 },
 {
 "src": "iman",
@@ -20314,19 +20274,19 @@
 },
 {
 "src": "randstad",
-"id": "3030854",
-"title": "Promotor o promotora perfumería LA ROCA DEL VALLÉS Campaña Navidad",
-"town": "La Roca del Vallès",
+"id": "3034414",
+"title": "Reponedor/Reponedora a media jornada",
+"town": "Granollers",
 "town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/promotor-o-promotora-perfumeria-roca-del-valles-campana-navidad-3030854/",
-"published": "2026-12-14",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/reponedor-reponedora-a-media-jornada-3034414/",
+"published": "2026-12-30",
 "modified": "",
 "company": "",
-"salary": "12.66-12.66 EUR/HOUR",
-"text": "Formando parte del equipo de ventas, tus principales funciones serán:\n- Promocionar productos de perfumería, cosmética y maquillaje\n- Asesoramiento personalizado al cliente\n- Demostraciones de producto\n- Control, reposición y gestión de stock Requisitos del puesto: Buscamos una persona entusiasta, comprometida, resolutiva y con pasión por la belleza.\n- Experiencia previa en el sector de la perfumería y cosmética\n- Valorable formación en estética, imagen personal, maquillaje o similares\n- Persona proactiva, con habilidades comunicativas y orientación al cliente\n- Buena presencia y actitud positiva Formación: Educación Secundaria Obligatoria\n Conocimientos: Actitud optimista, Desarrollo personal, Afán de mejora continua\nTus beneficios: Contrato Temporal\nFechas: Del 16/12/2026 al 15/01/2027\nJornada y horario: 36 h/semana (6 h/día, de lunes a domingo en turnos rotativos)\nSalario: 12,66 ¿/h",
+"salary": "18004-18004 EUR/YEAR",
+"text": "Recepción, descarga, desempaque y clasificación de la mercancía correspondiente a la sección de bazar en los dos centros asignados.\nAbastecimiento, organización y reposición continua de artículos en los lineales y expositores de la sala de ventas en horario matinal.\nFrenteo (facing) y cuidado de la presentación visual de los productos siguiendo los estándares establecidos.\nRevisión y actualización del etiquetado y cartelería de precios en los lineales.\nMantenimiento del orden, la limpieza y la seguridad en los pasillos, expositores y zonas de trabajo, asegurando que permanezcan despejados. Requisitos del puesto: Experiencia previa demostrable desempeñando funciones de merchand o reposición en supermercados, hipermercados o grandes superficies (especialmente valorable experiencia en la sección de bazar).\nDisponer de calzado de seguridad propio para la incorporación y el desempeño diario de la actividad (requisito imprescindible).\nAgilidad, orden y destreza para abastecer, organizar y mantener los lineales de bazar limpios, surtidos y bien presentados.\nAlto grado de responsabilidad, fiabilidad, flexibilidad y compromiso para cubrir el servicio en dos centros distintos según los días asignados.\nDisponibilidad horaria completa para trabajar del 02/01/2027 al 30/01/2027 en los horarios detallados en L'Ametlla y Granollers (Barcelona). Formación: Sin estudios\n Conocimientos: Reposición\nTus beneficios: Contrato por circunstancias de la producción no previsible a tiempo parcial, con duración desde el 02/01/2027 hasta el 30/01/2027.\nJornada de 19,25 horas semanales en turno intensivo de mañana, repartida de lunes a sábado en dos centros (con los descansos que establece la ley), lo que permite disponer de las tardes libres:\nLunes, miércoles y viernes (L'Ametlla): de 07:00 a 10:00 horas.\nMartes, jueves y sábados (Granollers): de 07:00 a 10:20 horas.\nSalario de 8.331,90 ¿ brutos anuales (proporcional a las horas efectivamente realizadas).\nIncorporación a un entorno profesional consolidado con el acompañamiento y respaldo continuo de Randstad.",
 "flags": [],
 "why": {},
-"first_seen": "2026-12-14 15:40"
+"first_seen": "2026-12-30 11:11"
 },
 {
 "src": "randstad",
@@ -21881,6 +21841,31 @@
 "flags": [],
 "why": {},
 "first_seen": "2026-12-29 13:26"
+},
+{
+"src": "randstad",
+"id": "3034528",
+"title": "Carretillero Retráctil",
+"town": "Sabadell",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/carretillero-retractil-3034528/",
+"published": "2026-12-30",
+"modified": "",
+"company": "",
+"salary": "13.45-13.45 EUR/HOUR",
+"text": "- Manejo de carretilla retráctil para la ubicación, extracción y reposición de mercancía paletizada en altura.\n- Carga y descarga de camiones y gestión de entradas y salidas de material.\n- Preparación de pedidos (picking), verificación de referencias y control de albaranes.\n- Uso de terminal de radiofrecuencia / PDA para el registro de movimientos y control de stock (según operativa).\n- Mantenimiento del orden, limpieza y cumplimiento estricto de las normas de seguridad vial y laboral en el almacén. Requisitos del puesto: - Dominio demostrable en el manejo de carretilla retráctil y carnet de carretillero/a en vigor.\n- Experiencia previa mínima de 1 año en almacén realizando funciones similares.\n- Disponibilidad inmediata para incorporarse en el turno de 08:00 a 14:00 h (y flexibilidad futura ante una posible ampliación de jornada).\n- Residencia en Sabadell o poblaciones cercanas (valorable vehículo propio para acceder al centro de trabajo).\n- Persona ágil, resolutiva, responsable y comprometida con la seguridad. Formación: Educación Secundaria Obligatoria\n Conocimientos: Carretillero\n Experiencia: 1 año\nTus beneficios: - Salario: 13,45 ¿/hora brutos.\n- Horario: Turno fijo de mañana de 08:00 a 14:00 h (30 horas semanales inicialmente, con idea de ampliar la jornada a medio/largo plazo).\n- Contratación: Incorporación inmediata a través de ETT con posibilidades de continuidad y crecimiento en la empresa.\n- Ubicación: Sabadell.",
+"flags": [
+"forklift",
+"car?",
+"exp:1"
+],
+"why": {
+"forklift": "carretillero retractil … manejo de carretilla retractil para la ubicacion extraccion y reposicion de mercancia paletizada en altura … dominio demostrable en el manejo de carretilla retractil y carnet de carretillero a en vigor",
+"car": "residencia en sabadell o poblaciones cercanas valorable vehiculo propio para acceder al centro de trabajo"
+},
+"first_seen": "2026-12-30 11:11",
+"repost_of": "randstad:3024069",
+"repost_first_seen": ""
 },
 {
 "src": "randstad",
@@ -23601,6 +23586,24 @@
 },
 "first_seen": "2026-12-29 11:33",
 "repost_of": "ras:8568074",
+"repost_first_seen": ""
+},
+{
+"src": "ras",
+"id": "8954190",
+"title": "MANIPULADOR/A TEXTIL",
+"town": "Sabadell",
+"town_note": "",
+"url": "https://empleo.ras-interim.es/jobs/8954190-manipulador-a-textil",
+"published": "2026-12-30",
+"modified": "",
+"company": "",
+"salary": "9.81 EUR/HOUR",
+"text": "Desde la oficina RAS SABADELL seleccionamos personal para empresa del sector textil ubicada en Polinyà.\n 👌 TUS RESPONSABILIDADES\n- Manipulación y preparación de hilos.\n- Realización de tareas de encolado según las indicaciones del proceso productivo.\n- Supervisión del funcionamiento y la calidad durante la producción.\n- Revisión del producto y detección de posibles incidencias.\n- Mantenimiento del orden y la limpieza en el puesto de trabajo.\n 👍 ¿QUÉ NECESITAMOS DE TI?\n- Disponibilidad para incorporación inmediata.\n- Disponibilidad para trabajar de lunes a viernes en turno de tarde, de 14:00 a 22:00 h.\n- Responsabilidad, atención al detalle y compromiso.\n- Valorable experiencia en el sector textil o en tareas de producción.\n 🤝 ¿QUÉ PODEMOS APORTARTE?\n- Contrato inicial de 3 meses a través de ETT, con posibilidad de incorporación a la empresa.\n- Oportunidad de estabilidad y continuidad laboral.\n- Salario de 9,81 € brutos por hora .\n- Incorporación inmediata.",
+"flags": [],
+"why": {},
+"first_seen": "2026-12-30 11:11",
+"repost_of": "ras:8623411",
 "repost_first_seen": ""
 },
 {
