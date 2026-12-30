@@ -1,46 +1,46 @@
 {
-"built": "2026-12-30 12:42 UTC",
+"built": "2026-12-30 20:52 UTC",
 "sources": {
 "xaloc": {
 "ok": false,
 "error": "URLError: <urlopen error timed out>",
-"at": "2026-12-30 12:45"
+"at": "2026-12-30 20:55"
 },
 "feinaactiva": {
 "ok": true,
 "count": 620,
-"secs": 5,
-"at": "2026-12-30 12:45"
+"secs": 6,
+"at": "2026-12-30 20:55"
 },
 "eurofirms": {
 "ok": true,
-"count": 64,
+"count": 63,
 "secs": 1,
-"at": "2026-12-30 12:45"
+"at": "2026-12-30 20:55"
 },
 "randstad": {
 "ok": true,
-"count": 137,
+"count": 136,
 "secs": 167,
-"at": "2026-12-30 12:47"
+"at": "2026-12-30 20:58"
 },
 "iman": {
 "ok": true,
 "count": 284,
-"secs": 54,
-"at": "2026-12-30 12:48"
+"secs": 46,
+"at": "2026-12-30 20:58"
 },
 "ras": {
 "ok": true,
 "count": 83,
-"secs": 4,
-"at": "2026-12-30 12:48"
+"secs": 6,
+"at": "2026-12-30 20:58"
 },
 "meditempus": {
 "ok": true,
 "count": 30,
-"secs": 2,
-"at": "2026-12-30 12:49"
+"secs": 1,
+"at": "2026-12-30 20:58"
 }
 },
 "offers": [
@@ -635,22 +635,6 @@
 },
 {
 "src": "eurofirms",
-"id": "011-012044",
-"title": "Amasador/a",
-"town": "Malgrat de Mar",
-"town_note": "",
-"url": "https://jobs.eurofirms.com/es/es/malgrat-de-mar/amasador-a-011-012044",
-"published": "2026-12-04",
-"modified": "",
-"company": "",
-"salary": "2000-2100 EUR/MONTH",
-"text": "Necesitamos un/a Amasador/a para trabajar en empresa del sector alimentación, de la zona de Malgrat de Mar y realizar las siguientes funciones:\n Control de tiempos de amasado, temperaturas de masa y procesos de fermentación.\n Supervisión de la calidad de la masa obtenida.\n Mantenimiento del orden y limpieza.\n Otras tareas propias del lugar de trabajo.",
-"flags": [],
-"why": {},
-"first_seen": "2026-12-04 22:09"
-},
-{
-"src": "eurofirms",
 "id": "011-012047",
 "title": "Operario/a de Cosedora",
 "town": "Malgrat de Mar",
@@ -677,22 +661,6 @@
 "company": "",
 "salary": "35000-60000 EUR/YEAR",
 "text": "Seleccionamos un/a director/a comercial para incorporar de manera estable en una empresa del sector inmobiliario a Mataró. La persona seleccionada realizará las siguientes funciones:\n Prospección de mercado.\n Captación de activos inmobiliarios.\n Posicionamiento de la marca.\n Coordinación con dirección general y marketing por el diseño y desarrollo de la estrategia de negocio.\n Gestión de ordenes de ventas.\n Supervisión y coordinación del equipo de agentes.\n Dar un servicio óptimo de atención a propietarios e inversores.\n Entre otras tareas propias del puesto de trabajo.",
-"flags": [],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "eurofirms",
-"id": "062-017291",
-"title": "Instalador/a de aires acondicionados",
-"town": "Mataró",
-"town_note": "",
-"url": "https://jobs.eurofirms.com/es/es/mataro/instalador-a-de-aires-acondicionados-062-017291",
-"published": "2026-11-20",
-"modified": "",
-"company": "",
-"salary": "30.0-35.0 EUR/YEAR",
-"text": "Buscamos un/a Instalador/a de aires acondicionados para incorporar de forma estable (contrato indefinido) en empresa del sector automoción situada en barcelona. Las tareas que tendrá que realizar son las siguientes:\n Instalación, montaje y puesta en marcha de equipos de aire acondicionado y sistemas de climatización.\n Instalación de conductos, splits, multisplits, máquinas de expansión directa y sistemas VRV/VRF.\n Realización de trabajos de mantenimiento preventivo y correctivo de instalaciones de climatización.\n Interpretación de planos y esquemas de instalación.\n Conexión y comprobación de cuadros eléctricos asociados a las instalaciones.\n Detección y resolución de averías eléctricas y mecánicas básicas.\n Ejecución de cerramientos y remates necesarios para finalizar correctamente las instalaciones.\n Entre otras funciones propias del puesto de trabajo.\n Coordinación con otros oficios presentes en obra.\n Cumplimiento de las normas de seguridad y prevención de riesgos laborales.",
 "flags": [],
 "why": {},
 "first_seen": ""
@@ -796,6 +764,22 @@
 "flags": [],
 "why": {},
 "first_seen": "2026-11-24 15:42"
+},
+{
+"src": "eurofirms",
+"id": "062-017316",
+"title": "Asesor de inversores (sector inmobiliario) | Autónomo/a",
+"town": "Mataró",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/mataro/asesor-de-inversores--sector-inmobiliario----autonomo-a-062-017316",
+"published": "2026-11-30",
+"modified": "",
+"company": "",
+"salary": "24000-30000 EUR/YEAR",
+"text": "Seleccionamos un/a Asesor de Inversores inmobiliarios para incorporar de manera estable en una empresa del sector inmobiliario en Mataró. La persona seleccionada realizará las siguientes funciones:\n Gestión de leads.\n Asesoramiento y fidelización de inversores.\n Detección de necesidades.\n Gestión cartera de activos inmobiliarios en rentabilidad.\n Entre otras tareas propias del puesto de trabajo.",
+"flags": [],
+"why": {},
+"first_seen": "2026-11-25 15:26"
 },
 {
 "src": "eurofirms",
@@ -4344,24 +4328,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "09202633602",
-"title": "AUXILIAR ADMINISTRATIU/VA A GRANOLLERS",
-"town": "Granollers",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/09202633602",
-"published": "2026-12-01",
-"modified": "",
-"company": "Oficina de Treball del SOC",
-"salary": "1500- €/mes",
-"text": "Tràmits amb la DGT.\nAtenció telefònica, presencial i telemàtica (correu electrònic i whatsapp). \nPlanificació dels horaris dels alumnes de pràctiques.\nCobrament i facturació als clients, informació dels diversos pressupostos.\nExperiència: Experiència 12 mesos. Tasques administratives i d'atenció al públic.\nRequisits: Permisos de conduir: b\nEstudis: \nContracte laboral indefinit\nJornada parcial (4 hores - jornada diaria)",
-"flags": [
-"exp:12"
-],
-"why": {},
-"first_seen": "2026-12-01 08:45"
-},
-{
-"src": "feinaactiva",
 "id": "09202635401",
 "title": "PERSONAL DE NETEJA DE CENTRES FORMATIUS I RESIDENCIALS",
 "town": "Granollers",
@@ -4398,6 +4364,24 @@
 "diploma": "en cas de disposar de llicenciatura diplomatura titol de tecnic de les families professionals d hoteleria i turisme o d industries alimentaries i o certificat d … cal acreditar minim 3 anys d experiencia professional relacionada sempre que s acrediti la capacitacio pedagogica per impartir formacio professional"
 },
 "first_seen": "2026-12-22 10:42"
+},
+{
+"src": "feinaactiva",
+"id": "09202635461",
+"title": "ADMINISTRATIU/IVA DE COMPRES",
+"town": "Granollers",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/09202635461",
+"published": "2026-12-30",
+"modified": "",
+"company": "Oficina de Treball del SOC",
+"salary": "1928-1928 €/mes",
+"text": "- Gestionar les comandes de compra i fer-ne el seguiment.\n- Sol·licitar i comparar cotitzacions de proveïdors.\n- Registrar les ordres de compra al sistema informàtic.\n- Controlar factures, albarans i documentació associada.\n- Coordinar els terminis de lliurament i resoldre incidències.\n- Mantenir actualitzada la base de dades de proveïdors.\n- Donar suport en la negociació de preus i condicions.\n- Elaborar informes de compres i controlar les despeses.\n- Col·laborar amb els departaments de comptabilitat i magatzem.\nExperiència: Experiència 12 mesos. Experiència en llocs d'administració de compres. Competències / coneixements: - Coneixements de processos de compres i logística bàsica.\n- Coneixements de SAP, excel, eines d'ofimàtica i ERP o sistemes de gestió.\nRequisits: \nEstudis: Gestió Administrativa\nContracte laboral indefinit\nJornada completa",
+"flags": [
+"exp:12"
+],
+"why": {},
+"first_seen": "2026-12-30 20:52"
 },
 {
 "src": "feinaactiva",
@@ -20834,28 +20818,6 @@
 },
 {
 "src": "randstad",
-"id": "3034381",
-"title": "Atención al Cliente banca en MALGRAT DE MAR",
-"town": "Malgrat de Mar",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/atencion-al-cliente-banca-malgrat-mar-3034381/",
-"published": "2026-12-29",
-"modified": "",
-"company": "",
-"salary": "12-13 EUR/HOUR",
-"text": "- Atención al cliente en la zona de caja y gestión de operativa básica.\n - Apoyo en la comercialización de productos y servicios financieros.\n - Resolución de incidencias y consultas administrativas.\n - Soporte operativo general al equipo de la oficina para garantizar la excelencia en el servicio. Requisitos del puesto: - Formación académica: Grado Universitario o formación superior de la rama administrativa\n- Disponibilidad: Incorporación inmediata.\n- Competencias: Orientación al cliente, capacidad de aprendizaje y dotes comunicativas.\n- Imprescindible nivel C2 de catalán. Formación: Grado\n, FP Grado Superior\n Conocimientos: atencion al cliente banca\nTus beneficios: - Horario de lunes a viernes 8:00 a 15:00 y jueves por la tarde hasta las 19h.\n- Salario: 12,41 euros brutos/hora.\n- Contratos temporales por sustitución de vacaciones o bajas médicas.\n- Formación: Formación especializada a cargo de la empresa antes de la incorporación (no remunerada) para garantizar tu éxito en el puesto de trabajo.\n- Proyección: Proyección profesional dentro de la entidad tras los periodos temporales.",
-"flags": [
-"lang_level",
-"diploma"
-],
-"why": {
-"lang_level": "imprescindible nivel c2 de catalan",
-"diploma": "grado universitario o formacion superior de la rama administrativa … fp grado superior"
-},
-"first_seen": "2026-12-29 21:30"
-},
-{
-"src": "randstad",
 "id": "3030962",
 "title": "Mozo/a con carnet de carretilla en vigor.",
 "town": "Martorelles",
@@ -20980,6 +20942,27 @@
 "flags": [],
 "why": {},
 "first_seen": "2026-12-29 21:30"
+},
+{
+"src": "randstad",
+"id": "3034575",
+"title": "Camarero o camarera de eventos 31/12",
+"town": "Mataró",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/camarero-o-camarera-eventos-31-12-3034575/",
+"published": "2026-12-30",
+"modified": "",
+"company": "",
+"salary": "10-11 EUR/HOUR",
+"text": "Formando parte del equipo de camareros, tus funciones principales serán:\nServicio de alimentos y bebidas:\n -Servir alimentos y bebidas de manera profesional y de acuerdo con los estándares del evento.\n-Atender las necesidades especiales de los invitados, como restricciones dietéticas.\nMantenimiento de las mesas:\n-Retirar platos y utensilios utilizados entre platos o al final de cada comida.\n-Reponer bebidas y utensilios según sea necesario.\n-Mantener las mesas limpias y ordenadas durante todo el evento.\nColaboración con otros miembros del personal:\n-Trabajar en equipo con otros camareros y el personal del evento para garantizar un servicio fluido.\nLimpieza postevento:\n-Recoger y limpiar el área del evento después de que los invitados se hayan ido. Requisitos del puesto: INDUMENTARIA\n-Pantalón negro de pinza y camisa negra.\nExperiencia previa:\n-Preferiblemente, experiencia previa en el servicio de eventos, banquetes, o entornos similares.\nFamiliaridad con el manejo de bandejas, servicio de banquetes y protocolos de eventos.\nCapacidad para trabajar en equipo:\n-Habilidad para trabajar de manera colaborativa con otros miembros del personal, incluidos camareros, cocineros y coordinadores de eventos.\nConocimientos básicos de seguridad alimentaria:\n-Comprensión de prácticas seguras de manipulación de alimentos y normas de higiene. Formación: Sin estudios\n Conocimientos: Camarero\n Experiencia: 2 años\nTus beneficios: dias puntuales fin de semana\nHorario por confirmar\nSalario entre 10-11¿b/h. más plus por trabajar 31/12",
+"flags": [
+"kitchen_meat_alcohol",
+"exp:2"
+],
+"why": {
+"kitchen_meat_alcohol": "camarero o camarera de eventos 31 12 … formando parte del equipo de camareros tus funciones principales seran … trabajar en equipo con otros camareros y el personal del evento para garantizar un servicio fluido"
+},
+"first_seen": "2026-12-30 20:52"
 },
 {
 "src": "randstad",
@@ -21741,22 +21724,6 @@
 "first_seen": "2026-12-16 12:26",
 "repost_of": "randstad:3021973",
 "repost_first_seen": ""
-},
-{
-"src": "randstad",
-"id": "3032140",
-"title": "Promotor o promotora perfumería-cosmética SABADELL",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/promotor-o-promotora-perfumeria-cosmetica-sabadell-3032140/",
-"published": "2026-12-17",
-"modified": "",
-"company": "",
-"salary": "9.47-9.47 EUR/HOUR",
-"text": "Formando parte del equipo de ventas, tus principales funciones serán:\n- Promocionar productos de perfumería, cosmética y maquillaje\n- Asesoramiento personalizado al cliente\n- Demostraciones de producto\n- Control, reposición y gestión de stock Requisitos del puesto: Buscamos una persona entusiasta, comprometida, resolutiva y con pasión por la belleza.\n- Experiencia previa en el sector de la perfumería y cosmética\n- Valorable formación en estética, imagen personal, maquillaje o similares\n- Persona proactiva, con habilidades comunicativas y orientación al cliente\n- Buena presencia y actitud positiva Formación: Educación Secundaria Obligatoria\n Conocimientos: Actitud optimista, Desarrollo personal, Afán de mejora continua\nTus beneficios: - Contrato fijo-discontinuo para dar continuidad en las campañas\n- Fechas: campaña de reyes en enero\n- Horario: completo, tardes, mañanas...\n- Salario 9,47 eur/brutos hora\n- Uniforme propio total black\n- Formación online previa a incorporación",
-"flags": [],
-"why": {},
-"first_seen": "2026-12-17 10:27"
 },
 {
 "src": "randstad",
