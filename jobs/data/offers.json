@@ -1,46 +1,46 @@
 {
-"built": "2026-12-30 11:11 UTC",
+"built": "2026-12-30 12:42 UTC",
 "sources": {
 "xaloc": {
 "ok": false,
 "error": "URLError: <urlopen error timed out>",
-"at": "2026-12-30 11:17"
+"at": "2026-12-30 12:45"
 },
 "feinaactiva": {
 "ok": true,
-"count": 613,
+"count": 620,
 "secs": 5,
-"at": "2026-12-30 11:17"
+"at": "2026-12-30 12:45"
 },
 "eurofirms": {
 "ok": true,
 "count": 64,
 "secs": 1,
-"at": "2026-12-30 11:17"
+"at": "2026-12-30 12:45"
 },
 "randstad": {
 "ok": true,
 "count": 137,
-"secs": 179,
-"at": "2026-12-30 11:20"
+"secs": 167,
+"at": "2026-12-30 12:47"
 },
 "iman": {
 "ok": true,
 "count": 284,
-"secs": 48,
-"at": "2026-12-30 11:21"
+"secs": 54,
+"at": "2026-12-30 12:48"
 },
 "ras": {
 "ok": true,
 "count": 83,
-"secs": 6,
-"at": "2026-12-30 11:21"
+"secs": 4,
+"at": "2026-12-30 12:48"
 },
 "meditempus": {
 "ok": true,
 "count": 30,
-"secs": 1,
-"at": "2026-12-30 11:21"
+"secs": 2,
+"at": "2026-12-30 12:49"
 }
 },
 "offers": [
@@ -1802,6 +1802,40 @@
 "flags": [],
 "why": {},
 "first_seen": "2026-12-28 12:20"
+},
+{
+"src": "feinaactiva",
+"id": "09202635856",
+"title": "SUBSTITUCIÓ - PROFESSOR/A ANGLÈS",
+"town": "Badalona",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/09202635856",
+"published": "2026-12-30",
+"modified": "",
+"company": "Oficina de Treball del SOC",
+"salary": "2872-2872 €/mes",
+"text": "Classes d'anglès a l'etapa de Secundària.\nExperiència: \nRequisits: anglès (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral temporal (6 mesos)\nJornada completa",
+"flags": [
+"english"
+],
+"why": {},
+"first_seen": "2026-12-30 12:42"
+},
+{
+"src": "feinaactiva",
+"id": "09202635866",
+"title": "SUBSTITUCIÓ - PROFESSOR/A SECUNDÀRIA CASTELLÀ, FRANCÈS I LITERATURA",
+"town": "Badalona",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/09202635866",
+"published": "2026-12-30",
+"modified": "",
+"company": "Oficina de Treball del SOC",
+"salary": "2576-2576 €/mes",
+"text": "Classes de Castellà, Literatura i Francès\nExperiència: \nRequisits: francès (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral temporal (2 mesos)\nJornada completa",
+"flags": [],
+"why": {},
+"first_seen": "2026-12-30 12:42"
 },
 {
 "src": "feinaactiva",
@@ -5644,6 +5678,42 @@
 },
 {
 "src": "feinaactiva",
+"id": "FA92331413",
+"title": "TALLERISTA DE \"DIBUIX MANGA\" CASAL CÍVIC (GRANOLLERS)",
+"town": "Granollers",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331413",
+"published": "2026-12-30",
+"modified": "",
+"company": "Estudi 6 Gestió Socioeducativa",
+"salary": "100-100 €/mes",
+"text": "Impartir un taller de \"DIBUIX MANGA\".\nExperiència: Experiència 3 mesos. Cal tenir experiència.. Competències / coneixements: Bona capacitat de comunicació. \nBon coneixement de la matèria que s'imparteix. \nBona capacitat d'empatia.\nRequisits: \nEstudis: \nContracte laboral indefinit\nJornada parcial tarda (1 hores - jornada setmanal)",
+"flags": [
+"exp:3"
+],
+"why": {},
+"first_seen": "2026-12-30 12:42"
+},
+{
+"src": "feinaactiva",
+"id": "FA92331414",
+"title": "TALLERISTA DE \"IOGA\" CASAL CÍVIC (GRANOLLERS)",
+"town": "Granollers",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331414",
+"published": "2026-12-30",
+"modified": "",
+"company": "Estudi 6 Gestió Socioeducativa",
+"salary": "100-100 €/mes",
+"text": "Impartir un taller de \"IOGA\" A UN CASAL CÍVIC.\nExperiència: Experiència 3 mesos. Cal tenir experiència.. Competències / coneixements: Bona capacitat de comunicació. \nBon coneixement de la matèria que s'imparteix. \nBona capacitat d'empatia.\nRequisits: \nEstudis: \nContracte laboral indefinit\nJornada parcial matí (2 hores - jornada setmanal)",
+"flags": [
+"exp:3"
+],
+"why": {},
+"first_seen": "2026-12-30 12:42"
+},
+{
+"src": "feinaactiva",
 "id": "09202632100",
 "title": "TÈCNIC/A EN INTEGRACIÓ SOCIAL",
 "town": "La Roca del Vallès",
@@ -6021,6 +6091,60 @@
 "first_seen": "2026-12-29 11:33",
 "repost_of": "feinaactiva:FA92331146",
 "repost_first_seen": "2026-12-22 12:33"
+},
+{
+"src": "feinaactiva",
+"id": "FA92331415",
+"title": "TALLERISTA DE \"GIMNÀSTICA SUAU\" A UN CASAL CÍVIC (FRANQUESES DEL VALLÈS)",
+"town": "Les Franqueses del Vallès",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331415",
+"published": "2026-12-30",
+"modified": "",
+"company": "Estudi 6 Gestió Socioeducativa",
+"salary": "100-100 €/mes",
+"text": "Impartir un taller de \"GIMNÀSTICA SUAU\".\nExperiència: Experiència 3 mesos. Cal tenir experiència.. Competències / coneixements: Bona capacitat de comunicació. \nBon coneixement de la matèria que s'imparteix. \nBona capacitat d'empatia.\nRequisits: \nEstudis: \nContracte laboral indefinit\nJornada parcial matí (1 hores - jornada setmanal)",
+"flags": [
+"exp:3"
+],
+"why": {},
+"first_seen": "2026-12-30 12:42"
+},
+{
+"src": "feinaactiva",
+"id": "FA92331418",
+"title": "TALLERISTA\"RISOTERÀPIA\" CASAL CÍVIC (LES FRANQUESES DEL VALLÈS)",
+"town": "Les Franqueses del Vallès",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331418",
+"published": "2026-12-30",
+"modified": "",
+"company": "Estudi 6 Gestió Socioeducativa",
+"salary": "100-100 €/mes",
+"text": "Impartir un taller de \"RISOTERÀPIA\" .\nExperiència: Experiència 3 mesos. Cal tenir experiència.. Competències / coneixements: Bona capacitat de comunicació. \nBon coneixement de la matèria que s'imparteix. \nBona capacitat d'empatia.\nRequisits: \nEstudis: \nContracte laboral indefinit\nJornada parcial matí (1 hores - jornada setmanal)",
+"flags": [
+"exp:3"
+],
+"why": {},
+"first_seen": "2026-12-30 12:42"
+},
+{
+"src": "feinaactiva",
+"id": "FA92331421",
+"title": "TALLERISTA DE \"TAITXI\" A UN CASAL CÍVIC DE SABADELL",
+"town": "Les Franqueses del Vallès",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331421",
+"published": "2026-12-30",
+"modified": "",
+"company": "Estudi 6 Gestió Socioeducativa",
+"salary": "100-100 €/mes",
+"text": "Impartir un taller de \"DIBUIX MANGA KIDS\".\nExperiència: Experiència 3 mesos. Cal tenir experiència.. Competències / coneixements: Bona capacitat de comunicació. \nBon coneixement de la matèria que s'imparteix. \nBona capacitat d'empatia.\nRequisits: \nEstudis: \nContracte laboral indefinit\nJornada parcial tarda (1 hores - jornada setmanal)",
+"flags": [
+"exp:3"
+],
+"why": {},
+"first_seen": "2026-12-30 12:42"
 },
 {
 "src": "feinaactiva",
@@ -7465,6 +7589,29 @@
 "kitchen_meat_alcohol": "cambrer a 20h setmanals ref"
 },
 "first_seen": "2026-12-22 10:42"
+},
+{
+"src": "feinaactiva",
+"id": "09202635829",
+"title": "GEROCULTOR/A (REF. 35829)",
+"town": "Mataró",
+"town_note": "",
+"url": "https://feinaactiva.gencat.cat/search/offers/detail/09202635829",
+"published": "2026-12-30",
+"modified": "",
+"company": "Oficina de Treball del SOC",
+"salary": "1223- €/mes",
+"text": "- Fomentar que les persones usuàries de la residència mantinguin la seva independència i autonomia a través d'atendre les seves necessitats físiques i de socialització.\n- Ajudar a les persones en la seva higiene diària (quan el cas així ho requereixi), a vestir-se (quan el cas així ho requereixi), en la presa de medicaments i cures.\n- Planificar i supervisar activitats socials o d'oci junt amb altres professionals del centre.\n- Realitzar determinades tasques sanitàries com aplicar cremes o canviar apòsits, estant atent/a a canvis de salut o d'humor de les persones residents, per si poden ser símptomes d'un malestar o deteriorament.\n- Vetllar per les persones residents mentre dormen, atenent qualsevol incidència que pugui sorgir durant la nit: alteracions de l'estat de l'ànim, necessitats d'higiene, acompanyament al bany, ...\nExperiència: Experiència 6 mesos. Experiència mínima de 6 mesos en tasques similars com a gerocultor/a, auxiliar de geriatria i/o auxiliar d'infermeria.. Competències / coneixements: Perfil dinàmic, amb capacitat de resolució, flexibilitat i adaptabilitat.\nComunicació propera i amb motivació per treballar al sector de la Salut Mental.\nConeixements d'informàtica a nivell usuari/ària.\nRequisits: espanyol (parlat Superior, escrit Superior), català (parlat Mitjà, escrit Mitjà)\nEstudis: CFGM Cures auxiliars d'Infermeria, Integració Social, CP Atenció Sociosanitària a Persones Dependents en Institucions Socials\nContracte laboral temporal (11 mesos)\nJornada completa",
+"flags": [
+"lang_level",
+"diploma",
+"exp:6"
+],
+"why": {
+"lang_level": "espanyol parlat superior escrit superior catala parlat mitja escrit mitja",
+"diploma": "cfgm cures auxiliars d infermeria integracio social cp atencio sociosanitaria a persones dependents en institucions socials"
+},
+"first_seen": "2026-12-30 12:42"
 },
 {
 "src": "feinaactiva",
@@ -9970,24 +10117,6 @@
 ],
 "why": {},
 "first_seen": "2026-11-27 14:53"
-},
-{
-"src": "feinaactiva",
-"id": "09202633918",
-"title": "AJUDANT/A DE FARMÀCIA",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/09202633918",
-"published": "2026-12-03",
-"modified": "",
-"company": "Oficina de Treball del SOC",
-"salary": "1221-1221 €/mes",
-"text": "Funcions: netejar les estanteries dels medicaments, organitzar i reposar medicaments, servei a domicili d'encàrrecs, ajudar a la gent gran que no pot carregar la comanda, reciclatge de productes, medicaments, piles, ulleres, etc. Seguiment i control de comandes.\nExperiència: Experiència 36 mesos. DEPENDENTS DE FARMÀCIA\nRequisits: \nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"exp:36"
-],
-"why": {},
-"first_seen": "2026-12-03 08:45"
 },
 {
 "src": "feinaactiva",
