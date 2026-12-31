@@ -1,46 +1,46 @@
 {
-"built": "2026-12-31 12:57 UTC",
+"built": "2026-12-31 21:01 UTC",
 "sources": {
 "xaloc": {
 "ok": false,
 "error": "URLError: <urlopen error timed out>",
-"at": "2026-12-31 13:00"
+"at": "2026-12-31 21:03"
 },
 "feinaactiva": {
 "ok": true,
 "count": 604,
 "secs": 4,
-"at": "2026-12-31 13:00"
+"at": "2026-12-31 21:03"
 },
 "eurofirms": {
 "ok": true,
-"count": 60,
-"secs": 1,
-"at": "2026-12-31 13:00"
+"count": 61,
+"secs": 3,
+"at": "2026-12-31 21:03"
 },
 "randstad": {
 "ok": true,
 "count": 136,
-"secs": 177,
-"at": "2026-12-31 13:03"
+"secs": 161,
+"at": "2026-12-31 21:06"
 },
 "iman": {
 "ok": true,
 "count": 286,
-"secs": 55,
-"at": "2026-12-31 13:04"
+"secs": 56,
+"at": "2026-12-31 21:07"
 },
 "ras": {
 "ok": true,
 "count": 82,
 "secs": 3,
-"at": "2026-12-31 13:04"
+"at": "2026-12-31 21:07"
 },
 "meditempus": {
 "ok": true,
 "count": 23,
 "secs": 1,
-"at": "2026-12-31 13:04"
+"at": "2026-12-31 21:07"
 }
 },
 "offers": [
@@ -567,6 +567,46 @@
 },
 {
 "src": "eurofirms",
+"id": "222-018944",
+"title": "Manipulador/a",
+"town": "Llinars del Vallès",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/llinars-del-valles/manipulador-a-222-018944",
+"published": "2026-12-31",
+"modified": "",
+"company": "",
+"salary": "1500 EUR/MONTH",
+"text": "En Eurofirms Services necesitamos incorporar uno/a Manipulador/a para trabajar en empresa de mecheros situada en Llinars del Vallès. Las tareas que tendrá que realizar son las siguientes:\n Manipulado y empaquetado del producto.\n Estuchado y encajado del producto.\n Entre otras funciones propias del puesto de trabajo.",
+"flags": [],
+"why": {},
+"first_seen": "2026-12-31 21:01",
+"repost_of": "eurofirms:097-004949",
+"repost_first_seen": "2026-12-23 20:09"
+},
+{
+"src": "eurofirms",
+"id": "222-018945",
+"title": "Empleo de Carretillero/a frontal, Llinars Del Vallès",
+"town": "Llinars del Vallès",
+"town_note": "",
+"url": "https://jobs.eurofirms.com/es/es/llinars-del-valles/carretillero-a-frontal-222-018945",
+"published": "",
+"modified": "",
+"company": "",
+"salary": "",
+"text": "Oferta de Empleo de Carretillero/a frontal - 18/11/2026\n Volver a la página principal\n Volver a inicio\n Idioma\n Español\n Català\n Login empresas\n Login candidatos\n Contacta\n Accede\n Login empresas\n Login candidatos\n Contacta\n Área privada\n Perfil\n Configuración\n Cerrar sesión\n ES\n Català\n Volver a ofertas\n Volver\n Carretillero/a frontal\n Llinars Del Vallès, Barcelona\n Empleo de Carretillero/a frontal, Llinars Del Vallès\n Fecha de publicación:\n 18/11/2026\n Horario:\n Jornada completa de 40 horas semanales entre lunes y viernes en turnos rotativos de mañana y tarde en horario entre 06:00h y 22:00h con los descansos establecidos por ley.\n Vacantes:\n2\n Salario:\n de 1.453€ a 1.500€ Bruto/mes\n Población:\n Llinars Del Vallès\n Iniciar sesión para inscribirte\n Comparte esta oferta\n Descripción de la oferta de empleo de Carretillero/a en Llinars Del Vallès\n En Eurofirms Services necesitamos incorporar un/a Carretillero/a frontal para trabajar en empresa dedicada a la fabricación de mecheros situada en Llinars del Vallès. Las tareas que tendrá que realizar son las siguientes:\n - Carga y descarga de mercancía.\n- Ubicación de mercancía.\n- Utilización de carretillas.\n- Entre otras tareas propias del puesto de trabajo.\n Función:\n Carretillero/a\n Requisitos:\n - Experiencia previa de 6 meses con la carretilla frontal.\n- Buscamos a una persona dinámica y polivalente.\n- Valorable residencia próxima al puesto de trabajo.\n Formación:\n - ESO o equivalente finalizada.\n- Carné de carretilla frontal y/o trilateral en vigor.\n Idiomas:\n Castellano hablado y escrito correctamente.\n Iniciar sesión para inscribirte\n 239\n inscritos\n Otras ofertas de empleo de Carretillero/a en Barcelona\n Empleo de Carretillero/a en L'hospitalet De Llobregat, Barcelona\n L'hospitalet De Llobregat, Barcelona\n Salario A concretar\n 19/11/2026\n Empleo de Carretillero/a en Barberà Del Vallès, Barcelona\n Barberà Del Vallès, Barcelona\n Salario 10,5€ Bruto/hora\n 19/11/2026",
+"flags": [
+"forklift",
+"lang_level"
+],
+"why": {
+"forklift": "empleo de carretillero a frontal llinars del valles … oferta de empleo de carretillero a frontal … carretillero a frontal",
+"lang_level": "castellano hablado y escrito correctamente"
+},
+"first_seen": "2026-11-21"
+},
+{
+"src": "eurofirms",
 "id": "036-023404",
 "title": "Empleo de Preparador/a de pedidos textil (PDA) - Lliçà d'Amunt, Lliçà D'amunt",
 "town": "Lliçà d'Amunt",
@@ -632,22 +672,6 @@
 "flags": [],
 "why": {},
 "first_seen": "2026-12-16 15:54"
-},
-{
-"src": "eurofirms",
-"id": "062-017233",
-"title": "Director/a comercial - Sector de inversión inmobiliaria (contrato directo por empresa)",
-"town": "Mataró",
-"town_note": "",
-"url": "https://jobs.eurofirms.com/es/es/mataro/director-a-comercial---sector-de-inversion-inmobiliaria--contrato-directo-por-empresa--062-017233",
-"published": "2026-12-09",
-"modified": "",
-"company": "",
-"salary": "35000-60000 EUR/YEAR",
-"text": "Seleccionamos un/a director/a comercial para incorporar de manera estable en una empresa del sector inmobiliario a Mataró. La persona seleccionada realizará las siguientes funciones:\n Prospección de mercado.\n Captación de activos inmobiliarios.\n Posicionamiento de la marca.\n Coordinación con dirección general y marketing por el diseño y desarrollo de la estrategia de negocio.\n Gestión de ordenes de ventas.\n Supervisión y coordinación del equipo de agentes.\n Dar un servicio óptimo de atención a propietarios e inversores.\n Entre otras tareas propias del puesto de trabajo.",
-"flags": [],
-"why": {},
-"first_seen": ""
 },
 {
 "src": "eurofirms",
