@@ -1,46 +1,46 @@
 {
-"built": "2026-12-30 20:52 UTC",
+"built": "2026-12-31 07:57 UTC",
 "sources": {
 "xaloc": {
 "ok": false,
 "error": "URLError: <urlopen error timed out>",
-"at": "2026-12-30 20:55"
+"at": "2026-12-31 08:00"
 },
 "feinaactiva": {
 "ok": true,
-"count": 620,
-"secs": 6,
-"at": "2026-12-30 20:55"
+"count": 608,
+"secs": 3,
+"at": "2026-12-31 08:00"
 },
 "eurofirms": {
 "ok": true,
 "count": 63,
 "secs": 1,
-"at": "2026-12-30 20:55"
+"at": "2026-12-31 08:00"
 },
 "randstad": {
 "ok": true,
-"count": 136,
-"secs": 167,
-"at": "2026-12-30 20:58"
+"count": 131,
+"secs": 168,
+"at": "2026-12-31 08:02"
 },
 "iman": {
 "ok": true,
 "count": 284,
 "secs": 46,
-"at": "2026-12-30 20:58"
+"at": "2026-12-31 08:03"
 },
 "ras": {
 "ok": true,
 "count": 83,
-"secs": 6,
-"at": "2026-12-30 20:58"
+"secs": 4,
+"at": "2026-12-31 08:03"
 },
 "meditempus": {
 "ok": true,
-"count": 30,
+"count": 23,
 "secs": 1,
-"at": "2026-12-30 20:58"
+"at": "2026-12-31 08:03"
 }
 },
 "offers": [
@@ -1355,27 +1355,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "FA92325995",
-"title": "COMERCIAL IMMOBILIARI",
-"town": "Arenys de Munt",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325995",
-"published": "2026-10-01",
-"modified": "",
-"company": "Alba Figueras Garcia",
-"salary": "1221-1300 €/mes",
-"text": "Prospecció i captació activa de nous immobles a la zona.\nContacte telefònic amb propietaris i potencials clients.\nSeguiment de leads i oportunitats comercials.\nConcertació de visites i reunions de captació.\nValoració comercial d'immobles i preparació de propostes per als propietaris.\nRealització de visites amb potencials compradors i llogaters.\nSeguiment comercial dels clients fins al tancament de l'operació.\nManteniment i actualització de la base de dades i CRM.\nCerca de noves oportunitats de negoci i desenvolupament de la cartera de clients.\nSuport en la publicació i promoció dels immobles.\nExperiència: Experiència 2 anys. Es valorarà experiència prèvia en el sector immobiliari, especialment en tasques comercials, captació d’immobles, prospecció telefònica, gestió de clients, realització de visites i seguiment d’operacions.\nTambé es valorarà experiència comercial en altres sectors, especialment en perfils acostumats a treballar per objectius, captar nous clients, negociar i generar oportunitats de negoci.\nNo és imprescindible disposar d’una llarga experiència en el sector immobiliari si la persona candidata té una clara orientació comercial, iniciativa, capacitat de comunicació i ganes d’aprendre i créixer dins del projecte.. Competències / coneixements: Es valoraran positivament coneixements de màrqueting digital, xarxes socials, Google Ads o Meta Ads.\nValorem especialment:\nCapacitat de captació i negociació.\nHabilitat per treballar per objectius.\nOrganització i constància en el seguiment comercial.\nAutonomia i iniciativa.\nBon tracte amb el client.\nConeixement de la zona del Maresme.\nCatalà i castellà.\nCarnet de conduir i vehicle propi.\nRequisits: Disponibilitat de vehicle\nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"car",
-"exp:2"
-],
-"why": {
-"car": "carnet de conduir i vehicle propi"
-},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
 "id": "FA92327486",
 "title": "PEÓ DE PLANTA DE RECICLATGE(H/D)",
 "town": "Arenys de Munt",
@@ -1820,24 +1799,6 @@
 "flags": [],
 "why": {},
 "first_seen": "2026-12-30 12:42"
-},
-{
-"src": "feinaactiva",
-"id": "FA92325982",
-"title": "PROFESSOR/A D'ACADÈMIA DE REFORÇ",
-"town": "Badalona",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325982",
-"published": "2026-10-01",
-"modified": "",
-"company": "Acadèmia Atenea",
-"salary": "",
-"text": "Impartició de classes de reforç acadèmic a alumnat de primària, ESO i Batxillerat, principalment en matèries de l’àmbit científic. \nPreparació i explicació de continguts, resolució de dubtes i exercicis i seguiment de l’evolució de l’alumnat. \nAdaptació de les explicacions al nivell i necessitats de cada estudiant, fomentant la comprensió, l’autonomia i uns bons hàbits d’estudi.\nExperiència: Competències / coneixements: Capacitat per comunicar i explicar conceptes de manera clara i entenedora. Habilitats per adaptar-se al ritme i a les necessitats de cada alumne/a. Responsabilitat, puntualitat, organització i compromís. Es valorarà una actitud proactiva, paciència, empatia, capacitat de treball en equip i, especialment, les ganes i motivació per la docència i per acompanyar l’alumnat en el seu procés d’aprenentatge.\nRequisits: anglès (parlat Superior, escrit Superior), català (parlat Superior, escrit Superior), espanyol (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral temporal (9 mesos)\nJornada parcial tarda (8 hores - jornada setmanal)",
-"flags": [
-"english"
-],
-"why": {},
-"first_seen": ""
 },
 {
 "src": "feinaactiva",
@@ -3537,27 +3498,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "FA92326038",
-"title": "ADMINISTRATIVO/A - SUSTITUCIÓN",
-"town": "Canovelles",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326038",
-"published": "2026-10-01",
-"modified": "",
-"company": "Nascor Formación SLU",
-"salary": "",
-"text": "Gestión y soporte administrativo.\nAtención al usuario/a y control de asistencia.\nCoordinación operativa con el equipo de monitores/as e interlocución directa con el/la coordinador/a del servicio.\nGestión de la información y confidencialidad.\nExperiència: Experiència 1 anys. Formació acadèmica: Títol de Batxillerat, Cicle Formatiu de Grau Mitjà en Gestió Administrativa o equivalent. \nExperiència administrativa.\nHabilitats personals: Orientació al servei públic i empatia amb el col·lectiu de gent gran      i persones amb diversitat funcional.\nRequisits: \nEstudis: \nContracte laboral temporal (1 mesos)\nJornada parcial matí (5 hores - jornada diaria)",
-"flags": [
-"diploma",
-"exp:1"
-],
-"why": {
-"diploma": "titol de batxillerat cicle formatiu de grau mitja en gestio administrativa o equivalent"
-},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
 "id": "FA92326794",
 "title": "OPERARIOS/AS DE TALLER Y MANIPULACIÓN CON MÁQUINAS – CON CERTIFICADO DE DISCAPACIDAD PARA CENTRO ESPECIAL DE EMPLEO (CANOVELLES)",
 "town": "Canovelles",
@@ -4073,26 +4013,6 @@
 "lang_level": "c1 c"
 },
 "first_seen": "2026-12-30 11:11"
-},
-{
-"src": "feinaactiva",
-"id": "FA92326006",
-"title": "COCINERO/A",
-"town": "El Masnou",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326006",
-"published": "2026-10-01",
-"modified": "",
-"company": "Residencias Geriatricas Mare Nostrum S.A",
-"salary": "1221-1300 €/mes",
-"text": "Elaboración y preparación diaria de comidas y cenas para los usuarios del centro.\nPreparación de dietas adaptadas a las necesidades individuales: trituradas, diabéticas, hiposódicas, etc.\nAdaptación de texturas y consistencias según las indicaciones establecidas.\nOrganización, preparación y conservación de alimentos.\nControl de materias primas, conservación y correcta manipulación de los alimentos.\nCumplimiento de las normas de higiene y seguridad alimentaria.\nMantenimiento del orden y limpieza de la cocina y utensilios.\nColaboración con el equipo del centro para garantizar una alimentación adecuada, variada y de calidad para los usuarios.\nExperiència: Competències / coneixements: Experiencia previa como cocinera/o, preferiblemente en residencias geriátricas, centros sociosanitarios o colectividades.\nConocimientos de manipulación de alimentos y seguridad alimentaria.\nCapacidad para trabajar de forma organizada y autónoma.\nRequisits: \nEstudis: \nContracte laboral temporal (4 mesos)\nJornada completa",
-"flags": [
-"kitchen_meat_alcohol"
-],
-"why": {
-"kitchen_meat_alcohol": "cocinero a … mantenimiento del orden y limpieza de la cocina y utensilios"
-},
-"first_seen": ""
 },
 {
 "src": "feinaactiva",
@@ -5621,27 +5541,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "FA92331315",
-"title": "COMERCIAL COMPRESORES Y SERVICIO TÉCNICO (SAT) | GRANOLLERS",
-"town": "Granollers",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331315",
-"published": "2026-12-28",
-"modified": "",
-"company": "Tenstalent",
-"salary": "2083-3333 €/mes",
-"text": "Tras un período de formación técnica en la empresa…serás capaz de…\n• Contactar con clientes actuales de la empresa que todavía no trabajan con ella los compresores.\n• Abrir nuevas cuentas industriales, sobre todo en la zona más próxima.\n• Visitar a los clientes, entender qué necesitan y proponer la solución adecuada, con apoyo técnico.\n• Vender compresores, secadores, filtros, depósitos, instalaciones y contratos de mantenimiento.\n• Preparar ofertas y hacer su seguimiento.\nExperiència: Experiència 6 mesos. Conocimientos básicos de aire comprimido, por estudios, prácticas o trabajo.. Competències / coneixements: SE BUSCA:\n• Conocimientos básicos de aire comprimido, por estudios, prácticas o trabajo, o experiencia comercial en servicio técnico o mantenimiento industrial.\n• Actitud, ganas de aprender y gusto por el trato con el cliente, desde un taller pequeño hasta una gran industria.\n• Catalán y castellano fluidos.\n• Word, Excel, PowerPoint y correo electrónico.\n• Permiso de conducir B.\n• Residencia en la zona de Granollers (Vallès o Maresme).\nRequisits: Permisos de conduir: b. català (parlat Superior, escrit Superior), espanyol (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"car",
-"exp:6"
-],
-"why": {
-"car": "permiso de conducir b"
-},
-"first_seen": "2026-12-28 12:20"
-},
-{
-"src": "feinaactiva",
 "id": "FA92331353",
 "title": "DOCENTE DE CONTABILIDAD (H/M)",
 "town": "Granollers",
@@ -5865,63 +5764,6 @@
 ],
 "why": {},
 "first_seen": "2026-11-30 14:20"
-},
-{
-"src": "feinaactiva",
-"id": "FA92325975",
-"title": "RESPONSABLE ADMINISTRACIÓ (H/D)",
-"town": "Les Franqueses del Vallès",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325975",
-"published": "2026-10-01",
-"modified": "",
-"company": "SUMQUIPOOL SL",
-"salary": "2200-2200 €/mes",
-"text": "Feines administratives i comptables. Revisar i comptabilitzar albarans, factures de compres, conciliació bancaria, facturació, remeses de cobros i pagaments, tancament de caixa de 2 botigues, revisió i preparació d' impostos, asentaments de nomines, prestecs, amortitzacions amb suport de gestoria i directora financera, reclamació d' impagats.\nExperiència: Experiència 5 anys. Experiencia en feines administratives i de comptabilitat (tot el cicle comptable). Es valorarà molt positivament experiencia en pymes,  on hagi tingut una visió global del negoci.. Competències / coneixements: Imprescindible que tingui experiencia amb SAGE, valorable experiencia en YOOZ, obiquo o altres eines de conciliació automatica de bancs i factures.\nRequisits: català (parlat Mitjà, escrit Mitjà), espanyol (parlat Mitjà, escrit Mitjà)\nEstudis: \nContracte laboral temporal (10 mesos)\nJornada completa",
-"flags": [
-"lang_level",
-"exp:5"
-],
-"why": {
-"lang_level": "catala parlat mitja escrit mitja espanyol parlat mitja escrit mitja"
-},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92326034",
-"title": "CUSTOMER SUCCESS",
-"town": "Les Franqueses del Vallès",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326034",
-"published": "2026-10-01",
-"modified": "",
-"company": "APEN CENTRE INFORMATIC, SL",
-"salary": "2000-2500 €/mes",
-"text": "Realizar el seguimiento proactivo de una cartera de clientes: revisiones periódicas, llamadas preventivas y resolución de temas pendientes.\nGestionar con antelación las renovaciones de servicios recurrentes (antivirus, copias de seguridad, licencias, etc.), manteniendo una comunicación activa con el cliente.\nCerrar operaciones sencillas, como ampliaciones de usuarios o licencias y pequeñas mejoras.\nDetectar y cualificar nuevas oportunidades de negocio y trasladarlas al especialista correspondiente.\nMedir la satisfacción de los clientes (NPS), anticipar posibles riesgos de baja y reactivar clientes inactivos.\nCoordinarse con los equipos internos y mantener actualizado el CRM (Odoo).\nExperiència: Experiència 2 anys. Experiencia en atención y fidelización de clientes, gestión de cartera, customer success o backoffice comercial, preferiblemente B2B. Competències / coneixements: Dominio de CRM i de Office / Microsoft 365\nRequisits: català (parlat Superior, escrit Superior), espanyol (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"exp:2"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92326035",
-"title": "ACCOUNT MANAGER SISTEMAS",
-"town": "Les Franqueses del Vallès",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326035",
-"published": "2026-10-01",
-"modified": "",
-"company": "APEN CENTRE INFORMATIC, SL",
-"salary": "2000-2500 €/mes",
-"text": "Gestionar y hacer crecer una cartera de clientes estratégicos, mediante visitas y revisiones periódicas de valor.\nDetectar, desarrollar y cerrar oportunidades y proyectos de sistemas: preventa, elaboración de propuestas, negociación y cierre.\nGestionar las oportunidades cualificadas trasladadas por el equipo de Customer Success e Inside Sales.\nLiderar las renovaciones estratégicas y las negociaciones complejas.\nGenerar oportunidades de venta cruzada (cross-selling) hacia otras áreas de APEN, como software de gestión e impresión.\nMantener actualizada la actividad comercial y las oportunidades en el CRM (Odoo).\nExperiència: Experiència 3 anys. Experiencia en venta consultiva B2B de soluciones IT (Ciberseguridad, infraestructura, cloud, M365 o servicios gestionados). Competències / coneixements: Conocimiento del tejido empresarial de Baracelona, el Vallés y el Maresme.\nCertificaciones de fabricantes (Microsoft, ciberserguridad, cloud)\nConocimiento en Odoo\nOrientación a resultados\nCapacidad de negociación\nVocación en servicio al cliente\nRequisits: Disponibilitat de vehicle, Permisos de conduir: b. català (parlat Superior, escrit Superior), eslovè (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"exp:3"
-],
-"why": {},
-"first_seen": ""
 },
 {
 "src": "feinaactiva",
@@ -7599,28 +7441,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "FA92326003",
-"title": "COMERCIAL",
-"town": "Mataró",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326003",
-"published": "2026-10-01",
-"modified": "",
-"company": "FEDERACIÓ CATALANA DE VELA",
-"salary": "",
-"text": "Identificar noves oportunitats de negoci pels centres propis de la Federació (clubs, escoles, organitzadors, i altres entitats potencialment interessades).\nAnalitzar mercats, segments i perfils de clients potencials.\nDesenvolupar noves línies de negoci relacionades amb l’activitat esportiva.\nIdentificar esports i disciplines que puguin encaixar amb les instal·lacions i serveis dels centres propis.\nProposar noves iniciatives comercials a la Direcció.\nPromoure de manera integrada els diferents serveis que ofereixen els Centres propis.\nDesenvolupar una estratègia de captació de clients dins de l’àmbit esportiu.\nExperiència: Experiència 3 anys. Imprescindible experiència prèvia en funcions comercials, desenvolupament de negoci, captació de clients o gestió de comptes i  contacte amb clients.\nMínim 3 anys.. Competències / coneixements: Nivell Alt en ofimàtica.\nRequisits: Disponibilitat de vehicle: moto, automòbil, Permisos de conduir: b+e. català (parlat Superior, escrit Superior), espanyol (parlat Superior, escrit Superior), anglès (parlat Superior, escrit Superior)\nEstudis: llicenciatura o enginyeria - administració i direcció d'empreses-ciències empresarials, títol propi universitari - investigació i tècniques de mercat, títol fp de grau superior - comerç i màrqueting\nContracte laboral indefinit\nJornada completa",
-"flags": [
-"diploma",
-"english",
-"exp:3"
-],
-"why": {
-"diploma": "llicenciatura o enginyeria … investigacio i tecniques de mercat titol fp de grau superior"
-},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
 "id": "FA92326190",
 "title": "TÉCNICO/A DE GESTIÓN DE PRÁCTICAS Y CONVENIOS – CURSOS SOC",
 "town": "Mataró",
@@ -8515,24 +8335,6 @@
 "why": {
 "diploma": "grau o llicenciatura en ciencies de l activitat fisica i de l esport cafe"
 },
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92327704",
-"title": "TÉCNICO/A DE MANTENIMIENTO Y REPARACIÓN INDUSTRIAL - ELECTROMÉCANICO/A - TURNO TARD FIJO DE L A V - OPCIÓN A ENTRAR A LAS 12 O 1PM",
-"town": "Mollet del Vallès",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327704",
-"published": "2026-10-27",
-"modified": "",
-"company": "Empresa del Sector de Recursos Humans",
-"salary": "2200-2500 €/mes",
-"text": "→ Mantenimiento preventivo de la maquinaria de producción y envasado: cambios de aceite, ajustes, sustitución de piezas de desgaste y revisiones periódicas\n→ Resolver averías con rapidez (correctivo) para que la producción no se detenga\n→ Primer diagnóstico eléctrico y contención de la avería hasta la llegada del servicio técnico externo cuando sea necesario\n→ Registrar las intervenciones en partes de trabajo y hacer seguimiento del plan preventivo\n→ Coordinarte con proveedores y servicios técnicos externos (fabricantes de maquinaria, frío, instalación eléctrica)\n→ Proponer mejoras y dar soporte a los encargados de producción del turno\nExperiència: Experiència 3 anys. Experiencia en mantenimiento electromécanico en sector alimentación, envasado o packaging\nExperiencia demostrable en mantenimiento mecánico de maquinaria industrial de producción. Competències / coneixements: - Conocimientos de electricidad para diagnosticar y resolver averías básicas\n-Autonomía: trabajarás buena parte del turno sin un responsable al lado\n-Actitud de servicio a producción: respuesta inmediata, implicación y proactividad\nRequisits: espanyol (parlat Superior, escrit Mitjà)\nEstudis: \nContracte laboral indefinit\nJornada intensiva",
-"flags": [
-"exp:3"
-],
-"why": {},
 "first_seen": ""
 },
 {
@@ -11019,27 +10821,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "FA92328376",
-"title": "ESPECIALISTA & DEPENDIENTE/A & VENDEDOR/A DE FERRETERÍA O CERRAJERÍA",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328376",
-"published": "2026-11-06",
-"modified": "",
-"company": "Tenstalent",
-"salary": "2000-2300 €/mes",
-"text": "→ Asesorar a los clientes sobre duplicado de llaves, cerraduras, puertas, alarmas y otros productos de seguridad.\n→ Atender consultas por teléfono y correo electrónico.\n→ Hacer seguimiento de presupuestos y pedidos.\n→ Recibir y reponer productos, y mantener la tienda ordenada.\n→ Colaborar en los inventarios y en la gestión del stock.\nExperiència: Experiència 1 anys. Experiencia imprescindible realizando personalmente duplicados de llaves como parte de tu trabajo en una cerrajería, ferretería o suministro industrial.\nExperiencia en atención y asesoramiento al cliente.. Competències / coneixements: Dominio de catalán y castellano.\nManejo habitual de herramientas ofimáticas, como Office y OneDrive, y experiencia con ERP.\nRequisits: català (parlat Mitjà, escrit Mitjà), espanyol (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"lang_level",
-"exp:1"
-],
-"why": {
-"lang_level": "catala parlat mitja escrit mitja espanyol parlat superior escrit superior"
-},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
 "id": "FA92328377",
 "title": "TALLERISTA PER IMPARTIR TALLER DE \"CUINA DE NADAL\" A UN CASAL CÍVIC DE SABADELL",
 "town": "Sabadell",
@@ -12988,31 +12769,6 @@
 "lang_level": "c1"
 },
 "first_seen": "2026-11-25 08:50"
-},
-{
-"src": "feinaactiva",
-"id": "FA92329987",
-"title": "TÉCNICO/A COMERCIAL JUNIOR – NEUMÁTICA O HIDRÁULICA",
-"town": "Vilanova del Vallès",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329987",
-"published": "2026-12-01",
-"modified": "",
-"company": "Tenstalent",
-"salary": "1425-3000 €/mes",
-"text": "→ Aprender producto, aplicaciones, proveedores y la forma de trabajar de la empresa\n→ Atender consultas técnicas de clientes industriales\n→ Identificar componentes y necesidades de neumática e hidráulica\n→ Ayudar a elegir la solución adecuada para cada aplicación\n→ Preparar ofertas y presupuestos y hacer su seguimiento\n→ Ir participando en visitas y reuniones con clientes\nExperiència: Experiència 1 mesos. No hace falta experiencia previa, pero sí cierta formación en neumática y/o hidráulica.. Competències / coneixements: Formación en neumática y/o hidráulica.\nCFGM o CFGS (terminado o en último curso) en Mecatrónica Industrial, Automatización y Robótica, Mantenimiento Electromecánico, Sistemas Electrotécnicos, Fabricación Mecánica o similar\nFormación en neumática y/o hidráulica\nSaber interpretar componentes y esquemas industriales\nSoltura con herramientas informáticas\nCatalán y castellano a buen nivel\nCarnet B y vehículo propio\nVivir cerca de Vilanova del Vallès\nRequisits: Disponibilitat de vehicle, Permisos de conduir: b. català (parlat Mitjà, escrit Mitjà)\nEstudis: \nContracte laboral indefinit\nJornada intensiva",
-"flags": [
-"car",
-"lang_level",
-"diploma",
-"exp:1"
-],
-"why": {
-"car": "carnet b y vehiculo propio",
-"lang_level": "catala parlat mitja escrit mitja",
-"diploma": "cfgm o cfgs terminado o en ultimo curso en mecatronica industrial automatizacion y robotica mantenimiento electromecanico sistemas electrotecnicos fabricacion m"
-},
-"first_seen": "2026-12-01 17:25"
 },
 {
 "src": "feinaactiva",
@@ -18754,26 +18510,6 @@
 },
 {
 "src": "meditempus",
-"id": "manipuladoras-es-en-linea-para-dosrius",
-"title": "MANIPULADORAS/ES EN LINEA PARA DOSRIUS",
-"town": "Dosrius",
-"town_note": "",
-"url": "https://www.meditempus.com/oferta/manipuladoras-es-en-linea-para-dosrius/",
-"published": "2026-11-10",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "MANIPULADORAS/ES EN LINEA PARA DOSRIUS - Meditempus MANIPULADORAS/ES EN LINEA PARA DOSRIUS - Meditempus Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto Login Empleado Cliente Home Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto MANIPULADORAS/ES EN LINEA PARA DOSRIUS Funciones Buscamos para trabajar en empresa de Dosrius manipuladoras/es para acondicionado de productos de cosmética y promociones Experiencia de al menos 1 año como manipulador. Tareas de trabajo de acondicionado de producto , etiquetado , encajado, etc Requisitos Disponibilidad para trabajar en turno de mañana y tarde (CAMBIO DE TURNO SEMANAL) Incorporación inmediata Imprescindible disponer de vehículo propio Trabajo por campañas Se ofrece ETT ( TRABAJO POR CAMPAÑAS) Turnos rotativos cambio cada semana (mañana y tarde) Salario 1500€ brutos mensuales Detalles de la oferta Publicación 10/11/2026 Fecha límite 31/12/2026 Población Dosrius Provincia Barcelona Número de vacantes 8 Inscribirme a esta oferta ¡Síguenos en LinkedIn! SOY EMPRESA BUSCO EMPLE",
-"flags": [
-"car"
-],
-"why": {
-"car": "tareas de trabajo de acondicionado de producto etiquetado encajado etc requisitos disponibilidad para trabajar en turno de manana y tarde cambio de turno semana"
-},
-"first_seen": ""
-},
-{
-"src": "meditempus",
 "id": "operarios-produccion-turnos-americanos-hmx-la-roca-del-valles",
 "title": "OPERARIOS PRODUCCIÓN TURNOS AMERICANOS (HMX) LA ROCA DEL VALLES",
 "town": "La Roca del Vallès",
@@ -18857,42 +18593,6 @@
 },
 {
 "src": "meditempus",
-"id": "maquinista-sector-farmaceutico-blister-y-estuchadora",
-"title": "Maquinista sector farmacéutico - Blister y estuchadora",
-"town": "Lliçà de Vall",
-"town_note": "",
-"url": "https://www.meditempus.com/oferta/maquinista-sector-farmaceutico-blister-y-estuchadora/",
-"published": "2026-11-04",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "Maquinista sector farmacéutico - Blister y estuchadora - Meditempus Maquinista sector farmacéutico - Blister y estuchadora - Meditempus Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto Login Empleado Cliente Home Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto Maquinista sector farmacéutico - Blister y estuchadora Funciones Laboratorios farmacéuticos ubicados en el Vallès Oriental precisan incorporar un/a maquinista para llevar una máquina Blister y estuchadora. Las principales funciones serían hacer los cambios de formato y ajustes en éstas máquinas. Requisitos Imprescindible experiencia mínima de 2 años llevando máquina Blister y estuchadora. Experiencia en sector farmacéutico. Disponibilidad de hacer turnos rotativos mañana y tarde y fijo de tarde. Disponibilidad de vehículo para llegar al puesto de trabajo. Se ofrece Contrato inicial por ETT. Horario rotativos mañana y tarde. Franja salarial 24.000-26.000 euros brutos anuales (según experiencia del candidato) Detalles de la oferta Publicación 04/11/2026 Fecha límite 31/12/2026 Población Lliçà de Vall Provincia Barcelona Número de vacantes 1 Inscribirme a esta oferta ¡Síguenos en LinkedIn! SOY EMPRESA BUSCO",
-"flags": [],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "meditempus",
-"id": "auxiliar-de-jardineria",
-"title": "Auxiliar de Jardineria",
-"town": "Martorelles",
-"town_note": "",
-"url": "https://www.meditempus.com/oferta/auxiliar-de-jardineria/",
-"published": "2026-12-04",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "Auxiliar de Jardineria - Meditempus Auxiliar de Jardineria - Meditempus Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto Login Empleado Cliente Home Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto Auxiliar de Jardineria Funciones Empresa líder de mantenimiento integral precisa incorporar a su equipo 3 auxiliares de jardinería con experiencia en el cuidado y mantenimiento de jardines, zonas verdes y exteriores. El centro de trabajo se ubica en Martorelles Como auxiliar de jardinería tus responsabilidades principales son: Desbrozar y recoger los restos. Otras tareas que nos puedan delegar Requisitos Experiencia previa en trabajos de jardinería (mínimo 1 año). Manejo de desbrozadora Responsabilidad, puntualidad y capacidad de trabajo en equipo. Vehículo propio Se ofrece Contrato temporal por ETT del 9 al 23 de diciembre Jornada de 40 horas semanales de lunes a viernes Horario de 06:00 a 14:00 Salario 12.20€ brutos / hora Detalles de la oferta Publicación 04/12/2026 Fecha límite 31/12/2026 Población Martorelles Provincia Barcelona Número de vacantes 3 Inscribirme a esta oferta ¡Síguenos en LinkedIn! SOY EMPRESA BUSCO E",
-"flags": [
-"car"
-],
-"why": {
-"car": "vehiculo propio se ofrece contrato temporal por ett del 9 al 23 de diciembre jornada de 40 horas semanales de lunes a viernes horario de 06 00 a 14 00 salario 1"
-},
-"first_seen": "2026-12-08 03:45"
-},
-{
-"src": "meditempus",
 "id": "electromecanico-a-2",
 "title": "Electromecánico/a",
 "town": "Mollet del Vallès",
@@ -18915,28 +18615,6 @@
 },
 {
 "src": "meditempus",
-"id": "electromecanico-a-industrial",
-"title": "Electromecánico/a Industrial",
-"town": "Mollet del Vallès",
-"town_note": "",
-"url": "https://www.meditempus.com/oferta/electromecanico-a-industrial/",
-"published": "2026-11-25",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "Funciones Empresa multinacional de mantenimiento industrial precisa incorporar un/a electricista especializado en el ámbito industrial para realizar el mantenimiento preventivo y correctivo electromecánico de maquinaria y líneas de producción. Como electromecánico/a te encargarás del mantenimiento de cuadros eléctricos, automatismos, PLC's, líneas de producción, maquinaria industrial como dosificadoras, llenadoras, paletizadoras, enfardadoras, etc. Las instalaciones del cliente se ubican en en Mollet del Vallés. Como electromecánico/a industrial tus responsabilidades incluirán: - Seguir los planes de mantenimiento preventivo y correctivo a corto, medio y largo plazo. - Diagnosticar, reparar y ajustar distintos tipos de maquinaria, instalaciones y equipos eléctricos - Montaje, instalación, puesta en marcha y reparación de equipos electromecánicos industriales. - Proponer modificaciones de las instalaciones de acuerdo con la documentación técnica para garantizar la viabilidad del montaje, resolviendo los problemas de su competencia e informando de otras contingencias. - Interpretación de esquemas eléctricos Si cuentas con la formación, experiencia requerida y en búsqueda de empleo como Electromecánico/a industrial ¡no dudes en inscribirte en nuestra oferta de empleo! Requisitos Formación CFGS/FPII en electricidad, automatismos o similar Valorable conocimientos de mantenimiento de automatismos y PLC Disponibilidad de incorporación inmediata Disponibilidad de trabajar a turnos rotativos Vehículo propio Se ofrece Trabajo estable con posibilidad de contrato por estructura de empresa Contrato inicial por ETT + incorporación a empresa Jornada de 40 horas semanales de lunes a domingo con los respectivos descansos (turnos según cuadrante) Salario bruto anual de 30.000€ + pluses Detalles de la oferta Publicación 25/11/2026 Fecha límite 31/12/2026 Población Mollet del Valles Provincia Barcelona Número de vacantes 2 Inscribirme a esta oferta ¡Síguenos en LinkedIn! SOY EMPRESA B",
-"flags": [
-"car?",
-"diploma?"
-],
-"why": {
-"car": "requisitos formacion cfgs fpii en electricidad automatismos o similar valorable conocimientos de mantenimiento de automatismos y plc disponibilidad de incorpora",
-"diploma": "requisitos formacion cfgs fpii en electricidad automatismos o similar valorable conocimientos de mantenimiento de automatismos y plc disponibilidad de incorpora"
-},
-"first_seen": "2026-11-27 08:44"
-},
-{
-"src": "meditempus",
 "id": "mozo-carretillero-retractil",
 "title": "MOZO CARRETILLERO RETRACTIL",
 "town": "Montmeló",
@@ -18954,26 +18632,6 @@
 "forklift": "mozo carretillero retractil … mozo carretillero retractil … meditempus mozo carretillero retractil"
 },
 "first_seen": ""
-},
-{
-"src": "meditempus",
-"id": "albanil",
-"title": "Albañil",
-"town": "Parets del Vallès",
-"town_note": "",
-"url": "https://www.meditempus.com/oferta/albanil/",
-"published": "2026-11-23",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "Albañil - Meditempus Albañil - Meditempus Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto Login Empleado Cliente Home Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto Albañil Funciones Empresa de mantenimiento industrial precisa incorporar un/a albañil oficial de 1ra para trabajar dentro de las instalaciones de un importante cliente ubicado en Parets del Vallés. Tus funciones principales como albañil serán: Ejecutar trabajos de albañilería en áreas de producción, almacenamiento, laboratorios, oficinas y zonas comunes, siguiendo planos, especificaciones técnicas y normativas Construir, reparar y mantener paredes, tabiques, pisos, zócalos, muros, rampas, techos, y otras estructuras de obra civil. Preparar mezclas de mortero, cemento, yeso o materiales epóxidos, asegurando proporciones adecuadas y cumplimiento de normas de limpieza. Colocar cerámicas, azulejos y revestimientos sanitarios resistentes a productos químicos y fáciles de limpiar, según estándares farmacéuticos. Realizar nivelaciones y enlucidos finos para asegurar superficies lisas y sin porosidades en áreas clasificadas. Sellar juntas, grietas y uniones con materiales aprobados para evitar contaminación cruzada o acumulación de polvo. Requisitos Experiencia previa demostrable en albañilería Disponibilidad de incorporación inmediata Vehículo propio o residir en Parets del Vallés Diploma de trabajos en altura en vigor Se ofrece Contrato por ETT de larga duración Jornada de 40 horas semanales de lunes a viernes Horario de 06:00 a 14:00 Salario convenio del metal (29.000€ brutos anuales) Detalles de la oferta Publicación 23/11/2026 Fecha límite 31/12/2026 Población Parets del Vallès Provincia Barcelona Número de vacantes 1 Inscribirme a esta oferta ¡Síguenos en LinkedIn! SOY EMPRESA B",
-"flags": [
-"car"
-],
-"why": {
-"car": "requisitos experiencia previa demostrable en albanileria disponibilidad de incorporacion inmediata vehiculo propio o residir en parets del valles diploma de tra"
-},
-"first_seen": "2026-11-27 08:44"
 },
 {
 "src": "meditempus",
@@ -19071,26 +18729,6 @@
 },
 {
 "src": "meditempus",
-"id": "dependienta-e-panaderia-en-premia-de-dalt-jornada-parcial",
-"title": "DEPENDIENTA/E PANADERIA EN PREMIA DE DALT JORNADA PARCIAL",
-"town": "Premià de Dalt",
-"town_note": "",
-"url": "https://www.meditempus.com/oferta/dependienta-e-panaderia-en-premia-de-dalt-jornada-parcial/",
-"published": "2026-11-25",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "DEPENDIENTA/E PANADERIA EN PREMIA DE DALT JORNADA PARCIAL - Meditempus DEPENDIENTA/E PANADERIA EN PREMIA DE DALT JORNADA PARCIAL - Meditempus Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto Login Empleado Cliente Home Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto DEPENDIENTA/E PANADERIA EN PREMIA DE DALT JORNADA PARCIAL Funciones Buscamos para panadería y degustación situada en Premia de Dalt dependientas/es con experiencia de al menos 2 años realizando las siguientes tareas: Atención al cliente y venta de productos de panadería, bollería, delicatesen Servicio a mesas y servicio de cafetería Limpieza y orden del local Requisitos Experiencia de al menos 2 años como dependienta/e dentro del sector de la alimentación Disponibilidad para trabajar 30 horas semanales distribuidas de martes a viernes ( turno de tarde DE 16:30 A 20:30) y sábados y domingo (turno de mañana ) con los descansos establecidos. Imprescindible castellano y catalán hablado. Disponibilidad inmediata para incorporación al puesto. Se ofrece Inicial por ETT + Incorporación a empresa ( trabajo estable) Banda salarial 1100/1200 B/M aprox. Detalles de la oferta Publicación 25/11/2026 Fecha límite 31/12/2026 Población Premia de Dalt Provincia Barcelona Número de vacantes 1 Inscribirme a esta oferta ¡Síguenos en LinkedIn! SOY EMPRESA BUSC",
-"flags": [
-"lang_level"
-],
-"why": {
-"lang_level": "imprescindible castellano y catalan hablado"
-},
-"first_seen": "2026-11-27 08:44"
-},
-{
-"src": "meditempus",
 "id": "administrativo-a-nominas-sabadell",
 "title": "ADMINISTRATIVO/A NÓMINAS SABADELL",
 "town": "Sabadell",
@@ -19136,26 +18774,6 @@
 "flags": [],
 "why": {},
 "first_seen": "2026-11-27 08:44"
-},
-{
-"src": "meditempus",
-"id": "operario-del-metal-montaje-hmx",
-"title": "OPERARIO DEL METAL MONTAJE( HMX)",
-"town": "Vilassar de Dalt",
-"town_note": "",
-"url": "https://www.meditempus.com/oferta/operario-del-metal-montaje-hmx/",
-"published": "2026-11-12",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "OPERARIO DEL METAL MONTAJE( HMX) - Meditempus OPERARIO DEL METAL MONTAJE( HMX) - Meditempus Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto Login Empleado Cliente Home Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto OPERARIO DEL METAL MONTAJE( HMX) Funciones Estamos seleccionando a Operarios/as ( hxm) para montaje de componentes metálicos y con experiencia en utilización de sistemas de metrología ( pie de rey, palmer , etc) del sector metalúrgico para incorporar en una importante empresa situada en Vilassar de Dalt para realizar las siguientes funciones: - Montaje de componentes - Interpretación de planos - Verificación de las piezas con sistemas de medición - Mantenimiento menor de las máquinas - Orden y limpieza del puesto de trabajo. Requisitos Buscamos una persona con al menos 2 años de experiencia . - FPGM en Fabricación Mecánica y/o o mecánica - Sistemas de Metrología ( pie de rey, palmer ) - Muy valorable que tenga conocimientos de cnc ( no imprescindible) - Buscamos persona con actitud , proactiva e iniciativa para el aprendizaje - Vehículo propio - Imprescindible incorporación inmediata - Disponibilidad para trabajar de 06h a 14h Se ofrece - Contrato inicial a través de ETT y posibilidad incorporación directa en la plantilla de la compañía. - Salario 2.350€ aprox b/m - Estabilidad laboral Detalles de la oferta Publicación 12/11/2026 Fecha límite 31/12/2026 Población Vilassar de Dalt Provincia Barcelona Número de vacantes 2 Inscribirme a esta oferta ¡Síguenos en LinkedIn! SOY EMPRESA BU",
-"flags": [
-"car"
-],
-"why": {
-"car": "vehiculo propio"
-},
-"first_seen": ""
 },
 {
 "src": "meditempus",
@@ -19938,28 +19556,6 @@
 },
 {
 "src": "randstad",
-"id": "3026373",
-"title": "carretillero",
-"town": "Cardedeu",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/carretillero-3026373/",
-"published": "2026-11-25",
-"modified": "",
-"company": "",
-"salary": "13.51-13.51 EUR/HOUR",
-"text": "Como Operario/a de Almacén y Carretillero/a Frontal, serás una pieza fundamental en el flujo de materiales y el aprovisionamiento de planta. Tus principales responsabilidades incluirán:\nManejo de carretilla frontal para la carga, descarga, ubicación y movimiento de mercancías y materias primas.\nAprovisionamiento de líneas de producción, asegurando que los materiales necesarios lleguen a tiempo y en las condiciones óptimas para evitar paradas.\nRecepción, verificación y expedición de mercancías, comprobando albaranes y asegurando la integridad de los productos.\nControl de stock e inventarios mediante el uso de terminales de radiofrecuencia / sistema ERP (SAP o similar).\nMantenimiento del orden y la limpieza (5S) en las zonas de almacén y muelles de carga, cumpliendo estrictamente con las normativas de prevención de riesgos laborales (PRL) y calidad. Requisitos del puesto: Experiencia previa mínima de 2 años como carretillero/a frontal en entornos industriales o centros logísticos con alto volumen de movimiento.\nCarnet de carretillero/a en vigor (certificado conforme a la normativa UNE 58451) con dominio demostrado de la carretilla frontal.\nConocimientos informáticos a nivel usuario y experiencia previa trabajando con pistolas de radiofrecuencia y sistemas de gestión de almacén (SGA / ERP).\nValorable experiencia en tareas de aprovisionamiento a líneas de producción y gestión de materias primas.\nResidencia cercana a Cardedeu o alrededores (Vallès Oriental) y disponibilidad de vehículo propio para acceder al centro de trabajo.\nCompetencias clave: Persona resolutiva, metódica, con alta orientación a la seguridad laboral, capacidad de trabajo en equipo y acostumbrada a ritmos dinámicos de producción. Formación: Sin estudios\n Conocimientos: Carretillero\nTus beneficios: Posibilidad de incorporación a una empresa líder en su sector con alta estabilidad y proyección de continuidad.\nSalario competitivo acorde al convenio del sector y a la valía aportada por el candidato/a.\nFormación inicial y continua en seguridad, procesos internos y manejo de herramientas de gestión de almacén.\nEntorno de trabajo seguro, limpio y organizado, con equipamiento moderno y protocolos estrictos de seguridad.\nFácil acceso a las instalaciones en la zona de Cardedeu (con disponibilidad de aparcamiento). (Nota: Puedes añadir aquí el tipo de horario o turnos específicos, ej. turnos rotativos de mañana/tarde/noche o turno fijo, según corresponda).",
-"flags": [
-"forklift",
-"car"
-],
-"why": {
-"forklift": "carretillero … como operario a de almacen y carretillero a frontal seras una pieza fundamental en el flujo de materiales y el aprovisionamiento de planta … manejo de carretilla frontal para la carga descarga ubicacion y movimiento de mercancias y materias primas",
-"car": "residencia cercana a cardedeu o alrededores valles oriental y disponibilidad de vehiculo propio para acceder al centro de trabajo"
-},
-"first_seen": "2026-11-25 23:16"
-},
-{
-"src": "randstad",
 "id": "3026979",
 "title": "Agente Comercial - Cardadeu (Barcelona)",
 "town": "Cardedeu",
@@ -20473,29 +20069,6 @@
 "kitchen_meat_alcohol": "cambrer a … experiencia d almenys 6 mesos de cambrer a portant safata … descompte del 20 en tots els nostres productes de xarcuteria i degustacio"
 },
 "first_seen": "2026-12-17 10:27"
-},
-{
-"src": "randstad",
-"id": "3018057",
-"title": "Electromecanico/a Especialista en Electricidad",
-"town": "Les Franqueses del Vallès",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/electromecanico-a-especialista-electricidad-3018057/",
-"published": "2026-10-27",
-"modified": "",
-"company": "",
-"salary": "34000-36000 EUR/YEAR",
-"text": "En dependencia directa del Responsable de Mantenimiento, te encargarás de asegurar el correcto funcionamiento de la maquinaria de producción (principalmente líneas de extrusión de soplado e inyección):\nFoco Eléctrico Primario (90% de la jornada): Lectura, diagnóstico e interpretación constante de esquemas y planos eléctricos complejos para la realización de los planes de mantenimiento preventivo de máquinas, periféricos y sistemas de aprovisionamiento.\nMantenimiento Correctivo y Mecánico (10% de la jornada): Resolución puntual de averías mecánicas básicas, ajustes hidráulicos y neumáticos en planta.\nSupervisión de Seguridad: Velar por la seguridad operativa y el correcto funcionamiento de todas las instalaciones industriales de la planta.\nRegistro de Actividad: Reportar e introducir en el sistema informático todas las acciones preventivas, correctivas y de mejora realizadas para asegurar la trazabilidad.\nNormativa de Planta: Cumplir estrictamente con las medidas de Seguridad Laboral (LOTO), normas de higiene (Seguridad Alimentaria) y requisitos de Eficiencia Energética de la planta. Requisitos del puesto: Formación Académica: CFGS / FPII en Automatización y Robótica Industrial, Equipos e Instalaciones Electrotécnicas, Electromecánica o formación técnica equivalente.\nConocimientos Técnicos Críticos: Experiencia sólida y demostrable enfocada en electricidad industrial. Capacidad fluida para leer e interpretar planos y esquemas eléctricos.\nCertificaciones valorables: Carnet de carretillas elevadoras, puente grúa, plataforma elevadora (PEMP), trabajos en altura y espacios confinados.\nExperiencia Valorable: Experiencia previa en el mantenimiento de maquinaria del sector plástico (extrusión, soplado o inyección).\nUbicación: Residencia preferiblemente cercana a la planta de Les Franqueses del Vallès / Granollers / Cardedeu para facilitar los tiempos de respuesta durante las guardias de fin de semana.\nAptitudes: Persona altamente responsable, puntual, orientada al detalle, con iniciativa para la resolución de problemas y habituada a seguir rigurosos procedimientos de seguridad. Formación: FP Grado Superior\n Experiencia: 5 años\nTus beneficios: Salario de Base: Entre 34.000 ¿ y 36.000 ¿ brutos anuales de base (fijado según la valía y conocimientos técnicos del candidato).\nPlus de Nocturnidad: Retribución adicional por las horas trabajadas en el turno de noche (al margen del salario base).\nSistema de Guardias Remunerado (Fin de semana): Frecuencia aproximada de cada ",
-"flags": [
-"forklift",
-"diploma",
-"exp:5"
-],
-"why": {
-"forklift": "carnet de carretillas elevadoras puente grua plataforma elevadora pemp trabajos en altura y espacios confinados",
-"diploma": "cfgs fpii en automatizacion y robotica industrial equipos e instalaciones electrotecnicas electromecanica o formacion tecnica equivalente … fp grado superior"
-},
-"first_seen": ""
 },
 {
 "src": "randstad",
@@ -21100,29 +20673,6 @@
 },
 {
 "src": "randstad",
-"id": "3016950",
-"title": "Técnico/a de Mantenimiento Electromecánico",
-"town": "Montornès del Vallès",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/tecnico-a-mantenimiento-electromecanico-3016950/",
-"published": "2026-10-22",
-"modified": "",
-"company": "",
-"salary": "36400-42000 EUR/YEAR",
-"text": "En tu día a día, formando parte de un equipo de 2 técnicos por turno, te encargarás de: Ejecutar el mantenimiento preventivo y correctivo de carácter mecánico (cambios de formato, husillos, hileras y mantenimiento de equipos de gran tamaño). Diagnosticar y resolver de forma autónoma e inmediata incidencias eléctricas en baja tensión para evitar paradas de línea. Interpretación de esquemas eléctricos, rebarmado de cuadros e intervención en entradas/salidas de PLC y variadores de frecuencia. Garantizar el óptimo funcionamiento operativo de las líneas de extrusión y maquinaria pesada de proceso continuo. Requisitos del puesto: Formación: FGM o CFGS en Electromecánica, Mantenimiento Industrial, Electricidad o Automatización. Experiencia: Mínimo 3 años de experiencia en mantenimiento de plantas industriales de proceso continuo (sector plástico, metal, papelera, química pesada o similares). (Nota: Perfiles procedentes exclusivamente de entorno laboratorio o farmacéutico no se ajustan a la dinámica de planta). Conocimientos técnicos:Eléctricos (imprescindibles): Lectura e interpretación de esquemas eléctricos, baja tensión, rearmado de cuadros e interpretación de entradas/salidas de PLC y variadores. Mecánicos: Nociones o experiencia en neumática, hidráulica y mecánica industrial. Valorable: Carnet de carretilla elevadora, formación en trabajos en altura y prevención de riesgo eléctrico (RD 614). Formación: Ciclo Formativo Grado Superior\n Conocimientos: Electricidad\n Experiencia: 5 años\nTus beneficios: Contrato indefinido desde el primer día con un período de prueba de 3 meses e incorporación inmediata.\nSalario competitivo: Salario base de 36.400 año, con una horquilla de 36.400 a 42.000 brutos/año que incluye pluses de nocturnidad y rotación. Compensación adicional por guardias y horas extra.\nJornada y Horario: Turnos rotativos de Noche, Tarde y Mañana (N-T-M) con cambio cada 15 días, organizados de lunes a sábado por la mañana.",
-"flags": [
-"forklift",
-"diploma",
-"exp:5"
-],
-"why": {
-"forklift": "carnet de carretilla elevadora formacion en trabajos en altura y prevencion de riesgo electrico rd 614",
-"diploma": "fgm o cfgs en electromecanica mantenimiento industrial electricidad o automatizacion … ciclo formativo grado superior"
-},
-"first_seen": ""
-},
-{
-"src": "randstad",
 "id": "3026981",
 "title": "Agente Comercial - Montornés del Vallés (Barcelona)",
 "town": "Montornès del Vallès",
@@ -21405,27 +20955,6 @@
 "first_seen": "2026-12-11 16:25",
 "repost_of": "randstad:3024050",
 "repost_first_seen": ""
-},
-{
-"src": "randstad",
-"id": "2977833",
-"title": "Médico Endocrino",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/medico-endocrino-2977833/",
-"published": "2026-05-19",
-"modified": "",
-"company": "",
-"salary": "65000-80000 EUR/YEAR",
-"text": ". Actividad Ambulatoria y Consultas Externas\nEs el núcleo de la actividad diaria, enfocado en el diagnóstico, tratamiento y seguimiento a largo plazo de patologías crónicas y agudas:\nGestión de la patología tiroidea: Diagnóstico y seguimiento de hipotiroidismo, hipertiroidismo y bocio nodular, incluyendo la realización o interpretación de ecografías tiroideas y punciones (PAAF).\nControl avanzado de la Diabetes Mellitus: Manejo de Diabetes Tipo 1, Tipo 2 y gestacional. Implementación y seguimiento de nuevas tecnologías (sistemas de monitorización continua de glucosa y bombas de insulina).\nTrastornos metabólicos y de lípidos: Tratamiento de dislipemias complejas, síndrome metabólico e hipertensión de origen endocrino.\nAlteraciones del eje hipofisario y suprarrenal: Diagnóstico y manejo de adenomas hipofisarios, hipercortisolismo, insuficiencia suprarrenal, entre otros.\nEndocrinología ginecológica y reproductiva: Manejo del Síndrome de Ovario Poliquístico (SOP), hiperprolactinemia e infertilidad de causa endocrina.\n2. Área de Nutrición Clínica y Obesidad\nEl grupo hospitalario da un gran peso al abordaje integral del peso y la nutrición:\nTratamiento de la Obesidad Mórbida: Coordinación con el equipo de Cirugía Bariátrica y Digestiva para la evaluación preoperatoria y el seguimiento nutricional y metabólico postquirúrgico a largo plazo.\nSoporte Nutricional Artificial: Prescripción y seguimiento de nutrición enteral y parenteral para pacientes oncológicos, críticos o con disfagia, tanto a nivel hospitalario como domiciliario.\n3. Interconsultas Hospitalarias (Hospital de Día y Planta)\nAl ser centros con una alta actividad quirúrgica y de medicina interna, el endocrino actúa como consultor clave:\nControl glucémico del paciente ingresado: Optimización de niveles de glucosa en pacientes pre y postquirúrgicos para reducir complicaciones y tiempos de estancia hospitalaria.\nManejo de crisis endocrinas: Estabilización de descompensaciones agudas (cetoacidosis diabética, crisis tirotóxicas o insuficiencia suprarrenal aguda).\n4. Unidades Multidisciplinares y Comités Clínicos\nTrabajo en sinergia con otros especialistas del centro para ofrecer una medicina personalizada:\nComité de Tumores/Nódulos Tiroideos: Sesiones conjuntas con cirujanos generales o maxilofaciales, patólogos y radiólogos para decidir el abordaje de patología tumoral.\nUnidad de Riesgo Cardiovascular: Colaboración con Cardiología y Medicina Interna para el control estricto de pacientes de alto riesgo.\n5. Ge",
-"flags": [
-"diploma",
-"exp:3"
-],
-"why": {
-"diploma": "licenciado … licenciado"
-},
-"first_seen": "2026-12-09 00:57"
 },
 {
 "src": "randstad",
@@ -22135,24 +21664,6 @@
 "diploma": "perfil tecnico con base mecanica o ingenieria ciclo formativo de grado superior cfgs en diseno en fabricacion mecanica delineacion desarrollo de proyectos mecan … ciclo formativo grado superior"
 },
 "first_seen": "2026-12-09 17:17"
-},
-{
-"src": "randstad",
-"id": "3021393",
-"title": "Operario/a especias TURNO DE NOCHE",
-"town": "Vilassar de Mar",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/operario-a-especias-turno-noche-3021393/",
-"published": "2026-11-06",
-"modified": "",
-"company": "",
-"salary": "10-12 EUR/HOUR",
-"text": "- Abastecer las líneas de producción con la materia prima y los envases correspondientes.\n- Controlar y supervisar el correcto funcionamiento de las máquinas automáticas de llenado y sellado.\n- Verificar la calidad del producto terminado, asegurando el correcto etiquetado y fechado de los lotes.\n- Realizar el encajado, paletizado y precintado de la mercancía para su posterior envío al almacén.\n- Mantener el orden y la limpieza del puesto de trabajo, cumpliendo estrictamente con las normas de higiene y seguridad alimentaria. Requisitos del puesto: Experiencia en el sector de alimentación Formación: Sin estudios\n Conocimientos: Operario\n Experiencia: 2 años",
-"flags": [
-"exp:2"
-],
-"why": {},
-"first_seen": ""
 },
 {
 "src": "randstad",
