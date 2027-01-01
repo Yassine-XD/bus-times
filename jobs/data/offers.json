@@ -1,46 +1,46 @@
 {
-"built": "2026-12-31 21:01 UTC",
+"built": "2027-01-01 08:21 UTC",
 "sources": {
 "xaloc": {
 "ok": false,
 "error": "URLError: <urlopen error timed out>",
-"at": "2026-12-31 21:03"
+"at": "2027-01-01 08:23"
 },
 "feinaactiva": {
 "ok": true,
-"count": 604,
+"count": 591,
 "secs": 4,
-"at": "2026-12-31 21:03"
+"at": "2027-01-01 08:23"
 },
 "eurofirms": {
 "ok": true,
-"count": 61,
-"secs": 3,
-"at": "2026-12-31 21:03"
+"count": 60,
+"secs": 1,
+"at": "2027-01-01 08:23"
 },
 "randstad": {
 "ok": true,
-"count": 136,
-"secs": 161,
-"at": "2026-12-31 21:06"
+"count": 129,
+"secs": 175,
+"at": "2027-01-01 08:26"
 },
 "iman": {
 "ok": true,
 "count": 286,
-"secs": 56,
-"at": "2026-12-31 21:07"
+"secs": 45,
+"at": "2027-01-01 08:27"
 },
 "ras": {
 "ok": true,
 "count": 82,
 "secs": 3,
-"at": "2026-12-31 21:07"
+"at": "2027-01-01 08:27"
 },
 "meditempus": {
 "ok": true,
-"count": 23,
+"count": 22,
 "secs": 1,
-"at": "2026-12-31 21:07"
+"at": "2027-01-01 08:27"
 }
 },
 "offers": [
@@ -314,22 +314,6 @@
 "flags": [],
 "why": {},
 "first_seen": "2026-11-26 13:04"
-},
-{
-"src": "eurofirms",
-"id": "021-022298",
-"title": "Repartidor/a",
-"town": "Granollers",
-"town_note": "",
-"url": "https://jobs.eurofirms.com/es/es/granollers/repartidor-a-021-022298",
-"published": "2026-12-02",
-"modified": "",
-"company": "",
-"salary": "11.65 EUR/HOUR",
-"text": "Empresa de fabricación de pinturas situada en Granollers necesita incorporar un/a Administrativo/a para dar soporte en tareas de administración y producción.\n Atender clientes presenciales y llamadas telefónicas.\n Gestión de albaranes y facturas.\n Preparación de pedidos, manipulación y control de material.\n Entre otras tareas propias del puesto de trabajo.",
-"flags": [],
-"why": {},
-"first_seen": "2026-12-02 12:38"
 },
 {
 "src": "eurofirms",
@@ -1776,22 +1760,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "FA92326126",
-"title": "INFERMERS/ES A JORNADA COMPLETA ESTABLE A ONACARE PARC DE SERENTILL (BADALONA).",
-"town": "Badalona",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326126",
-"published": "2026-10-02",
-"modified": "",
-"company": "ONACARE GLOBAL S.L",
-"salary": "1979-2309 €/mes",
-"text": "Promoció de la salut, valoració integral dels usuaris.\nAdministrar i fer el seguiment de la medicació i dels tractaments prescrits pel professional mèdic.\nCoordinació amb CAP, Hospital, i serveis especialitzats segons necessitat.\nPresa i control de constants,i extraccions.\nAdministració de medicació, coordinació amb farmàcia segons modificacions i/o prescripcions mèdiques.\nRealització de cures.\nControl de les històries clìniques i expedients.\nControl del correcte estat higiènic de les persones usuàries i de les instal.lacions.\nComunicació continuada amb els familiars dels usuaris.\nDiseny i participació activa del PAI.\nCoordinació amb l'equip interdisciplinar en l'atenció integral dels usuaris.\nFormació sanitària a l'equip i supervisió de les tasques delegades.\nExperiència: \nRequisits: \nEstudis: GRAU INFERMERIA\nContracte laboral indefinit\nJornada completa",
-"flags": [],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
 "id": "FA92326302",
 "title": "TALLERISTA PER IMPARTIR TALLER DE \"TAITXI\" A UN CASAL CÍVIC DE BADALONA",
 "town": "Badalona",
@@ -3054,24 +3022,6 @@
 "diploma": "acreditar la possessio d un titol universitari o de formacio professional o titol oficialment reconeguts acabats en els darrers 3 anys"
 },
 "first_seen": "2026-12-28 12:20"
-},
-{
-"src": "feinaactiva",
-"id": "09202628828",
-"title": "ADMINISTRTIU/IVA COMERCIAL - 28828",
-"town": "Cabrera de Mar",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/09202628828",
-"published": "2026-10-02",
-"modified": "",
-"company": "OFICINA DE TREBALL DEL SOC",
-"salary": "1714-1714 €/mes",
-"text": "Elaboració de pressupostos de reparació; Recepció i entrega de vehicles al taller; Entrega i recepció de vehicles de lloguer; Ajuda al taller; Alta i baixes de clients de pàrking; Venta d'accessoris i instal·lació de dispositius; Taques administratives bàsiques (arxiu, gravació de dades, control de factures); Recolzament en l'atenció telefònica.\nExperiència: Experiència 12 mesos. Realitzant tasques similar com administratiu/iva comercial.. Competències / coneixements: - Coneixements del sector del caravaning o similar. \n- Responsabilitat, iniciativa i polivalència.\n- Comunicació.\n- Orientació al client.\nRequisits: Permisos de conduir: b. espanyol (parlat Superior, escrit Superior), català (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral temporal (6 mesos)\nJornada completa",
-"flags": [
-"exp:12"
-],
-"why": {},
-"first_seen": ""
 },
 {
 "src": "feinaactiva",
@@ -6544,29 +6494,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "FA92326119",
-"title": "AUXILIARS ADMINISTRATIUS/IVES A CENTRES EDUCATIUS AL VALLÈS ORIENTAL (SUBSTITUCIÓ DE CURTA DURADA)",
-"town": "Lliçà de Vall",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326119",
-"published": "2026-10-02",
-"modified": "",
-"company": "GENERALITAT DE CATALUNYA",
-"salary": "1653-1653 €/mes",
-"text": "Les funcions d’aquest lloc són les pròpies del cos auxiliar administratiu/iva de la Generalitat, en concret dins l’àmbit dels centres educatius, com: -La gestió administrativa dels processos de preinscripció i matriculació d’alumnes. -La gestió administrativa dels documents acadèmics: llibres d’escolaritat, historials acadèmics, títols, beques i ajuts, certificats, diligències, etc. -La gestió administrativa i la tramitació dels assumptes del centre. - Arxiu i classificació de la documentació del centre; Despatx de la correspondència (recepció, registre, classificació, tramesa, compulsa, franqueig, etc.);Transcripció de documents i elaboració i transcripció de llistes i relacions; Gestió informàtica de dades (domini de l’aplicació informàtica que correspongui en cada cas).; Atenció telefònica i personal sobre els assumptes propis de la secretaria administrativa del centre; Recepció i comunicació d’avisos, encàrrecs interns i incidències del personal (baixes, permisos, etc.); Realització de comandes de material, comprovació d’albarans, etc., d’acord amb l’encàrrec rebut per la direcció o la secretaria del centre; Manteniment de l’inventari; Control de documents comptables simples; Exposició i distribució de la documentació d’interès general que estigui al seu abast (disposicions, comunicats, etc.).\nExperiència: Experiència 2 mesos. En llocs similars. Competències / coneixements: Titulació de graduat escolar, ESO, de formació professional de primer grau o equivalent i, coneixements de nivell de suficiència de llengua catalana (C1).\nRequisits: Disponibilitat de vehicle. català (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral temporal (1 mesos)\nJornada completa",
-"flags": [
-"lang_level",
-"diploma",
-"exp:2"
-],
-"why": {
-"lang_level": "titulacio de graduat escolar eso de formacio professional de primer grau o equivalent i coneixements de nivell de suficiencia de llengua catalana c1",
-"diploma": "titulacio de graduat escolar eso de formacio professional de primer grau o equivalent i coneixements de nivell de suficiencia de llengua catalana c1"
-},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
 "id": "FA92326273",
 "title": "EDUCADOR/A SOCIAL CRAE (CAP DE SETMANA I FESTIUS)",
 "town": "Lliçà de Vall",
@@ -8213,28 +8140,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "FA92326079",
-"title": "TÉCNICO/A DE COMPRAS Y APROVISIONAMIENTO",
-"town": "Mollet del Vallès",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326079",
-"published": "2026-10-02",
-"modified": "",
-"company": "PIMEC micro, petita i mitjana empresa de catalunya",
-"salary": "",
-"text": "Tu misión: Garantizar la disponibilidad continua del stock de material eléctrico mediante una gestión eficiente del aprovisionamiento, mantenimiento actualizado del sistema de gestión y el seguimiento riguroso de pedidos a proveedores, contribuyendo a la operatividad del almacén y a la satisfacción de las necesidades internas de la organización.\n-Gestión de la reposición de stocks.\n-Atención a las necesidades diarias.\n-Mantenimiento de la base de datos del ERP. \n-Seguimiento de pedidos y entregas.\n-Relación y negociación con proveedores.\n-Tareas propias del departamento de compras: tramitación de pedidos; gestión albaranes y facturas de compras; coordinación con el departamento de almacén y logística y apoyo en la mejora de procesos internos del área.\nExperiència: Experiència 5 anys. -Experiencia mínima de 5-10 años en departamentos de compras o aprovisionamiento, en entorno industrial o distribución. \n-CFGS en Administración y Finanzas, comercio o similar. Se considera la experiencia consolidada en sustitución de titulación específica.\n-Valorable formación complementaria en logística, compras o aprovisionamiento. \n-Dominio del catalán y castellano. Valorable conocimientos de inglés o francés a nivel funcional para la gestión de proveedores internacionales. \n-Dominio de sistemas ERP de gestión de stocks. Experiencia demostrable con ERP (SAP, SAGE, Navision, Microsoft Dynamics u otros similares). \n-Excel a nivel avanzado para análisis y control de pedidos y stocks.\n-Se valorará experiencia previa en almacén o distribución de material eléctrico. \n-Habilidades de comunicación y negociación; organización y autonomía.\nRequisits: Disponibilitat de vehicle, Permisos de conduir: b. català (parlat Superior, escrit Superior), espanyol (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"diploma",
-"english",
-"exp:5"
-],
-"why": {
-"diploma": "cfgs en administracion y finanzas comercio o similar"
-},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
 "id": "FA92327338",
 "title": "CONSERJES/LIMPIADORES/AS EN MOLLET",
 "town": "Mollet del Vallès",
@@ -9581,45 +9486,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "FA92326118",
-"title": "AUXILIAR ADMINISTRATIU/IVA A CENTRES EDUCATIUS AL MARESME (SUBSTITUCIÓ DE CURTA DURADA)",
-"town": "Premià de Mar",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326118",
-"published": "2026-10-02",
-"modified": "",
-"company": "GENERALITAT DE CATALUNYA",
-"salary": "1653-1653 €/mes",
-"text": "Les funcions d’aquest lloc són les pròpies del cos auxiliar administratiu/iva de la Generalitat, en concret dins l’àmbit dels centres educatius, com: -La gestió administrativa dels processos de preinscripció i matriculació d’alumnes. -La gestió administrativa dels documents acadèmics: llibres d’escolaritat, historials acadèmics, títols, beques i ajuts, certificats, diligències, etc. -La gestió administrativa i la tramitació dels assumptes del centre. - Arxiu i classificació de la documentació del centre; Despatx de la correspondència (recepció, registre, classificació, tramesa, compulsa, franqueig, etc.);Transcripció de documents i elaboració i transcripció de llistes i relacions; Gestió informàtica de dades (domini de l’aplicació informàtica que correspongui en cada cas).; Atenció telefònica i personal sobre els assumptes propis de la secretaria administrativa del centre; Recepció i comunicació d’avisos, encàrrecs interns i incidències del personal (baixes, permisos, etc.); Realització de comandes de material, comprovació d’albarans, etc., d’acord amb l’encàrrec rebut per la direcció o la secretaria del centre; Manteniment de l’inventari; Control de documents comptables simples; Exposició i distribució de la documentació d’interès general que estigui al seu abast (disposicions, comunicats, etc.).\nExperiència: Experiència 2 mesos. En llocs similars. Competències / coneixements: Els requisits per ocupar aquest lloc de treball són: titulació de graduat escolar, ESO, de formació professional de primer grau o equivalent i, coneixements de nivell de suficiència de llengua catalana (C1).\nRequisits: Disponibilitat de vehicle. català (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral temporal (1 mesos)\nJornada completa",
-"flags": [
-"lang_level",
-"diploma",
-"exp:2"
-],
-"why": {
-"lang_level": "titulacio de graduat escolar eso de formacio professional de primer grau o equivalent i coneixements de nivell de suficiencia de llengua catalana c1",
-"diploma": "titulacio de graduat escolar eso de formacio professional de primer grau o equivalent i coneixements de nivell de suficiencia de llengua catalana c1"
-},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92326139",
-"title": "INFERMERS/ES A JORNADA COMPLETA ESTABLE A PREMIÀ DE MAR",
-"town": "Premià de Mar",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326139",
-"published": "2026-10-02",
-"modified": "",
-"company": "ONACARE GLOBAL S.L",
-"salary": "1979-2309 €/mes",
-"text": "Promoció de la salut, valoració integral dels usuaris.\nAdministrar i fer el seguiment de la medicació i dels tractaments prescrits pel professional mèdic.\nCoordinació amb CAP, Hospital, i serveis especialitzats segons necessitat.\nPresa i control de constants, i extraccions.\nAdministració de medicació, coordinació amb farmàcia segons modificacions i/o prescripcions mèdiques.\nRealització de cures.\nControl de les històries clíniques i expedients.\nControl del correcte estat higiènic de les persones usuàries i de les instal·lacions.\nComunicació continuada amb els familiars dels usuaris.\nDisseny i participació activa del PAI.\nCoordinació amb l'equip interdisciplinari en l'atenció integral dels usuaris.\nFormació sanitària a l'equip i supervisió de les tasques delegades.\nExperiència: \nRequisits: \nEstudis: GRAU INFERMERIA\nContracte laboral indefinit\nJornada completa",
-"flags": [],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
 "id": "FA92326249",
 "title": "AUXILIAR ADMINISTRATIU/IVA",
 "town": "Premià de Mar",
@@ -9913,78 +9779,6 @@
 ],
 "why": {},
 "first_seen": "2026-12-23 10:48"
-},
-{
-"src": "feinaactiva",
-"id": "FA92326058",
-"title": "PSICÒLEG/ÒLOGA GENERAL SANITARI/ÀRIA",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326058",
-"published": "2026-10-02",
-"modified": "",
-"company": "TDAH VALLÈS",
-"salary": "",
-"text": "Responsabilitats\nOferir atenció psicològica individual.\nDur a terme la valoració i el seguiment dels casos assignats.\nEstablir els objectius d’intervenció en funció de les necessitats de cada persona.\nFer el seguiment de l’evolució de les persones ateses.\nMantenir una comunicació professional amb les famílies quan el cas ho requereixi.\nCoordinar-se amb l’equip de professionals de TDAH Vallès.\nElaborar els registres i la documentació corresponents a l’activitat professional realitzada.\nExperiència: Experiència 1 anys. Es requereix una experiència mínima d’un any com a psicòleg/òloga general sanitari/ària en l’atenció psicològica individual, la valoració de casos, la definició d’objectius terapèutics i el seguiment de l’evolució de les persones ateses.\nEs valorarà l’experiència amb població infantil, adolescent i/o adulta, especialment amb persones amb TDAH o altres condicions del neurodesenvolupament, així com en l’orientació a famílies i el treball coordinat amb equips multidisciplinaris.. Competències / coneixements: Formació i/o experiència en TDAH.\nFormació en neurodivergències.\nExperiència professional amb població infantil, adolescent i/o adulta.\nExperiència en el treball coordinat amb famílies i altres professionals.\nRequisits: \nEstudis: Psicologia, Psicologia General Sanitaria\nContracte mercantil (només ofertes)\nJornada parcial tarda (20 hores - fix i periòdic de caràcter discontinu)",
-"flags": [
-"exp:1"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92326060",
-"title": "NEUROPSICÒLEG/ÒLOGA",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326060",
-"published": "2026-10-02",
-"modified": "",
-"company": "TDAH VALLÈS",
-"salary": "",
-"text": "La persona seleccionada desenvoluparà principalment les funcions següents:\n- Realització d’avaluacions neuropsicològiques completes en població infantil, adolescent i adulta.\n- Exploració de les funcions cognitives, executives i atencionals, la memòria, el llenguatge, l’aprenentatge i el funcionament socioemocional.\n- Realització de diagnòstics diferencials, especialment en casos de possible TDAH, TEA, trastorns de l’aprenentatge i altres condicions que puguin presentar simptomatologia coincident o comorbiditat.\n- Selecció, administració, correcció i interpretació de proves neuropsicològiques i qüestionaris estandarditzats.\n- Integració de la informació procedent d’entrevistes clíniques, proves, la família, els centres educatius i altres professionals.\n- Elaboració d’informes neuropsicològics i diagnòstics, amb conclusions i orientacions d’intervenció.\n- Realització d’entrevistes de devolució de resultats a les persones avaluades i/o a les seves famílies.\n- Orientació a les famílies i coordinació amb centres educatius i altres professionals quan el cas ho requereixi.\n- Participació en reunions clíniques i coordinació amb l’equip multidisciplinari de TDAH Vallès.\nExperiència: Experiència 3 anys. Es requereix una experiència mínima de 3 anys en l’avaluació neuropsicològica de població infantil, adolescent i adulta, amb experiència en el diagnòstic diferencial de TDAH, TEA, trastorns de l’aprenentatge i altres condicions del neurodesenvolupament.\nLa persona candidata haurà de tenir experiència en l’administració i interpretació de proves neuropsicològiques estandarditzades, l’elaboració d’informes clínics i la devolució de resultats a les persones avaluades i les seves famílies. Es valorarà l’experiència en orientació familiar, coordinació amb centres educatius i treball en equips multidisciplinaris.. Competències / coneixements: Competències del lloc de treball:\n- Capacitat d’avaluació neuropsicològica i de diagnòstic diferencial en població infantil, adolescent i adulta.\n- Domini de l’administració, correcció i interpretació de proves neuropsicològiques estandarditzades.\n- Capacitat d’integrar informació clínica i elaborar informes rigorosos, clars i entenedors.\n- Coneixement del TDAH, el TEA, els trastorns de l’aprenentatge i altres condicions del neurodesenvolupament.\n- Habilitats de comunicació, escolta activa i empatia amb les persones avaluades i les seves famílies.\n- Capacitat d’orientació a famílies i de coordinació amb centres educatius i altres pro",
-"flags": [
-"exp:3"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92326072",
-"title": "OPERARIO/A DE PRODUCCION PARA PLANTA DE RECLAJE DE ST. ADRIA DEL BESOS",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326072",
-"published": "2026-10-02",
-"modified": "",
-"company": "EVEREST GLOBAL, S.A.",
-"salary": "2000-2300 €/mes",
-"text": "La persona seleccionada se incorporará a una planta de reciclaje de residuos, participando en las tareas operativas necesarias para el correcto funcionamiento de las instalaciones.\nSu trabajo estará orientado a la clasificación, manipulación y gestión de residuos, así como al mantenimiento del orden y la limpieza de las áreas de trabajo, siguiendo los procedimientos internos, las normas de seguridad y las buenas prácticas ambientales.\nFormará parte del equipo de planta, colaborando activamente para garantizar un proceso eficiente, seguro y conforme a la normativa vigente.\nExperiència: Experiència 3 mesos. Experiencia como operario en plantas de reciclaje o bien como operario en linea de producción.\nRequisits: \nEstudis: \nContracte laboral temporal (6 mesos)\nJornada completa",
-"flags": [
-"exp:3"
-],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92326074",
-"title": "MAQUINISTAS DE PALA CARGADORA Y/O GIRATORIA(H/M)",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326074",
-"published": "2026-10-02",
-"modified": "",
-"company": "EVEREST GLOBAL, S.A.",
-"salary": "2000-2500 €/mes",
-"text": "Manejo de maquinaria giratoria con pulpo para la alimentación de líneas de selección, manipulación de residuos y carga de camiones.\nManejo de pala cargadora para el acopio, movimiento y carga de materiales dentro de la planta.\nOrganización de materiales y residuos para asegurar un flujo de trabajo ordenado y eficiente.\nApoyo a los procesos de clasificación, reciclaje y valorización de residuos.\nControl visual del correcto funcionamiento de la maquinaria y comunicación de incidencias al responsable de planta.\nRealización de revisiones básicas diarias de la maquinaria (comprobaciones visuales, limpieza y engrase básico cuando proceda).\nMantenimiento del orden y la limpieza en las zonas de trabajo.\nCumplimiento estricto de los procedimientos de seguridad, PRL y medio ambiente.\nUso correcto de los equipos de protección individual (EPI).\nColaboración con el resto del equipo de planta en tareas operativas cuando sea necesario.\nExperiència: Experiència 1 anys. Experiencia previa como maquinista de pala cargadora.\nExperiencia en el manejo de maquinaria giratoria equipada con pulpo.. Competències / coneixements: Conocimiento y manejo seguro de maquinaria pesada en entorno industrial.\nCapacidad para trabajar siguiendo procedimientos de seguridad.\nCompromiso con el orden, la limpieza y las buenas prácticas ambientales.\nRequisits: \nEstudis: \nContracte laboral indefinit\nJornada completa",
-"flags": [
-"exp:1"
-],
-"why": {},
-"first_seen": ""
 },
 {
 "src": "feinaactiva",
@@ -11668,29 +11462,6 @@
 },
 {
 "src": "feinaactiva",
-"id": "FA92326165",
-"title": "CUINER/A ESCOLA BRESSOL SANT ADRIA DE BESSOS (SUBSTITUCIONS)",
-"town": "Sant Adrià de Besòs",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326165",
-"published": "2026-10-02",
-"modified": "",
-"company": "L'EINA COOPERATIVA",
-"salary": "1487-1487 €/mes",
-"text": "- Preelaboració, preparació, conservació, finalització, presentació i servei de tot tipus d’elaboracions.\nculinàries en l’àmbit de la producció en cuina, seguint els protocols de qualitat establerts i actuant segons normes d’higiene, prevenció de riscos laborals i protecció ambiental.\n- Gestió de proveïdors.\nExperiència: Experiència 1 anys. Experiència mínima d’1 any en lloc similar. Es valorarà molt positivament la disponibilitat de titulació\n(CFGM Cuina i gastronomia, CFGS Direcció de cuina o similar), així com la titulació en relació a l’àmbit de\nl’alimentació de la primera infantesa.. Competències / coneixements: - Capacitat de treball en equip.\n- Experiència mínima d’1 any en lloc similar. Es valorarà molt positivament la disponibilitat de titulació\n(CFGM Cuina i gastronomia, CFGS Direcció de cuina o similar), així com la titulació en relació a l’àmbit de\nl’alimentació de la primera infantesa.\n- Capacitat de treball en equip.\nRequisits: \nEstudis: Cuina, Cuina\nContracte laboral indiferent (10 mesos)\nJornada intensiva",
-"flags": [
-"diploma",
-"kitchen_meat_alcohol",
-"exp:1"
-],
-"why": {
-"diploma": "cfgm cuina i gastronomia cfgs direccio de cuina o similar aixi com la titulacio en relacio a lambit de … cfgm cuina i gastronomia cfgs direccio de cuina o similar aixi com la titulacio en relacio a lambit de",
-"kitchen_meat_alcohol": "cuiner a escola bressol sant adria de bessos substitucions … culinaries en lambit de la produccio en cuina seguint els protocols de qualitat establerts i actuant segons normes dhigiene prevencio de riscos laborals i prote … cfgm cuina i gastronomia cfgs direccio de cuina o similar aixi com la titulacio en relacio a lambit de"
-},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
 "id": "FA92326447",
 "title": "TALLERISTA PER IMPARTIR TALLER DE \"GIMNÀSTICA DE MANTENIMENT\" A UN CASAL CÍVIC DE SANT ADRIÀ DE BESÒS",
 "town": "Sant Adrià de Besòs",
@@ -12700,45 +12471,6 @@
 "salary": "2648-2648 €/mes",
 "text": "-Efectuar tot tipus de reparacions, aigua, llum, etc. \n-Fer les adaptacions en els espais que estiguin al seu abast i que li siguin encomanats, per contribuir al confort dels usuaris. \n-Realitzar la reparació de les incidències que li siguin encomanades. \n-Realitzar les reparacions necessàries per passar les inspeccions periòdiques reglamentàries en matèria de seguretat industrial (electricitat, equips a pressió, gas, instal·lacions contra incendis i prevenció i control de la legionel·losi i el RITE), seguint instruccions del seu responsable.\nExperiència: \nRequisits: Permisos de conduir: b\nEstudis: \nContracte laboral indefinit\nJornada completa",
 "flags": [],
-"why": {},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92326107",
-"title": "AYUDANTE DE COCINA(H/M)",
-"town": "Vilassar de Dalt",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326107",
-"published": "2026-10-02",
-"modified": "",
-"company": "FUNDACIÓ",
-"salary": "",
-"text": "-Elaboración de comidas siguiendo las recetas y procesos establecidos.\n-Mantener la limpieza y el orden en todas las áreas de trabajo.\n-Uso correcto y seguro de la maquinaria y utensilios de cocina.\n-Apoyo al departamento de envasado y distribución.\n-Cumplimiento de las directrices y procedimientos marcados por la persona responsable.\n-Contribuir a un buen clima laboral dentro del equipo.\nExperiència: Experiència 1 anys. Se requiere experiencia mínima de 1 año en un puesto similar, o experiencia en hostelería, cocina de colectividades o en el sector industrial.. Competències / coneixements: -Puntualidad y compromiso con el puesto.\n-Capacidad para seguir instrucciones de manera precisa.\n-Disposición para aprender y comprender los procesos y recetas de cocina.\n-Habilidad para mantener altos estándares de limpieza e higiene.\n-Trabajo en equipo y actitud positiva.\n-Flexibilidad para apoyar en distintas áreas según sea necesario.\nRequisits: Disponibilitat de vehicle. espanyol (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral indefinit\nJornada intensiva",
-"flags": [
-"kitchen_meat_alcohol",
-"exp:1"
-],
-"why": {
-"kitchen_meat_alcohol": "ayudante de cocina h m … uso correcto y seguro de la maquinaria y utensilios de cocina … se requiere experiencia minima de 1 ano en un puesto similar o experiencia en hosteleria cocina de colectividades o en el sector industrial"
-},
-"first_seen": ""
-},
-{
-"src": "feinaactiva",
-"id": "FA92326110",
-"title": "MOZO/A DE ALMACÉN POLIVALENTE",
-"town": "Vilassar de Dalt",
-"town_note": "",
-"url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326110",
-"published": "2026-10-02",
-"modified": "",
-"company": "FUNDACIÓ FERRER SOCIAL JUSTICE",
-"salary": "",
-"text": "La persona seleccionada será responsable de la gestión integral de almacén:\n-Gestión de entradas y salidas de mercancía.\n-Preparación de pedidos.\n-Organización de expediciones.\n-Control y archivo de albaranes y documentación logística.\n-Registro y actualización de datos en sistema informático.\n-Control de stock e inventario.\n-Mantenimiento del orden y la correcta organización del almacén.\n-Apoyo puntual al departamento de producción en caso de necesidad.\nExperiència: Experiència 1 anys. -Gestión de entradas y salidas de mercancía.\n-Preparación de pedidos.\n-Organización de expediciones.\n-Control y archivo de albaranes y documentación logística.\n-Registro y actualización de datos en sistema informático.\n-Control de stock e inventario.\n-Mantenimiento del orden y la correcta organización del almacén.\n-Apoyo puntual al departamento de producción en caso de necesidad.. Competències / coneixements: -Manejo básico de herramientas informáticas.\n-Trabajo en equipo y buena actitud en el entorno laboral.\n-Adaptabilidad a distintas tareas dentro del almacén.\nRequisits: Disponibilitat de vehicle. espanyol (parlat Superior, escrit Superior)\nEstudis: \nContracte laboral indefinit\nJornada intensiva",
-"flags": [
-"exp:1"
-],
 "why": {},
 "first_seen": ""
 },
@@ -18680,22 +18412,6 @@
 },
 {
 "src": "meditempus",
-"id": "administrativo-a-servicios-centralizados",
-"title": "ADMINISTRATIVO/A SERVICIOS CENTRALIZADOS",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://www.meditempus.com/oferta/administrativo-a-servicios-centralizados/",
-"published": "2026-12-18",
-"modified": "",
-"company": "",
-"salary": "",
-"text": "ADMINISTRATIVO/A SERVICIOS CENTRALIZADOS - Meditempus ADMINISTRATIVO/A SERVICIOS CENTRALIZADOS - Meditempus Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto Login Empleado Cliente Home Soy empresa Busco empleo Franquiciados Sobre nosotros Contacto ADMINISTRATIVO/A SERVICIOS CENTRALIZADOS Funciones - Revisar y validar los expedientes que gestionan.. - Atender la recepción, llamadas y gestión de tiquets mediante una plataforma - Hacer el control diario de todos los tramites que se realizan - Archivo y gestión documental de forma digital Requisitos - Persona organizada, metódica y proactiva - Responsable y capacidad de trabajo en equipo - Persona resolutiva y dinámica con capacidad de gestionar un gran volumen de faena - Empatía para gestionar situaciones difíciles con los gestores - Capacidad de seguir procesos con un método - Gestionar bajo \"timings\" - Se valorará los conocimientos de la normativa de vehiculos y de conductores y trámites de la DGT - Nivel avanzado de Microsoft Office - Catalán y castellano escritos y hablados Se ofrece - Contrato fijo discontinuo + contrato por empresa - Salario entre 18k-19k - Horario de lunes a miércoles de 9:00 a 17:00 - Jueves de 8:00 a 17:00 - Viernes de 8:00 a 15:00 Detalles de la oferta Publicación 18/12/2026 Fecha límite 01/01/2027 Población SABADELL Provincia Barcelona Número de vacantes 1 Inscribirme a esta oferta ¡Síguenos en LinkedIn! SOY EMPRESA BUSCO EMPL",
-"flags": [],
-"why": {},
-"first_seen": "2026-12-26 07:17"
-},
-{
-"src": "meditempus",
 "id": "tecnico-a-nominas-sabadell",
 "title": "TÉCNICO/A NÓMINAS SABADELL",
 "town": "Sabadell",
@@ -18840,40 +18556,6 @@
 "first_seen": "2026-12-04 22:09",
 "repost_of": "randstad:3019733",
 "repost_first_seen": ""
-},
-{
-"src": "randstad",
-"id": "3027784",
-"title": "Tejedor o tejedora con experiencia",
-"town": "Argentona",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/tejedor-o-tejedora-con-experiencia-3027784/",
-"published": "2026-12-01",
-"modified": "",
-"company": "",
-"salary": "10.85-10.85 EUR/HOUR",
-"text": "Conducir máquinas de tejer cintas y anudar.\nAlimentar la máquina o supervisar el buen funcionamiento de la alimentación automática.\nVigilar el buen funcionamiento de las máquinas, instalaciones y accesorios y su correcto ajuste (paso de hilos, controles regulares de las piezas de la máquina, indicadores, aparatos de medida,,,,)\nConducir las máquinas e instalaciones de producción.\nIntervenir para reparar roturas u obstrucciones y corregir los desperfectos, o en caso de mal funcionamiento del dispositivo de reparación automática, volviendo a poner la máquina en funcionamiento.\nTomar las medidas necesarias para corregir las averías imprevistas que afecten a las máquinas, instalaciones, accesorios y material.\nControlar la calidad de los productos, detección de taras o desperfectos según las normas de calidad establecidas.\nParticipar en la puesta a punto, montaje o ajuste de las máquinas en los cambios de partida, averías o reparaciones.\nMantener en buen estado de limpieza la máquina\nIntervenir en el mantenimiento simple de los equipos, máquinas y herramientas.\nCumplir con las normas de seguridad de su puesto de trabajo.\nRegistrar los datos técnicos relativos al desarrollo del trabajo y a los resultados de la producción y de la calidad. Requisitos del puesto: - Experiencia previa como tejedor o tejedora\n- Vehículo para desplazarse hasta el centro de trabajo Formación: Educación Secundaria Obligatoria\n Conocimientos: Tejeduría\nTus beneficios: - Puesto de tejedor o tejedora, se ofrece formación\n- Contrato temporal (inicialmente 2 meses), con continuidad con Randstad + incorporación por empresa\n- Incorporación inmediata (posibilidad de esperar a preavisos)\n- Salario: 10,85 euros brutos hora\n- Horarios rotativos de forma semanal de Mañana (6 a 14 ) y tarde (14 a 22)\n- Oportunidad de trabajar en una empresa en expansión con buen clima laboral",
-"flags": [],
-"why": {},
-"first_seen": "2026-12-01 17:25",
-"repost_of": "randstad:3018179",
-"repost_first_seen": ""
-},
-{
-"src": "randstad",
-"id": "3027786",
-"title": "Cosedor o cosedora para sección de tejeduría",
-"town": "Argentona",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/cosedor-o-cosedora-seccion-tejeduria-3027786/",
-"published": "2026-12-01",
-"modified": "",
-"company": "",
-"salary": "10.85-10.85 EUR/HOUR",
-"text": "Conducir máquinas de tejer cintas y anudar.\nAlimentar la máquina o supervisar el buen funcionamiento de la alimentación automática.\nVigilar el buen funcionamiento de las máquinas, instalaciones y accesorios y su correcto ajuste (paso de hilos, controles regulares de las piezas de la máquina, indicadores, aparatos de medida,,,,)\nConducir las máquinas e instalaciones de producción.\nIntervenir para reparar roturas u obstrucciones y corregir los desperfectos, o en caso de mal funcionamiento del dispositivo de reparación automática, volviendo a poner la máquina en funcionamiento.\nTomar las medidas necesarias para corregir las averías imprevistas que afecten a las máquinas, instalaciones, accesorios y material.\nControlar la calidad de los productos, detección de taras o desperfectos según las normas de calidad establecidas.\nParticipar en la puesta a punto, montaje o ajuste de las máquinas en los cambios de partida, averías o reparaciones.\nMantener en buen estado de limpieza la máquina\nIntervenir en el mantenimiento simple de los equipos, máquinas y herramientas.\nCumplir con las normas de seguridad de su puesto de trabajo.\nRegistrar los datos técnicos relativos al desarrollo del trabajo y a los resultados de la producción y de la calidad. Requisitos del puesto: - Experiencia previa como tejedor o tejedora\n- Vehículo para desplazarse hasta el centro de trabajo Formación: Educación Secundaria Obligatoria\n Conocimientos: Tejeduría\nTus beneficios: - Puesto de tejedor o tejedora, se ofrece formación\n- Contrato temporal (inicialmente 2 meses), con continuidad con Randstad + incorporación por empresa\n- Incorporación inmediata (posibilidad de esperar a preavisos)\n- Salario: 10,85 euros brutos hora\n- Horarios rotativos de forma semanal de Mañana (6 a 14 ) y tarde (14 a 22)\n- Oportunidad de trabajar en una empresa en expansión con buen clima laboral",
-"flags": [],
-"why": {},
-"first_seen": "2026-12-01 17:25"
 },
 {
 "src": "randstad",
@@ -19338,48 +19020,6 @@
 ],
 "why": {
 "diploma": "ingeniero tecnico grado licenciado"
-},
-"first_seen": ""
-},
-{
-"src": "randstad",
-"id": "3020146",
-"title": "Gestor/a Mantenimiento",
-"town": "Badalona",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/gestor-a-mantenimiento-3020146/",
-"published": "2026-11-03",
-"modified": "",
-"company": "",
-"salary": "23000-30000 EUR/YEAR",
-"text": "Gestión integral de contratos de mantenimiento: altas y bajas de equipos, actualización de tarifas, renovaciones anuales y modificaciones a petición del cliente (ampliaciones de cobertura, variaciones de servicio, etc.).\nPlanificación y seguimiento de preventivos: emisión de listados mensuales de revisiones programadas y coordinación del calendario de trabajo con los técnicos.\nGestión de órdenes de trabajo (SAT): creación, asignación, seguimiento activo y cierre de incidencias y revisiones preventivas.\nSupervisión y control de informes técnicos: revisión exhaustiva de los partes generados por los técnicos, detección de necesidades de reparación o reposición y envío final documentado al cliente.\nElaboración y seguimiento de presupuestos: confección de ofertas económicas derivadas de las revisiones técnicas y gestión comercial de las mismas con el cliente hasta su aprobación.\nFacturación: emisión y control periódico de las cuotas derivadas de los contratos de mantenimiento.\nManejo de sistemas de gestión: introducción, cruce y análisis fluido de datos entre el software ERP y la plataforma SAT. Requisitos del puesto: Experiencia: Mínimo 2-3 años en puestos de administración operativa, gestión de servicios de asistencia técnica (SAT), contratos o soporte a operaciones.\nHerramientas informáticas:\nDominio de Microsoft Office (Excel a nivel medio/avanzado con manejo fluido de fórmulas y funciones matemáticas; Word y Outlook).\nExperiencia y agilidad en el uso combinado de software de gestión empresarial (ERP) y aplicaciones de gestión de partes de trabajo / SAT.\nCompetencias clave:\nExcelentes dotes de comunicación para el trato continuo con clientes, técnicos y dirección.\nElevada capacidad de organización, orden y seguimiento de tareas/calendarios.\nPerfil resolutivo, proactivo y con orientación a la resolución eficaz de imprevistos. Formación: Ciclo Formativo Grado Medio\n Experiencia: 2 años\nTus beneficios: Retribución salarial: según valía y experiencia aportada, con proyección y plan de incremento salarial progresivo.\nHorario: de lunes a viernes de 8:00 h a 17:30 h (con 1 h 30 min para almuerzo/comida, coordinado con el equipo).\nEntorno y desarrollo: incorporación a un equipo profesional, cercano y consolidado, con estabilidad laboral a largo plazo.",
-"flags": [
-"diploma",
-"exp:2"
-],
-"why": {
-"diploma": "ciclo formativo grado medio"
-},
-"first_seen": ""
-},
-{
-"src": "randstad",
-"id": "3021068",
-"title": "Gestor/a Mantenimiento",
-"town": "Badalona",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/gestor-a-mantenimiento-3021068/",
-"published": "2026-11-05",
-"modified": "",
-"company": "",
-"salary": "23000-30000 EUR/YEAR",
-"text": "Gestión integral de contratos de mantenimiento: altas y bajas de equipos, actualización de tarifas, renovaciones anuales y modificaciones a petición del cliente (ampliaciones de cobertura, variaciones de servicio, etc.). Requisitos del puesto: Experiencia: Mínimo 2-3 años en puestos de administración operativa, gestión de servicios de asistencia técnica (SAT), contratos o soporte a operaciones. Formación: Ciclo Formativo Grado Medio\n Conocimientos: Gestor\n Experiencia: 2 años\nTus beneficios: Retribución salarial: según valía y experiencia aportada, con proyección y plan de incremento salarial progresivo.",
-"flags": [
-"diploma",
-"exp:2"
-],
-"why": {
-"diploma": "ciclo formativo grado medio"
 },
 "first_seen": ""
 },
@@ -20625,31 +20265,6 @@
 },
 {
 "src": "randstad",
-"id": "3027829",
-"title": "Responsable Operaciones Logisticas",
-"town": "Mollet del Vallès",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/responsable-operaciones-logisticas-3027829/",
-"published": "2026-12-01",
-"modified": "",
-"company": "",
-"salary": "28500-30000 EUR/YEAR",
-"text": "Reportando a tu manager:\n- Gestión de horarios e incidencias\n- Gestión de la formación\n- Trato directo con cliente final e interlocución con el mismo\n- Organización del servicio con aprox. 8 personas a cargo.\n- Resolución de problemas derivados de cambios Requisitos del puesto: Formación: Bachillerato\n Idiomas: Catalán: C1, Castellano: C1\n Conocimientos: Microsoft Excel\n Experiencia: 2 años\n- Experiencia en entornos logísticos/operativos\n- Experiencia gestionando equipos de hasta 8 personas\n- Acostumbrado a reportar tanto a superiores como a equipo directo Formación: FP Grado Medio\n Conocimientos: Carretillero\n Experiencia: 2 años\nTus beneficios: - Salario competitivo de 30.000 euros brutos anuales.\n- Horario central aunque se necesita disponibilidad para trabajar un sabado al mes y se computa como horas extras.\n- Posibilidad de crecer en un entorno dinámico con posibilidades de cambios y mayores responsabilidades",
-"flags": [
-"forklift",
-"lang_level",
-"diploma",
-"exp:2"
-],
-"why": {
-"forklift": "carretillero",
-"lang_level": "c1 castellano … c1",
-"diploma": "fp grado medio"
-},
-"first_seen": "2026-12-01 17:25"
-},
-{
-"src": "randstad",
 "id": "3031222",
 "title": "Operario/a mezclas y compresión/lacado farma",
 "town": "Mollet del Vallès",
@@ -21533,50 +21148,6 @@
 "first_seen": "2026-12-30 11:11",
 "repost_of": "randstad:3024069",
 "repost_first_seen": ""
-},
-{
-"src": "randstad",
-"id": "3027854",
-"title": "Recepcionista junior con inglés",
-"town": "Sant Adrià de Besòs",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/recepcionista-junior-con-ingles-3027854/",
-"published": "2026-12-01",
-"modified": "",
-"company": "",
-"salary": "21000-24000 EUR/YEAR",
-"text": "- Recibir y atender a visitantes, armadores y representantes marítimos.\n- Gestionar llamadas telefónicas y correos electrónicos.\n- Orientar sobre trámites relacionados con Reservas y movimientos de embarcaciones, Permisos de navegación, Certificados marítimos ...\n- Registrar y canalizar correspondencia interna y externa.\n- Apoyar en la gestión y archivo de documentación.\n- Apoyar en la gestión y archivo de documentación.\n- Comercializar los servicios de las diferentes áreas de negocio marítimo. Requisitos del puesto: Formación Académica\n Bachillerato concluido (deseable estudios técnicos o administrativos).\n Deseable conocimientos en sector marítimo.\nExperiencia\n 1 año en atención al cliente o recepción.\n Deseable experiencia en sector marítimo.\nConocimientos\nManejo de paquetería Office.\nRedacción formal de documentos.\nConocimiento básico de terminología marítima.\nDeseable nivel intermedio de inglés. (B2 mínimo)\nCompetencias\nExcelente comunicación verbal y escrita.\nOrganización y atención al detalle.Trato cordial y profesional.\nCapacidad para trabajar bajo presión. Formación: Educación Secundaria Obligatoria\n Conocimientos: Marinería\n, Yates\n, Puerto deportivo\n, Título de patrón de embarcaciones de recreo\n Experiencia: 1 año\nTus beneficios: Trabajo presencial en instalaciones portuarias.\nHorario de lunes a domingo de 9 a 18h con 2 días de fiesta semanales\nDisponibilidad para trabajar fines de semana con posibilidad de ajustes según\noperaciones.\nBanda salarial fijo + variable 21k-24k\nContrato indefinido con 3 meses de prueba",
-"flags": [
-"lang_level",
-"english",
-"exp:1"
-],
-"why": {
-"lang_level": "b2 minimo"
-},
-"first_seen": "2026-12-01 17:25"
-},
-{
-"src": "randstad",
-"id": "3027912",
-"title": "Recepcionista fin de semana + festivos",
-"town": "Sant Adrià de Besòs",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/recepcionista-fin-semana-festivos-3027912/",
-"published": "2026-12-01",
-"modified": "",
-"company": "",
-"salary": "20000-23000 EUR/YEAR",
-"text": "- Recibir y atender a visitantes, armadores y representantes marítimos.\n- Gestionar llamadas telefónicas y correos electrónicos.\n- Orientar sobre trámites relacionados con Reservas y movimientos de embarcaciones, Permisos de navegación, Certificados marítimos ...\n- Registrar y canalizar correspondencia interna y externa.\n- Apoyar en la gestión y archivo de documentación.\n- Apoyar en la gestión y archivo de documentación.\n- Comercializar los servicios de las diferentes áreas de negocio marítimo. Requisitos del puesto: Formación Académica\n Bachillerato concluido (deseable estudios técnicos o administrativos).\n Deseable conocimientos en sector marítimo.\nExperiencia\n 1 año en atención al cliente o recepción.\n Deseable experiencia en sector marítimo.\nConocimientos\nManejo de paquetería Office.\nRedacción formal de documentos.\nConocimiento básico de terminología marítima.\nDeseable nivel intermedio de inglés. (B2 mínimo)\nCompetencias\nExcelente comunicación verbal y escrita.\nOrganización y atención al detalle.Trato cordial y profesional.\nCapacidad para trabajar bajo presión. Formación: Educación Secundaria Obligatoria\n Conocimientos: Marinería\n, Yates\n, Puerto deportivo\n, Título de patrón de embarcaciones de recreo\n Experiencia: 1 año\nTus beneficios: Trabajo presencial en instalaciones portuarias.\nHorario de fin de semana + festivos de 9 a 18h\nBanda salarial fijo + variable 20k-23k\nContrato indefinido con 3 meses de prueba",
-"flags": [
-"lang_level",
-"english",
-"exp:1"
-],
-"why": {
-"lang_level": "b2 minimo"
-},
-"first_seen": "2026-12-01 17:25"
 },
 {
 "src": "randstad",
