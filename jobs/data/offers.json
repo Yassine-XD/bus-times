@@ -1,46 +1,46 @@
 {
-"built": "2027-01-01 21:27 UTC",
+"built": "2027-01-02 07:45 UTC",
 "sources": {
 "xaloc": {
 "ok": false,
 "error": "URLError: <urlopen error timed out>",
-"at": "2027-01-01 21:29"
+"at": "2027-01-02 07:47"
 },
 "feinaactiva": {
 "ok": true,
 "count": 591,
-"secs": 5,
-"at": "2027-01-01 21:29"
+"secs": 6,
+"at": "2027-01-02 07:47"
 },
 "eurofirms": {
 "ok": true,
-"count": 60,
+"count": 58,
 "secs": 1,
-"at": "2027-01-01 21:29"
+"at": "2027-01-02 07:47"
 },
 "randstad": {
 "ok": true,
-"count": 129,
-"secs": 167,
-"at": "2027-01-01 21:32"
+"count": 126,
+"secs": 179,
+"at": "2027-01-02 07:50"
 },
 "iman": {
 "ok": true,
 "count": 286,
-"secs": 50,
-"at": "2027-01-01 21:33"
+"secs": 53,
+"at": "2027-01-02 07:51"
 },
 "ras": {
 "ok": true,
 "count": 82,
-"secs": 3,
-"at": "2027-01-01 21:33"
+"secs": 4,
+"at": "2027-01-02 07:51"
 },
 "meditempus": {
 "ok": true,
 "count": 22,
 "secs": 1,
-"at": "2027-01-01 21:33"
+"at": "2027-01-02 07:51"
 }
 },
 "offers": [
@@ -301,22 +301,6 @@
 },
 {
 "src": "eurofirms",
-"id": "021-022237",
-"title": "Mecánico/a de Mantenimiento",
-"town": "Granollers",
-"town_note": "",
-"url": "https://jobs.eurofirms.com/es/es/granollers/mecanico-a-de-mantenimiento-021-022237",
-"published": "2026-11-26",
-"modified": "",
-"company": "",
-"salary": "28.0-29.0 EUR/YEAR",
-"text": "Empresa del sector metal situada en Granollers necesita incorporar un/a Mecánico/a de Mantenimiento para incorporar de forma estable (contrato indefinido). La persona seleccionada realizará las siguientes funciones:\n Mantenimiento preventivo, correctivo y predictivo de las instalaciones industriales.\n Diagnosticar y reparar averías mecánicas en equipos de proceso, sistemas de transporte, motores, bombas, ventiladores y líneas de producción.\n Participar en la puesta en marcha, mejora y modificación de equipos en instalaciones productivas.\n Colaborar con los equipos mecánicos y de producción durante las paradas programadas y actuaciones de mantenimiento.\n Detectar oportunidades de mejora para aumentar la fiabilidad, disponibilidad y eficiencia de los equipos de planta.\n Registrar las intervenciones realizadas en el sistema de gestión de mantenimiento.\n Entre otras tareas propias del puesto de trabajo.",
-"flags": [],
-"why": {},
-"first_seen": "2026-11-26 13:04"
-},
-{
-"src": "eurofirms",
 "id": "021-022510",
 "title": "Manipulador/a",
 "town": "Granollers",
@@ -330,22 +314,6 @@
 "flags": [],
 "why": {},
 "first_seen": "2026-12-22 20:31"
-},
-{
-"src": "eurofirms",
-"id": "021-021293",
-"title": "Técnico/a Comprimidos | Contrato indefinido",
-"town": "La Roca del Vallès",
-"town_note": "",
-"url": "https://jobs.eurofirms.com/es/es/roca-del-valles--la/tecnico-a-comprimidos---contrato-indefinido-021-021293",
-"published": "2026-12-17",
-"modified": "",
-"company": "",
-"salary": "23000-25000 EUR/YEAR",
-"text": "Buscamos incorporar un/a Operario/a con experiencia en maquinaria de producción del sector farmacéutico, nutracéuticos o alimentario. Para hacer las siguientes tareas:\n Preparar, montar y ajustar punzones y matrices según el producto a fabricar.\n Verificar el estado y limpieza de las máquinas.\n Cumplir con las normas de seguridad, higiene y buenas prácticas de fabricación.\n Entre otras tareas propias del puesto de trabajo.",
-"flags": [],
-"why": {},
-"first_seen": "2026-12-17 19:16"
 },
 {
 "src": "eurofirms",
@@ -18513,29 +18481,6 @@
 },
 {
 "src": "randstad",
-"id": "3028007",
-"title": "Personal para limpieza de cocina incorporación inmediata",
-"town": "Alella",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/personal-limpieza-cocina-incorporacion-inmediata-3028007/",
-"published": "2026-12-02",
-"modified": "",
-"company": "",
-"salary": "11.41-11.41 EUR/HOUR",
-"text": "Colocar y mover materia prima, limpieza cocina.\nCinta de emplatado\nLimpieza: basculante, freidora, armario caliente, fuegos, cuchillos, lavavajillas, campana\nTren de limpieza\nPreparación de platos Requisitos del puesto: Residencia cerca de Alella Formación: Sin estudios\n Conocimientos: Personal de limpieza\n, Limpieza de equipos\n Experiencia: 1 año\nTus beneficios: Incorporación inmediata - Disponibilidad completa\n11,41 euros brutos hora\nTemporal",
-"flags": [
-"kitchen_meat_alcohol",
-"exp:1"
-],
-"why": {
-"kitchen_meat_alcohol": "personal para limpieza de cocina incorporacion inmediata … colocar y mover materia prima limpieza cocina"
-},
-"first_seen": "2026-12-02 08:44",
-"repost_of": "randstad:3024647",
-"repost_first_seen": ""
-},
-{
-"src": "randstad",
 "id": "3029247",
 "title": "Técnico/a mantenimiento industrial",
 "town": "Arenys de Mar",
@@ -19025,30 +18970,6 @@
 },
 {
 "src": "randstad",
-"id": "3028471",
-"title": "Administrativo 28, 29, 30 i 31 de diciembre, y 4 y 5 de enero de 15:00 a 19:00 h",
-"town": "Badalona",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/administrativo-28-29-30-i-31-diciembre-y-4-y-5-enero-1500-a-1900-h-3028471/",
-"published": "2026-12-02",
-"modified": "",
-"company": "",
-"salary": "11.01-11.01 EUR/HOUR",
-"text": "- Atender a los usuarios que llegan en recepción.\n- Atención multicanal (presencial, telefónica, mail).\n- Gestión de agendas de los distintos profesionales del centro, así como organizar los ditintontos espacios y dependencias del centro.\n- Dar soporte administrativo i gestión documental, así como colaborar con los distintos organismos.\n- Control y gestión de la BBDD y confidencialidad de esta. Requisitos del puesto: - Experiencia previa como personal administrativo.\n- Catalán, castellano e inglés. Formación: Licenciado\n Idiomas: Catalán\n: B2\n Conocimientos: Microsoft Office\n Experiencia: 1 año\nTus beneficios: Salario según convenio de 11,01¿ brutos / hora.\nHorario de turno de tarde: de 15:00 a 19:00 de lunes a viernes.\nContrato temporal.\nOficinas ubicadas a pocos metros de la estación de metro La Salut (Badalona).",
-"flags": [
-"lang_level",
-"diploma",
-"english",
-"exp:1"
-],
-"why": {
-"lang_level": "b2",
-"diploma": "licenciado"
-},
-"first_seen": "2026-12-02 22:45"
-},
-{
-"src": "randstad",
 "id": "3030164",
 "title": "Promotor/a (BADALONA - Turno rotativo mañana y tarde)",
 "town": "Badalona",
@@ -19176,6 +19097,28 @@
 "diploma": "licenciado"
 },
 "first_seen": "2026-12-29 11:33"
+},
+{
+"src": "randstad",
+"id": "3034763",
+"title": "Conductor/a VTC jornada completa turno tarde-noche (Barcelona)",
+"town": "Badalona",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/conductor-a-vtc-jornada-completa-turno-tarde-noche-barcelona-3034763/",
+"published": "2027-01-02",
+"modified": "",
+"company": "",
+"salary": "1400-1800 EUR/MONTH",
+"text": "Te encargarás de recoger clientes con puntualidad asegurando que lleguen correctamente a su destino. Requisitos del puesto: - Carnet de conducir tipo b con 8 o más puntos.\n- 2 años de antigüedad en el carnet de conducir.\n- Se valorará conocimientos en navegador Waze, así como de la ciudad de Barcelona. Formación: Sin estudios\n Conocimientos: Permiso de conducir clase B\nTus beneficios: Se acoge al Convenio Colectivo IAAVB2014 y de empresa: Vector Ronda Teleport, SL\n- Contrato indefinido (directamente con la empresa).\n- Sueldo fijo: 1.424,50¿ brutos / mes + incentivos mensuales por facturación, bonos semanales y propinas.\n- En jornada completa: dos días libres a la semana (Lunes a Jueves) y cada 5 semanas (Domingo y Lunes)\n- Sistema de descansos especiales cada 6 meses y 12 meses.\n- Vehículos de empresa, Todos los coches son CERO o ECO, y cuentan con coches tanto manuales como automáticos.\n - Tarjeta gasolina, seguro para tramitación de multas y teléfono móvil.\n- Formación a cargo de la empresa.\n- Promoción interna y desarrollo dentro de la compañía.\n- Puntos concertados de limpieza de vehículo.\n- Vehículo de empresa, tarjeta gasolina, seguro para tramitación de multas y teléfono móvil.\n- Promoción interna y desarrollo dentro de la compañía.\n- Sesiones de fisioterapia: a domicilio por 8¿ (la compañía pagará el 80% de la sesión)",
+"flags": [
+"car"
+],
+"why": {
+"car": "carnet de conducir tipo b con 8 o mas puntos … 2 anos de antiguedad en el carnet de conducir … permiso de conducir clase b"
+},
+"first_seen": "2027-01-02 07:45",
+"repost_of": "randstad:3033798",
+"repost_first_seen": "2026-12-26 07:17"
 },
 {
 "src": "randstad",
@@ -20786,69 +20729,6 @@
 },
 {
 "src": "randstad",
-"id": "3028262",
-"title": "Electromecánico/a",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/electromecanico-a-3028262/",
-"published": "2026-12-02",
-"modified": "",
-"company": "",
-"salary": "30000-35000 EUR/YEAR",
-"text": "Tus principales funciones serán:\n-Detección de averías y diagnosis.\n-Realizar los mantenimientos preventivos y correctivos, de la maquinaria y las instalaciones generales.\n-Instalación y reparación de los equipos.\n-Puesta en marcha de los equipos de producción(dosificadoras, envasadoras, packaging...) Requisitos del puesto: -CFGS o CFGM en Mantenimiento y servicios a la producción o similar.\n-Experiencia en mantenimientos mecánicos, neumáticos y eléctricos.\n-Ganas de aprender y crecer dentro de la empresa.\n-Vehículo imprescindible. Formación: Ciclo Formativo Grado Medio\n Conocimientos: Electricidad industrial, Neumática industrial, Hidráulica industrial\n, Averías mecánicas, Averías eléctricas\n Experiencia: 2 años\nTus beneficios: - Contrato directo con la empresa.\n- Turno rotativo cada 15 días (Mañana, tarde y noche), con posibilidad de ampliar preferencia en algún turno.\n- Salario según valía (entre 32.000 y 35.000 euros brutos con revisiones salariales anuales) más plus de nocturnidad y posibilidad de hacer horas extras los sábados por la mañana.\n- Desarrollo profesional dentro de una empresa líder en el sector.",
-"flags": [
-"diploma",
-"exp:2"
-],
-"why": {
-"diploma": "cfgs o cfgm en mantenimiento y servicios a la produccion o similar … ciclo formativo grado medio"
-},
-"first_seen": "2026-12-02 12:38"
-},
-{
-"src": "randstad",
-"id": "3028402",
-"title": "Mozo/a",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/mozo-a-3028402/",
-"published": "2026-12-02",
-"modified": "",
-"company": "",
-"salary": "9.5-9.5 EUR/HOUR",
-"text": "Como parte clave de la operativa diaria, tus principales responsabilidades serán:\nRealizar la carga, organización y descarga de la mercancía asignada en el vehículo de empresa. Requisitos del puesto: Experiencia con PDA\nCarnet de Carretillero Formación: Sin estudios\n, Educación Secundaria Obligatoria\n Conocimientos: Carretillero\n, Conductor repartidor\n Experiencia: 1 año\nTus beneficios: Incorporación inmediata en un entorno laboral dinámico y colaborativo.\nContratación: Contrato inicial hasta el 31/12, con posibilidad real de renovación mensual o ampliación de contrato según desempeño y necesidades operativas.",
-"flags": [
-"forklift",
-"exp:1"
-],
-"why": {
-"forklift": "carnet de carretillero formacion … carretillero"
-},
-"first_seen": "2026-12-02 22:45"
-},
-{
-"src": "randstad",
-"id": "3028513",
-"title": "Electricista baja tensión",
-"town": "Sabadell",
-"town_note": "",
-"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/electricista-baja-tension-3028513/",
-"published": "2026-12-02",
-"modified": "",
-"company": "",
-"salary": "30000-30000 EUR/YEAR",
-"text": "Funciones:\n- Ejecución de instalaciones de baja tensión: Montaje y puesta en marcha de sistemas técnicos\nde complejidad sencilla/media con autonomía y rigor profesional.\n- Sistemas de seguridad y visión: Instalación de luminarias para seguridad, proyectores LED,\nsensores industriales y soporte técnico en el despliegue de cámaras con Inteligencia Artificial.\n- Desplazamientos y cobertura operativa: Ejecución de proyectos principalmente en la zona de\nCataluña, con disponibilidad para realizar viajes puntuales a nivel nacional (toda España) según\nnecesidades de proyecto.\n- Desarrollo de división y equipo: Participación activa en la consolidación de la nueva área de\nnegocio, asumiendo progresivamente mayores cotas de responsabilidad y coordinación Requisitos del puesto: - Experiencia técnica contrastada: Perfil no junior; se requiere experiencia previa demostrable en\ninstalaciones de baja tensión y habilidades técnicas sólidas para resolver las intervenciones con\nsolvencia.\n- Iniciativa y visión de futuro: Profesional con vocación de crecimiento, interés en crear y\nestructurar equipo y motivación para asumir un rol de responsabilidad a largo plazo dentro de la\ncompañía.\n- Flexibilidad operativa: Capacidad de adaptación a los horarios y requerimientos operativos de\ncada cliente, especialmente durante los desplazamientos fuera de la zona habitual.\n- Base operativa inicial en Cataluña con disponibilidad para viajes puntuales por toda España.\n- IMPRESCINDIBLE VEHÍCULO Formación: Ciclo Formativo Grado Medio\n Conocimientos: Electricidad\n, Instalaciones eléctricas\n, instalador baja tensión\n Experiencia: 5 años\nTus beneficios: Contrato directo por empresa\nSalario fijo: 30.000 euros brutos anuales + retribución variable según evolución y desempeño.\nHorario: Lunes a jueves de 8:30 a 14:00 y de 15:00 a 18:00 ; viernes de 8:30 a 14:30 h",
-"flags": [
-"diploma",
-"exp:5"
-],
-"why": {
-"diploma": "ciclo formativo grado medio"
-},
-"first_seen": "2026-12-02 22:45"
-},
-{
-"src": "randstad",
 "id": "3029084",
 "title": "Carretillero Sabadell",
 "town": "Sabadell",
@@ -21148,6 +21028,28 @@
 "first_seen": "2026-12-30 11:11",
 "repost_of": "randstad:3024069",
 "repost_first_seen": ""
+},
+{
+"src": "randstad",
+"id": "3034613",
+"title": "Conductor/a VTC jornada completa turno tarde-noche (Barcelona)",
+"town": "Sabadell",
+"town_note": "",
+"url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/conductor-a-vtc-jornada-completa-turno-tarde-noche-barcelona-3034613/",
+"published": "2027-01-02",
+"modified": "",
+"company": "",
+"salary": "1400-1800 EUR/MONTH",
+"text": "Te encargarás de recoger clientes con puntualidad asegurando que lleguen correctamente a su destino. Requisitos del puesto: - Carnet de conducir tipo b con 8 o más puntos.\n- 2 años de antigüedad en el carnet de conducir.\n- Se valorará conocimientos en navegador Waze, así como de la ciudad de Barcelona. Formación: Sin estudios\n Conocimientos: Permiso de conducir clase B\nTus beneficios: Se acoge al Convenio Colectivo IAAVB2014 y de empresa: Vector Ronda Teleport, SL\n- Contrato indefinido (directamente con la empresa).\n- Sueldo fijo: 1.424,50 euros brutos / mes + incentivos mensuales por facturación, bonos semanales y propinas.\n- En jornada completa: dos días libres a la semana (Lunes a Jueves) y cada 5 semanas (Domingo y Lunes)\n- Sistema de descansos especiales cada 6 meses y 12 meses.\n- Vehículos de empresa, Todos los coches son CERO o ECO, y cuentan con coches tanto manuales como automáticos.\n - Tarjeta gasolina, seguro para tramitación de multas y teléfono móvil.\n- Formación a cargo de la empresa.\n- Promoción interna y desarrollo dentro de la compañía.\n- Puntos concertados de limpieza de vehículo.\n- Vehículo de empresa, tarjeta gasolina, seguro para tramitación de multas y teléfono móvil.\n- Promoción interna y desarrollo dentro de la compañía.\n- Sesiones de fisioterapia: a domicilio por 8¿ (la compañía pagará el 80% de la sesión)",
+"flags": [
+"car"
+],
+"why": {
+"car": "carnet de conducir tipo b con 8 o mas puntos … 2 anos de antiguedad en el carnet de conducir … permiso de conducir clase b"
+},
+"first_seen": "2027-01-02 07:45",
+"repost_of": "randstad:3033717",
+"repost_first_seen": "2026-12-26 07:17"
 },
 {
 "src": "randstad",
