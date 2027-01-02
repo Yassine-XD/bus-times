@@ -1,46 +1,46 @@
 {
-"built": "2027-01-02 12:03 UTC",
+"built": "2027-01-02 19:38 UTC",
 "sources": {
 "xaloc": {
 "ok": false,
 "error": "URLError: <urlopen error timed out>",
-"at": "2027-01-02 12:05"
+"at": "2027-01-02 19:40"
 },
 "feinaactiva": {
 "ok": true,
 "count": 591,
-"secs": 7,
-"at": "2027-01-02 12:05"
+"secs": 4,
+"at": "2027-01-02 19:40"
 },
 "eurofirms": {
 "ok": true,
 "count": 58,
 "secs": 1,
-"at": "2027-01-02 12:05"
+"at": "2027-01-02 19:40"
 },
 "randstad": {
 "ok": true,
 "count": 126,
-"secs": 184,
-"at": "2027-01-02 12:08"
+"secs": 180,
+"at": "2027-01-02 19:43"
 },
 "iman": {
 "ok": true,
 "count": 286,
 "secs": 50,
-"at": "2027-01-02 12:09"
+"at": "2027-01-02 19:44"
 },
 "ras": {
 "ok": true,
 "count": 82,
 "secs": 3,
-"at": "2027-01-02 12:09"
+"at": "2027-01-02 19:44"
 },
 "meditempus": {
 "ok": true,
 "count": 22,
 "secs": 1,
-"at": "2027-01-02 12:09"
+"at": "2027-01-02 19:44"
 }
 },
 "offers": [
